@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arena dei Duellanti: tavolo per TV</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #141018; overflow: hidden; }
+  canvas { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+  #codice { position: absolute; left: 50%; top: 58%; width: 320px; margin-left: -160px; font: 44px Georgia, serif; text-align: center; text-transform: uppercase; background: #0d0a10; color: #efe2c4; border: 3px solid #8a6a2a; border-radius: 10px; padding: 12px 0; display: none; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<input id="codice" maxlength="4" placeholder="CODICE">
+<script src="../comune.js"></script>
+<script>
+/* Tavolo di riserva in Canvas 2D, per i televisori il cui browser non ha WebGL 2.
+   Non decide nulla: mostra lo stato pubblico della stanza, che l'arbitro (il gioco Godot aperto
+   su un altro dispositivo) tiene aggiornato. Non riceve mai le mani dei giocatori. */
+(function () {
+  var A = Arena, c = document.getElementById('c'), x = c.getContext('2d'), campo = document.getElementById('codice');
+  var stanza = (A.par.stanza || '').toUpperCase(), stato = null, cat = null, cfg = null, posti = {}, fase = 'avvio', tempo = 0, ultimo = '';
+  var pos = {}, pv = {}, lampi = [], vistoNd = -1, avviso = 'Collegamento in corso.';
+  function misura() { c.width = window.innerWidth; c.height = window.innerHeight; }
+  window.addEventListener('resize', misura); misura();
+  function dopo(ms) { setTimeout(giro, ms); }
+  function giro() {
+    if (stanza.length !== 4) { fase = 'codice'; campo.style.display = 'block'; return; }
+    A.db('GET', stanza, 'status', null, function (ok, st) {
+      if (!ok || !st) { avviso = 'La stanza ' + stanza + ' non esiste ancora: aprila dal gioco (Modalità TV) su un altro dispositivo.'; fase = 'attesa'; return dopo(2500); }
+      if (st === 'lobby') {
+        fase = 'sala'; stato = null; cat = null; ultimo = '';
+        A.db('GET', stanza, 'cfg', null, function (o2, t) { try { cfg = JSON.parse(t); } catch (e) { } A.db('GET', stanza, 'seats', null, function (o3, s) { posti = s || {}; dopo(1500); }); });
+      } else {
+        if (!cat) return A.db('GET', stanza, 'game/c', null, function (o2, t) { try { cat = JSON.parse(t); } catch (e) { cat = null; } dopo(300); });
+        A.db('GET', stanza, 'game/s', null, function (o2, t) {
+          if (o2 && t && t !== ultimo) { ultimo = t; try { nuovoStato(JSON.parse(t)); } catch (e) { } }
+          fase = 'gioco'; dopo(800);
+        });
+      }
+    });
+  }
+  campo.addEventListener('keyup', function () { if (campo.value.length === 4) { stanza = campo.value.toUpperCase(); campo.style.display = 'none'; fase = 'avvio'; giro(); } });
+  function nuovoStato(s) {
+    var i, p;
+    if (stato && s.nd > vistoNd) {
+      var nuovi = s.diario.slice(Math.max(0, s.diario.length - (s.nd - vistoNd)));
+      for (i = 0; i < nuovi.length; i++) if (nuovi[i].e) {
+        var e = nuovi[i].e, dove = pos[e.p];
+        if (e.k === 'danno' && dove) lampi.push({ x: dove[0], y: dove[1], t: 0, testo: '-' + e.n, colore: '#ff6a55' });
+        if (e.k === 'cura' && dove) lampi.push({ x: dove[0], y: dove[1], t: 0, testo: '+' + e.n, colore: '#8fe08a' });
+        if (e.k === 'parata' && dove) lampi.push({ x: dove[0], y: dove[1], t: 0, testo: 'Parato', colore: '#8fc4ff' });
+        if (e.k === 'ko' && dove) lampi.push({ x: dove[0], y: dove[1], t: 0, testo: 'Sconfitto', colore: '#ffffff' });
+      }
+    }
+    vistoNd = s.nd; stato = s;
+    for (i = 0; i < s.pedine.length; i++) { p = s.pedine[i]; pv[p.id] = p.pv; if (A.viva(p) && !pos[p.id]) { var d = cat.mappa.nodi[p.nodo]; pos[p.id] = [d.x, d.y]; } if (!A.viva(p)) delete pos[p.id]; }
+  }
+  function passo() {
+    tempo += 0.033;
+    if (stato && cat) for (var i = 0; i < stato.pedine.length; i++) {   /* le pedine scivolano verso il loro nodo */
+      var p = stato.pedine[i]; if (!A.viva(p) || !pos[p.id]) continue;
+      var d = cat.mappa.nodi[p.nodo]; pos[p.id][0] += (d.x - pos[p.id][0]) * 0.18; pos[p.id][1] += (d.y - pos[p.id][1]) * 0.18;
+    }
+    for (var j = lampi.length - 1; j >= 0; j--) { lampi[j].t += 0.033; if (lampi[j].t > 1.3) lampi.splice(j, 1); }
+    disegna();
+  }
+  function titolo(t, y, px) { A.testoCentrato(x, t, c.width / 2, y, px, '#d9b35c'); }
+  function disegna() {
+    var W = c.width, H = c.height, i;
+    x.fillStyle = '#141018'; x.fillRect(0, 0, W, H);
+    if (fase !== 'gioco' || !stato || !cat) {
+      titolo('ARENA DEI DUELLANTI', H * 0.14, H * 0.08);
+      if (fase === 'codice') return A.testoCentrato(x, 'Scrivi il codice della stanza', W / 2, H * 0.45, H * 0.045, '#efe2c4', 'normal');
+      if (fase === 'sala' && cfg) {
+        var lato = Math.min(H * 0.5, W * 0.3), base = location.href.replace(/tv\/[^/]*$/, '');
+        A.disegnaQR(x, base + 'telefono/?stanza=' + stanza, W * 0.12, H * 0.28, lato);
+        A.testoCentrato(x, 'Stanza ' + stanza, W * 0.12 + lato / 2, H * 0.28 + lato + H * 0.06, H * 0.06, '#d9b35c');
+        A.testoCentrato(x, 'Inquadra il codice col telefono', W * 0.12 + lato / 2, H * 0.28 + lato + H * 0.12, H * 0.03, '#efe2c4', 'normal');
+        for (i = 0; i < cfg.posti; i++) {
+          var s = posti[i], t = 'Posto ' + (i + 1) + ': ' + (s ? s.name : 'in attesa');
+          x.textAlign = 'left'; x.font = Math.round(H * 0.05) + 'px Georgia, serif'; x.fillStyle = s ? '#efe2c4' : '#8a6a2a'; x.fillText(t, W * 0.52, H * (0.36 + i * 0.1));
+        }
+        return;
+      }
+      var righe = A.spezza((x.font = Math.round(H * 0.04) + 'px Georgia, serif', x), avviso, W * 0.8);
+      for (i = 0; i < righe.length; i++) A.testoCentrato(x, righe[i], W / 2, H * 0.45 + i * H * 0.06, H * 0.04, '#efe2c4', 'normal');
+      return;
+    }
+    /* plance ai lati, arena al centro, diario in basso */
+    var wp = Math.max(220, W * 0.17), hb = H * 0.11, ht = H * 0.075, np = stato.giocatori.length;
+    A.disegnaMappa(x, { x: wp, y: ht, w: W - 2 * wp, h: H - ht - hb }, cat, stato, { pos: pos, pv: pv, tempo: tempo });
+    x.fillStyle = '#0d0a10'; x.fillRect(0, 0, W, ht); x.fillStyle = '#8a6a2a'; x.fillRect(0, ht - 2, W, 2);
+    var fine = stato.vincitore >= 0, vinc = [];
+    for (i = 0; i < np; i++) if (stato.giocatori[i].squadra === stato.vincitore) vinc.push(stato.giocatori[i].nome);
+    titolo(fine ? 'Vittoria di ' + vinc.join(' e ') : 'Stanza ' + stanza + '  ·  Turno ' + stato.turno.n + '  ·  ' + stato.giocatori[stato.turno.g].nome + '  ·  azioni ' + stato.turno.azioni, ht * 0.52, ht * 0.5);
+    var sin = [], des = [];
+    for (i = 0; i < np; i++) (i % 2 === 0 ? sin : des).push(i);
+    function plancia(g, px, py, w, h) {
+      var gg = stato.giocatori[g], def = cat.combattenti[gg.comb], attivo = stato.turno.g === g && !fine, sq = A.SQUADRE[gg.squadra % 4], y, k;
+      x.fillStyle = '#1d1722'; x.fillRect(px + 4, py + 4, w - 8, h - 8);
+      x.strokeStyle = attivo ? '#d9b35c' : '#5a4620'; x.lineWidth = attivo ? 4 : 2; x.strokeRect(px + 4, py + 4, w - 8, h - 8);
+      x.fillStyle = sq; x.fillRect(px + 4, py + 4, 8, h - 8);
+      x.textAlign = 'left'; x.textBaseline = 'alphabetic'; x.font = 'bold ' + Math.round(H * 0.032) + 'px Georgia, serif'; x.fillStyle = attivo ? '#d9b35c' : '#efe2c4';
+      x.fillText(gg.nome, px + 24, py + H * 0.05, w - 34);
+      x.font = Math.round(H * 0.024) + 'px Georgia, serif'; x.fillStyle = '#cdbb93';
+      x.fillText(gg.fuori ? 'Fuori dal duello' : 'Mano ' + gg.mano_n + '   Mazzo ' + gg.mazzo_n, px + 24, py + H * 0.085, w - 34);
+      y = py + H * 0.12;
+      for (k = 0; k < stato.pedine.length; k++) {
+        var p = stato.pedine[k]; if (p.g !== g) continue;
+        var q = Math.max(0, (pv[p.id] !== undefined ? pv[p.id] : p.pv) / p.pvmax);
+        x.font = Math.round(H * 0.024) + 'px Georgia, serif'; x.fillStyle = p.pv > 0 ? '#efe2c4' : '#6a6058'; x.fillText(p.nome, px + 24, y, w - 110);
+        x.textAlign = 'right'; x.fillText(Math.max(0, p.pv) + '/' + p.pvmax, px + w - 14, y); x.textAlign = 'left';
+        x.fillStyle = '#000'; x.fillRect(px + 24, y + 6, w - 38, 10); x.fillStyle = q > 0.5 ? '#4f8f5a' : (q > 0.25 ? '#c8a23a' : '#b3372f'); x.fillRect(px + 24, y + 6, (w - 38) * q, 10);
+        y += H * 0.055; if (y > py + h - H * 0.05) break;
+      }
+      if (def && def.abilita && def.abilita[0] && y < py + h - H * 0.1) {
+        x.font = 'bold ' + Math.round(H * 0.022) + 'px Georgia, serif'; x.fillStyle = '#d9b35c'; x.fillText(def.abilita[0].nome, px + 24, y + H * 0.01, w - 34);
+        x.font = Math.round(H * 0.02) + 'px Georgia, serif'; x.fillStyle = '#cdbb93';
+        var rr = A.spezza(x, def.abilita[0].testo, w - 40);
+        for (k = 0; k < rr.length && y + H * 0.04 + k * H * 0.026 < py + h - 10; k++) x.fillText(rr[k], px + 24, y + H * 0.04 + k * H * 0.026);
+      }
+    }
+    var alt = H - ht - hb;
+    for (i = 0; i < sin.length; i++) plancia(sin[i], 0, ht + alt * i / sin.length, wp, alt / sin.length);
+    for (i = 0; i < des.length; i++) plancia(des[i], W - wp, ht + alt * i / des.length, wp, alt / des.length);
+    x.fillStyle = '#0d0a10'; x.fillRect(0, H - hb, W, hb); x.fillStyle = '#8a6a2a'; x.fillRect(0, H - hb, W, 2);
+    var d = stato.diario.slice(-2);
+    for (i = 0; i < d.length; i++) A.testoCentrato(x, d[i].t, W / 2, H - hb + hb * (0.3 + 0.4 * i), hb * 0.3, i === d.length - 1 ? '#efe2c4' : '#8a7f6a', 'normal');
+    /* carte giocate in pubblico: il combattimento in corso */
+    var cb = stato.comb;
+    if (cb && cb.ca) {
+      var ch = Math.min(alt * 0.6, 440), cw = ch * 0.714, n = cb.cd ? 2 : 1, x0 = W / 2 - (cw * n + 30 * (n - 1)) / 2, y0 = ht + (alt - ch) / 2;
+      x.fillStyle = 'rgba(0,0,0,.35)'; x.fillRect(wp, ht, W - 2 * wp, alt);
+      A.disegnaCarta(x, x0, y0, cw, ch, cat.carte[stato.carte[cb.ca]], cb.ca === '?');
+      if (cb.cd) A.disegnaCarta(x, x0 + cw + 30, y0, cw, ch, cat.carte[stato.carte[cb.cd]], cb.cd === '?');
+    }
+    var sc = Math.min((W - 2 * wp) / 1000, alt / 620), ox = wp + (W - 2 * wp - 1000 * sc) / 2, oy = ht + (alt - 620 * sc) / 2;
+    for (i = 0; i < lampi.length; i++) { var l = lampi[i]; x.globalAlpha = Math.max(0, 1 - l.t / 1.3); A.testoCentrato(x, l.testo, ox + l.x * sc, oy + l.y * sc - 50 * sc - l.t * 60 * sc, 44 * sc, l.colore); x.globalAlpha = 1; }
+  }
+  setInterval(passo, 33);
+  A.accedi(function (ok) { if (!ok) { avviso = 'Non riesco a collegarmi. Controlla la connessione del televisore.'; fase = 'attesa'; return; } giro(); });
+})();
+</script>
+</body>
+</html>

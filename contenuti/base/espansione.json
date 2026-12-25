@@ -60,7 +60,7 @@
    "id": "maglio",
    "nome": "Colpo di maglio",
    "tipo": "attacco",
-   "val": 6,
+   "val": 5,
    "slancio": 1,
    "chi": "eroe",
    "testo": "Un colpo solo, ma pesante.",
@@ -495,12 +495,12 @@
    "val": 0,
    "slancio": 2,
    "chi": "tutti",
-   "testo": "Infliggi 2 danni a un nemico nella tua zona.",
+   "testo": "Infliggi 3 danni a un nemico nella tua zona.",
    "fx": [
     {
      "quando": "gioco",
      "op": "danno",
-     "n": 2,
+     "n": 3,
      "a": "scelta_nemico_zona"
     }
    ]
@@ -922,12 +922,12 @@
    "mov": 2,
    "eroe": {
     "nome": "Brunilde",
-    "pv": 16
+    "pv": 14
    },
    "gregari": [
     {
      "nome": "Golem d'ottone",
-     "pv": 6,
+     "pv": 5,
      "n": 1
     }
    ],
@@ -1009,7 +1009,7 @@
    "mov": 3,
    "eroe": {
     "nome": "Corvo",
-    "pv": 15
+    "pv": 16
    },
    "gregari": [],
    "abilita": [
@@ -1090,7 +1090,7 @@
    "mov": 2,
    "eroe": {
     "nome": "Dama Vesper",
-    "pv": 12,
+    "pv": 13,
     "distanza": true
    },
    "gregari": [
@@ -1180,12 +1180,12 @@
    "mov": 2,
    "eroe": {
     "nome": "Dottor Malachia",
-    "pv": 13
+    "pv": 15
    },
    "gregari": [
     {
      "nome": "Omuncolo",
-     "pv": 5,
+     "pv": 6,
      "n": 1
     }
    ],
@@ -1268,7 +1268,7 @@
    "mov": 2,
    "eroe": {
     "nome": "Capitana Riva",
-    "pv": 15
+    "pv": 14
    },
    "gregari": [
     {

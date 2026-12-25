@@ -33,7 +33,7 @@ func nuova_partita(cfg: Dictionary) -> Dictionary:
 	var s = {
 		"v": 1, "rng": (int(cfg.get("seme", 1)) * 7919 + 17) & 0x7fffffff, "regole": reg, "mappa": cfg["mappa"],
 		"giocatori": [], "pedine": [], "carte": {}, "turno": {"g": 0, "azioni": 0, "n": 0},
-		"attesa": {}, "pila": [], "comb": {}, "diario": [], "vincitore": -1, "fine": "", "seq": 0,
+		"attesa": {}, "pila": [], "comb": {}, "diario": [], "nd": 0, "vincitore": -1, "fine": "", "seq": 0,
 		"stat": {"azioni": {}, "carte": {}, "danni": [], "fatica": 0},
 	}
 	var nc = 0
@@ -111,6 +111,8 @@ func trova(s: Dictionary, filtro: Dictionary) -> int:
 			var v = opz[i].get(k)
 			if k == "def":
 				v = s["carte"].get(str(opz[i].get("c", "")), "")
+			elif k == "btipo":
+				v = s["pedine"][int(opz[i]["b"])]["tipo"] if opz[i].has("b") else ""
 			if str(v) != str(filtro[k]):
 				ok = false
 				break
@@ -1040,6 +1042,7 @@ func _nota(s: Dictionary, testo: String, ev: Dictionary = {}) -> void:
 	if not ev.is_empty():
 		r["e"] = ev
 	s["diario"].append(r)
+	s["nd"] = int(s["nd"]) + 1
 	if s["diario"].size() > 60:
 		s["diario"].pop_front()
 

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#141018">
+<title>Arena dei Duellanti: la tua plancia</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #141018; color: #efe2c4; font-family: Georgia, 'Times New Roman', serif; overflow: hidden; -webkit-user-select: none; user-select: none; touch-action: manipulation; }
+  #pagina { position: absolute; left: 0; top: 0; right: 0; bottom: 0; display: flex; flex-direction: column; }
+  h1 { font-size: 26px; color: #d9b35c; text-align: center; margin: 18px 10px 6px; letter-spacing: 1px; font-variant: small-caps; }
+  p { font-size: 18px; line-height: 1.35; margin: 8px 16px; }
+  .centro { text-align: center; }
+  input { font: inherit; font-size: 24px; width: 70%; min-width: 180px; padding: 12px; margin: 8px auto; display: block; text-align: center; background: #0d0a10; color: #efe2c4; border: 2px solid #8a6a2a; border-radius: 8px; }
+  button { font: inherit; font-size: 20px; font-variant: small-caps; letter-spacing: 1px; min-width: 120px; padding: 12px 14px; margin: 5px; background: #2a2030; color: #efe2c4; border: 2px solid #8a6a2a; border-radius: 8px; }
+  button:active, button.scelto { background: #8a6a2a; color: #141018; border-color: #d9b35c; }
+  button.grande { display: block; width: 86%; margin: 10px auto; font-size: 22px; padding: 16px; }
+  #sopra { flex: 0 0 auto; padding: 6px 10px; font-size: 17px; border-bottom: 2px solid #8a6a2a; display: flex; justify-content: space-between; align-items: center; min-height: 30px; }
+  #sopra b { color: #d9b35c; }
+  #mappa { flex: 1 1 30%; min-height: 120px; width: 100%; display: block; }
+  #msg { flex: 0 0 auto; font-size: 18px; padding: 6px 10px; min-height: 24px; background: #1d1722; border-top: 2px solid #8a6a2a; }
+  #tasti { flex: 0 0 auto; text-align: center; min-height: 8px; }
+  #tasti button { font-size: 18px; padding: 10px 12px; }
+  #mano { flex: 0 0 38%; white-space: nowrap; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; -webkit-overflow-scrolling: touch; padding: 4px 6px; }
+  #mano::-webkit-scrollbar { display: none; }
+  #mano canvas { height: 100%; margin-right: 6px; border-radius: 6px; }
+  .posto { display: block; width: 86%; margin: 8px auto; text-align: left; min-width: 200px; }
+  .comb { display: inline-block; width: 43%; min-width: 130px; margin: 5px; font-size: 17px; }
+  #scheda { position: absolute; left: 0; right: 0; top: 0; bottom: 0; background: rgba(20,16,24,.97); padding: 10px; overflow: hidden; display: none; }
+</style>
+</head>
+<body>
+<div id="pagina"></div>
+<div id="scheda"></div>
+<script src="../comune.js"></script>
+<script>
+(function () {
+  var A = Arena, pagina = document.getElementById('pagina'), scheda = document.getElementById('scheda');
+  var stanza = (A.par.stanza || '').toUpperCase(), nome = A.memoria('arena_nome') || '', posto = -1, comb = '';
+  var cfg = null, posti = {}, stato = null, cat = null, sel = {}, ultimoTesto = '', toccabili = [], tempo = 0, fase = '';
+  function el(tag, testo, cls) { var e = document.createElement(tag); if (testo) e.textContent = testo; if (cls) e.className = cls; return e; }
+  function vuota() { while (pagina.firstChild) pagina.removeChild(pagina.firstChild); }
+
+  /* ── 1. codice della stanza e nome ── */
+  function chiediCodice(avviso) {
+    fase = 'codice'; vuota();
+    pagina.appendChild(el('h1', 'Arena dei Duellanti'));
+    pagina.appendChild(el('p', avviso || 'Scrivi il tuo nome e il codice di quattro lettere che vedi sullo schermo del tavolo.', 'centro'));
+    var n = el('input'); n.placeholder = 'Il tuo nome'; n.maxLength = 16; n.value = nome; pagina.appendChild(n);
+    var c = el('input'); c.placeholder = 'Codice stanza'; c.maxLength = 4; c.value = stanza; c.style.textTransform = 'uppercase'; pagina.appendChild(c);
+    var b = el('button', 'Entra', 'grande'); pagina.appendChild(b);
+    b.onclick = function () {
+      nome = (n.value || '').replace(/^\s+|\s+$/g, '') || 'Giocatore'; stanza = (c.value || '').toUpperCase();
+      A.memoria('arena_nome', nome);
+      if (stanza.length !== 4) return chiediCodice('Il codice ha quattro lettere.');
+      entra();
+    };
+  }
+  function entra() {
+    vuota(); pagina.appendChild(el('h1', 'Stanza ' + stanza)); pagina.appendChild(el('p', 'Collegamento in corso.', 'centro'));
+    A.accedi(function (ok) {
+      if (!ok) return chiediCodice('Non riesco a collegarmi. Controlla la connessione e riprova.');
+      fase = 'sala'; giro();
+    });
+  }
+
+  /* ── 2. sala d'attesa: posto e combattente ── */
+  function giro() {
+    if (fase === 'codice') return;
+    A.db('GET', stanza, 'status', null, function (ok, st) {
+      if (!ok || !st) { if (fase !== 'gioco') chiediCodice('La stanza ' + stanza + ' non esiste o è stata chiusa.'); else document.getElementById('msg').textContent = 'Il tavolo non risponde: aspetto.'; return dopo(2500); }
+      if (st === 'lobby') {
+        fase = 'sala'; stato = null; cat = null;
+        A.db('GET', stanza, 'cfg', null, function (ok2, c) {
+          try { cfg = c ? JSON.parse(c) : cfg; } catch (e) { }
+          A.db('GET', stanza, 'seats', null, function (ok3, s) { posti = normalizza(s); A.db('GET', stanza, 'open', null, function (ok4, ap) { mostraSala(ap || []); dopo(1500); }); });
+        });
+      } else {
+        if (!cat) return A.db('GET', stanza, 'game/c', null, function (ok2, c) { try { cat = JSON.parse(c); } catch (e) { cat = null; } A.db('GET', stanza, 'seats', null, function (ok3, s) { posti = normalizza(s); trovaPosto(); dopo(300); }); });
+        A.db('GET', stanza, posto >= 0 ? 'labels/' + A.io.uid : 'game/s', null, function (ok2, t) {
+          if (ok2 && t && t !== ultimoTesto) { ultimoTesto = t; try { stato = JSON.parse(t); } catch (e) { } sel = {}; mostraGioco(); }
+          dopo(900);
+        });
+      }
+    });
+  }
+  function dopo(ms) { setTimeout(giro, ms); }
+  function normalizza(s) { var o = {}; if (!s) return o; for (var k in s) if (s[k]) o[k] = s[k]; return o; }
+  function trovaPosto() { posto = -1; for (var k in posti) if (posti[k].uid === A.io.uid) { posto = +k; comb = posti[k].comb || comb; } }
+  function siedi(i) {
+    A.db('PUT', stanza, 'seats/' + i, { uid: A.io.uid, name: nome, comb: comb, t: { '.sv': 'timestamp' } }, function (ok) { if (ok) { posto = i; A.memoria('arena_posto_' + stanza, String(i)); } });
+  }
+  function mostraSala(aperti) {
+    trovaPosto();
+    if (posto < 0) { var vecchio = A.memoria('arena_posto_' + stanza); if (vecchio !== null && aperti.indexOf(+vecchio) >= 0 && !posti[vecchio]) siedi(+vecchio); }
+    vuota();
+    pagina.appendChild(el('h1', 'Stanza ' + stanza));
+    if (!cfg) return pagina.appendChild(el('p', 'Aspetto il tavolo.', 'centro'));
+    if (posto < 0) {
+      pagina.appendChild(el('p', 'Ciao ' + nome + '. Scegli un posto libero.', 'centro'));
+      var liberi = 0;
+      for (var i = 0; i < cfg.posti; i++) if (aperti.indexOf(i) >= 0 && !posti[i]) { liberi++; (function (i) { var b = el('button', 'Posto ' + (i + 1) + (cfg.squadre ? ' (squadra ' + (i % 2 + 1) + ')' : ''), 'posto'); b.onclick = function () { siedi(i); }; pagina.appendChild(b); })(i); }
+      if (!liberi) pagina.appendChild(el('p', 'Non ci sono posti liberi: puoi seguire la partita da spettatore quando comincia.', 'centro'));
+      return;
+    }
+    pagina.appendChild(el('p', 'Sei al posto ' + (posto + 1) + '. Scegli il tuo combattente: il duello parte dal tavolo.', 'centro'));
+    var box = el('div'); box.className = 'centro'; pagina.appendChild(box);
+    var scelto = null;
+    for (var j = 0; j < cfg.comb.length && j < 8; j++) (function (c) {
+      var b = el('button', c.nome.split(',')[0], 'comb' + (c.id === comb ? ' scelto' : ''));
+      b.style.borderColor = c.colore;
+      b.onclick = function () { comb = c.id; siedi(posto); mostraSala(aperti); };
+      box.appendChild(b);
+      if (c.id === comb) scelto = c;
+    })(cfg.comb[j]);
+    if (scelto) pagina.appendChild(el('p', scelto.stile + ' Difficoltà ' + scelto.dif + ' su 3.'));
+    else pagina.appendChild(el('p', 'Se non scegli, giocherai il combattente indicato sul tavolo.', 'centro'));
+  }
+  setInterval(function () { if (posto >= 0 && fase !== 'codice') A.db('PATCH', stanza, 'seats/' + posto, { t: { '.sv': 'timestamp' } }); }, 8000);
+
+  /* ── 3. la partita ── */
+  function opzValide() {
+    var out = [], opz = (stato.attesa && stato.attesa.opz) || [];
+    for (var i = 0; i < opz.length; i++) {
+      var o = opz[i];
+      if (sel.c !== undefined && stato.carte[o.c] !== sel.c) continue;
+      if (sel.p !== undefined && o.p !== sel.p) continue;
+      out.push(i);
+    }
+    return out;
+  }
+  function invia(i) {
+    var chiave = String(Date.now()) + String(100 + Math.floor(Math.random() * 900));
+    A.db('PUT', stanza, 'acts/' + chiave, { s: posto, k: 'm', v: stato.seq + ':' + i });
+    stato.attesa = { g: -1, tipo: '', msg: '' }; sel = {};
+    document.getElementById('msg').textContent = 'Mossa inviata.';
+    disegnaTutto();
+  }
+  function nomeOpz(o) {
+    var n = { manovra: 'Manovra', fine_mov: 'Fine movimento', no: 'Non scarto', nessuna: 'Nessuna difesa', resta: 'Resta qui' }[o.t];
+    if (o.t === 'abilita') { var ab = cat.combattenti[stato.giocatori[posto].comb].abilita; n = ab[o.i] ? ab[o.i].nome : 'Abilità'; }
+    return n || o.t;
+  }
+  function mostraGioco() {
+    if (fase !== 'gioco') {
+      fase = 'gioco'; vuota();
+      var s = el('div'); s.id = 'sopra'; pagina.appendChild(s);
+      var m = el('canvas'); m.id = 'mappa'; pagina.appendChild(m);
+      var g = el('div'); g.id = 'msg'; pagina.appendChild(g);
+      var t = el('div'); t.id = 'tasti'; pagina.appendChild(t);
+      var h = el('div'); h.id = 'mano'; pagina.appendChild(h);
+      m.addEventListener('click', toccoMappa);
+    }
+    disegnaTutto();
+  }
+  function mioTurno() { return stato && stato.attesa && stato.attesa.g === posto && posto >= 0 && stato.attesa.opz; }
+  function disegnaTutto() {
+    if (!stato || !cat || fase !== 'gioco') return;
+    var sopra = document.getElementById('sopra'), msg = document.getElementById('msg'), tasti = document.getElementById('tasti'), mano = document.getElementById('mano');
+    while (sopra.firstChild) sopra.removeChild(sopra.firstChild);
+    var di = stato.giocatori[stato.turno.g];
+    var sin = el('span'); sin.innerHTML = 'Turno ' + stato.turno.n + ' di <b></b>'; sin.querySelector('b').textContent = di.nome; sopra.appendChild(sin);
+    if (posto >= 0) { var bs = el('button', 'Scheda'); bs.style.cssText = 'font-size:15px;padding:5px 9px;margin:0;min-width:70px'; bs.onclick = apriScheda; sopra.appendChild(bs); }
+    var finita = stato.vincitore >= 0;
+    if (finita) {
+      var vinc = []; for (var q = 0; q < stato.giocatori.length; q++) if (stato.giocatori[q].squadra === stato.vincitore) vinc.push(stato.giocatori[q].nome);
+      msg.textContent = 'Vittoria di ' + vinc.join(' e ') + '!';
+    } else if (mioTurno()) msg.textContent = stato.attesa.msg || 'Tocca a te.';
+    else if (posto < 0) msg.textContent = (stato.diario.length ? stato.diario[stato.diario.length - 1].t : '');
+    else msg.textContent = 'In attesa di ' + stato.giocatori[stato.attesa.g !== undefined && stato.attesa.g >= 0 ? stato.attesa.g : stato.turno.g].nome + '. ' + (stato.diario.length ? stato.diario[stato.diario.length - 1].t : '');
+    /* scelte */
+    var luce = { nodi: {}, pedine: {}, sel: -1 }, carteOk = {}, semplici = [], opz = mioTurno() ? stato.attesa.opz : [], valide = mioTurno() ? opzValide() : [], i, o;
+    if (valide.length === 1 && (sel.c !== undefined || sel.p !== undefined)) return invia(valide[0]);
+    var pedineP = {}, np = 0;
+    for (i = 0; i < valide.length; i++) { o = opz[valide[i]]; if (o.p !== undefined && !pedineP[o.p]) { pedineP[o.p] = 1; np++; } }
+    for (i = 0; i < valide.length; i++) {
+      o = opz[valide[i]];
+      if (o.c !== undefined && sel.c === undefined) carteOk[stato.carte[o.c]] = 1;
+      else if (o.p !== undefined && sel.p === undefined && np > 1) luce.pedine[o.p] = 1;
+      else if (o.b !== undefined) luce.pedine[o.b] = 1;
+      else if (o.n !== undefined) { luce.nodi[o.n] = 1; if (o.p !== undefined) luce.sel = o.p; }
+      else if (o.c === undefined) semplici.push(valide[i]);
+    }
+    if (mioTurno() && stato.attesa.tipo === 'mov' && sel.p === undefined) { luce.nodi = {}; luce.sel = -1; for (i = 0; i < valide.length; i++) if (opz[valide[i]].p !== undefined) luce.pedine[opz[valide[i]].p] = 1; }
+    if (sel.p !== undefined) luce.sel = sel.p;
+    luceCorrente = luce;
+    while (tasti.firstChild) tasti.removeChild(tasti.firstChild);
+    for (i = 0; i < semplici.length; i++) (function (k) { var b = el('button', nomeOpz(opz[k])); b.onclick = function () { invia(k); }; tasti.appendChild(b); })(semplici[i]);
+    if (sel.c !== undefined || sel.p !== undefined) { var an = el('button', 'Annulla'); an.onclick = function () { sel = {}; disegnaTutto(); }; tasti.appendChild(an); }
+    /* mano: le carte sono i comandi */
+    while (mano.firstChild) mano.removeChild(mano.firstChild);
+    var mia = posto >= 0 ? stato.giocatori[posto].mano.slice() : [];
+    mia.sort(function (a, b) { return stato.carte[a] < stato.carte[b] ? -1 : 1; });
+    var alt = Math.max(120, mano.clientHeight - 10), larg = Math.round(alt * 0.714);
+    for (i = 0; i < mia.length; i++) (function (cid) {
+      var d = stato.carte[cid], c = el('canvas'); c.width = larg * 2; c.height = alt * 2; c.style.width = larg + 'px'; c.style.height = alt + 'px';
+      var x = c.getContext('2d'); A.disegnaCarta(x, 0, 0, larg * 2 - 6, alt * 2 - 8, cat.carte[d]);
+      if (carteOk[d]) { x.strokeStyle = '#ffe9a0'; x.lineWidth = 10; x.strokeRect(5, 5, larg * 2 - 16, alt * 2 - 18); }
+      else if (sel.c === d) { x.strokeStyle = '#fff'; x.lineWidth = 12; x.strokeRect(6, 6, larg * 2 - 18, alt * 2 - 20); }
+      else if (mioTurno() && Object.keys(carteOk).length) { x.fillStyle = 'rgba(0,0,0,.45)'; x.fillRect(0, 0, larg * 2, alt * 2); }
+      c.onclick = function () { if (carteOk[d]) { sel = { c: d }; disegnaTutto(); } };
+      mano.appendChild(c);
+    })(mia[i]);
+    if (posto >= 0 && !mia.length) mano.appendChild(el('p', 'Non hai carte in mano.'));
+    disegnaMappa();
+  }
+  var luceCorrente = {};
+  function disegnaMappa() {
+    var c = document.getElementById('mappa'); if (!c || !stato || !cat) return;
+    var w = c.clientWidth, h = c.clientHeight; if (c.width !== w * 2) { c.width = w * 2; c.height = h * 2; }
+    var x = c.getContext('2d'); luceCorrente.tempo = tempo;
+    toccabili = A.disegnaMappa(x, { x: 0, y: 0, w: w * 2, h: h * 2 }, cat, stato, luceCorrente);
+  }
+  setInterval(function () { tempo += 0.1; if (fase === 'gioco') disegnaMappa(); }, 100);
+  function toccoMappa(ev) {
+    if (!mioTurno()) return;
+    var c = ev.currentTarget, r = c.getBoundingClientRect(), x = (ev.clientX - r.left) * 2, y = (ev.clientY - r.top) * 2, opz = stato.attesa.opz, valide = opzValide(), i, j, t, meglio = null, dm = 1e9;
+    for (i = 0; i < toccabili.length; i++) { t = toccabili[i]; var d = Math.sqrt((t.x - x) * (t.x - x) + (t.y - y) * (t.y - y)); if (d < t.r && d < dm && (t.tipo === 'nodo' || luceCorrente.pedine[t.id])) { dm = d; meglio = t; } }
+    if (!meglio) return;
+    if (meglio.tipo === 'nodo') { for (i = 0; i < valide.length; i++) if (opz[valide[i]].n === meglio.id) return invia(valide[i]); return; }
+    var comeB = []; for (i = 0; i < valide.length; i++) if (opz[valide[i]].b === meglio.id) comeB.push(valide[i]);
+    if (comeB.length === 1) return invia(comeB[0]);
+    for (j = 0; j < valide.length; j++) if (opz[valide[j]].p === meglio.id) { sel.p = meglio.id; return disegnaTutto(); }
+  }
+  function apriScheda() {
+    while (scheda.firstChild) scheda.removeChild(scheda.firstChild);
+    var d = cat.combattenti[stato.giocatori[posto].comb];
+    scheda.appendChild(el('h1', d.nome));
+    scheda.appendChild(el('p', d.stile || ''));
+    for (var i = 0; i < stato.pedine.length; i++) if (stato.pedine[i].g === posto) scheda.appendChild(el('p', stato.pedine[i].nome + ': ' + stato.pedine[i].pv + ' punti vita su ' + stato.pedine[i].pvmax));
+    for (var j = 0; j < (d.abilita || []).length; j++) scheda.appendChild(el('p', 'Abilità «' + d.abilita[j].nome + '»: ' + d.abilita[j].testo));
+    scheda.appendChild(el('p', 'Nel mazzo ti restano ' + stato.giocatori[posto].mazzo_n + ' carte.'));
+    var b = el('button', 'Chiudi', 'grande'); b.onclick = function () { scheda.style.display = 'none'; }; scheda.appendChild(b);
+    scheda.style.display = 'block';
+  }
+  window.addEventListener('resize', function () { if (fase === 'gioco') disegnaTutto(); });
+  if (stanza.length === 4 && nome) entra(); else chiediCodice();
+})();
+</script>
+</body>
+</html>
