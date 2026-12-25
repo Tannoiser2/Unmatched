@@ -1,0 +1,6 @@
+.godot/
+importati/
+build/
+*.ttsmod
+.DS_Store
+node_modules/

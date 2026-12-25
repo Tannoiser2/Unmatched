@@ -1,0 +1,2244 @@
+{
+ "id": "base",
+ "nome": "Arena dei Duellanti: i primi sei",
+ "autore": "Ludoteca digitale",
+ "versione": 1,
+ "descrizione": "Sei combattenti originali e tre arene: tutto ciò che serve per giocare.",
+ "carte": {
+  "finta": {
+   "id": "finta",
+   "nome": "Finta",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Subito: annulla gli effetti della carta avversaria.",
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla"
+    }
+   ]
+  },
+  "passo_laterale": {
+   "id": "passo_laterale",
+   "nome": "Passo laterale",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 3,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: muovi il tuo combattente fino a 2 passi.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "io"
+    }
+   ]
+  },
+  "sangue_freddo": {
+   "id": "sangue_freddo",
+   "nome": "Sangue freddo",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: se hai vinto, pesca 1 carta.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1,
+     "se": {
+      "vinto": true
+     }
+    }
+   ]
+  },
+  "maglio": {
+   "id": "maglio",
+   "nome": "Colpo di maglio",
+   "tipo": "attacco",
+   "val": 6,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Un colpo solo, ma pesante.",
+   "fx": []
+  },
+  "incudine": {
+   "id": "incudine",
+   "nome": "Tra martello e incudine",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Dopo il combattimento: se hai vinto, l'avversario resta immobile nel suo prossimo turno.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "stato",
+     "nome": "immobile",
+     "n": 1,
+     "a": "avv",
+     "se": {
+      "vinto": true
+     }
+    }
+   ]
+  },
+  "scudo_rovente": {
+   "id": "scudo_rovente",
+   "nome": "Scudo rovente",
+   "tipo": "difesa",
+   "val": 4,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: se hai vinto, infliggi 1 danno all'attaccante.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "avv",
+     "se": {
+      "vinto": true
+     }
+    }
+   ]
+  },
+  "tempra": {
+   "id": "tempra",
+   "nome": "Tempra",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Recupera 2 punti vita e mettiti in guardia (+1 alla difesa fino al tuo prossimo turno).",
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "cura",
+     "n": 2,
+     "a": "io"
+    },
+    {
+     "quando": "gioco",
+     "op": "stato",
+     "nome": "guardia",
+     "n": 1,
+     "a": "io"
+    }
+   ]
+  },
+  "pugno_ottone": {
+   "id": "pugno_ottone",
+   "nome": "Pugno d'ottone",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 1,
+   "chi": "gregario",
+   "testo": "Durante il combattimento: +1 per ogni tuo alleato adiacente al bersaglio.",
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "valore",
+     "n": 1,
+     "per": "alleati_adiacenti"
+    }
+   ]
+  },
+  "corazza": {
+   "id": "corazza",
+   "nome": "Corazza a piastre",
+   "tipo": "difesa",
+   "val": 3,
+   "slancio": 2,
+   "chi": "gregario",
+   "testo": "Solida e senza sorprese.",
+   "fx": []
+  },
+  "mantice": {
+   "id": "mantice",
+   "nome": "Soffio del mantice",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Pesca 2 carte. Il tuo eroe prepara il prossimo colpo: +1 al prossimo attacco.",
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 2
+    },
+    {
+     "quando": "gioco",
+     "op": "stato",
+     "nome": "furia",
+     "n": 1,
+     "a": "eroe"
+    }
+   ]
+  },
+  "scintille": {
+   "id": "scintille",
+   "nome": "Pioggia di scintille",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: l'avversario scarta 1 carta a caso.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "scarta",
+     "n": 1,
+     "chi": "avv"
+    }
+   ]
+  },
+  "stoccata": {
+   "id": "stoccata",
+   "nome": "Stoccata",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: muoviti fino a 2 passi.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "io"
+    }
+   ]
+  },
+  "lama_danzante": {
+   "id": "lama_danzante",
+   "nome": "Lama danzante",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Durante il combattimento: +1 ogni 3 carte che hai in mano (massimo +2).",
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "valore",
+     "n": 1,
+     "per": "carte_mano",
+     "ogni": 3,
+     "max": 2
+    }
+   ]
+  },
+  "risposta": {
+   "id": "risposta",
+   "nome": "Risposta fulminea",
+   "tipo": "difesa",
+   "val": 3,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: se hai vinto, infliggi 2 danni all'attaccante.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 2,
+     "a": "avv",
+     "se": {
+      "vinto": true
+     }
+    }
+   ]
+  },
+  "schivata": {
+   "id": "schivata",
+   "nome": "Schivata",
+   "tipo": "difesa",
+   "val": 2,
+   "slancio": 3,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: muoviti fino a 3 passi.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 3,
+     "a": "io"
+    }
+   ]
+  },
+  "colpo_doppio": {
+   "id": "colpo_doppio",
+   "nome": "Colpo doppio",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: se hai vinto, guadagni 1 azione.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "azione",
+     "n": 1,
+     "se": {
+      "vinto": true
+     }
+    }
+   ]
+  },
+  "provocazione": {
+   "id": "provocazione",
+   "nome": "Provocazione",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "L'avversario scarta 1 carta a caso. Pesca 1 carta.",
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "scarta",
+     "n": 1,
+     "chi": "avv"
+    },
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 1
+    }
+   ]
+  },
+  "fiato": {
+   "id": "fiato",
+   "nome": "Riprendere fiato",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Pesca 3 carte.",
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 3
+    }
+   ]
+  },
+  "affondo_finale": {
+   "id": "affondo_finale",
+   "nome": "Affondo finale",
+   "tipo": "attacco",
+   "val": 5,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Durante il combattimento: +2 se il bersaglio ha 5 punti vita o meno.",
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "valore",
+     "n": 2,
+     "se": {
+      "avv_pv_max": 5
+     }
+    }
+   ]
+  },
+  "freccia_precisa": {
+   "id": "freccia_precisa",
+   "nome": "Freccia precisa",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Dritta al bersaglio.",
+   "fx": []
+  },
+  "pioggia_frecce": {
+   "id": "pioggia_frecce",
+   "nome": "Pioggia di frecce",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Infliggi 1 danno a ogni nemico nella tua zona.",
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "danno",
+     "n": 1,
+     "a": "nemici_zona"
+    }
+   ]
+  },
+  "tiro_teso": {
+   "id": "tiro_teso",
+   "nome": "Tiro teso",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Durante il combattimento: +2 se il bersaglio non ti è adiacente.",
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "valore",
+     "n": 2,
+     "se": {
+      "adiacente": false
+     }
+    }
+   ]
+  },
+  "velo_bruma": {
+   "id": "velo_bruma",
+   "nome": "Velo di bruma",
+   "tipo": "difesa",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: muovi il tuo combattente fino a 2 passi.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "io"
+    }
+   ]
+  },
+  "morso": {
+   "id": "morso",
+   "nome": "Morso",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 2,
+   "chi": "gregario",
+   "testo": "Dopo il combattimento: se hai vinto, il bersaglio diventa vulnerabile (+1 ai danni che subisce fino al suo turno).",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "stato",
+     "nome": "vulnerabile",
+     "n": 1,
+     "a": "avv",
+     "se": {
+      "vinto": true
+     }
+    }
+   ]
+  },
+  "muta": {
+   "id": "muta",
+   "nome": "La muta si muove",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Muovi ogni tuo combattente fino a 2 passi.",
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "muovi",
+     "n": 2,
+     "a": "alleati"
+    }
+   ]
+  },
+  "sguardo": {
+   "id": "sguardo",
+   "nome": "Sguardo nella nebbia",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Scegli un nemico nella tua zona: diventa vulnerabile (+2). Pesca 1 carta.",
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "stato",
+     "nome": "vulnerabile",
+     "n": 2,
+     "a": "scelta_nemico_zona"
+    },
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 1
+    }
+   ]
+  },
+  "balzo_indietro": {
+   "id": "balzo_indietro",
+   "nome": "Balzo indietro",
+   "tipo": "difesa",
+   "val": 2,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Dopo il combattimento: muoviti fino a 3 passi.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 3,
+     "a": "io"
+    }
+   ]
+  },
+  "fiala": {
+   "id": "fiala",
+   "nome": "Fiala corrosiva",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Infliggi 2 danni a un nemico nella tua zona.",
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "danno",
+     "n": 2,
+     "a": "scelta_nemico_zona"
+    }
+   ]
+  },
+  "miasma": {
+   "id": "miasma",
+   "nome": "Miasma",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "L'avversario scarta 2 carte a caso.",
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "scarta",
+     "n": 2,
+     "chi": "avv"
+    }
+   ]
+  },
+  "bisturi": {
+   "id": "bisturi",
+   "nome": "Bisturi",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: se hai vinto, pesca 1 carta.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1,
+     "se": {
+      "vinto": true
+     }
+    }
+   ]
+  },
+  "elisir": {
+   "id": "elisir",
+   "nome": "Elisir",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Un tuo combattente recupera 3 punti vita.",
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "cura",
+     "n": 3,
+     "a": "scelta_alleato"
+    }
+   ]
+  },
+  "fumo": {
+   "id": "fumo",
+   "nome": "Cortina di fumo",
+   "tipo": "difesa",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: l'attaccante scarta 1 carta a caso.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "scarta",
+     "n": 1,
+     "chi": "avv"
+    }
+   ]
+  },
+  "reagente": {
+   "id": "reagente",
+   "nome": "Reagente instabile",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Dopo il combattimento: infliggi 1 danno a ogni nemico adiacente a te.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "nemici_adiacenti"
+    }
+   ]
+  },
+  "artigli": {
+   "id": "artigli",
+   "nome": "Artigli",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 2,
+   "chi": "gregario",
+   "testo": "Rapido e cattivo.",
+   "fx": []
+  },
+  "trasmutazione": {
+   "id": "trasmutazione",
+   "nome": "Trasmutazione",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Rimescola i tuoi scarti nel mazzo. Pesca 1 carta.",
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "rimescola"
+    },
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 1
+    }
+   ]
+  },
+  "sciabolata": {
+   "id": "sciabolata",
+   "nome": "Sciabolata",
+   "tipo": "attacco",
+   "val": 5,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Larga, rumorosa, efficace.",
+   "fx": []
+  },
+  "pistola": {
+   "id": "pistola",
+   "nome": "Colpo di pistola",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 1,
+   "chi": "gregario",
+   "testo": "Un colpo da lontano.",
+   "fx": []
+  },
+  "abbordaggio": {
+   "id": "abbordaggio",
+   "nome": "All'abbordaggio!",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Muovi il combattente fino a 3 passi: avrà +2 al prossimo attacco.",
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "muovi",
+     "n": 3,
+     "a": "io"
+    },
+    {
+     "quando": "gioco",
+     "op": "stato",
+     "nome": "furia",
+     "n": 2,
+     "a": "io"
+    }
+   ]
+  },
+  "rollio": {
+   "id": "rollio",
+   "nome": "Rollio",
+   "tipo": "difesa",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: sposta l'attaccante di 1 passo.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 1,
+     "a": "avv"
+    }
+   ]
+  },
+  "bottino": {
+   "id": "bottino",
+   "nome": "Bottino",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: se hai vinto, pesca 2 carte.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 2,
+     "se": {
+      "vinto": true
+     }
+    }
+   ]
+  },
+  "grido": {
+   "id": "grido",
+   "nome": "Grido di battaglia",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Pesca 1 carta e guadagni 1 azione.",
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 1
+    },
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    }
+   ]
+  },
+  "barile": {
+   "id": "barile",
+   "nome": "Barile di polvere",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Infliggi 2 danni a ogni nemico adiacente al combattente.",
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "danno",
+     "n": 2,
+     "a": "nemici_adiacenti"
+    }
+   ]
+  },
+  "gancio": {
+   "id": "gancio",
+   "nome": "Parata di gancio",
+   "tipo": "difesa",
+   "val": 4,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Ferro contro ferro.",
+   "fx": []
+  },
+  "palmo": {
+   "id": "palmo",
+   "nome": "Palmo aperto",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: sposta il bersaglio di 1 passo.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 1,
+     "a": "avv"
+    }
+   ]
+  },
+  "guardia_ferma": {
+   "id": "guardia_ferma",
+   "nome": "Guardia ferma",
+   "tipo": "difesa",
+   "val": 4,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: resti in guardia (+1 alla difesa fino al tuo turno).",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "stato",
+     "nome": "guardia",
+     "n": 1,
+     "a": "io"
+    }
+   ]
+  },
+  "contrattacco": {
+   "id": "contrattacco",
+   "nome": "Contrattacco",
+   "tipo": "difesa",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: se hai vinto, infliggi 2 danni all'attaccante.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 2,
+     "a": "avv",
+     "se": {
+      "vinto": true
+     }
+    }
+   ]
+  },
+  "respiro": {
+   "id": "respiro",
+   "nome": "Respiro profondo",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Recupera 2 punti vita. Pesca 1 carta.",
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "cura",
+     "n": 2,
+     "a": "io"
+    },
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 1
+    }
+   ]
+  },
+  "calcio_rotante": {
+   "id": "calcio_rotante",
+   "nome": "Calcio rotante",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: infliggi 1 danno a ogni nemico adiacente a te.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "nemici_adiacenti"
+    }
+   ]
+  },
+  "meditazione": {
+   "id": "meditazione",
+   "nome": "Meditazione",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Mettiti in guardia (+2 alla difesa fino al tuo turno). Pesca 2 carte.",
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "stato",
+     "nome": "guardia",
+     "n": 2,
+     "a": "io"
+    },
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 2
+    }
+   ]
+  },
+  "colpo_cuore": {
+   "id": "colpo_cuore",
+   "nome": "Colpo al cuore",
+   "tipo": "attacco",
+   "val": 5,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Durante il combattimento: +1 ogni 5 punti vita che hai perso.",
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "valore",
+     "n": 1,
+     "per": "pv_persi",
+     "ogni": 5
+    }
+   ]
+  },
+  "flusso": {
+   "id": "flusso",
+   "nome": "Flusso",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 3,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: se hai vinto, guadagni 1 azione.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "azione",
+     "n": 1,
+     "se": {
+      "vinto": true
+     }
+    }
+   ]
+  }
+ },
+ "combattenti": {
+  "brunilde": {
+   "id": "brunilde",
+   "nome": "Brunilde la Fabbra",
+   "motto": "Il ferro non mente.",
+   "colore": "#c8642a",
+   "emblema": "martello",
+   "difficolta": 1,
+   "stile": "Picchia forte da vicino e incassa bene. Il Golem le apre la strada e blocca gli avversari.",
+   "ia": {
+    "aggressivita": 1.3,
+    "prudenza": 0.8,
+    "distanza": 0
+   },
+   "mov": 2,
+   "eroe": {
+    "nome": "Brunilde",
+    "pv": 16
+   },
+   "gregari": [
+    {
+     "nome": "Golem d'ottone",
+     "pv": 6,
+     "n": 1
+    }
+   ],
+   "abilita": [
+    {
+     "nome": "Forgiata nel fuoco",
+     "testo": "Quando vinci un combattimento, il combattente si mette in guardia (+1 alla difesa fino al tuo prossimo turno).",
+     "quando": "combattimento_vinto",
+     "fai": [
+      {
+       "op": "stato",
+       "nome": "guardia",
+       "n": 1,
+       "a": "io"
+      }
+     ]
+    }
+   ],
+   "mazzo": [
+    {
+     "c": "finta",
+     "n": 3
+    },
+    {
+     "c": "passo_laterale",
+     "n": 3
+    },
+    {
+     "c": "sangue_freddo",
+     "n": 3
+    },
+    {
+     "c": "maglio",
+     "n": 3
+    },
+    {
+     "c": "incudine",
+     "n": 3
+    },
+    {
+     "c": "scudo_rovente",
+     "n": 3
+    },
+    {
+     "c": "tempra",
+     "n": 2
+    },
+    {
+     "c": "pugno_ottone",
+     "n": 3
+    },
+    {
+     "c": "corazza",
+     "n": 3
+    },
+    {
+     "c": "mantice",
+     "n": 2
+    },
+    {
+     "c": "scintille",
+     "n": 2
+    }
+   ]
+  },
+  "corvo": {
+   "id": "corvo",
+   "nome": "Corvo, Maestro di Lama",
+   "motto": "Un passo, un colpo.",
+   "colore": "#3d4a66",
+   "emblema": "piuma",
+   "difficolta": 2,
+   "stile": "Solo e velocissimo: colpisce, si sposta, colpisce ancora. Vive di carte in mano e di posizione.",
+   "ia": {
+    "aggressivita": 1.1,
+    "prudenza": 1.0,
+    "distanza": 0
+   },
+   "mov": 3,
+   "eroe": {
+    "nome": "Corvo",
+    "pv": 15
+   },
+   "gregari": [],
+   "abilita": [
+    {
+     "nome": "Slancio",
+     "testo": "Dopo una manovra, il tuo prossimo attacco ha +1.",
+     "quando": "dopo_manovra",
+     "fai": [
+      {
+       "op": "stato",
+       "nome": "furia",
+       "n": 1,
+       "a": "eroe"
+      }
+     ]
+    }
+   ],
+   "mazzo": [
+    {
+     "c": "finta",
+     "n": 3
+    },
+    {
+     "c": "passo_laterale",
+     "n": 3
+    },
+    {
+     "c": "sangue_freddo",
+     "n": 3
+    },
+    {
+     "c": "stoccata",
+     "n": 3
+    },
+    {
+     "c": "lama_danzante",
+     "n": 3
+    },
+    {
+     "c": "risposta",
+     "n": 3
+    },
+    {
+     "c": "schivata",
+     "n": 3
+    },
+    {
+     "c": "colpo_doppio",
+     "n": 3
+    },
+    {
+     "c": "provocazione",
+     "n": 2
+    },
+    {
+     "c": "fiato",
+     "n": 2
+    },
+    {
+     "c": "affondo_finale",
+     "n": 2
+    }
+   ]
+  },
+  "vesper": {
+   "id": "vesper",
+   "nome": "Dama Vesper, Arciera delle Brume",
+   "motto": "Non mi vedrai arrivare.",
+   "colore": "#3f7f72",
+   "emblema": "arco",
+   "difficolta": 2,
+   "stile": "Colpisce da lontano dentro la sua zona e non si fa prendere. I due segugi rendono vulnerabili i bersagli.",
+   "ia": {
+    "aggressivita": 1.0,
+    "prudenza": 1.2,
+    "distanza": 1
+   },
+   "mov": 2,
+   "eroe": {
+    "nome": "Dama Vesper",
+    "pv": 12,
+    "distanza": true
+   },
+   "gregari": [
+    {
+     "nome": "Segugio di nebbia",
+     "pv": 3,
+     "n": 2
+    }
+   ],
+   "abilita": [
+    {
+     "nome": "Occhio di falco",
+     "testo": "Quando Dama Vesper attacca un bersaglio non adiacente, +1 all'attacco.",
+     "quando": "attacca",
+     "se": {
+      "adiacente": false,
+      "io_tipo": "eroe"
+     },
+     "fai": [
+      {
+       "op": "valore",
+       "n": 1
+      }
+     ]
+    }
+   ],
+   "mazzo": [
+    {
+     "c": "finta",
+     "n": 3
+    },
+    {
+     "c": "passo_laterale",
+     "n": 3
+    },
+    {
+     "c": "sangue_freddo",
+     "n": 3
+    },
+    {
+     "c": "freccia_precisa",
+     "n": 3
+    },
+    {
+     "c": "pioggia_frecce",
+     "n": 2
+    },
+    {
+     "c": "tiro_teso",
+     "n": 3
+    },
+    {
+     "c": "velo_bruma",
+     "n": 3
+    },
+    {
+     "c": "morso",
+     "n": 3
+    },
+    {
+     "c": "muta",
+     "n": 2
+    },
+    {
+     "c": "sguardo",
+     "n": 2
+    },
+    {
+     "c": "balzo_indietro",
+     "n": 3
+    }
+   ]
+  },
+  "malachia": {
+   "id": "malachia",
+   "nome": "Dottor Malachia, l'Alchimista",
+   "motto": "Tutto è veleno, dipende dalla dose.",
+   "colore": "#6b4a8a",
+   "emblema": "ampolla",
+   "difficolta": 3,
+   "stile": "Logora l'avversario con stratagemmi, scarti forzati e danni che nessuna difesa ferma. Va giocato con pazienza.",
+   "ia": {
+    "aggressivita": 0.9,
+    "prudenza": 1.2,
+    "distanza": 0
+   },
+   "mov": 2,
+   "eroe": {
+    "nome": "Dottor Malachia",
+    "pv": 13
+   },
+   "gregari": [
+    {
+     "nome": "Omuncolo",
+     "pv": 5,
+     "n": 1
+    }
+   ],
+   "abilita": [
+    {
+     "nome": "Esperimento",
+     "testo": "Una volta per turno, senza spendere azioni: scarta 1 carta per infliggere 1 danno a un nemico nella zona di Malachia.",
+     "quando": "attiva",
+     "costo_azioni": 0,
+     "scarta": 1,
+     "fai": [
+      {
+       "op": "danno",
+       "n": 1,
+       "a": "scelta_nemico_zona"
+      }
+     ]
+    }
+   ],
+   "mazzo": [
+    {
+     "c": "finta",
+     "n": 3
+    },
+    {
+     "c": "passo_laterale",
+     "n": 3
+    },
+    {
+     "c": "sangue_freddo",
+     "n": 3
+    },
+    {
+     "c": "fiala",
+     "n": 3
+    },
+    {
+     "c": "miasma",
+     "n": 2
+    },
+    {
+     "c": "bisturi",
+     "n": 3
+    },
+    {
+     "c": "elisir",
+     "n": 2
+    },
+    {
+     "c": "fumo",
+     "n": 3
+    },
+    {
+     "c": "reagente",
+     "n": 3
+    },
+    {
+     "c": "artigli",
+     "n": 3
+    },
+    {
+     "c": "trasmutazione",
+     "n": 2
+    }
+   ]
+  },
+  "riva": {
+   "id": "riva",
+   "nome": "Capitana Riva Tempesta",
+   "motto": "Vento in poppa e lame fuori.",
+   "colore": "#a8323a",
+   "emblema": "ancora",
+   "difficolta": 1,
+   "stile": "Lei entra in mischia, i due marinai sparano da lontano. Più la ciurma è vicina al bersaglio, più fa male.",
+   "ia": {
+    "aggressivita": 1.2,
+    "prudenza": 0.9,
+    "distanza": 0
+   },
+   "mov": 2,
+   "eroe": {
+    "nome": "Capitana Riva",
+    "pv": 15
+   },
+   "gregari": [
+    {
+     "nome": "Marinaio",
+     "pv": 2,
+     "n": 2,
+     "distanza": true
+    }
+   ],
+   "abilita": [
+    {
+     "nome": "Ciurma",
+     "testo": "Quando attacchi un bersaglio che ha accanto un altro tuo combattente, +1 all'attacco.",
+     "quando": "attacca",
+     "se": {
+      "alleato_vicino": true
+     },
+     "fai": [
+      {
+       "op": "valore",
+       "n": 1
+      }
+     ]
+    }
+   ],
+   "mazzo": [
+    {
+     "c": "finta",
+     "n": 3
+    },
+    {
+     "c": "passo_laterale",
+     "n": 3
+    },
+    {
+     "c": "sangue_freddo",
+     "n": 3
+    },
+    {
+     "c": "sciabolata",
+     "n": 3
+    },
+    {
+     "c": "pistola",
+     "n": 3
+    },
+    {
+     "c": "abbordaggio",
+     "n": 3
+    },
+    {
+     "c": "rollio",
+     "n": 3
+    },
+    {
+     "c": "bottino",
+     "n": 3
+    },
+    {
+     "c": "grido",
+     "n": 2
+    },
+    {
+     "c": "barile",
+     "n": 2
+    },
+    {
+     "c": "gancio",
+     "n": 2
+    }
+   ]
+  },
+  "monaco": {
+   "id": "monaco",
+   "nome": "Il Monaco Senzanome",
+   "motto": "Chi attacca per primo ha già perso.",
+   "colore": "#b08a2e",
+   "emblema": "loto",
+   "difficolta": 3,
+   "stile": "Aspetta, para e restituisce il colpo. Più è ferito, più diventa pericoloso.",
+   "ia": {
+    "aggressivita": 0.8,
+    "prudenza": 1.4,
+    "distanza": 0
+   },
+   "mov": 2,
+   "eroe": {
+    "nome": "Il Monaco",
+    "pv": 15
+   },
+   "gregari": [],
+   "abilita": [
+    {
+     "nome": "Mente quieta",
+     "testo": "Alla fine del tuo turno, se hai 3 carte o meno in mano, pesca 1 carta.",
+     "quando": "fine_turno",
+     "se": {
+      "mano_max": 3
+     },
+     "fai": [
+      {
+       "op": "pesca",
+       "n": 1
+      }
+     ]
+    }
+   ],
+   "mazzo": [
+    {
+     "c": "finta",
+     "n": 3
+    },
+    {
+     "c": "passo_laterale",
+     "n": 3
+    },
+    {
+     "c": "sangue_freddo",
+     "n": 3
+    },
+    {
+     "c": "palmo",
+     "n": 3
+    },
+    {
+     "c": "guardia_ferma",
+     "n": 3
+    },
+    {
+     "c": "contrattacco",
+     "n": 3
+    },
+    {
+     "c": "respiro",
+     "n": 3
+    },
+    {
+     "c": "calcio_rotante",
+     "n": 3
+    },
+    {
+     "c": "meditazione",
+     "n": 2
+    },
+    {
+     "c": "colpo_cuore",
+     "n": 2
+    },
+    {
+     "c": "flusso",
+     "n": 2
+    }
+   ]
+  }
+ },
+ "mappe": {
+  "fucina": {
+   "id": "fucina",
+   "nome": "La Fucina Spenta",
+   "descrizione": "Un'officina enorme e buia: quattro reparti attorno al grande crogiolo. Arena compatta, si arriva presto alle mani.",
+   "tema": "fucina",
+   "zone": {
+    "mantici": {
+     "nome": "I mantici",
+     "colore": "#b5562a"
+    },
+    "magli": {
+     "nome": "I magli",
+     "colore": "#8a8f98"
+    },
+    "carbonaia": {
+     "nome": "La carbonaia",
+     "colore": "#4a4038"
+    },
+    "tempra": {
+     "nome": "Le vasche di tempra",
+     "colore": "#3d7f8f"
+    }
+   },
+   "nodi": {
+    "f00": {
+     "x": 140,
+     "y": 90,
+     "zone": [
+      "mantici"
+     ],
+     "vicini": [
+      "f01",
+      "f10"
+     ]
+    },
+    "f01": {
+     "x": 320,
+     "y": 90,
+     "zone": [
+      "mantici"
+     ],
+     "vicini": [
+      "f00",
+      "f02",
+      "f11"
+     ]
+    },
+    "f02": {
+     "x": 500,
+     "y": 90,
+     "zone": [
+      "mantici",
+      "magli"
+     ],
+     "vicini": [
+      "f01",
+      "f03",
+      "f12"
+     ]
+    },
+    "f03": {
+     "x": 680,
+     "y": 90,
+     "zone": [
+      "magli"
+     ],
+     "vicini": [
+      "f02",
+      "f04",
+      "f13"
+     ]
+    },
+    "f04": {
+     "x": 860,
+     "y": 90,
+     "zone": [
+      "magli"
+     ],
+     "vicini": [
+      "f03",
+      "f14"
+     ]
+    },
+    "f10": {
+     "x": 170,
+     "y": 235,
+     "zone": [
+      "mantici"
+     ],
+     "vicini": [
+      "f00",
+      "f11",
+      "f20"
+     ]
+    },
+    "f11": {
+     "x": 350,
+     "y": 235,
+     "zone": [
+      "mantici"
+     ],
+     "vicini": [
+      "f01",
+      "f10",
+      "f12",
+      "f21"
+     ]
+    },
+    "f12": {
+     "x": 530,
+     "y": 235,
+     "zone": [
+      "mantici",
+      "magli",
+      "carbonaia",
+      "tempra"
+     ],
+     "vicini": [
+      "f02",
+      "f11",
+      "f13",
+      "f22"
+     ]
+    },
+    "f13": {
+     "x": 710,
+     "y": 235,
+     "zone": [
+      "magli"
+     ],
+     "vicini": [
+      "f03",
+      "f12",
+      "f14",
+      "f23"
+     ]
+    },
+    "f14": {
+     "x": 890,
+     "y": 235,
+     "zone": [
+      "magli"
+     ],
+     "vicini": [
+      "f04",
+      "f13",
+      "f24"
+     ]
+    },
+    "f20": {
+     "x": 140,
+     "y": 380,
+     "zone": [
+      "carbonaia"
+     ],
+     "vicini": [
+      "f10",
+      "f21",
+      "f30"
+     ]
+    },
+    "f21": {
+     "x": 320,
+     "y": 380,
+     "zone": [
+      "carbonaia"
+     ],
+     "vicini": [
+      "f11",
+      "f20",
+      "f22",
+      "f31"
+     ]
+    },
+    "f22": {
+     "x": 500,
+     "y": 380,
+     "zone": [
+      "mantici",
+      "magli",
+      "carbonaia",
+      "tempra"
+     ],
+     "vicini": [
+      "f12",
+      "f21",
+      "f23",
+      "f32"
+     ]
+    },
+    "f23": {
+     "x": 680,
+     "y": 380,
+     "zone": [
+      "tempra"
+     ],
+     "vicini": [
+      "f13",
+      "f22",
+      "f24",
+      "f33"
+     ]
+    },
+    "f24": {
+     "x": 860,
+     "y": 380,
+     "zone": [
+      "tempra"
+     ],
+     "vicini": [
+      "f14",
+      "f23",
+      "f34"
+     ]
+    },
+    "f30": {
+     "x": 170,
+     "y": 525,
+     "zone": [
+      "carbonaia"
+     ],
+     "vicini": [
+      "f20",
+      "f31"
+     ]
+    },
+    "f31": {
+     "x": 350,
+     "y": 525,
+     "zone": [
+      "carbonaia"
+     ],
+     "vicini": [
+      "f21",
+      "f30",
+      "f32"
+     ]
+    },
+    "f32": {
+     "x": 530,
+     "y": 525,
+     "zone": [
+      "carbonaia",
+      "tempra"
+     ],
+     "vicini": [
+      "f22",
+      "f31",
+      "f33"
+     ]
+    },
+    "f33": {
+     "x": 710,
+     "y": 525,
+     "zone": [
+      "tempra"
+     ],
+     "vicini": [
+      "f23",
+      "f32",
+      "f34"
+     ]
+    },
+    "f34": {
+     "x": 890,
+     "y": 525,
+     "zone": [
+      "tempra"
+     ],
+     "vicini": [
+      "f24",
+      "f33"
+     ]
+    }
+   },
+   "partenze": [
+    "f00",
+    "f34",
+    "f04",
+    "f30"
+   ]
+  },
+  "ponte": {
+   "id": "ponte",
+   "nome": "Il Ponte delle Nebbie",
+   "descrizione": "Due rive e tre passaggi: il ponte al centro, il guado in basso, il camminamento delle torri in alto. Chi tira da lontano qui comanda.",
+   "tema": "ponte",
+   "zone": {
+    "riva_ovest": {
+     "nome": "Riva di ponente",
+     "colore": "#5b7a4a"
+    },
+    "riva_est": {
+     "nome": "Riva di levante",
+     "colore": "#7a5b4a"
+    },
+    "ponte": {
+     "nome": "Il ponte",
+     "colore": "#8a8f98"
+    },
+    "guado": {
+     "nome": "Il guado",
+     "colore": "#3d6f9f"
+    },
+    "torri": {
+     "nome": "Le torri",
+     "colore": "#6b4a8a"
+    }
+   },
+   "nodi": {
+    "o1": {
+     "x": 90,
+     "y": 150,
+     "zone": [
+      "riva_ovest"
+     ],
+     "vicini": [
+      "o2",
+      "o4"
+     ]
+    },
+    "o2": {
+     "x": 90,
+     "y": 310,
+     "zone": [
+      "riva_ovest"
+     ],
+     "vicini": [
+      "o1",
+      "o3",
+      "o4",
+      "o5"
+     ]
+    },
+    "o3": {
+     "x": 90,
+     "y": 470,
+     "zone": [
+      "riva_ovest"
+     ],
+     "vicini": [
+      "o2",
+      "o5"
+     ]
+    },
+    "o4": {
+     "x": 240,
+     "y": 230,
+     "zone": [
+      "riva_ovest"
+     ],
+     "vicini": [
+      "o1",
+      "o2",
+      "o5",
+      "o6",
+      "t1"
+     ]
+    },
+    "o5": {
+     "x": 240,
+     "y": 390,
+     "zone": [
+      "riva_ovest"
+     ],
+     "vicini": [
+      "g1",
+      "o2",
+      "o3",
+      "o4",
+      "o6"
+     ]
+    },
+    "o6": {
+     "x": 360,
+     "y": 310,
+     "zone": [
+      "riva_ovest",
+      "ponte"
+     ],
+     "vicini": [
+      "o4",
+      "o5",
+      "p1",
+      "p2"
+     ]
+    },
+    "p1": {
+     "x": 460,
+     "y": 310,
+     "zone": [
+      "ponte"
+     ],
+     "vicini": [
+      "e6",
+      "o6",
+      "p2"
+     ]
+    },
+    "p2": {
+     "x": 540,
+     "y": 310,
+     "zone": [
+      "ponte"
+     ],
+     "vicini": [
+      "e6",
+      "o6",
+      "p1"
+     ]
+    },
+    "e6": {
+     "x": 640,
+     "y": 310,
+     "zone": [
+      "riva_est",
+      "ponte"
+     ],
+     "vicini": [
+      "e4",
+      "e5",
+      "p1",
+      "p2"
+     ]
+    },
+    "e4": {
+     "x": 760,
+     "y": 230,
+     "zone": [
+      "riva_est"
+     ],
+     "vicini": [
+      "e1",
+      "e2",
+      "e5",
+      "e6",
+      "t3"
+     ]
+    },
+    "e5": {
+     "x": 760,
+     "y": 390,
+     "zone": [
+      "riva_est"
+     ],
+     "vicini": [
+      "e2",
+      "e3",
+      "e4",
+      "e6",
+      "g3"
+     ]
+    },
+    "e1": {
+     "x": 910,
+     "y": 150,
+     "zone": [
+      "riva_est"
+     ],
+     "vicini": [
+      "e2",
+      "e4"
+     ]
+    },
+    "e2": {
+     "x": 910,
+     "y": 310,
+     "zone": [
+      "riva_est"
+     ],
+     "vicini": [
+      "e1",
+      "e3",
+      "e4",
+      "e5"
+     ]
+    },
+    "e3": {
+     "x": 910,
+     "y": 470,
+     "zone": [
+      "riva_est"
+     ],
+     "vicini": [
+      "e2",
+      "e5"
+     ]
+    },
+    "g1": {
+     "x": 330,
+     "y": 520,
+     "zone": [
+      "guado",
+      "riva_ovest"
+     ],
+     "vicini": [
+      "g2",
+      "o5"
+     ]
+    },
+    "g2": {
+     "x": 500,
+     "y": 560,
+     "zone": [
+      "guado"
+     ],
+     "vicini": [
+      "g1",
+      "g3"
+     ]
+    },
+    "g3": {
+     "x": 670,
+     "y": 520,
+     "zone": [
+      "guado",
+      "riva_est"
+     ],
+     "vicini": [
+      "e5",
+      "g2"
+     ]
+    },
+    "t1": {
+     "x": 330,
+     "y": 100,
+     "zone": [
+      "torri",
+      "riva_ovest"
+     ],
+     "vicini": [
+      "o4",
+      "t2"
+     ]
+    },
+    "t2": {
+     "x": 500,
+     "y": 70,
+     "zone": [
+      "torri"
+     ],
+     "vicini": [
+      "t1",
+      "t3"
+     ]
+    },
+    "t3": {
+     "x": 670,
+     "y": 100,
+     "zone": [
+      "torri",
+      "riva_est"
+     ],
+     "vicini": [
+      "e4",
+      "t2"
+     ]
+    }
+   },
+   "partenze": [
+    "o2",
+    "e2",
+    "o1",
+    "e3"
+   ]
+  },
+  "giardino": {
+   "id": "giardino",
+   "nome": "Il Giardino degli Specchi",
+   "descrizione": "Un viale ad anello attorno alla fontana. Tanti giri possibili: ottimo per chi sa muoversi e per le partite a squadre.",
+   "tema": "giardino",
+   "zone": {
+    "rose": {
+     "nome": "Il roseto",
+     "colore": "#a8323a"
+    },
+    "labirinto": {
+     "nome": "Il labirinto",
+     "colore": "#3f7f4a"
+    },
+    "serra": {
+     "nome": "La serra",
+     "colore": "#3d7f8f"
+    },
+    "statue": {
+     "nome": "Il viale delle statue",
+     "colore": "#8a8f98"
+    },
+    "fontana": {
+     "nome": "La fontana",
+     "colore": "#b08a2e"
+    }
+   },
+   "nodi": {
+    "a0": {
+     "x": 500,
+     "y": 60,
+     "zone": [
+      "statue",
+      "rose"
+     ],
+     "vicini": [
+      "a1",
+      "a9"
+     ]
+    },
+    "a1": {
+     "x": 735,
+     "y": 108,
+     "zone": [
+      "rose"
+     ],
+     "vicini": [
+      "a0",
+      "a2",
+      "b0"
+     ]
+    },
+    "a2": {
+     "x": 880,
+     "y": 233,
+     "zone": [
+      "rose",
+      "labirinto"
+     ],
+     "vicini": [
+      "a1",
+      "a3",
+      "b0"
+     ]
+    },
+    "a3": {
+     "x": 880,
+     "y": 387,
+     "zone": [
+      "labirinto"
+     ],
+     "vicini": [
+      "a2",
+      "a4",
+      "b1"
+     ]
+    },
+    "a4": {
+     "x": 735,
+     "y": 512,
+     "zone": [
+      "labirinto"
+     ],
+     "vicini": [
+      "a3",
+      "a5",
+      "b1",
+      "b2"
+     ]
+    },
+    "a5": {
+     "x": 500,
+     "y": 560,
+     "zone": [
+      "labirinto",
+      "serra"
+     ],
+     "vicini": [
+      "a4",
+      "a6",
+      "b2"
+     ]
+    },
+    "a6": {
+     "x": 265,
+     "y": 512,
+     "zone": [
+      "serra"
+     ],
+     "vicini": [
+      "a5",
+      "a7",
+      "b3"
+     ]
+    },
+    "a7": {
+     "x": 120,
+     "y": 387,
+     "zone": [
+      "serra",
+      "statue"
+     ],
+     "vicini": [
+      "a6",
+      "a8",
+      "b3"
+     ]
+    },
+    "a8": {
+     "x": 120,
+     "y": 233,
+     "zone": [
+      "statue"
+     ],
+     "vicini": [
+      "a7",
+      "a9",
+      "b4"
+     ]
+    },
+    "a9": {
+     "x": 265,
+     "y": 108,
+     "zone": [
+      "statue"
+     ],
+     "vicini": [
+      "a0",
+      "a8",
+      "b4"
+     ]
+    },
+    "b0": {
+     "x": 618,
+     "y": 209,
+     "zone": [
+      "rose",
+      "fontana"
+     ],
+     "vicini": [
+      "a1",
+      "a2",
+      "b1",
+      "b4",
+      "c0"
+     ]
+    },
+    "b1": {
+     "x": 690,
+     "y": 349,
+     "zone": [
+      "labirinto",
+      "fontana"
+     ],
+     "vicini": [
+      "a3",
+      "a4",
+      "b0",
+      "b2",
+      "c0"
+     ]
+    },
+    "b2": {
+     "x": 500,
+     "y": 435,
+     "zone": [
+      "serra",
+      "fontana"
+     ],
+     "vicini": [
+      "a4",
+      "a5",
+      "b1",
+      "b3",
+      "c0"
+     ]
+    },
+    "b3": {
+     "x": 310,
+     "y": 349,
+     "zone": [
+      "serra",
+      "fontana"
+     ],
+     "vicini": [
+      "a6",
+      "a7",
+      "b2",
+      "b4",
+      "c0"
+     ]
+    },
+    "b4": {
+     "x": 382,
+     "y": 209,
+     "zone": [
+      "statue",
+      "fontana"
+     ],
+     "vicini": [
+      "a8",
+      "a9",
+      "b0",
+      "b3",
+      "c0"
+     ]
+    },
+    "c0": {
+     "x": 500,
+     "y": 310,
+     "zone": [
+      "fontana"
+     ],
+     "vicini": [
+      "b0",
+      "b1",
+      "b2",
+      "b3",
+      "b4"
+     ]
+    }
+   },
+   "partenze": [
+    "a0",
+    "a5",
+    "a3",
+    "a8"
+   ]
+  }
+ }
+}
