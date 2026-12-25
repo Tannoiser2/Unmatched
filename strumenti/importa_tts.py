@@ -109,11 +109,21 @@ def scorri(oggetti, percorso=(), mazzo=None):
             yield from scorri(list(stati.values()), percorso, mazzo)
 
 
+_INIZIO = __import__("time").time()
+BUDGET = float(os.environ.get("IMPORTA_BUDGET", "0"))  # secondi; 0 = nessun limite (si riprende rilanciando)
+
+
 def salva(img, percorso, qualita):
     os.makedirs(os.path.dirname(percorso), exist_ok=True)
+    if os.path.exists(percorso) and os.path.getsize(percorso) > 0:
+        return  # già salvato in un giro precedente
+    if BUDGET and __import__("time").time() - _INIZIO > BUDGET:
+        sys.exit(75)  # tempo finito: rilancia lo stesso comando per riprendere
     if img.mode not in ("RGB", "RGBA"):
         img = img.convert("RGBA" if "A" in img.getbands() or img.mode == "P" else "RGB")
-    img.save(percorso, "WEBP", quality=qualita, method=4)
+    tmp = percorso + ".tmp"
+    img.save(tmp, "WEBP", quality=qualita, method=4)
+    os.replace(tmp, percorso)
 
 
 def importa(args):

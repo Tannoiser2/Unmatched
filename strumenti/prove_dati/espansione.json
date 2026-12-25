@@ -1,0 +1,254 @@
+{
+ "id": "provaghiri",
+ "nome": "Prove evocazione",
+ "autore": "prova",
+ "versione": 1,
+ "descrizione": "Solo per i test.",
+ "carte": {
+  "gh_vezzo": {
+   "nome": "Vezzo",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Recuperi 2 punti vita ed evochi un ghiro adiacente.",
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "cura",
+     "n": 2,
+     "a": "io"
+    },
+    {
+     "quando": "gioco",
+     "op": "evoca",
+     "n": 1,
+     "dove": "adiacente"
+    }
+   ]
+  },
+  "gh_nidiata": {
+   "nome": "Nidiata",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Evochi due ghiri in spazi qualsiasi.",
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "evoca",
+     "n": 2,
+     "dove": "qualsiasi"
+    }
+   ]
+  },
+  "gh_corsa": {
+   "nome": "Corsa folle",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Dopo il combattimento: muovi ogni ghiro fino a 3 spazi.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 3,
+     "a": "gregari"
+    }
+   ]
+  },
+  "gh_assalto": {
+   "nome": "Assalto",
+   "tipo": "attacco",
+   "val": 1,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Durante: +1 per ogni ghiro adiacente al nemico.",
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "valore",
+     "n": 1,
+     "per": "gregari_adiacenti"
+    }
+   ]
+  },
+  "gh_orda": {
+   "nome": "Orda",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "2 danni a un nemico con quattro ghiri adiacenti.",
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "danno",
+     "n": 2,
+     "a": "scelta_nemico_accerchiato:4"
+    }
+   ]
+  },
+  "gh_balzo": {
+   "nome": "Balzo",
+   "tipo": "versatile",
+   "val": 4,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Dopo: evoca un ghiro dove stavi e rimettiti in zona.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "scambia"
+    }
+   ]
+  },
+  "gh_sbarra": {
+   "nome": "Sbarramento",
+   "tipo": "versatile",
+   "val": 4,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Subito: con quattro ghiri accanto al nemico annulla e ignora il suo valore.",
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla",
+     "se": {
+      "gregari_adiacenti_avv_min": 4
+     }
+    },
+    {
+     "quando": "subito",
+     "op": "azzera_avv",
+     "se": {
+      "gregari_adiacenti_avv_min": 4
+     }
+    }
+   ]
+  },
+  "gh_morso": {
+   "nome": "Morso",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 2,
+   "chi": "gregario",
+   "testo": "Durante: con quattro ghiri nella zona nemica vale 5.",
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 5,
+     "se": {
+      "gregari_zona_avv_min": 4
+     }
+    }
+   ]
+  },
+  "gh_x1": {
+   "nome": "Riempitivo A",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "",
+   "fx": []
+  },
+  "gh_x2": {
+   "nome": "Riempitivo B",
+   "tipo": "difesa",
+   "val": 2,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "",
+   "fx": []
+  }
+ },
+ "combattenti": {
+  "domatrice": {
+   "nome": "Domatrice di ghiri",
+   "motto": "",
+   "colore": "#557799",
+   "emblema": "scudo",
+   "difficolta": 2,
+   "mov": 2,
+   "stile": "Prova",
+   "ia": {
+    "aggressivita": 1.0,
+    "prudenza": 1.0,
+    "distanza": 0
+   },
+   "eroe": {
+    "nome": "Domatrice",
+    "pv": 13
+   },
+   "gregari": [
+    {
+     "nome": "Ghiro",
+     "pv": 1,
+     "n": 8,
+     "riserva": true
+    }
+   ],
+   "abilita": [
+    {
+     "nome": "Ghiri ovunque",
+     "testo": "A inizio turno evochi un ghiro.",
+     "quando": "inizio_turno",
+     "fai": [
+      {
+       "op": "evoca",
+       "n": 1,
+       "dove": "adiacente"
+      }
+     ]
+    }
+   ],
+   "mazzo": [
+    {
+     "c": "gh_vezzo",
+     "n": 3
+    },
+    {
+     "c": "gh_nidiata",
+     "n": 3
+    },
+    {
+     "c": "gh_corsa",
+     "n": 3
+    },
+    {
+     "c": "gh_assalto",
+     "n": 3
+    },
+    {
+     "c": "gh_orda",
+     "n": 3
+    },
+    {
+     "c": "gh_balzo",
+     "n": 3
+    },
+    {
+     "c": "gh_sbarra",
+     "n": 3
+    },
+    {
+     "c": "gh_morso",
+     "n": 3
+    },
+    {
+     "c": "gh_x1",
+     "n": 3
+    },
+    {
+     "c": "gh_x2",
+     "n": 3
+    }
+   ]
+  }
+ },
+ "mappe": {}
+}

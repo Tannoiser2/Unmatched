@@ -108,3 +108,10 @@ stesso codice.
 | Rete e regole | `strumenti/finto_firebase.mjs` (applica le regole vere) + `prova_telefoni.mjs` |
 | Pagine | `strumenti/prova_pagine.mjs`: telefono e TV in Chrome, gioco web |
 | Glifi | `strumenti/controlla_glifi.py` |
+
+
+## Evocazione e riserva dei gregari
+
+Un gregario con `"riserva": true` (campo della voce in `gregari`) non parte in campo: sta in riserva e, se viene sconfitto, vi torna con i punti vita pieni. Le carte e le abilità lo portano in campo con l'operazione `evoca` (`n`, `dove`: `adiacente`, `zona`, `qualsiasi`), che chiede al giocatore lo spazio con la scelta `schiera`. `scambia` sposta l'eroe in uno spazio libero della sua zona e lascia un gregario in quello che libera.
+
+Altre operazioni: `imposta` (il valore della carta diventa `n`), `azzera_avv` (si ignora il valore avversario), selettore `gregari` per `muovi`, selettore `scelta_nemico_accerchiato:N`. Condizioni: `gregari_adiacenti_avv_min`, `gregari_zona_avv_min`, `gregari_zona_min`, `nemico_accerchiato_min`. Conteggio: `per: gregari_adiacenti`. Prove: `strumenti/prova_evocazione.gd`.

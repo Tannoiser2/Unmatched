@@ -59,11 +59,15 @@ func nuova_partita(cfg: Dictionary) -> Dictionary:
 		s["pedine"].append(_pedina(s, i, "eroe", e, cd, str(partenze[i % partenze.size()])))
 		for gr in cd.get("gregari", []):
 			for _k in int(gr.get("n", 1)):
-				s["pedine"].append(_pedina(s, i, "gregario", gr, cd, ""))
+				var pg = _pedina(s, i, "gregario", gr, cd, "")
+				if bool(gr.get("riserva", false)):
+					pg["riserva"] = true  # sta fuori dal tavolo finché una carta non lo evoca
+					pg["ricicla"] = true  # se è sconfitto torna in riserva
+				s["pedine"].append(pg)
 	# in cima alla pila c'è ciò che si fa per primo
 	s["pila"].append({"t": "inizio_partita"})
 	for p in range(s["pedine"].size() - 1, -1, -1):
-		if s["pedine"][p]["nodo"] == "":
+		if s["pedine"][p]["nodo"] == "" and not s["pedine"][p].get("riserva", false):
 			s["pila"].append({"t": "schiera", "p": p})
 	_nota(s, "Comincia il duello su %s." % m["nome"])
 	_avanza(s)
@@ -322,6 +326,15 @@ func _passo(s: Dictionary) -> void:
 			var eroe = _eroe(s, int(p["g"]))
 			var opz = []
 			var nodi = mappa(s)["nodi"]
+			if f.has("nodi"):
+				for n in f["nodi"]:
+					if occupante(s, n) < 0:
+						opz.append({"t": "schiera", "p": int(f["p"]), "n": n})
+				if opz.is_empty():
+					s["pila"].pop_back()
+					return
+				_chiedi(s, int(p["g"]), "schiera", opz, "Scegli lo spazio per %s." % p["nome"])
+				return
 			for n in nodi:
 				if occupante(s, n) < 0 and stessa_zona(s, n, eroe["nodo"]):
 					opz.append({"t": "schiera", "p": int(f["p"]), "n": n})
@@ -437,7 +450,19 @@ func _decidi(s: Dictionary, f: Dictionary, o: Dictionary) -> void:
 	match o["t"]:
 		"schiera":
 			s["pila"].pop_back()
-			s["pedine"][int(o["p"])]["nodo"] = o["n"]
+			var ps = s["pedine"][int(o["p"])]
+			var prima_nodo = str(ps["nodo"])
+			ps["nodo"] = o["n"]
+			if ps.get("riserva", false):
+				ps["riserva"] = false
+				ps["pv"] = int(ps["pvmax"])
+				_nota(s, "%s entra in campo." % ps["nome"], {"k": "mov", "p": int(o["p"]), "n": o["n"]})
+			if int(f.get("lascia", -1)) >= 0:
+				var q = s["pedine"][int(f["lascia"])]
+				q["nodo"] = prima_nodo
+				q["riserva"] = false
+				q["pv"] = int(q["pvmax"])
+				_nota(s, "%s entra in campo." % q["nome"], {"k": "mov", "p": int(f["lascia"]), "n": prima_nodo})
 		"manovra":
 			var g = int(s["turno"]["g"])
 			s["turno"]["azioni"] = int(s["turno"]["azioni"]) - 1
@@ -708,6 +733,14 @@ func _cond(s: Dictionary, c: Dictionary, ctx: Dictionary) -> bool:
 				ok = _gregari_vivi(s, int(ctx["g"])) <= int(v)
 			"attaccante":
 				ok = (ctx.get("lato", "") == "a") == bool(v)
+			"gregari_adiacenti_avv_min":
+				ok = not a.is_empty() and _gregari_adiacenti(s, int(ctx["g"]), a["nodo"]) >= int(v)
+			"gregari_zona_avv_min":
+				ok = not a.is_empty() and _gregari_in_zona(s, int(ctx["g"]), a["nodo"]) >= int(v)
+			"gregari_zona_min":
+				ok = not p.is_empty() and viva(p) and _gregari_in_zona(s, int(ctx["g"]), p["nodo"]) >= int(v)
+			"nemico_accerchiato_min":
+				ok = not _accerchiati(s, int(ctx["g"]), int(v)).is_empty()
 			"alleato_vicino":
 				ok = not a.is_empty() and (_alleati_adiacenti(s, int(ctx["g"]), a["nodo"], int(ctx.get("p", -1))) > 0) == bool(v)
 		if not ok:
@@ -725,6 +758,11 @@ func _quanto(s: Dictionary, op: Dictionary, ctx: Dictionary) -> int:
 			n *= int((int(e["pvmax"]) - int(e["pv"])) / max(1, int(op.get("ogni", 4))))
 		"carte_mano":
 			n *= s["giocatori"][int(ctx["g"])]["mano"].size() / max(1, int(op.get("ogni", 2)))
+		"gregari_adiacenti":
+			if int(ctx.get("avv", -1)) >= 0:
+				n *= _gregari_adiacenti(s, int(ctx["g"]), s["pedine"][int(ctx["avv"])]["nodo"])
+			else:
+				n = 0
 		"alleati_adiacenti":
 			if int(ctx.get("avv", -1)) >= 0:
 				n *= _alleati_adiacenti(s, int(ctx["g"]), s["pedine"][int(ctx["avv"])]["nodo"], int(ctx.get("p", -1)))
@@ -766,6 +804,38 @@ func _op(s: Dictionary, op: Dictionary, ctx: Dictionary) -> void:
 			if ctx.get("lato", "") == "" and int(ctx.get("p", -1)) >= 0:
 				k = "va" if int(cb["att"]) == int(ctx["p"]) else "vd"
 			cb[k] = max(0, int(cb[k]) + n)
+		"imposta", "azzera_avv":
+			var cb = s["comb"]
+			if cb.is_empty():
+				return
+			var mia = "va" if ctx.get("lato", "") == "a" else "vd"
+			if ctx.get("lato", "") == "" and int(ctx.get("p", -1)) >= 0:
+				mia = "va" if int(cb["att"]) == int(ctx["p"]) else "vd"
+			if str(op["op"]) == "imposta":
+				cb[mia] = max(0, n)
+			else:
+				cb["vd" if mia == "va" else "va"] = 0
+				_nota(s, "Il valore della carta avversaria viene ignorato.")
+		"evoca":
+			var pe = s["pedine"][int(ctx["p"])] if int(ctx.get("p", -1)) >= 0 else {}
+			var usati = []
+			for _k in n:
+				var rid = _riserva(s, chi, usati)
+				if rid < 0:
+					break
+				var cand = _nodi_evoca(s, str(op.get("dove", "adiacente")), pe)
+				if cand.is_empty():
+					break
+				usati.append(rid)
+				s["pila"].append({"t": "schiera", "p": rid, "nodi": cand})
+		"scambia":
+			var pe2 = s["pedine"][int(ctx["p"])] if int(ctx.get("p", -1)) >= 0 else {}
+			if pe2.is_empty() or not viva(pe2):
+				return
+			var cand2 = _nodi_evoca(s, "zona", pe2)
+			if cand2.is_empty():
+				return
+			s["pila"].append({"t": "schiera", "p": int(pe2["id"]), "nodi": cand2, "lascia": _riserva(s, chi, [])})
 		"annulla":
 			var cb = s["comb"]
 			if cb.is_empty():
@@ -844,6 +914,10 @@ func _bersagli(s: Dictionary, sel: String, ctx: Dictionary) -> Array:
 				out.append(int(ctx["avv"]))
 		"eroe":
 			out.append(int(_eroe(s, g)["id"]))
+		"gregari":
+			for p in s["pedine"]:
+				if int(p["g"]) == g and p["tipo"] == "gregario" and viva(p):
+					out.append(int(p["id"]))
 		"alleati":
 			for p in s["pedine"]:
 				if int(p["g"]) == g and viva(p):
@@ -861,6 +935,8 @@ func _bersagli(s: Dictionary, sel: String, ctx: Dictionary) -> Array:
 
 
 func _candidati(s: Dictionary, sel: String, ctx: Dictionary) -> Array:
+	if sel.begins_with("scelta_nemico_accerchiato"):
+		return _accerchiati(s, int(ctx["g"]), int(sel.get_slice(":", 1)) if ":" in sel else 4)
 	match sel:
 		"scelta_nemico":
 			return _bersagli(s, "nemici", ctx)
@@ -965,6 +1041,60 @@ func _gregari_vivi(s: Dictionary, g: int) -> int:
 	return n
 
 
+func _gregari_adiacenti(s: Dictionary, g: int, nodo: String) -> int:
+	var n = 0
+	for p in s["pedine"]:
+		if int(p["g"]) == g and p["tipo"] == "gregario" and viva(p) and adiacenti(s, nodo, p["nodo"]):
+			n += 1
+	return n
+
+
+func _gregari_in_zona(s: Dictionary, g: int, nodo: String) -> int:
+	if nodo == "":
+		return 0
+	var n = 0
+	for p in s["pedine"]:
+		if int(p["g"]) == g and p["tipo"] == "gregario" and viva(p) and stessa_zona(s, nodo, p["nodo"]):
+			n += 1
+	return n
+
+
+## I combattenti avversari che hanno almeno `min` gregari di g adiacenti.
+func _accerchiati(s: Dictionary, g: int, minimo: int) -> Array:
+	var out = []
+	for p in s["pedine"]:
+		if viva(p) and nemici(s, g, int(p["g"])) and _gregari_adiacenti(s, g, p["nodo"]) >= minimo:
+			out.append(int(p["id"]))
+	return out
+
+
+## Il primo gregario del giocatore g che è ancora in riserva (e non è già in coda per entrare).
+func _riserva(s: Dictionary, g: int, usati: Array) -> int:
+	for p in s["pedine"]:
+		if int(p["g"]) == g and p.get("riserva", false) and not (int(p["id"]) in usati):
+			return int(p["id"])
+	return -1
+
+
+func _nodi_evoca(s: Dictionary, dove: String, pe: Dictionary) -> Array:
+	var out = []
+	var nodi = mappa(s)["nodi"]
+	var ha_pos = not pe.is_empty() and viva(pe)
+	for n in nodi:
+		if occupante(s, n) >= 0:
+			continue
+		match dove:
+			"adiacente":
+				if ha_pos and adiacenti(s, pe["nodo"], n):
+					out.append(n)
+			"zona":
+				if ha_pos and stessa_zona(s, pe["nodo"], n):
+					out.append(n)
+			_:
+				out.append(n)
+	return out
+
+
 func _alleati_adiacenti(s: Dictionary, g: int, nodo: String, escluso: int) -> int:
 	var n = 0
 	for p in s["pedine"]:
@@ -1000,6 +1130,9 @@ func _danno(s: Dictionary, pid: int, n: int, da_g: int) -> void:
 	if int(p["pv"]) <= 0:
 		_nota(s, "%s è sconfitto." % p["nome"], {"k": "ko", "p": pid})
 		p["nodo"] = ""
+		if p.get("ricicla", false):
+			p["riserva"] = true
+			p["pv"] = int(p["pvmax"])
 		_verifica_fine(s)
 
 
