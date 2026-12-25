@@ -7,12 +7,12 @@ extends RefCounted
 ##   0 Principiante: sceglie con un po' di buon senso e molto caso.
 ##   1 Intermedio:   prova ogni scelta e guarda come finisce il proprio turno.
 ##   2 Esperto:      più campioni delle carte nascoste, guarda anche la risposta avversaria.
-##   3 Maestro:      ancora più campioni e due giri completi di previsione.
+##   3 Maestro:      stessa profondità dell'Esperto, ma molti più campioni delle carte nascoste.
 ## Lo stile (aggressività, prudenza, gusto per la distanza) viene dalla scheda del combattente.
 
 const NOMI := ["Principiante", "Intermedio", "Esperto", "Maestro"]
-const CAMPIONI := [0, 1, 3, 6]
-const ORIZZONTE := [0, 1, 2, 3]
+const CAMPIONI := [0, 1, 3, 8]
+const ORIZZONTE := [0, 1, 2, 2]
 
 var m: Motore
 var conta := 0

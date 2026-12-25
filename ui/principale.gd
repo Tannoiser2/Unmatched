@@ -8,6 +8,8 @@ var attuale: Control
 func _ready() -> void:
 	theme = Gioco.tema
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	get_window().size_changed.connect(_adatta_scala)
+	_adatta_scala()
 	var arg = {}
 	for a in OS.get_cmdline_user_args():
 		var kv = a.split("=")
@@ -21,6 +23,15 @@ func _ready() -> void:
 		_prova(arg)
 	else:
 		vai("menu")
+
+
+## Su schermi verticali (telefoni) la base di disegno diventa stretta, così testi e carte restano leggibili.
+func _adatta_scala() -> void:
+	var w = get_window()
+	var verticale = w.size.x < w.size.y
+	var base = Vector2i(760, 1350) if verticale else Vector2i(1600, 900)
+	if w.content_scale_size != base:
+		w.content_scale_size = base
 
 
 func vai(nome: String, dati: Dictionary = {}) -> void:
