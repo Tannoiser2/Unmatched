@@ -25,7 +25,7 @@ static func radici() -> Array:
 
 
 static func carica() -> Dictionary:
-	var cat = {"carte": {}, "combattenti": {}, "mappe": {}, "espansioni": {}}
+	var cat = {"carte": {}, "combattenti": {}, "mappe": {}, "espansioni": {}, "bozze": {}}
 	for radice in radici():
 		var d = DirAccess.open(radice)
 		if d == null:
@@ -38,6 +38,11 @@ static func carica() -> Dictionary:
 			e["_cartella"] = "%s/%s" % [radice, nome]
 			e["_modificabile"] = radice != "res://contenuti"
 			fondi(cat, e)
+	# i combattenti ancora da completare (valori delle carte mancanti) non si possono giocare: stanno a parte
+	for id in cat["combattenti"].keys():
+		if bool(cat["combattenti"][id].get("da_completare", false)):
+			cat["bozze"][id] = cat["combattenti"][id]
+			cat["combattenti"].erase(id)
 	return cat
 
 

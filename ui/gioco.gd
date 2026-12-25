@@ -69,6 +69,11 @@ func immagine(def: Dictionary, chiave: String) -> Texture2D:
 	var tx: Texture2D = null
 	if percorso.begins_with("res://") and ResourceLoader.exists(percorso):
 		tx = load(percorso)
+	elif percorso.ends_with(".dat") and FileAccess.file_exists(percorso):
+		# immagini WebP distribuite come dati grezzi (non passano dall'importazione di Godot)
+		var img2 = Image.new()
+		if img2.load_webp_from_buffer(FileAccess.get_file_as_bytes(percorso)) == OK:
+			tx = ImageTexture.create_from_image(img2)
 	elif FileAccess.file_exists(percorso):
 		var img = Image.load_from_file(percorso)
 		if img != null:

@@ -27,7 +27,10 @@ func _init() -> void:
 		print("CONTENUTI: ", q)
 	var m = Motore.new(cat)
 	var ia = IA.new(m)
-	var ids = cat["combattenti"].keys()
+	var ids = []
+	for k in cat["combattenti"]:
+		if str(cat["combattenti"][k].get("esp", "base")) == "base" or arg.get("tutti", "0") == "1":
+			ids.append(k)
 	if arg.has("combattenti"):
 		ids = Array(str(arg["combattenti"]).split(","))
 	var mappe = cat["mappe"].keys()

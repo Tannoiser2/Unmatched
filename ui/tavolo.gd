@@ -732,13 +732,24 @@ class Plancia:
 		y = max(y, cm.y + rm + 14)
 		x = r.position.x + 18
 		larg = r.size.x - 30
+		var riserva = {}
 		for p in s["pedine"]:
 			if int(p["g"]) != g:
+				continue
+			if p.get("riserva", false):
+				riserva[str(p["nome"])] = int(riserva.get(str(p["nome"]), 0)) + 1
 				continue
 			_barra(Vector2(x, y), larg, str(p["nome"]), int(tav.mappa.mostra_pv.get(int(p["id"]), p["pv"])), int(p["pvmax"]), 17)
 			y += 40
 			if y > r.end.y - 30:
 				return
+		for nome_r in riserva:
+			var totale = 0
+			for p in s["pedine"]:
+				if int(p["g"]) == g and str(p["nome"]) == nome_r and (p.get("riserva", false) or p.get("ricicla", false)):
+					totale += 1
+			_barra(Vector2(x, y), larg, "%s in riserva" % nome_r, int(riserva[nome_r]), totale, 17)
+			y += 40
 		# abilità speciale
 		var ab = def.get("abilita", [])
 		if not ab.is_empty() and y < r.end.y - 70:
