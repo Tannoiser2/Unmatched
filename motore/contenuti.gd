@@ -4,14 +4,29 @@ extends RefCounted
 ## Tre sorgenti, tutte con lo stesso formato JSON:
 ##   res://contenuti/<espansione>/espansione.json   contenuti originali distribuiti col gioco
 ##   user://importati/<espansione>/espansione.json  contenuti importati in locale (mai pubblicati)
+##   <cartella del programma>/importati/…            lo stesso, se la cartella "importati" sta accanto al programma
+##                                                   (o accanto all'app, su macOS): basta metterla lì
 ##   user://editor/<espansione>/espansione.json     contenuti creati con l'editor
 
 const RADICI := ["res://contenuti", "user://importati", "user://editor"]
 
 
+## Le cartelle da cui caricare le espansioni, comprese quelle accanto al programma.
+static func radici() -> Array:
+	var out = RADICI.duplicate()
+	if not OS.has_feature("editor") and not OS.has_feature("web"):
+		var base = OS.get_executable_path().get_base_dir()
+		if base.ends_with(".app/Contents/MacOS"):
+			base = base.get_base_dir().get_base_dir().get_base_dir()
+		var accanto = base + "/importati"
+		if DirAccess.dir_exists_absolute(accanto):
+			out.append(accanto)
+	return out
+
+
 static func carica() -> Dictionary:
 	var cat = {"carte": {}, "combattenti": {}, "mappe": {}, "espansioni": {}}
-	for radice in RADICI:
+	for radice in radici():
 		var d = DirAccess.open(radice)
 		if d == null:
 			continue
