@@ -8232,7 +8232,7 @@
    "colore": "#557799",
    "emblema": "scudo",
    "difficolta": 2,
-   "mov": 2,
+   "mov": 1,
    "stile": "Combattente importato: completa punti vita, abilità e valori delle carte dall'Editor.",
    "ia": {
     "aggressivita": 1.0,
@@ -8241,7 +8241,7 @@
    },
    "eroe": {
     "nome": "Doomsday Machine",
-    "pv": 14
+    "pv": 16
    },
    "gregari": [],
    "abilita": [],
@@ -8280,7 +8280,8 @@
     }
    ],
    "da_completare": true,
-   "ritratto": "pedine/doomsday_machine.dat"
+   "ritratto": "pedine/doomsday_machine.dat",
+   "pv_verificato": true
   },
   "unmatchedt_michelangelo": {
    "nome": "Michelangelo",
@@ -8360,7 +8361,7 @@
    "emblema": "scudo",
    "difficolta": 2,
    "mov": 2,
-   "stile": "Valori di tipo, forza e slancio letti dalle carte. Gli effetti scritti sulle carte non sono ancora attivi, e punti vita e movimento sono provvisori (da verificare sul cartoncino dell eroe).",
+   "stile": "Valori di tipo, forza e slancio letti dalle carte; punti vita e movimento dal cartoncino dell'eroe. Gli effetti scritti sulle carte non sono ancora attivi.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
@@ -8368,7 +8369,7 @@
    },
    "eroe": {
     "nome": "Leonardo",
-    "pv": 14
+    "pv": 16
    },
    "gregari": [],
    "abilita": [],
@@ -8427,7 +8428,8 @@
     }
    ],
    "da_completare": false,
-   "solo_valori": true
+   "solo_valori": true,
+   "pv_verificato": true
   },
   "unmatchedt_blackbeard": {
    "nome": "Blackbeard",
@@ -8688,7 +8690,8 @@
      "n": 1
     }
    ],
-   "da_completare": true
+   "da_completare": true,
+   "pv_verificato": true
   },
   "unmatchedt_loki": {
    "nome": "Loki",
@@ -8705,7 +8708,7 @@
    },
    "eroe": {
     "nome": "Loki",
-    "pv": 14
+    "pv": 16
    },
    "gregari": [],
    "abilita": [],
@@ -8759,7 +8762,8 @@
      "n": 1
     }
    ],
-   "da_completare": true
+   "da_completare": true,
+   "pv_verificato": true
   },
   "unmatchedt_philippa": {
    "nome": "Philippa",
@@ -9205,7 +9209,8 @@
      "n": 1
     }
    ],
-   "da_completare": true
+   "da_completare": true,
+   "pv_verificato": true
   },
   "unmatchedt_ciri": {
    "nome": "Ciri",
@@ -9222,7 +9227,7 @@
    },
    "eroe": {
     "nome": "Ciri",
-    "pv": 14
+    "pv": 15
    },
    "gregari": [],
    "abilita": [],
@@ -9352,7 +9357,8 @@
      "n": 1
     }
    ],
-   "da_completare": true
+   "da_completare": true,
+   "pv_verificato": true
   },
   "unmatchedt_ancient_leshen": {
    "nome": "Ancient Leshen",
@@ -9360,7 +9366,7 @@
    "colore": "#557799",
    "emblema": "scudo",
    "difficolta": 2,
-   "mov": 2,
+   "mov": 1,
    "stile": "Combattente importato: completa punti vita, abilità e valori delle carte dall'Editor.",
    "ia": {
     "aggressivita": 1.0,
@@ -9369,7 +9375,7 @@
    },
    "eroe": {
     "nome": "Ancient Leshen",
-    "pv": 14
+    "pv": 13
    },
    "gregari": [],
    "abilita": [],
@@ -9499,7 +9505,8 @@
      "n": 1
     }
    ],
-   "da_completare": true
+   "da_completare": true,
+   "pv_verificato": true
   },
   "unmatchedt_geralt_of_rivia": {
    "nome": "Geralt of Rivia",
@@ -9516,7 +9523,7 @@
    },
    "eroe": {
     "nome": "Geralt of Rivia",
-    "pv": 14
+    "pv": 16
    },
    "gregari": [],
    "abilita": [],
@@ -9670,7 +9677,8 @@
      "n": 1
     }
    ],
-   "da_completare": true
+   "da_completare": true,
+   "pv_verificato": true
   },
   "unmatchedt_the_wayward_sisters": {
    "nome": "The Wayward Sisters",
@@ -9756,15 +9764,15 @@
    "emblema": "scudo",
    "difficolta": 2,
    "mov": 2,
-   "stile": "Valori di tipo, forza e slancio letti dalle carte. Gli effetti scritti sulle carte non sono ancora attivi, e punti vita e movimento sono provvisori (da verificare sul cartoncino dell eroe).",
+   "stile": "Valori di tipo, forza e slancio letti dalle carte; punti vita e movimento dal cartoncino dell'eroe. Gli effetti scritti sulle carte non sono ancora attivi.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
     "distanza": 0
    },
    "eroe": {
-    "nome": "Custom_Tile",
-    "pv": 14
+    "nome": "Hamlet",
+    "pv": 15
    },
    "gregari": [
     {
@@ -9831,7 +9839,8 @@
    "da_completare": false,
    "ritratto": "pedine/custom_tile.dat",
    "ritratto_gregario": "pedine/rosencrantz_guildenstern.dat",
-   "solo_valori": true
+   "solo_valori": true,
+   "pv_verificato": true
   },
   "unmatchedt_titania": {
    "nome": "Titania",
@@ -9848,7 +9857,7 @@
    },
    "eroe": {
     "nome": "Oberon",
-    "pv": 14
+    "pv": 12
    },
    "gregari": [],
    "abilita": [],
@@ -9931,7 +9940,8 @@
     }
    ],
    "da_completare": true,
-   "ritratto": "pedine/oberon.dat"
+   "ritratto": "pedine/oberon.dat",
+   "pv_verificato": true
   },
   "unmatchedt_william_shakespeare": {
    "nome": "William Shakespeare",
@@ -10041,7 +10051,7 @@
    },
    "eroe": {
     "nome": "Honor Guard",
-    "pv": 14
+    "pv": 13
    },
    "gregari": [
     {
@@ -10103,7 +10113,8 @@
    ],
    "da_completare": true,
    "ritratto": "pedine/honor_guard.dat",
-   "ritratto_gregario": "pedine/honor_guard.dat"
+   "ritratto_gregario": "pedine/honor_guard.dat",
+   "pv_verificato": true
   },
   "unmatchedt_tomoe_gozen": {
    "nome": "Tomoe Gozen",
@@ -10112,7 +10123,7 @@
    "emblema": "scudo",
    "difficolta": 2,
    "mov": 2,
-   "stile": "Valori di tipo, forza e slancio letti dalle carte. Gli effetti scritti sulle carte non sono ancora attivi, e punti vita e movimento sono provvisori (da verificare sul cartoncino dell eroe).",
+   "stile": "Valori di tipo, forza e slancio letti dalle carte; punti vita e movimento dal cartoncino dell'eroe. Gli effetti scritti sulle carte non sono ancora attivi.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
@@ -10179,7 +10190,8 @@
     }
    ],
    "da_completare": false,
-   "solo_valori": true
+   "solo_valori": true,
+   "pv_verificato": true
   },
   "unmatchedt_dr_jill_trent": {
    "nome": "Dr. Jill Trent",
@@ -10482,7 +10494,8 @@
     }
    ],
    "da_completare": true,
-   "ritratto": "pedine/coil.dat"
+   "ritratto": "pedine/coil.dat",
+   "pv_verificato": true
   },
   "unmatchedt_golden_bat": {
    "nome": "Golden Bat",
@@ -10490,8 +10503,8 @@
    "colore": "#557799",
    "emblema": "scudo",
    "difficolta": 2,
-   "mov": 2,
-   "stile": "Valori di tipo, forza e slancio letti dalle carte. Gli effetti scritti sulle carte non sono ancora attivi, e punti vita e movimento sono provvisori (da verificare sul cartoncino dell eroe).",
+   "mov": 3,
+   "stile": "Valori di tipo, forza e slancio letti dalle carte; punti vita e movimento dal cartoncino dell'eroe. Gli effetti scritti sulle carte non sono ancora attivi.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
@@ -10499,7 +10512,7 @@
    },
    "eroe": {
     "nome": "Golden Bat",
-    "pv": 14
+    "pv": 18
    },
    "gregari": [],
    "abilita": [],
@@ -10626,7 +10639,8 @@
     }
    ],
    "da_completare": false,
-   "solo_valori": true
+   "solo_valori": true,
+   "pv_verificato": true
   },
   "unmatchedt_annie_christmas": {
    "nome": "Annie Christmas",
@@ -10774,7 +10788,8 @@
     }
    ],
    "da_completare": true,
-   "ritratto": "pedine/charlie.dat"
+   "ritratto": "pedine/charlie.dat",
+   "pv_verificato": true
   },
   "unmatchedt_she_hulk": {
    "nome": "She-Hulk",
@@ -10791,7 +10806,7 @@
    },
    "eroe": {
     "nome": "She-Hulk",
-    "pv": 14
+    "pv": 20
    },
    "gregari": [],
    "abilita": [],
@@ -10849,7 +10864,8 @@
      "n": 1
     }
    ],
-   "da_completare": true
+   "da_completare": true,
+   "pv_verificato": true
   },
   "unmatchedt_spider_man": {
    "nome": "Spider-Man",
@@ -10857,8 +10873,8 @@
    "colore": "#557799",
    "emblema": "scudo",
    "difficolta": 2,
-   "mov": 2,
-   "stile": "Valori di tipo, forza e slancio letti dalle carte. Gli effetti scritti sulle carte non sono ancora attivi, e punti vita e movimento sono provvisori (da verificare sul cartoncino dell eroe).",
+   "mov": 3,
+   "stile": "Valori di tipo, forza e slancio letti dalle carte; punti vita e movimento dal cartoncino dell'eroe. Gli effetti scritti sulle carte non sono ancora attivi.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
@@ -10866,7 +10882,7 @@
    },
    "eroe": {
     "nome": "Spider-Man",
-    "pv": 14
+    "pv": 15
    },
    "gregari": [],
    "abilita": [],
@@ -10925,7 +10941,8 @@
     }
    ],
    "da_completare": false,
-   "solo_valori": true
+   "solo_valori": true,
+   "pv_verificato": true
   },
   "unmatchedt_dr_strange": {
    "nome": "Dr. Strange",
@@ -10997,7 +11014,8 @@
     }
    ],
    "da_completare": true,
-   "ritratto": "pedine/wong.dat"
+   "ritratto": "pedine/wong.dat",
+   "pv_verificato": true
   },
   "unmatchedt_winter_soldier": {
    "nome": "Winter Soldier",
@@ -11014,7 +11032,7 @@
    },
    "eroe": {
     "nome": "Winter Soldier",
-    "pv": 14
+    "pv": 15
    },
    "gregari": [],
    "abilita": [],
@@ -11068,7 +11086,8 @@
      "n": 1
     }
    ],
-   "da_completare": true
+   "da_completare": true,
+   "pv_verificato": true
   },
   "unmatchedt_black_panther": {
    "nome": "Black Panther",
@@ -11329,7 +11348,8 @@
    ],
    "da_completare": false,
    "ritratto": "pedine/bartholomew.dat",
-   "ritratto_gregario": "pedine/tippy_toe.dat"
+   "ritratto_gregario": "pedine/tippy_toe.dat",
+   "pv_verificato": true
   },
   "unmatchedt_cloak_dagger": {
    "nome": "Cloak & Dagger",
@@ -12354,7 +12374,7 @@
    },
    "eroe": {
     "nome": "Achilles",
-    "pv": 14
+    "pv": 18
    },
    "gregari": [],
    "abilita": [],
@@ -12408,7 +12428,8 @@
      "n": 3
     }
    ],
-   "da_completare": true
+   "da_completare": true,
+   "pv_verificato": true
   },
   "unmatchedt_beowulf": {
    "nome": "Beowulf",
@@ -12425,7 +12446,7 @@
    },
    "eroe": {
     "nome": "Rage Token",
-    "pv": 14
+    "pv": 17
    },
    "gregari": [
     {
@@ -12483,7 +12504,8 @@
    ],
    "da_completare": true,
    "ritratto": "pedine/rage_token.dat",
-   "ritratto_gregario": "pedine/wiglaf.dat"
+   "ritratto_gregario": "pedine/wiglaf.dat",
+   "pv_verificato": true
   },
   "unmatchedt_little_red": {
    "nome": "Little Red",
@@ -12571,7 +12593,8 @@
     }
    ],
    "da_completare": true,
-   "ritratto": "pedine/huntsman.dat"
+   "ritratto": "pedine/huntsman.dat",
+   "pv_verificato": true
   },
   "unmatchedt_willow": {
    "nome": "Willow",
@@ -12911,7 +12934,7 @@
    },
    "eroe": {
     "nome": "Dr. Jekyll & Mr. Hyde",
-    "pv": 14
+    "pv": 16
    },
    "gregari": [],
    "abilita": [],
@@ -12969,7 +12992,8 @@
      "n": 2
     }
    ],
-   "da_completare": true
+   "da_completare": true,
+   "pv_verificato": true
   },
   "unmatchedt_dracula": {
    "nome": "Dracula",
@@ -13650,7 +13674,7 @@
    "colore": "#557799",
    "emblema": "scudo",
    "difficolta": 2,
-   "mov": 2,
+   "mov": 3,
    "stile": "Combattente importato: completa punti vita, abilità e valori delle carte dall'Editor.",
    "ia": {
     "aggressivita": 1.0,
@@ -13659,7 +13683,7 @@
    },
    "eroe": {
     "nome": "Medusa",
-    "pv": 14
+    "pv": 16
    },
    "gregari": [],
    "abilita": [],
@@ -13697,7 +13721,8 @@
      "n": 1
     }
    ],
-   "da_completare": true
+   "da_completare": true,
+   "pv_verificato": true
   },
   "unmatchedt_king_arthur": {
    "nome": "King Arthur",
@@ -13876,7 +13901,7 @@
    },
    "eroe": {
     "nome": "Blue Invasion Token",
-    "pv": 14
+    "pv": 16
    },
    "gregari": [
     {
@@ -13946,7 +13971,8 @@
    ],
    "da_completare": true,
    "ritratto": "pedine/blue_invasion_token.dat",
-   "ritratto_gregario": "pedine/yellow_invasion_token.dat"
+   "ritratto_gregario": "pedine/yellow_invasion_token.dat",
+   "pv_verificato": true
   },
   "unmatchedt_mothman": {
    "nome": "MOTHMAN",
@@ -13963,7 +13989,7 @@
    },
    "eroe": {
     "nome": "Doom",
-    "pv": 14
+    "pv": 16
    },
    "gregari": [],
    "abilita": [],
@@ -14026,7 +14052,8 @@
     }
    ],
    "da_completare": true,
-   "ritratto": "pedine/doom.dat"
+   "ritratto": "pedine/doom.dat",
+   "pv_verificato": true
   },
   "unmatchedt_muhammad_ali": {
    "nome": "Muhammad Ali",
@@ -14034,7 +14061,7 @@
    "colore": "#557799",
    "emblema": "scudo",
    "difficolta": 2,
-   "mov": 2,
+   "mov": 3,
    "stile": "Combattente importato: completa punti vita, abilità e valori delle carte dall'Editor.",
    "ia": {
     "aggressivita": 1.0,
@@ -14043,7 +14070,7 @@
    },
    "eroe": {
     "nome": "Custom_Token",
-    "pv": 14
+    "pv": 16
    },
    "gregari": [],
    "abilita": [],
@@ -14174,7 +14201,8 @@
     }
    ],
    "da_completare": true,
-   "ritratto": "pedine/custom_token.dat"
+   "ritratto": "pedine/custom_token.dat",
+   "pv_verificato": true
   },
   "unmatchedt_shredder": {
    "nome": "Shredder",
