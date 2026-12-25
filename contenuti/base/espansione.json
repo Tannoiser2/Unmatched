@@ -526,7 +526,7 @@
    "id": "bisturi",
    "nome": "Bisturi",
    "tipo": "attacco",
-   "val": 3,
+   "val": 4,
    "slancio": 2,
    "chi": "tutti",
    "testo": "Dopo il combattimento: se hai vinto, pesca 1 carta.",
@@ -922,7 +922,7 @@
    "mov": 2,
    "eroe": {
     "nome": "Brunilde",
-    "pv": 14
+    "pv": 13
    },
    "gregari": [
     {
@@ -1009,7 +1009,7 @@
    "mov": 3,
    "eroe": {
     "nome": "Corvo",
-    "pv": 16
+    "pv": 17
    },
    "gregari": [],
    "abilita": [
@@ -1090,7 +1090,7 @@
    "mov": 2,
    "eroe": {
     "nome": "Dama Vesper",
-    "pv": 13,
+    "pv": 14,
     "distanza": true
    },
    "gregari": [
@@ -1180,7 +1180,7 @@
    "mov": 2,
    "eroe": {
     "nome": "Dottor Malachia",
-    "pv": 15
+    "pv": 16
    },
    "gregari": [
     {

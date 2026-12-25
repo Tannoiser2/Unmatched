@@ -81,7 +81,7 @@ carta("balzo_indietro", "Balzo indietro", "difesa", 2, 2, "eroe", "Dopo il comba
 carta("fiala", "Fiala corrosiva", "stratagemma", 0, 2, "tutti", "Infliggi 3 danni a un nemico nella tua zona.",
       [fx("gioco", "danno", n=3, a="scelta_nemico_zona")])
 carta("miasma", "Miasma", "stratagemma", 0, 1, "eroe", "L'avversario scarta 2 carte a caso.", [fx("gioco", "scarta", n=2, chi="avv")])
-carta("bisturi", "Bisturi", "attacco", 3, 2, "tutti", "Dopo il combattimento: se hai vinto, pesca 1 carta.",
+carta("bisturi", "Bisturi", "attacco", 4, 2, "tutti", "Dopo il combattimento: se hai vinto, pesca 1 carta.",
       [fx("dopo", "pesca", n=1, se={"vinto": True})])
 carta("elisir", "Elisir", "stratagemma", 0, 2, "tutti", "Un tuo combattente recupera 3 punti vita.", [fx("gioco", "cura", n=3, a="scelta_alleato")])
 carta("fumo", "Cortina di fumo", "difesa", 3, 2, "tutti", "Dopo il combattimento: l'attaccante scarta 1 carta a caso.",
@@ -139,7 +139,7 @@ combattenti = {
         "id": "brunilde", "nome": "Brunilde la Fabbra", "motto": "Il ferro non mente.", "colore": "#c8642a", "emblema": "martello",
         "difficolta": 1, "stile": "Picchia forte da vicino e incassa bene. Il Golem le apre la strada e blocca gli avversari.",
         "ia": {"aggressivita": 1.3, "prudenza": 0.8, "distanza": 0},
-        "mov": 2, "eroe": {"nome": "Brunilde", "pv": 14}, "gregari": [{"nome": "Golem d'ottone", "pv": 5, "n": 1}],
+        "mov": 2, "eroe": {"nome": "Brunilde", "pv": 13}, "gregari": [{"nome": "Golem d'ottone", "pv": 5, "n": 1}],
         "abilita": [{"nome": "Forgiata nel fuoco", "testo": "Quando vinci un combattimento, il combattente si mette in guardia (+1 alla difesa fino al tuo prossimo turno).",
                      "quando": "combattimento_vinto", "fai": [{"op": "stato", "nome": "guardia", "n": 1, "a": "io"}]}],
         "mazzo": mazzo(("maglio", 3), ("incudine", 3), ("scudo_rovente", 3), ("tempra", 2), ("pugno_ottone", 3), ("corazza", 3), ("mantice", 2), ("scintille", 2)),
@@ -148,7 +148,7 @@ combattenti = {
         "id": "corvo", "nome": "Corvo, Maestro di Lama", "motto": "Un passo, un colpo.", "colore": "#3d4a66", "emblema": "piuma",
         "difficolta": 2, "stile": "Solo e velocissimo: colpisce, si sposta, colpisce ancora. Vive di carte in mano e di posizione.",
         "ia": {"aggressivita": 1.1, "prudenza": 1.0, "distanza": 0},
-        "mov": 3, "eroe": {"nome": "Corvo", "pv": 16}, "gregari": [],
+        "mov": 3, "eroe": {"nome": "Corvo", "pv": 17}, "gregari": [],
         "abilita": [{"nome": "Slancio", "testo": "Dopo una manovra, il tuo prossimo attacco ha +1.",
                      "quando": "dopo_manovra", "fai": [{"op": "stato", "nome": "furia", "n": 1, "a": "eroe"}]}],
         "mazzo": mazzo(("stoccata", 3), ("lama_danzante", 3), ("risposta", 3), ("schivata", 3), ("colpo_doppio", 3), ("provocazione", 2), ("fiato", 2), ("affondo_finale", 2)),
@@ -157,7 +157,7 @@ combattenti = {
         "id": "vesper", "nome": "Dama Vesper, Arciera delle Brume", "motto": "Non mi vedrai arrivare.", "colore": "#3f7f72", "emblema": "arco",
         "difficolta": 2, "stile": "Colpisce da lontano dentro la sua zona e non si fa prendere. I due segugi rendono vulnerabili i bersagli.",
         "ia": {"aggressivita": 1.0, "prudenza": 1.2, "distanza": 1},
-        "mov": 2, "eroe": {"nome": "Dama Vesper", "pv": 13, "distanza": True}, "gregari": [{"nome": "Segugio di nebbia", "pv": 3, "n": 2}],
+        "mov": 2, "eroe": {"nome": "Dama Vesper", "pv": 14, "distanza": True}, "gregari": [{"nome": "Segugio di nebbia", "pv": 3, "n": 2}],
         "abilita": [{"nome": "Occhio di falco", "testo": "Quando Dama Vesper attacca un bersaglio non adiacente, +1 all'attacco.",
                      "quando": "attacca", "se": {"adiacente": False, "io_tipo": "eroe"}, "fai": [{"op": "valore", "n": 1}]}],
         "mazzo": mazzo(("freccia_precisa", 3), ("pioggia_frecce", 2), ("tiro_teso", 3), ("velo_bruma", 3), ("morso", 3), ("muta", 2), ("sguardo", 2), ("balzo_indietro", 3)),
@@ -166,7 +166,7 @@ combattenti = {
         "id": "malachia", "nome": "Dottor Malachia, l'Alchimista", "motto": "Tutto è veleno, dipende dalla dose.", "colore": "#6b4a8a", "emblema": "ampolla",
         "difficolta": 3, "stile": "Logora l'avversario con stratagemmi, scarti forzati e danni che nessuna difesa ferma. Va giocato con pazienza.",
         "ia": {"aggressivita": 0.9, "prudenza": 1.2, "distanza": 0},
-        "mov": 2, "eroe": {"nome": "Dottor Malachia", "pv": 15}, "gregari": [{"nome": "Omuncolo", "pv": 6, "n": 1}],
+        "mov": 2, "eroe": {"nome": "Dottor Malachia", "pv": 16}, "gregari": [{"nome": "Omuncolo", "pv": 6, "n": 1}],
         "abilita": [{"nome": "Esperimento", "testo": "Una volta per turno, senza spendere azioni: scarta 1 carta per infliggere 1 danno a un nemico nella zona di Malachia.",
                      "quando": "attiva", "costo_azioni": 0, "scarta": 1, "fai": [{"op": "danno", "n": 1, "a": "scelta_nemico_zona"}]}],
         "mazzo": mazzo(("fiala", 3), ("miasma", 2), ("bisturi", 3), ("elisir", 2), ("fumo", 3), ("reagente", 3), ("artigli", 3), ("trasmutazione", 2)),

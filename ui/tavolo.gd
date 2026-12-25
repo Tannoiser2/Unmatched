@@ -635,6 +635,8 @@ func _mostra_fine() -> void:
 	if _fine_mostrata:
 		return
 	_fine_mostrata = true
+	_carte_comb = []
+	scena_carte.queue_redraw()
 	_pulsanti([])
 	Gioco.suona("vittoria")
 	if str(opzioni_extra.get("salva", "")) != "":

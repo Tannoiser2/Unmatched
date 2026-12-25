@@ -32,7 +32,9 @@ http.createServer((rq, rs) => {
     try { val = corpo ? JSON.parse(corpo) : null; } catch (e) { return manda(400, { error: 'json' }); }
     if (rq.method === 'GET') {
       if (valuta && !valuta.read(regole, albero, uid, p.join('/'))) { negati.push('GET ' + p.join('/') + ' ' + uid); return manda(401, { error: 'Permission denied' }); }
-      return manda(200, get(albero, p));
+      // come il Firebase vero: un oggetto con chiavi 0..n-1 torna indietro come elenco
+      const elenco = (v) => { if (v === null || typeof v !== 'object') return v; const k = Object.keys(v); const o = {}; for (const x of k) o[x] = elenco(v[x]); if (k.length && k.every((x, i) => String(i) === x)) return k.map((x) => o[x]); return o; };
+      return manda(200, elenco(get(albero, p)));
     }
     let ops = [];
     if (rq.method === 'PUT') ops = [{ path: p.join('/'), value: val }];

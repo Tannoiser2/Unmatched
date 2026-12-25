@@ -1,0 +1,9 @@
+{
+  "titolo": "Arena dei Duellanti",
+  "sottotitolo": "duelli tattici asimmetrici",
+  "descrizione": "Sei combattenti che non si somigliano, tre arene a nodi e zone, carte che sono attacco, difesa e corsa. Contro l'IA, in due sullo stesso schermo, online o con la TV come tavolo e i telefoni come plancia. Con tutorial, regolamento ed editor.",
+  "online": true,
+  "sezione": "originale",
+  "ordine": 195,
+  "generi": ["Duelli", "Carte"]
+}

@@ -21,7 +21,7 @@
   #msg { flex: 0 0 auto; font-size: 18px; padding: 6px 10px; min-height: 24px; background: #1d1722; border-top: 2px solid #8a6a2a; }
   #tasti { flex: 0 0 auto; text-align: center; min-height: 8px; }
   #tasti button { font-size: 18px; padding: 10px 12px; }
-  #mano { flex: 0 0 38%; white-space: nowrap; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; -webkit-overflow-scrolling: touch; padding: 4px 6px; }
+  #mano { flex: 0 0 33%; white-space: nowrap; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; -webkit-overflow-scrolling: touch; padding: 4px 6px; }
   #mano::-webkit-scrollbar { display: none; }
   #mano canvas { height: 100%; margin-right: 6px; border-radius: 6px; }
   .posto { display: block; width: 86%; margin: 8px auto; text-align: left; min-width: 200px; }
@@ -73,7 +73,7 @@
         fase = 'sala'; stato = null; cat = null;
         A.db('GET', stanza, 'cfg', null, function (ok2, c) {
           try { cfg = c ? JSON.parse(c) : cfg; } catch (e) { }
-          A.db('GET', stanza, 'seats', null, function (ok3, s) { posti = normalizza(s); A.db('GET', stanza, 'open', null, function (ok4, ap) { mostraSala(ap || []); dopo(1500); }); });
+          A.db('GET', stanza, 'seats', null, function (ok3, s) { posti = normalizza(s); A.db('GET', stanza, 'open', null, function (ok4, ap) { var lista = []; if (ap) for (var k in ap) lista.push(+ap[k]); mostraSala(lista); dopo(1500); }); });
         });
       } else {
         if (!cat) return A.db('GET', stanza, 'game/c', null, function (ok2, c) { try { cat = JSON.parse(c); } catch (e) { cat = null; } A.db('GET', stanza, 'seats', null, function (ok3, s) { posti = normalizza(s); trovaPosto(); dopo(300); }); });

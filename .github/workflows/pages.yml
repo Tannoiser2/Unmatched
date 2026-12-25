@@ -1,0 +1,57 @@
+# Pubblica la versione web su GitHub Pages.
+# Non parte da sola a ogni modifica: solo a mano (Actions → Pubblica → Run workflow)
+# oppure con un commit che contiene [pubblica] nel messaggio.
+name: Pubblica
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+env:
+  GODOT: 4.7-stable
+
+jobs:
+  costruisci:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[pubblica]')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scarica Godot e i modelli di esportazione web
+        run: |
+          curl -sL -o godot.zip https://github.com/godotengine/godot/releases/download/${GODOT}/Godot_v${GODOT}_linux.x86_64.zip
+          unzip -q godot.zip && mv Godot_v${GODOT}_linux.x86_64 /usr/local/bin/godot && chmod +x /usr/local/bin/godot
+          curl -sL -o modelli.tpz https://github.com/godotengine/godot/releases/download/${GODOT}/Godot_v${GODOT}_export_templates.tpz
+          D=~/.local/share/godot/export_templates/$(echo ${GODOT} | sed 's/-/./')
+          mkdir -p "$D" && unzip -q -j modelli.tpz 'templates/web_*' 'templates/version.txt' -d "$D"
+          rm godot.zip modelli.tpz
+      - name: Prove del motore e del tutorial
+        run: |
+          godot --headless --path . --import > /dev/null 2>&1 || true
+          godot --headless --path . -s strumenti/prova_motore.gd
+          godot --headless --path . -s strumenti/prova_tutorial.gd
+          godot --headless --path . -s strumenti/simula.gd -- partite=200 livelli=1,1
+      - name: Costruisce il sito
+        run: strumenti/costruisci_web.sh godot
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/web
+  pubblica:
+    needs: costruisci
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pagine.outputs.page_url }}
+    steps:
+      - id: pagine
+        uses: actions/deploy-pages@v4

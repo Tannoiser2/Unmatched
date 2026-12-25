@@ -44,9 +44,9 @@ const LEZIONI := [
 		"mano": ["maglio", "incudine", "scudo_rovente", "finta", "sangue_freddo"], "mano_avv": ["fiato", "provocazione", "fiato"],
 		"posizioni": {"io": "f12", "avv": "f13"}, "risposte": [{"t": "nessuna"}, {"t": "nessuna"}],
 		"passi": [
-			{"leggi": "Brunilde è adiacente a Corvo: può attaccarlo. Per attaccare si gioca una carta Attacco o Versatile. Tocca «Colpo di maglio», valore 6.", "luce": "mano"},
+			{"leggi": "Brunilde è adiacente a Corvo: può attaccarlo. Per attaccare si gioca una carta Attacco o Versatile. Tocca «Colpo di maglio», valore 5.", "luce": "mano"},
 			{"fai": {"t": "attacco", "def": "maglio"}, "testo": "Tocca «Colpo di maglio». Se serve, tocca poi Corvo."},
-			{"leggi": "La tua carta è stata giocata coperta; Corvo non aveva difese utili e non ne ha giocate. Senza difesa passa tutto: 6 danni. Con una difesa avresti inflitto solo la differenza."},
+			{"leggi": "La tua carta è stata giocata coperta; Corvo non aveva difese utili e non ne ha giocate. Senza difesa passa tutto: 5 danni. Con una difesa avresti inflitto solo la differenza."},
 			{"leggi": "Hai ancora un'azione. Attacca di nuovo con «Tra martello e incudine»: se vinci il combattimento, il suo effetto lascia Corvo immobile nel suo prossimo turno.", "luce": "mano"},
 			{"fai": {"t": "attacco", "def": "incudine"}, "testo": "Tocca «Tra martello e incudine»."},
 			{"leggi": "Altri 4 danni, e Corvo è immobile: vedi il dischetto grigio sopra la sua pedina. Hai vinto il combattimento, quindi l'abilità di Brunilde l'ha anche messa in guardia (dischetto azzurro): +1 alla difesa fino al suo prossimo turno."}]},
@@ -58,7 +58,7 @@ const LEZIONI := [
 			{"fai": {"t": "difendi", "def": "scudo_rovente"}, "testo": "Corvo attacca con una carta coperta. Difenditi con «Scudo rovente»."},
 			{"leggi": "La Stoccata valeva 4, il tuo scudo 4: nessun danno. Hai vinto il combattimento come difensore, quindi lo Scudo rovente ha inflitto 1 danno a Corvo. Difendere bene può fare male."},
 			{"fai": {"t": "difendi", "def": "finta"}, "testo": "Corvo attacca ancora. Prova la «Finta»: vale solo 2, ma annulla gli effetti della sua carta."},
-			{"leggi": "L'Affondo finale valeva 5: con la Finta ne hai subiti 3. La Finta ha cancellato il suo effetto, ma un valore basso para poco. Scegliere la difesa giusta è metà del gioco."},
+			{"leggi": "L'Affondo finale valeva 5. La Finta vale 2, più 1 perché Brunilde era in guardia dopo la parata di prima: hai subito 2 danni. La Finta cancella gli effetti avversari, ma un valore basso para poco. Scegliere la difesa giusta è metà del gioco."},
 			{"leggi": "Ricorda: «Corazza a piastre» era in mano ma non potevi usarla, perché è una carta «solo gregari» e l'attaccato era l'eroe. E a volte conviene non difendersi affatto, per tenere le carte: lo vedremo nella lezione 8."}]},
 	{"titolo": "6. Abilità speciali", "io": "malachia", "avv": "brunilde", "mappa": "giardino", "seme": 16, "schiera": true,
 		"mano": ["fiala", "bisturi", "fumo", "elisir", "artigli"], "posizioni": {"io": "b0", "avv": "a1"},
@@ -67,25 +67,27 @@ const LEZIONI := [
 			{"fai": {"t": "abilita"}, "testo": "Premi «Esperimento», accanto a «Manovra»."},
 			{"leggi": "L'Esperimento chiede di scartare una carta. Scarta quella che ti serve meno: qui gli «Artigli», che può usare solo il gregario.", "luce": "mano"},
 			{"fai": {"t": "scarta", "def": "artigli"}, "testo": "Tocca «Artigli» per scartarla."},
-			{"fai": {"t": "bersaglio"}, "facoltativo": true, "testo": "Scegli il bersaglio fra i nemici nella zona di Malachia: tocca Brunilde."},
+			{"fai": {"t": "bersaglio", "b": 2}, "facoltativo": true, "testo": "Scegli il bersaglio fra i nemici nella zona di Malachia: tocca Brunilde."},
 			{"leggi": "Un danno sicuro, senza che l'avversario possa difendersi, e hai ancora due azioni. Altre abilità sono sempre attive: quella di Brunilde scatta quando vince un combattimento, quella dell'Arciera quando tira da lontano."},
-			{"leggi": "Anche gli Stratagemmi ignorano le difese. Gioca «Fiala corrosiva»: 2 danni a un nemico nella tua zona.", "luce": "mano"},
-			{"fai": {"t": "strat", "def": "fiala"}, "testo": "Tocca «Fiala corrosiva». Se serve, scegli chi la lancia e il bersaglio."},
+			{"leggi": "Anche gli Stratagemmi ignorano le difese. Gioca «Fiala corrosiva»: 3 danni a un nemico nella tua zona.", "luce": "mano"},
+			{"fai": {"t": "strat", "def": "fiala", "p": 0}, "testo": "Tocca «Fiala corrosiva». Se il gioco chiede chi la lancia, tocca Malachia."},
+			{"fai": {"t": "bersaglio", "b": 2}, "facoltativo": true, "testo": "Scegli il bersaglio: tocca Brunilde."},
 			{"leggi": "Malachia vince così: poco alla volta, con danni che non si parano. Ogni combattente chiede un modo diverso di giocare: la scheda «Combattenti» nel menu li descrive tutti."}]},
 	{"titolo": "7. Strategia avanzata", "io": "vesper", "avv": "brunilde", "mappa": "ponte", "seme": 17, "schiera": true,
 		"mano": ["tiro_teso", "freccia_precisa", "balzo_indietro", "velo_bruma", "sguardo"], "mano_avv": ["scudo_rovente", "maglio", "maglio"],
-		"posizioni": {"io": "o6", "avv": "p2"}, "risposte": [{"t": "difendi", "def": "scudo_rovente"}, {"t": "nessuna"}],
+		"posizioni": {"io": "o6", "avv": "e6"}, "risposte": [{"t": "difendi", "def": "scudo_rovente"}, {"t": "nessuna"}],
 		"passi": [
 			{"leggi": "Dama Vesper combatte a distanza: colpisce chiunque sia nella sua stessa zona, anche senza essergli adiacente. Brunilde è sul ponte, due nodi più in là: tu la vedi, lei non può toccarti.", "luce": "mappa"},
 			{"leggi": "Prima prepara il colpo. Lo stratagemma «Sguardo nella nebbia» rende vulnerabile un nemico nella tua zona: +2 ai danni che subirà in combattimento.", "luce": "mano"},
 			{"fai": {"t": "strat", "def": "sguardo"}, "testo": "Tocca «Sguardo nella nebbia»."},
+			{"fai": {"t": "bersaglio", "b": 3}, "facoltativo": true, "testo": "Nella tua zona ci sono due nemici: tocca Brunilde, l'eroina."},
 			{"leggi": "Ora «Tiro teso»: vale 3, +2 perché il bersaglio non è adiacente, +1 per l'abilità di Vesper. E Brunilde è vulnerabile.", "luce": "mano"},
-			{"fai": {"t": "attacco", "def": "tiro_teso"}, "testo": "Tocca «Tiro teso»."},
+			{"fai": {"t": "attacco", "def": "tiro_teso", "b": 3}, "testo": "Tocca «Tiro teso», poi Brunilde."},
 			{"leggi": "Brunilde ha parato con lo Scudo rovente (4): 6 contro 4 fa 2 danni, più 2 perché vulnerabile. Le combinazioni contano più delle singole carte: prima si prepara, poi si colpisce."},
 			{"leggi": "Altre idee da maestro. Conta le carte: gli scarti sono pubblici, e se le difese migliori dell'avversario sono già uscite, è il momento di attaccare. Tieni i nodi a più zone se tiri da lontano. E non stare adiacente a chi picchia più forte di te."}]},
 	{"titolo": "8. Gestione delle risorse", "io": "brunilde", "avv": "riva", "mappa": "fucina", "seme": 18, "schiera": true,
 		"mano": ["scudo_rovente", "maglio", "mantice", "corazza"], "mano_avv": ["pistola", "pistola", "bottino"],
-		"posizioni": {"io": "f11", "avv": "f33"}, "primo": "avv", "mosse_avv": [{"t": "attacco", "def": "pistola", "btipo": "gregario"}, {"t": "manovra"}, {"t": "no"}, {"t": "fine_mov"}],
+		"posizioni": {"io": "f11", "avv": "f23"}, "primo": "avv", "mosse_avv": [{"t": "attacco", "def": "pistola", "btipo": "gregario"}, {"t": "manovra"}, {"t": "no"}, {"t": "fine_mov"}],
 		"passi": [
 			{"leggi": "Le carte sono la risorsa più preziosa: 30 in tutto, e non tornano. Quando il mazzo finisce, ogni carta che dovresti pescare costa 2 danni al tuo eroe: è la fatica."},
 			{"fai": {"t": "nessuna"}, "testo": "Un marinaio spara al tuo Golem con una carta da poco. Non sprecare una difesa: premi «Nessuna difesa»."},
@@ -251,11 +253,14 @@ func _crea_pannello() -> void:
 
 
 func _metti_pannello() -> void:
-	if pannello == null:
+	if pannello == null or tavolo == null or not is_instance_valid(tavolo) or tavolo.mappa == null:
 		return
-	var larg = clamp(size.x * 0.44, 420.0, 760.0)
+	# in basso sull'arena, appena sopra la mano: non copre le pedine delle lezioni
+	var larg = max(360.0, tavolo.mappa.size.x - 20.0)
 	pannello.size = Vector2(larg, 0)
-	pannello.position = Vector2((size.x - larg) / 2, 70)
+	pannello.reset_size()
+	pannello.size.x = larg
+	pannello.position = Vector2(tavolo.mappa.position.x + 10, tavolo.zona_mano.position.y - pannello.size.y - 8)
 
 
 func _mostra_passo() -> void:
@@ -313,29 +318,31 @@ func _dopo_mossa() -> void:
 			testo.text = "Consiglio: " + Gioco.ia.consiglio(s)
 		return
 	var passi = lez["passi"]
+	var avanzato = false
 	if passo < passi.size() and passi[passo].has("fai") and not tavolo.ultima.is_empty():
 		var u = tavolo.ultima
 		tavolo.ultima = {}
 		if tavolo.tipo_posto(int(u["_g"])) == "umano" and str(u["t"]) == str(passi[passo]["fai"]["t"]):
 			passo += 1
-			_mostra_passo()
-			return
+			avanzato = true
+	# i passi facoltativi (per esempio «scegli il bersaglio» quando ce n'è uno solo) si saltano da soli
+	while passo < passi.size() and passi[passo].has("fai") and passi[passo].get("facoltativo", false) and not m.finita(s) \
+			and not s["attesa"].is_empty() and tavolo.tipo_posto(int(s["attesa"]["g"])) == "umano":
+		var serve = false
+		for o in m.opzioni(s):
+			if _combacia(o, passi[passo]["fai"]):
+				serve = true
+		if serve:
+			break
+		passo += 1
+		avanzato = true
+	if avanzato:
+		_mostra_passo()
+		return
 	if m.finita(s) or s["attesa"].is_empty():
 		return
-	var g = int(s["attesa"]["g"])
-	if passo < passi.size() and passi[passo].has("fai"):
-		if tavolo.tipo_posto(g) != "umano":
-			_manda_avanti_avversario()
-		elif passi[passo].get("facoltativo", false):
-			var serve = false
-			for o in m.opzioni(s):
-				if _combacia(o, passi[passo]["fai"]):
-					serve = true
-			if not serve:
-				passo += 1
-				_mostra_passo()
-				if passo < passi.size() and passi[passo].has("fai"):
-					tavolo._prepara_scelte()
+	if passo < passi.size() and passi[passo].has("fai") and tavolo.tipo_posto(int(s["attesa"]["g"])) != "umano":
+		_manda_avanti_avversario()
 
 
 func _manda_avanti_avversario() -> void:

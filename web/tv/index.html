@@ -31,7 +31,7 @@
       if (!ok || !st) { avviso = 'La stanza ' + stanza + ' non esiste ancora: aprila dal gioco (Modalità TV) su un altro dispositivo.'; fase = 'attesa'; return dopo(2500); }
       if (st === 'lobby') {
         fase = 'sala'; stato = null; cat = null; ultimo = '';
-        A.db('GET', stanza, 'cfg', null, function (o2, t) { try { cfg = JSON.parse(t); } catch (e) { } A.db('GET', stanza, 'seats', null, function (o3, s) { posti = s || {}; dopo(1500); }); });
+        A.db('GET', stanza, 'cfg', null, function (o2, t) { try { cfg = JSON.parse(t); } catch (e) { } A.db('GET', stanza, 'seats', null, function (o3, s) { posti = {}; if (s) for (var k in s) if (s[k]) posti[k] = s[k]; dopo(1500); }); });
       } else {
         if (!cat) return A.db('GET', stanza, 'game/c', null, function (o2, t) { try { cat = JSON.parse(t); } catch (e) { cat = null; } dopo(300); });
         A.db('GET', stanza, 'game/s', null, function (o2, t) {
