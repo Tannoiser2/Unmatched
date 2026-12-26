@@ -6538,12 +6538,12 @@
    "dorso": "dorsi/mazzo_908.dat"
   },
   "unmatchedt_912_00": {
-   "nome": "Carta 912-1",
+   "nome": "Nunchaku",
    "tipo": "stratagemma",
    "val": 0,
    "slancio": 3,
    "chi": "tutti",
-   "testo": "",
+   "testo": "All of Bruce Lee's attacks this turn are +1 value. Gain 1 action.",
    "fx": [
     {
      "quando": "gioco",
@@ -6556,54 +6556,58 @@
    "dorso": "dorsi/mazzo_912.dat",
    "solo_valori": true,
    "effetti_compilati": true,
-   "effetti_parziali": true
+   "effetti_parziali": true,
+   "foglio_verificato": true
   },
   "unmatchedt_911_00": {
-   "nome": "Carta 911-1",
+   "nome": "One-Inch Punch",
    "tipo": "stratagemma",
    "val": 0,
    "slancio": 3,
    "chi": "tutti",
-   "testo": "",
+   "testo": "Deal 2 damage to an adjacent fighter. If this defeats that fighter, return this card to your hand instead of discarding it.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_911_00.dat",
    "dorso": "dorsi/mazzo_912.dat",
-   "solo_valori": true
+   "solo_valori": true,
+   "foglio_verificato": true
   },
   "unmatchedt_923_00": {
-   "nome": "Carta 923-1",
+   "nome": "Bring It On",
    "tipo": "stratagemma",
    "val": 0,
    "slancio": 3,
    "chi": "tutti",
-   "testo": "",
+   "testo": "Choose an opposing fighter in Bruce Lee's zone. Place them in any space adjacent to Bruce Lee. Gain 1 action.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_923_00.dat",
    "dorso": "dorsi/mazzo_912.dat",
-   "solo_valori": true
+   "solo_valori": true,
+   "foglio_verificato": true
   },
   "unmatchedt_921_00": {
-   "nome": "Carta 921-1",
+   "nome": "HOO! WHAAAAAAA!",
    "tipo": "stratagemma",
    "val": 0,
    "slancio": 3,
    "chi": "tutti",
-   "testo": "",
+   "testo": "Choose a JEET KUNE DO card in your discard pile and add it to your hand. Gain 1 action.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_921_00.dat",
    "dorso": "dorsi/mazzo_912.dat",
-   "solo_valori": true
+   "solo_valori": true,
+   "foglio_verificato": true
   },
   "unmatchedt_925_00": {
-   "nome": "Carta 925-1",
+   "nome": "Taste of Blood",
    "tipo": "difesa",
    "val": 3,
    "slancio": 3,
    "chi": "tutti",
-   "testo": "",
+   "testo": "AFTER COMBAT: If Bruce Lee has 5 or less health, draw 3 cards.",
    "fx": [
     {
      "quando": "dopo",
@@ -6618,28 +6622,30 @@
    "immagine": "carte/unmatchedt_925_00.dat",
    "dorso": "dorsi/mazzo_912.dat",
    "solo_valori": true,
-   "effetti_compilati": true
+   "effetti_compilati": true,
+   "foglio_verificato": true
   },
   "unmatchedt_924_00": {
-   "nome": "Carta 924-1",
+   "nome": "Be Like Water",
    "tipo": "difesa",
    "val": 3,
    "slancio": 4,
    "chi": "tutti",
-   "testo": "",
+   "testo": "AFTER COMBAT: Choose a JEET KUNE DO card in your discard pile and add it to your hand.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_924_00.dat",
    "dorso": "dorsi/mazzo_912.dat",
-   "solo_valori": true
+   "solo_valori": true,
+   "foglio_verificato": true
   },
   "unmatchedt_910_00": {
-   "nome": "Carta 910-1",
-   "tipo": "difesa",
+   "nome": "Regroup",
+   "tipo": "versatile",
    "val": 1,
    "slancio": 2,
    "chi": "tutti",
-   "testo": "",
+   "testo": "AFTER COMBAT: Draw 1 card. If you won the combat, draw 2 cards instead.",
    "fx": [
     {
      "quando": "dopo",
@@ -6659,15 +6665,16 @@
    "immagine": "carte/unmatchedt_910_00.dat",
    "dorso": "dorsi/mazzo_912.dat",
    "solo_valori": true,
-   "effetti_compilati": true
+   "effetti_compilati": true,
+   "foglio_verificato": true
   },
   "unmatchedt_922_00": {
-   "nome": "Carta 922-1",
-   "tipo": "difesa",
+   "nome": "Feint",
+   "tipo": "versatile",
    "val": 2,
    "slancio": 2,
    "chi": "tutti",
-   "testo": "",
+   "testo": "IMMEDIATELY: Cancel all effects on your opponent's card.",
    "fx": [
     {
      "quando": "subito",
@@ -6678,41 +6685,44 @@
    "immagine": "carte/unmatchedt_922_00.dat",
    "dorso": "dorsi/mazzo_912.dat",
    "solo_valori": true,
-   "effetti_compilati": true
+   "effetti_compilati": true,
+   "foglio_verificato": true
   },
   "unmatchedt_909_00": {
-   "nome": "Carta 909-1",
-   "tipo": "difesa",
+   "nome": "Skirmish",
+   "tipo": "versatile",
    "val": 4,
    "slancio": 1,
    "chi": "tutti",
-   "testo": "",
+   "testo": "AFTER COMBAT: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_909_00.dat",
    "dorso": "dorsi/mazzo_912.dat",
-   "solo_valori": true
+   "solo_valori": true,
+   "foglio_verificato": true
   },
   "unmatchedt_913_00": {
-   "nome": "Carta 913-1",
-   "tipo": "difesa",
+   "nome": "Momentous Shift",
+   "tipo": "versatile",
    "val": 3,
    "slancio": 1,
    "chi": "tutti",
-   "testo": "",
+   "testo": "DURING COMBAT: If your fighter started this turn in a different space, this card's value is 5 instead.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_913_00.dat",
    "dorso": "dorsi/mazzo_912.dat",
-   "solo_valori": true
+   "solo_valori": true,
+   "foglio_verificato": true
   },
   "unmatchedt_914_00": {
-   "nome": "Carta 914-1",
-   "tipo": "difesa",
+   "nome": "Little Dragon",
+   "tipo": "versatile",
    "val": 2,
    "slancio": 3,
    "chi": "tutti",
-   "testo": "",
+   "testo": "DURING COMBAT: If your hand is empty, the value of this card is 6 instead. AFTER COMBAT: Draw 2 cards.",
    "fx": [
     {
      "quando": "durante",
@@ -6733,15 +6743,16 @@
    "dorso": "dorsi/mazzo_912.dat",
    "solo_valori": true,
    "effetti_compilati": true,
-   "effetti_parziali": true
+   "effetti_parziali": true,
+   "foglio_verificato": true
   },
   "unmatchedt_917_00": {
-   "nome": "Carta 917-1",
+   "nome": "Jeet Kune Do: Intercepting Fist",
    "tipo": "attacco",
    "val": 3,
    "slancio": 2,
    "chi": "tutti",
-   "testo": "",
+   "testo": "IMMEDIATELY: Cancel all effects on your opponent's card. AFTER COMBAT: Gain 1 action.",
    "fx": [
     {
      "quando": "subito",
@@ -6757,15 +6768,16 @@
    "immagine": "carte/unmatchedt_917_00.dat",
    "dorso": "dorsi/mazzo_912.dat",
    "solo_valori": true,
-   "effetti_compilati": true
+   "effetti_compilati": true,
+   "foglio_verificato": true
   },
   "unmatchedt_920_00": {
-   "nome": "Carta 920-1",
+   "nome": "Jeet Kune Do: Corkscrew Finger Jab",
    "tipo": "attacco",
    "val": 3,
    "slancio": 2,
    "chi": "tutti",
-   "testo": "",
+   "testo": "AFTER COMBAT: Deal 1 damage to the opposing fighter. Gain 1 action.",
    "fx": [
     {
      "quando": "dopo",
@@ -6783,15 +6795,16 @@
    "immagine": "carte/unmatchedt_920_00.dat",
    "dorso": "dorsi/mazzo_912.dat",
    "solo_valori": true,
-   "effetti_compilati": true
+   "effetti_compilati": true,
+   "foglio_verificato": true
   },
   "unmatchedt_916_00": {
-   "nome": "Carta 916-1",
+   "nome": "Jeet Kune Do: Short Lead Hook",
    "tipo": "attacco",
    "val": 3,
    "slancio": 3,
    "chi": "tutti",
-   "testo": "",
+   "testo": "AFTER COMBAT: Bruce Lee may swap spaces with the opposing fighter. Gain 1 action.",
    "fx": [
     {
      "quando": "dopo",
@@ -6804,15 +6817,16 @@
    "dorso": "dorsi/mazzo_912.dat",
    "solo_valori": true,
    "effetti_compilati": true,
-   "effetti_parziali": true
+   "effetti_parziali": true,
+   "foglio_verificato": true
   },
   "unmatchedt_915_00": {
-   "nome": "Carta 915-1",
+   "nome": "Jeet Kune Do: Wrist Lock",
    "tipo": "attacco",
    "val": 3,
    "slancio": 2,
    "chi": "tutti",
-   "testo": "",
+   "testo": "AFTER COMBAT: Draw 1 card. Gain 1 action.",
    "fx": [
     {
      "quando": "dopo",
@@ -6829,15 +6843,16 @@
    "immagine": "carte/unmatchedt_915_00.dat",
    "dorso": "dorsi/mazzo_912.dat",
    "solo_valori": true,
-   "effetti_compilati": true
+   "effetti_compilati": true,
+   "foglio_verificato": true
   },
   "unmatchedt_918_00": {
-   "nome": "Carta 918-1",
+   "nome": "Jeet Kune Do: High Straight Lead",
    "tipo": "attacco",
    "val": 3,
    "slancio": 3,
    "chi": "tutti",
-   "testo": "",
+   "testo": "DURING COMBAT: If either fighter started this turn in a different space, this card's value is 5 instead. AFTER COMBAT: Gain 1 action.",
    "fx": [
     {
      "quando": "dopo",
@@ -6850,15 +6865,16 @@
    "dorso": "dorsi/mazzo_912.dat",
    "solo_valori": true,
    "effetti_compilati": true,
-   "effetti_parziali": true
+   "effetti_parziali": true,
+   "foglio_verificato": true
   },
   "unmatchedt_919_00": {
-   "nome": "Carta 919-1",
+   "nome": "Jeet Kune Do: Downward Side Kick",
    "tipo": "attacco",
    "val": 3,
    "slancio": 2,
    "chi": "tutti",
-   "testo": "",
+   "testo": "AFTER COMBAT: Your opponent discards 1 random card. Gain 1 action.",
    "fx": [
     {
      "quando": "dopo",
@@ -6876,7 +6892,8 @@
    "immagine": "carte/unmatchedt_919_00.dat",
    "dorso": "dorsi/mazzo_912.dat",
    "solo_valori": true,
-   "effetti_compilati": true
+   "effetti_compilati": true,
+   "foglio_verificato": true
   },
   "unmatchedt_198_00": {
    "nome": "Carta 198-1",
@@ -13901,20 +13918,8 @@
    "abilita": [],
    "mazzo": [
     {
-     "c": "unmatchedt_912_00",
+     "c": "unmatchedt_914_00",
      "n": 2
-    },
-    {
-     "c": "unmatchedt_911_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_923_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_921_00",
-     "n": 1
     },
     {
      "c": "unmatchedt_925_00",
@@ -13925,24 +13930,20 @@
      "n": 4
     },
     {
-     "c": "unmatchedt_910_00",
-     "n": 3
+     "c": "unmatchedt_921_00",
+     "n": 1
     },
     {
-     "c": "unmatchedt_922_00",
-     "n": 3
+     "c": "unmatchedt_918_00",
+     "n": 1
     },
     {
-     "c": "unmatchedt_909_00",
-     "n": 3
+     "c": "unmatchedt_919_00",
+     "n": 1
     },
     {
-     "c": "unmatchedt_913_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_914_00",
-     "n": 2
+     "c": "unmatchedt_915_00",
+     "n": 1
     },
     {
      "c": "unmatchedt_917_00",
@@ -13957,20 +13958,32 @@
      "n": 1
     },
     {
-     "c": "unmatchedt_915_00",
+     "c": "unmatchedt_923_00",
      "n": 1
     },
     {
-     "c": "unmatchedt_918_00",
+     "c": "unmatchedt_911_00",
      "n": 1
     },
     {
-     "c": "unmatchedt_919_00",
-     "n": 1
+     "c": "unmatchedt_912_00",
+     "n": 2
     },
     {
-     "c": "unmatchedt_908_00",
-     "n": 1
+     "c": "unmatchedt_909_00",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_913_00",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_922_00",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_910_00",
+     "n": 3
     }
    ],
    "da_completare": false,

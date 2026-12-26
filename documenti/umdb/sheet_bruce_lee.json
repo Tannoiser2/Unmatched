@@ -1,0 +1,191 @@
+{
+  "range": "'Bruce Lee'!A1:L40",
+  "values": [
+    [
+      "Quantity",
+      "Name",
+      "Attack Type",
+      "",
+      "Health",
+      "Move",
+      "Special Ability"
+    ],
+    [
+      "1",
+      "Bruce Lee",
+      "Melee",
+      "",
+      "14",
+      "3",
+      "At the end of your turn, you may move Bruce Lee 1 space."
+    ],
+    [],
+    [
+      "Quantity",
+      "Name",
+      "User",
+      "Type",
+      "Value",
+      "Boost",
+      "Effect"
+    ],
+    [
+      "2",
+      "Little Dragon",
+      "Bruce Lee",
+      "Versatile",
+      "2",
+      "3",
+      "DURING COMBAT: If your hand is empty, the value of this card is 6 instead.\nAFTER COMBAT: Draw 2 cards."
+    ],
+    [
+      "1",
+      "Taste of Blood",
+      "Bruce Lee",
+      "Defense",
+      "3",
+      "3",
+      "AFTER COMBAT: If Bruce Lee has 5 or less health, draw 3 cards."
+    ],
+    [
+      "4",
+      "Be Like Water",
+      "Bruce Lee",
+      "Defense",
+      "3",
+      "4",
+      "AFTER COMBAT: Choose a JEET KUNE DO card in your discard pile and add it to your hand."
+    ],
+    [
+      "1",
+      "\"HOO! WHAAAAAAA!\"",
+      "Bruce Lee",
+      "Scheme",
+      "-",
+      "3",
+      "Choose a JEET KUNE DO card in your discard pile and add it to your hand. Gain 1 action."
+    ],
+    [
+      "1",
+      "Jeet Kune Do: High Straight Lead",
+      "Bruce Lee",
+      "Attack",
+      "3",
+      "3",
+      "DURING COMBAT: If either fighter started this turn in a different space, this card's value is 5 instead.\nAFTER COMBAT: Gain 1 action."
+    ],
+    [
+      "1",
+      "Jeet Kune Do: Downward Side Kick",
+      "Bruce Lee",
+      "Attack",
+      "3",
+      "2",
+      "AFTER COMBAT: Your opponent discards 1 random card. Gain 1 action."
+    ],
+    [
+      "1",
+      "Jeet Kune Do: Wrist Lock",
+      "Bruce Lee",
+      "Attack",
+      "3",
+      "2",
+      "AFTER COMBAT: Draw 1 card. Gain 1 action."
+    ],
+    [
+      "1",
+      "Jeet Kune Do: Intercepting Fist",
+      "Bruce Lee",
+      "Attack",
+      "3",
+      "2",
+      "IMMEDIATELY: Cancel all effects on your opponent's card.\nAFTER COMBAT: Gain 1 action."
+    ],
+    [
+      "1",
+      "Jeet Kune Do: Corkscrew Finger Jab",
+      "Bruce Lee",
+      "Attack",
+      "3",
+      "2",
+      "AFTER COMBAT: Deal 1 damage to the opposing fighter. Gain 1 action."
+    ],
+    [
+      "1",
+      "Jeet Kune Do: Short Lead Hook",
+      "Bruce Lee",
+      "Attack",
+      "3",
+      "3",
+      "AFTER COMBAT: Bruce Lee may swap spaces with the opposing fighter. Gain 1 action."
+    ],
+    [
+      "1",
+      "Bring It On",
+      "Bruce Lee",
+      "Scheme",
+      "-",
+      "3",
+      "Choose an opposing fighter in Bruce Lee's zone. Place them in any space adjacent to Bruce Lee. Gain 1 action."
+    ],
+    [
+      "1",
+      "One-Inch Punch",
+      "Bruce Lee",
+      "Scheme",
+      "-",
+      "3",
+      "Deal 2 damage to an adjacent fighter. If this defeats that fighter, return this card to your hand instead of discarding it."
+    ],
+    [
+      "2",
+      "Nunchaku",
+      "Bruce Lee",
+      "Scheme",
+      "-",
+      "3",
+      "All of Bruce Lee's attacks this turn are +1 value. Gain 1 action."
+    ],
+    [
+      "3",
+      "Skirmish",
+      "Bruce Lee",
+      "Versatile",
+      "4",
+      "1",
+      "AFTER COMBAT: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces."
+    ],
+    [
+      "3",
+      "Momentous Shift",
+      "Bruce Lee",
+      "Versatile",
+      "3",
+      "1",
+      "DURING COMBAT: If your fighter started this turn in a different space, this card's value is 5 instead."
+    ],
+    [
+      "3",
+      "Feint",
+      "Bruce Lee",
+      "Versatile",
+      "2",
+      "2",
+      "IMMEDIATELY: Cancel all effects on your opponent's card."
+    ],
+    [
+      "3",
+      "Regroup",
+      "Bruce Lee",
+      "Versatile",
+      "1",
+      "2",
+      "AFTER COMBAT: Draw 1 card. If you won the combat, draw 2 cards instead."
+    ],
+    [],
+    [
+      "",
+      "17 unique cards"
+    ]
+  ]
+}
