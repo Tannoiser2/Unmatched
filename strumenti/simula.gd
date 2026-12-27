@@ -29,7 +29,7 @@ func _init() -> void:
 	var ia = IA.new(m)
 	var ids = []
 	for k in cat["combattenti"]:
-		if str(cat["combattenti"][k].get("esp", "base")) == "base" or arg.get("tutti", "0") == "1":
+		if bool(cat["combattenti"][k].get("effetti_completi", false)) or arg.get("tutti", "0") == "1":
 			ids.append(k)
 	if arg.has("combattenti"):
 		ids = Array(str(arg["combattenti"]).split(","))

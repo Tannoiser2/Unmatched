@@ -4146,12 +4146,20 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Place Golden Bat in any space.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "piazza",
+     "a": "io",
+     "dove": "ovunque"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_690_00.dat",
    "dorso": "dorsi/mazzo_689.dat",
    "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_691_00": {
    "nome": "Carta 691-1",
@@ -4186,12 +4194,30 @@
    "slancio": 3,
    "chi": "tutti",
    "testo": "Choose a card in your discard pile and shuffle it into your deck. Draw 2 cards. Move Golden Bat up to 4 spaces.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "recupera",
+     "dove": "mazzo"
+    },
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 2
+    },
+    {
+     "quando": "gioco",
+     "op": "muovi",
+     "n": 4,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_693_00.dat",
    "dorso": "dorsi/mazzo_689.dat",
    "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_694_00": {
    "nome": "Carta 694-1",
@@ -4279,12 +4305,22 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "After combat: If you won the combat, return a random card in your discard pile to your hand.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "recupera",
+     "modo": "caso",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_699_00.dat",
    "dorso": "dorsi/mazzo_689.dat",
    "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_700_00": {
    "nome": "Carta 700-1",
@@ -4306,12 +4342,28 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "During combat: If Golden Bat shares no zones with the space he started this turn in, this card's value is 4 instead. After combat: Move Golden Bat up to 5 spaces.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 4,
+     "se": {
+      "fuori_zona_partenza": true
+     }
+    },
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 5,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_701_00.dat",
    "dorso": "dorsi/mazzo_689.dat",
    "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_702_00": {
    "nome": "Carta 702-1",
@@ -4346,12 +4398,19 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "After combat: Look at the top 3 cards of your opponent's deck. Put them back in any order.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "guarda_mazzo"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_704_00.dat",
    "dorso": "dorsi/mazzo_689.dat",
    "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true,
+   "effetti_parziali": "guarda le carte ma non le riordina"
   },
   "unmatchedt_705_00": {
    "nome": "Carta 705-1",
@@ -4373,12 +4432,23 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "scelta_combattenti",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_706_00.dat",
    "dorso": "dorsi/mazzo_689.dat",
    "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_707_00": {
    "nome": "Carta 707-1",
@@ -4413,12 +4483,18 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Immediately: Fighters cannot leave their spaces for the rest of the turn.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "fermi"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_709_00.dat",
    "dorso": "dorsi/mazzo_689.dat",
    "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_710_00": {
    "nome": "Carta 710-1",
@@ -4804,7 +4880,7 @@
     {
      "quando": "gioco",
      "op": "stato",
-     "nome": "furia",
+     "nome": "potenza",
      "n": 1,
      "a": "io"
     },
@@ -4824,7 +4900,6 @@
    "dorso": "dorsi/mazzo_311.dat",
    "solo_valori": true,
    "effetti_compilati": true,
-   "effetti_parziali": true,
    "scheda_verificata": true
   },
   "unmatchedt_302_00": {
@@ -4834,12 +4909,26 @@
    "slancio": 3,
    "chi": "tutti",
    "testo": "Recover 3 Health. Place Spider-Man in any space in his zone.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "cura",
+     "n": 3,
+     "a": "io"
+    },
+    {
+     "quando": "gioco",
+     "op": "piazza",
+     "a": "io",
+     "dove": "zona"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_302_00.dat",
    "dorso": "dorsi/mazzo_311.dat",
    "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_300_00": {
    "nome": "Counter-Attack",
@@ -4848,12 +4937,23 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "After combat: If the value of your opponent's card is 4 or higher, deal 2 damage to the opposing fighter.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 2,
+     "a": "avv",
+     "se": {
+      "val_avv_min": 4
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_300_00.dat",
    "dorso": "dorsi/mazzo_311.dat",
    "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_310_00": {
    "nome": "Web Shooters",
@@ -4862,12 +4962,19 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "During combat: Spider-Man cannot take more than 2 combat damage this combat.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "tetto",
+     "n": 2
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_310_00.dat",
    "dorso": "dorsi/mazzo_311.dat",
    "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_304_00": {
    "nome": "Right in the Face!",
@@ -4876,12 +4983,19 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Immediately: Your opponent can't draw cards this turn.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "no_pesca",
+     "chi": "avv"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_304_00.dat",
    "dorso": "dorsi/mazzo_311.dat",
    "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_305_00": {
    "nome": "Snark",
@@ -4914,12 +5028,22 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "After combat: If the value of your opponent's card is 4 or higher, draw 2 cards.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 2,
+     "se": {
+      "val_avv_min": 4
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_306_00.dat",
    "dorso": "dorsi/mazzo_311.dat",
    "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_309_00": {
    "nome": "Wall Crawler",
@@ -4928,12 +5052,20 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "After combat: Place Spider-Man in any space in his zone.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "piazza",
+     "a": "io",
+     "dove": "zona"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_309_00.dat",
    "dorso": "dorsi/mazzo_311.dat",
    "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_303_00": {
    "nome": "Momentous Shift",
@@ -4942,12 +5074,22 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 5,
+     "se": {
+      "mosso_turno": true
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_303_00.dat",
    "dorso": "dorsi/mazzo_311.dat",
    "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_301_00": {
    "nome": "Disarming Shot",
@@ -4956,12 +5098,20 @@
    "slancio": 3,
    "chi": "tutti",
    "testo": "After combat: Draw a number of cards equal to the amount of damage dealt to the opposing fighter.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1,
+     "per": "danno"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_301_00.dat",
    "dorso": "dorsi/mazzo_311.dat",
    "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_308_00": {
    "nome": "Thwip!",
@@ -4970,12 +5120,23 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "After combat: If you won the combat, place Spider-Man in any space in his zone.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "piazza",
+     "a": "io",
+     "dove": "zona",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_308_00.dat",
    "dorso": "dorsi/mazzo_311.dat",
    "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_307_00": {
    "nome": "Swinging Kick",
@@ -4984,12 +5145,21 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "After combat: You may move the opposing fighter a number of spaces up to the amount of combat damage dealt.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 1,
+     "per": "danno",
+     "a": "avv"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_307_00.dat",
    "dorso": "dorsi/mazzo_311.dat",
    "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_347_00": {
    "nome": "Carta 347-1",
@@ -5777,6 +5947,22 @@
      "quando": "gioco",
      "op": "pesca",
      "n": 2
+    },
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 1,
+     "se": {
+      "vinto_turno": true
+     }
+    },
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1,
+     "se": {
+      "vinto_turno": true
+     }
     }
    ],
    "da_completare": false,
@@ -5784,7 +5970,6 @@
    "dorso": "dorsi/mazzo_519.dat",
    "solo_valori": true,
    "effetti_compilati": true,
-   "effetti_parziali": true,
    "scheda_verificata": true
   },
   "unmatchedt_520_00": {
@@ -5794,12 +5979,20 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "After combat: Place Bullseye in a space that shares no zones with his current space.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "piazza",
+     "a": "io",
+     "dove": "fuori_zona"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_520_00.dat",
    "dorso": "dorsi/mazzo_519.dat",
    "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_510_00": {
    "nome": "Arrogant But Effective",
@@ -5808,12 +6001,24 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "After combat: You are considered to have won this combat. Move Bullseye up to 2 spaces.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "vinci"
+    },
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_510_00.dat",
    "dorso": "dorsi/mazzo_519.dat",
    "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_511_00": {
    "nome": "Feint",
@@ -5842,12 +6047,22 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "During combat: If you already won a combat this turn, the value of this card is 6 instead.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 6,
+     "se": {
+      "vinto_turno": true
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_515_00.dat",
    "dorso": "dorsi/mazzo_519.dat",
    "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_516_00": {
    "nome": "Master Strategist",
@@ -5856,12 +6071,22 @@
    "slancio": 3,
    "chi": "tutti",
    "testo": "After combat: Move Bullseye exactly 4 spaces. You may move through opposing fighters.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 4,
+     "a": "io",
+     "esatto": true,
+     "attraversa": true
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_516_00.dat",
    "dorso": "dorsi/mazzo_519.dat",
    "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_517_00": {
    "nome": "Ricochet",
@@ -5875,7 +6100,10 @@
      "quando": "dopo",
      "op": "danno",
      "n": 1,
-     "a": "scelta_nemico_zona"
+     "a": "scelta_zona_avv",
+     "se": {
+      "avv_vivo": true
+     }
     }
    ],
    "da_completare": false,
@@ -5883,7 +6111,6 @@
    "dorso": "dorsi/mazzo_519.dat",
    "solo_valori": true,
    "effetti_compilati": true,
-   "effetti_parziali": true,
    "scheda_verificata": true
   },
   "unmatchedt_518_00": {
@@ -5893,12 +6120,24 @@
    "slancio": 3,
    "chi": "tutti",
    "testo": "Immediately: If you already won a combat this turn, your opponent discards 1 card.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "scarta",
+     "n": 1,
+     "chi": "avv",
+     "modo": "scelta",
+     "se": {
+      "vinto_turno": true
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_518_00.dat",
    "dorso": "dorsi/mazzo_519.dat",
    "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_512_00": {
    "nome": "For My Next Trick",
@@ -5939,12 +6178,21 @@
    "slancio": 3,
    "chi": "tutti",
    "testo": "Immediately: If you already won a combat this turn, ignore the value of your opponent's card.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "azzera_avv",
+     "se": {
+      "vinto_turno": true
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_521_00.dat",
    "dorso": "dorsi/mazzo_519.dat",
    "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_514_00": {
    "nome": "I Planned To Be Here",
@@ -5953,12 +6201,22 @@
    "slancio": 3,
    "chi": "tutti",
    "testo": "During combat: If you started your turn in your current space, the value of this card is 5 instead.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 5,
+     "se": {
+      "mosso_turno": false
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_514_00.dat",
    "dorso": "dorsi/mazzo_519.dat",
    "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_513_00": {
    "nome": "I Never Miss",
@@ -5967,12 +6225,19 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "During combat: You may BOOST this attack. If you don't BOOST this attack, draw 1 card.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "potenzia_attacco",
+     "pesca_se_no": true
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_513_00.dat",
    "dorso": "dorsi/mazzo_519.dat",
    "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_830_00": {
    "nome": "Carta 830-1",
@@ -6583,6 +6848,13 @@
    "fx": [
     {
      "quando": "gioco",
+     "op": "stato",
+     "nome": "potenza",
+     "n": 1,
+     "a": "io"
+    },
+    {
+     "quando": "gioco",
      "op": "azione",
      "n": 1
     }
@@ -6592,7 +6864,6 @@
    "dorso": "dorsi/mazzo_912.dat",
    "solo_valori": true,
    "effetti_compilati": true,
-   "effetti_parziali": true,
    "foglio_verificato": true,
    "scheda_verificata": true
   },
@@ -6603,13 +6874,22 @@
    "slancio": 3,
    "chi": "tutti",
    "testo": "Deal 2 damage to an adjacent fighter. If this defeats that fighter, return this card to your hand instead of discarding it.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "danno",
+     "n": 2,
+     "a": "scelta_nemico_adiacente",
+     "torna_se_ko": true
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_911_00.dat",
    "dorso": "dorsi/mazzo_912.dat",
    "solo_valori": true,
    "foglio_verificato": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_923_00": {
    "nome": "Bring It On",
@@ -6618,13 +6898,26 @@
    "slancio": 3,
    "chi": "tutti",
    "testo": "Choose an opposing fighter in Bruce Lee's zone. Place them in any space adjacent to Bruce Lee. Gain 1 action.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "piazza",
+     "a": "scelta_nemico_zona",
+     "dove": "adiacente_io"
+    },
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_923_00.dat",
    "dorso": "dorsi/mazzo_912.dat",
    "solo_valori": true,
    "foglio_verificato": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_921_00": {
    "nome": "HOO! WHAAAAAA!",
@@ -6633,13 +6926,25 @@
    "slancio": 3,
    "chi": "tutti",
    "testo": "Choose a JEET KUNE DO card in your discard pile and add it to your hand. Gain 1 action.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "recupera",
+     "filtro": "Jeet Kune Do"
+    },
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_921_00.dat",
    "dorso": "dorsi/mazzo_912.dat",
    "solo_valori": true,
    "foglio_verificato": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_925_00": {
    "nome": "Taste of Blood",
@@ -6673,13 +6978,20 @@
    "slancio": 4,
    "chi": "tutti",
    "testo": "After combat: Choose a JEET KUNE DO card in your discard pile and add it to your hand.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "recupera",
+     "filtro": "Jeet Kune Do"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_924_00.dat",
    "dorso": "dorsi/mazzo_912.dat",
    "solo_valori": true,
    "foglio_verificato": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_910_00": {
    "nome": "Regroup",
@@ -6739,13 +7051,24 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "scelta_combattenti",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_909_00.dat",
    "dorso": "dorsi/mazzo_912.dat",
    "solo_valori": true,
    "foglio_verificato": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_913_00": {
    "nome": "Momentous Shift",
@@ -6754,13 +7077,23 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 5,
+     "se": {
+      "mosso_turno": true
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_913_00.dat",
    "dorso": "dorsi/mazzo_912.dat",
    "solo_valori": true,
    "foglio_verificato": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_compilati": true
   },
   "unmatchedt_914_00": {
    "nome": "Little Dragon",
@@ -6789,7 +7122,6 @@
    "dorso": "dorsi/mazzo_912.dat",
    "solo_valori": true,
    "effetti_compilati": true,
-   "effetti_parziali": true,
    "foglio_verificato": true,
    "scheda_verificata": true
   },
@@ -6857,6 +7189,16 @@
    "fx": [
     {
      "quando": "dopo",
+     "op": "facoltativo",
+     "msg": "Vuoi scambiare di posto con il combattente avversario?",
+     "fai": [
+      {
+       "op": "scambia_avv"
+      }
+     ]
+    },
+    {
+     "quando": "dopo",
      "op": "azione",
      "n": 1
     }
@@ -6866,7 +7208,6 @@
    "dorso": "dorsi/mazzo_912.dat",
    "solo_valori": true,
    "effetti_compilati": true,
-   "effetti_parziali": true,
    "foglio_verificato": true,
    "scheda_verificata": true
   },
@@ -6906,6 +7247,14 @@
    "testo": "During combat: If either fighter started this turn in a different space, this card's value is 5 instead. After combat: Gain 1 action.",
    "fx": [
     {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 5,
+     "se": {
+      "uno_mosso_turno": true
+     }
+    },
+    {
      "quando": "dopo",
      "op": "azione",
      "n": 1
@@ -6916,7 +7265,6 @@
    "dorso": "dorsi/mazzo_912.dat",
    "solo_valori": true,
    "effetti_compilati": true,
-   "effetti_parziali": true,
    "foglio_verificato": true,
    "scheda_verificata": true
   },
@@ -10974,7 +11322,7 @@
    "emblema": "scudo",
    "difficolta": 2,
    "mov": 3,
-   "stile": "Mazzo, valori, slancio e testi verificati sulle schede ufficiali dei mazzi. Gli effetti sono attivi solo per le carte che il motore sa eseguire; le altre valgono come carte con solo il valore.",
+   "stile": "Combattente completo: carte, abilità, punti vita e movimento dalle carte originali. «Sight Beyond Sight» guarda le carte ma non le riordina.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
@@ -10985,7 +11333,22 @@
     "pv": 18
    },
    "gregari": [],
-   "abilita": [],
+   "abilita": [
+    {
+     "nome": "Il primo supereroe",
+     "quando": "attacca",
+     "se": {
+      "senza_manovra": true
+     },
+     "fai": [
+      {
+       "op": "valore",
+       "n": 2
+      }
+     ],
+     "testo": "Se in questo turno non hai fatto l'azione Manovra, gli attacchi di Golden Bat hanno +2."
+    }
+   ],
    "mazzo": [
     {
      "c": "unmatchedt_712_00",
@@ -11037,9 +11400,9 @@
     }
    ],
    "da_completare": false,
-   "solo_valori": true,
    "pv_verificato": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_completi": true
   },
   "unmatchedt_annie_christmas": {
    "nome": "Annie Christmas",
@@ -11273,7 +11636,7 @@
    "emblema": "scudo",
    "difficolta": 2,
    "mov": 3,
-   "stile": "Mazzo, valori, slancio e testi verificati sulle schede ufficiali dei mazzi. Gli effetti sono attivi solo per le carte che il motore sa eseguire; le altre valgono come carte con solo il valore.",
+   "stile": "Combattente completo: carte, abilità, punti vita e movimento dalle carte originali.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
@@ -11281,10 +11644,18 @@
    },
    "eroe": {
     "nome": "Spider-Man",
-    "pv": 15
+    "pv": 15,
+    "rivela_attacco": true
    },
    "gregari": [],
-   "abilita": [],
+   "abilita": [
+    {
+     "nome": "Senso di ragno",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "Quando un avversario attacca Spider-Man, prima che tu scelga la difesa deve dichiararti il valore stampato della sua carta."
+    }
+   ],
    "mazzo": [
     {
      "c": "unmatchedt_301_00",
@@ -11336,9 +11707,9 @@
     }
    ],
    "da_completare": false,
-   "solo_valori": true,
    "pv_verificato": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "effetti_completi": true
   },
   "unmatchedt_dr_strange": {
    "nome": "Dr. Strange",
@@ -11745,7 +12116,8 @@
    "da_completare": false,
    "ritratto": "pedine/bartholomew.dat",
    "ritratto_gregario": "pedine/tippy_toe.dat",
-   "pv_verificato": true
+   "pv_verificato": true,
+   "effetti_completi": true
   },
   "unmatchedt_cloak_dagger": {
    "nome": "Cloak & Dagger",
@@ -12209,7 +12581,7 @@
    "emblema": "scudo",
    "difficolta": 2,
    "mov": 2,
-   "stile": "Mazzo, valori, slancio e testi verificati sulle schede ufficiali dei mazzi. Gli effetti sono attivi solo per le carte che il motore sa eseguire; le altre valgono come carte con solo il valore.",
+   "stile": "Tutte le carte sono attive. Manca l'abilità speciale: il cartoncino dell'eroe non è nel modulo.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
@@ -12272,8 +12644,9 @@
     }
    ],
    "da_completare": false,
-   "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "abilita_mancante": true,
+   "effetti_completi": true
   },
   "unmatchedt_elektra": {
    "nome": "Elektra",
@@ -13882,7 +14255,7 @@
    "emblema": "scudo",
    "difficolta": 2,
    "mov": 2,
-   "stile": "Mazzo, valori, slancio e testi verificati sulle schede ufficiali dei mazzi. Gli effetti sono attivi solo per le carte che il motore sa eseguire; le altre valgono come carte con solo il valore.",
+   "stile": "Tutte le carte sono attive. Manca l'abilità speciale: il cartoncino dell'eroe non è nel modulo.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
@@ -13965,8 +14338,9 @@
     }
    ],
    "da_completare": false,
-   "solo_valori": true,
-   "scheda_verificata": true
+   "scheda_verificata": true,
+   "abilita_mancante": true,
+   "effetti_completi": true
   },
   "unmatchedt_sinbad": {
    "nome": "Sinbad",

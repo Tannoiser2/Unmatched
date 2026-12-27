@@ -9,6 +9,8 @@ extends RefCounted
 ##   user://editor/<espansione>/espansione.json     contenuti creati con l'editor
 
 const RADICI := ["res://contenuti", "user://importati", "user://editor"]
+## Espansioni che si caricano ma non compaiono nelle scelte (i sei combattenti e le tre arene inventati).
+const ESP_NASCOSTE := ["base"]
 
 
 ## Le cartelle da cui caricare le espansioni, comprese quelle accanto al programma.
@@ -25,7 +27,7 @@ static func radici() -> Array:
 
 
 static func carica() -> Dictionary:
-	var cat = {"carte": {}, "combattenti": {}, "mappe": {}, "espansioni": {}, "bozze": {}}
+	var cat = {"carte": {}, "combattenti": {}, "mappe": {}, "espansioni": {}, "bozze": {}, "nascosti": {"combattenti": {}, "mappe": {}}}
 	for radice in radici():
 		var d = DirAccess.open(radice)
 		if d == null:
@@ -43,7 +45,33 @@ static func carica() -> Dictionary:
 		if bool(cat["combattenti"][id].get("da_completare", false)):
 			cat["bozze"][id] = cat["combattenti"][id]
 			cat["combattenti"].erase(id)
+	# i contenuti inventati per la prima versione non si scelgono più: restano solo per tutorial e prove
+	for tipo in ["combattenti", "mappe"]:
+		for id in cat[tipo].keys():
+			if str(cat[tipo][id].get("esp", "")) in ESP_NASCOSTE:
+				cat["nascosti"][tipo][id] = cat[tipo][id]
+				cat[tipo].erase(id)
+	# prima i combattenti completi (carte, abilità e regole tutte attive), poi gli altri
+	var ordinati = {}
+	for giro in [true, false]:
+		for id in cat["combattenti"]:
+			if bool(cat["combattenti"][id].get("effetti_completi", false)) == giro:
+				ordinati[id] = cat["combattenti"][id]
+	cat["combattenti"] = ordinati
 	return cat
+
+
+## Un combattente o una mappa per id, compresi quelli nascosti (tutorial, prove, editor).
+static func comb(cat: Dictionary, id: String) -> Dictionary:
+	if cat["combattenti"].has(id):
+		return cat["combattenti"][id]
+	return cat.get("nascosti", {}).get("combattenti", {}).get(id, cat.get("bozze", {}).get(id, {}))
+
+
+static func mappa(cat: Dictionary, id: String) -> Dictionary:
+	if cat["mappe"].has(id):
+		return cat["mappe"][id]
+	return cat.get("nascosti", {}).get("mappe", {}).get(id, {})
 
 
 static func fondi(cat: Dictionary, e: Dictionary) -> void:

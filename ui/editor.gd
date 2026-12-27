@@ -61,10 +61,10 @@ func prova(arg: Dictionary) -> void:
 		esp["carte"]["prova1"]["testo"] = descrivi(esp["carte"]["prova1"]["fx"])
 		scelto = "prova1"
 	elif scheda == "combattenti":
-		esp["combattenti"]["provac"] = Gioco.cat["combattenti"]["riva"].duplicate(true)
+		esp["combattenti"]["provac"] = Contenuti.comb(Gioco.cat, "riva").duplicate(true)
 		scelto = "provac"
 	elif scheda == "mappe":
-		esp["mappe"]["provam"] = Gioco.cat["mappe"]["ponte"].duplicate(true)
+		esp["mappe"]["provam"] = Contenuti.mappa(Gioco.cat, "ponte").duplicate(true)
 		scelto = "provam"
 	_rifai()
 

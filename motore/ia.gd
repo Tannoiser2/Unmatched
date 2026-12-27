@@ -226,6 +226,30 @@ func _rapida(d: Dictionary) -> int:
 			return best
 		"potenzia":
 			return 0
+		"facolt":
+			return 0
+		"potenzia_att":
+			# scarta la carta col miglior slancio solo se la mano è abbondante
+			if d["giocatori"][g]["mano"].size() < 4:
+				return 0
+			var bi = 0
+			var bs = 0
+			for i in range(1, opz.size()):
+				var sl = int(m.def_carta(d, opz[i]["c"]).get("slancio", 0))
+				if sl > bs:
+					bs = sl
+					bi = i
+			return bi
+		"scegli_scarto":
+			var bj = 0
+			var bw = -1.0
+			for i in opz.size():
+				var c2 = m.def_carta(d, opz[i]["s"])
+				var w = float(c2.get("val", 0)) + 0.6 * c2.get("fx", []).size()
+				if w > bw:
+					bw = w
+					bj = i
+			return bj
 		"mov":
 			return _muovi_rapido(d, g, opz)
 		"scarta":

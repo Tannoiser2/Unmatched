@@ -89,7 +89,7 @@ const LEZIONI := [
 		"mano": ["scudo_rovente", "maglio", "mantice", "corazza"], "mano_avv": ["pistola", "pistola", "bottino"],
 		"posizioni": {"io": "f11", "avv": "f23"}, "primo": "avv", "mosse_avv": [{"t": "attacco", "def": "pistola", "btipo": "gregario"}, {"t": "manovra"}, {"t": "no"}, {"t": "fine_mov"}],
 		"passi": [
-			{"leggi": "Le carte sono la risorsa più preziosa: 30 in tutto, e non tornano. Quando il mazzo finisce, ogni carta che dovresti pescare costa 2 danni al tuo eroe: è la fatica."},
+			{"leggi": "Le carte sono la risorsa più preziosa: 30 in tutto, e non tornano. Quando il mazzo finisce, ogni carta che dovresti pescare costa 2 danni a ognuna delle tue pedine: è la fatica."},
 			{"fai": {"t": "nessuna"}, "testo": "Un marinaio spara al tuo Golem con una carta da poco. Non sprecare una difesa: premi «Nessuna difesa»."},
 			{"leggi": "Il Golem ha perso 3 punti vita, ma tu hai conservato le difese per Brunilde. Difendere un gregario contro un colpo leggero è quasi sempre uno spreco; difendere l'eroe contro un colpo pesante quasi mai."},
 			{"leggi": "Ora tocca a te. Lo stratagemma «Soffio del mantice» fa pescare 2 carte e prepara il prossimo attacco dell'eroina. Rifornirsi al momento giusto vale più di un attacco debole.", "luce": "mano"},
@@ -155,7 +155,7 @@ func _avvia(i: int) -> void:
 	_risposte = lez.get("risposte", []).duplicate(true)
 	_mosse_avv = lez.get("mosse_avv", []).duplicate(true)
 	var m = Gioco.motore
-	var giocatori = [{"combattente": lez["io"], "nome": "Tu", "tipo": "umano"}, {"combattente": lez["avv"], "nome": str(Gioco.cat["combattenti"][lez["avv"]]["eroe"]["nome"]), "tipo": "bot", "bot": 0}]
+	var giocatori = [{"combattente": lez["io"], "nome": "Tu", "tipo": "umano"}, {"combattente": lez["avv"], "nome": str(Contenuti.comb(Gioco.cat, lez["avv"])["eroe"]["nome"]), "tipo": "bot", "bot": 0}]
 	if str(lez.get("primo", "io")) == "avv":
 		giocatori.reverse()
 	var io = 0 if str(lez.get("primo", "io")) == "io" else 1

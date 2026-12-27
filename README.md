@@ -11,7 +11,10 @@ si possono aggiungere contenuti con l'editor o importandoli **in locale** da Tab
 
 - **Motore parametrico** (`motore/`): turni, manovre, combattimenti, stratagemmi, effetti con
   precedenze, condizioni, abilità, fatica, squadre, vittoria. Tutto configurabile da dati.
-- **Sei combattenti e tre arene** originali (`contenuti/base/`).
+- **Combattenti di Unmatched** importati dal modulo TTS (`contenuti/unmatchedtts/`): Spider-Man, Golden Bat,
+  Squirrel Girl, Bullseye e Bruce Lee con tutte le carte attive; gli altri con i soli valori (vedi `documenti/AVANZAMENTO.md`).
+- I sei combattenti e le tre arene inventati all'inizio (`contenuti/base/`) non si scelgono più: servono al tutorial e alle prove.
+- **Regole ufficiali di Unmatched**: fatica a tutte le pedine, senza danni vince il difensore, nessun limite di giri.
 - **IA a quattro livelli** (Principiante, Intermedio, Esperto, Maestro) che non vede le carte nascoste.
 - **Modalità**: partita rapida, contro IA, più umani sullo stesso schermo, squadre 2 contro 2,
   sole IA da guardare, online, TV come tavolo con i telefoni come plancia (QR, niente da installare).
@@ -30,6 +33,7 @@ Aprire la cartella con Godot 4.7 e premere Esegui. Oppure, dopo la pubblicazione
 ```
 godot --headless --path . -s strumenti/prova_motore.gd        # prove delle meccaniche
 godot --headless --path . -s strumenti/prova_tutorial.gd      # tutte le lezioni sono percorribili
+godot --headless --path . -s strumenti/prova_originali.gd     # regole ufficiali ed effetti dei combattenti originali
 godot --headless --path . -s strumenti/simula.gd -- partite=1000 livelli=1,1
 python3 strumenti/controlla_glifi.py                          # nessun carattere fuori dai font
 strumenti/costruisci_web.sh godot                             # versione web completa in build/web
@@ -49,6 +53,5 @@ La cartella `ludoteca/` contiene la scheda per il portale.
 
 ## Contenuti di terzi
 
-Nel repository ci sono soltanto contenuti originali. Le espansioni importate restano sul dispositivo
-(cartella dei dati locali del gioco, fuori dal repository) e non vengono pubblicate né mandate ai telefoni
-sotto forma di immagini. Font: Cinzel e Alegreya, licenza SIL Open Font (testi in `font/`).
+Le carte, le plance e i ritratti in `contenuti/unmatchedtts/` vengono dal modulo di Tabletop Simulator
+(materiale di Restoration Games). Font: Cinzel e Alegreya, licenza SIL Open Font (testi in `font/`).

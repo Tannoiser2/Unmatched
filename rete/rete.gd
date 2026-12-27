@@ -208,7 +208,7 @@ func pubblica_catalogo(m: Motore, s: Dictionary) -> void:
 	mp.erase("_cartella")
 	cat["mappa"] = mp
 	for g in s["giocatori"]:
-		var d = m.cat["combattenti"][g["comb"]].duplicate(true)
+		var d = Contenuti.comb(m.cat, str(g["comb"])).duplicate(true)
 		d.erase("_cartella")
 		d.erase("ia")
 		cat["combattenti"][g["comb"]] = d

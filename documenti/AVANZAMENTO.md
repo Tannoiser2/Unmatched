@@ -1,6 +1,38 @@
 # Avanzamento
 
-Aggiornato il 25 dicembre 2026.
+Aggiornato il 27 dicembre 2026.
+
+## Ultimo aggiornamento: regole ufficiali e combattenti originali
+
+- **Regole del motore portate a quelle di Unmatched**: la fatica colpisce tutte le pedine del giocatore
+  (non solo l'eroe); senza danni vince sempre il difensore, anche senza carta; tolto il limite di 60 giri
+  (resta solo come opzione delle regole, spenta). Regolamento e tutorial aggiornati.
+- **Combattenti inventati sostituiti**: i sei combattenti e le tre arene della prima versione non compaiono più
+  nelle scelte (restano caricati per tutorial, prove ed editor). Si scelgono i combattenti di Unmatched, prima
+  quelli completi; le arene sono Sarpedon e Yukon.
+- **Combattenti completi** (tutte le carte attive, `strumenti/effetti_completi.py`):
+  - Spider-Man, con l'abilità Senso di ragno (l'attaccante dichiara il valore della carta);
+  - Golden Bat, con l'abilità Il primo supereroe (+2 se non ha manovrato). «Sight Beyond Sight» guarda le carte
+    ma non le riordina;
+  - Squirrel Girl (già fatta);
+  - Bullseye e Bruce Lee: tutte le carte attive, **ma manca l'abilità speciale**, perché i loro cartoncini
+    non sono nel modulo TTS. Serve il testo dell'abilità.
+- **Nuove meccaniche nel motore**: piazzare una pedina (nella zona, ovunque, fuori zona, accanto), potenziare un
+  attacco, bonus agli attacchi per tutto il turno, tetto ai danni, divieto di pescare, «nessuno lascia il suo
+  spazio», riprendere carte dagli scarti, scambio di posto, effetti facoltativi, condizioni sul turno
+  (mosso, manovrato, già vinto), valore stampato della carta avversaria, movimento esatto attraverso i nemici.
+- **Prove**: `strumenti/prova_originali.gd` (22 controlli) più le prove già esistenti, tutte passate;
+  300 partite fra i cinque combattenti senza errori né stalli.
+
+### Ancora da fare sui combattenti di Unmatched
+
+1. Abilità di Bullseye e Bruce Lee (testo del cartoncino).
+2. Gli altri combattenti selezionabili (Leonardo, Tomoe Gozen, Hamlet, William Shakespeare, Philippa,
+   The Wayward Sisters) hanno valori e punti vita ma **effetti delle carte e abilità non attivi**:
+   giocano con regole incomplete. Gli altri 60 sono bozze.
+3. Le arene vere riconosciute sono solo due su circa 40 plance del modulo.
+4. Bilanciamento con l'IA da rifare (con IA intermedia Golden Bat vince molto, Bullseye poco: Bullseye potrebbe
+   essere un combattente a distanza, da verificare sul cartoncino).
 
 ## Interpretazione seguita
 

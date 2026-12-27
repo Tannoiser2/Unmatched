@@ -62,11 +62,9 @@ func _init() -> void:
 	var cat = Contenuti.carica()
 	m = Motore.new(cat)
 	controlla("i contenuti di base sono coerenti", Contenuti.verifica(cat).is_empty())
-	for id in cat["combattenti"]:
-		if str(cat["combattenti"][id].get("esp", "base")) != "base":
-			continue  # le espansioni importate hanno i mazzi che hanno
+	for id in cat["nascosti"]["combattenti"]:
 		var n = 0
-		for v in cat["combattenti"][id]["mazzo"]:
+		for v in cat["nascosti"]["combattenti"][id]["mazzo"]:
 			n += int(v["n"])
 		controlla("mazzo da 30 per " + id, n == 30)
 

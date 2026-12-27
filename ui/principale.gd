@@ -90,12 +90,12 @@ func _prova(arg: Dictionary) -> void:
 		Gioco.imp["volume"] = 0.0
 	if nome == "tavolo" or nome == "tavolo_ia":
 		var ids = Gioco.cat["combattenti"].keys()
-		dati = {"cfg": {"mappa": str(arg.get("mappa", "fucina")), "seme": int(arg.get("seme", "5")), "giocatori": [
-			{"combattente": str(arg.get("a", "brunilde")), "nome": "Stefano", "tipo": "umano" if nome == "tavolo" else "bot", "bot": -1 if nome == "tavolo" else 1},
-			{"combattente": str(arg.get("b", "vesper")), "nome": "Dama Vesper", "tipo": "bot", "bot": 1}]}, "extra": {}}
+		dati = {"cfg": {"mappa": str(arg.get("mappa", "sarpedon")), "seme": int(arg.get("seme", "5")), "giocatori": [
+			{"combattente": str(arg.get("a", "unmatchedt_spider_man")), "nome": "Stefano", "tipo": "umano" if nome == "tavolo" else "bot", "bot": -1 if nome == "tavolo" else 1},
+			{"combattente": str(arg.get("b", "unmatchedt_golden_bat")), "nome": "Golden Bat", "tipo": "bot", "bot": 1}]}, "extra": {}}
 		if int(arg.get("giocatori", "2")) == 4:
-			dati["cfg"]["giocatori"].append({"combattente": "riva", "nome": "Riva", "tipo": "bot", "bot": 1, "squadra": 0})
-			dati["cfg"]["giocatori"].append({"combattente": "monaco", "nome": "Monaco", "tipo": "bot", "bot": 1, "squadra": 1})
+			dati["cfg"]["giocatori"].append({"combattente": "unmatchedt_bruce_lee", "nome": "Bruce Lee", "tipo": "bot", "bot": 1, "squadra": 0})
+			dati["cfg"]["giocatori"].append({"combattente": "unmatchedt_bullseye", "nome": "Bullseye", "tipo": "bot", "bot": 1, "squadra": 1})
 			dati["cfg"]["giocatori"][0]["squadra"] = 0
 			dati["cfg"]["giocatori"][1]["squadra"] = 1
 		nome = "tavolo"
