@@ -232,12 +232,14 @@ static func descrivi(lista: Array) -> String:
 	return " ".join(frasi)
 
 
-func _elenco(su: Control, voci: Dictionary, nuovo: Callable) -> void:
+func _elenco(su: Control, voci: Dictionary, nuovo: Callable, da_bozza: Callable = Callable()) -> void:
 	var v = VBoxContainer.new()
 	v.custom_minimum_size.x = 260
 	v.add_theme_constant_override("separation", 4)
 	su.add_child(v)
 	v.add_child(Gioco.pulsante("Nuovo", nuovo, 17))
+	if da_bozza.is_valid():
+		v.add_child(Gioco.pulsante("Prendi plancia da correggere", da_bozza, 15))
 	var ids = voci.keys()
 	var per = 11
 	for id in ids.slice(pagina * per, (pagina + 1) * per):
@@ -475,6 +477,19 @@ func _scheda_mappe(hb: HBoxContainer) -> void:
 		esp["mappe"][scelto] = {"nome": "Nuova arena", "descrizione": "", "tema": "fucina",
 			"zone": {"z1": {"nome": "Prima zona", "colore": "#b5562a"}, "z2": {"nome": "Seconda zona", "colore": "#3d7f8f"}},
 			"nodi": {"n1": {"x": 250, "y": 310, "zone": ["z1"], "vicini": ["n2"]}, "n2": {"x": 750, "y": 310, "zone": ["z2"], "vicini": ["n1"]}}, "partenze": ["n1", "n2"]}
+		_rifai(), func():
+		# copia la prossima plancia ufficiale rilevata dall'immagine (bozza) per correggerla a mano
+		var bozze = Gioco.cat["nascosti"]["mappe"].keys().filter(func(k): return str(k).begins_with("plancia_"))
+		bozze = bozze.filter(func(k): return not esp["mappe"].has(k))
+		if bozze.is_empty():
+			return
+		var k = bozze[0]
+		var c = Gioco.cat["nascosti"]["mappe"][k].duplicate(true)
+		c["immagine"] = "%s/%s" % [c.get("_cartella", ""), c["immagine"]]
+		c.erase("da_completare")
+		c.erase("_cartella")
+		esp["mappe"][k] = c
+		scelto = k
 		_rifai())
 	if scelto == "" or not esp["mappe"].has(scelto):
 		hb.add_child(Gioco.a_capo(Gioco.etichetta("Un'arena è una rete di nodi. Scegli uno strumento e tocca il disegno: aggiungi e sposta i nodi, collegali a due a due, assegna le zone e indica i nodi di partenza dei giocatori.", 21, Gioco.PERGAMENA_SCURA), 400))
