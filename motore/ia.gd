@@ -16,6 +16,9 @@ const ORIZZONTE := [0, 1, 2, 2]
 
 var m: Motore
 var conta := 0
+## Pesi della valutazione (si possono cambiare per le prove di taratura: vedi strumenti/simula.gd, p_nome=valore)
+var P := {"mano": 0.45, "mazzo": 0.03, "att": 0.5, "esp_eroe": 0.45, "esp_gr": 0.12, "vic": 0.12,
+	"eroe_pv": 12.0, "eroe_base": 4.0, "gr_pv": 2.0, "gr_base": 0.6, "morto": 14.0}
 
 
 func _init(motore: Motore) -> void:
@@ -132,12 +135,12 @@ func valuta(d: Dictionary, g: int) -> float:
 	for p in d["pedine"]:
 		if not m.viva(p):
 			if p["tipo"] == "eroe":
-				v += -14.0 if int(d["giocatori"][int(p["g"])]["squadra"]) == sq else 14.0 * aggr
+				v += -float(P["morto"]) if int(d["giocatori"][int(p["g"])]["squadra"]) == sq else float(P["morto"]) * aggr
 			continue
 		var mio = int(d["giocatori"][int(p["g"])]["squadra"]) == sq
-		var peso = 12.0 if p["tipo"] == "eroe" else 2.0
+		var peso = float(P["eroe_pv"]) if p["tipo"] == "eroe" else float(P["gr_pv"])
 		var quota = float(p["pv"]) / float(p["pvmax"])
-		var val = peso * quota + (4.0 if p["tipo"] == "eroe" else 0.6)
+		var val = peso * quota + (float(P["eroe_base"]) if p["tipo"] == "eroe" else float(P["gr_base"]))
 		val += 0.25 * m._stato(p, "guardia") - 0.3 * m._stato(p, "vulnerabile")
 		v += val * (prud if mio else aggr) * (1.0 if mio else -1.0)
 	for j in d["giocatori"].size():
@@ -145,7 +148,7 @@ func valuta(d: Dictionary, g: int) -> float:
 		if gj["fuori"]:
 			continue
 		var segno = 1.0 if int(gj["squadra"]) == sq else -1.0
-		v += segno * (0.45 * min(gj["mano"].size(), 8) + 0.03 * gj["mazzo"].size())
+		v += segno * (float(P["mano"]) * min(gj["mano"].size(), 8) + float(P["mazzo"]) * gj["mazzo"].size())
 	v += _posizione(d, g, sq, stile)
 	return v
 
@@ -167,11 +170,11 @@ func _posizione(d: Dictionary, g: int, sq: int, stile: Dictionary) -> float:
 			if q["tipo"] == "eroe":
 				vicino = min(vicino, dist)
 			if m.puo_attaccare(d, p, q):
-				v += 0.5 * aggr * peso_q
+				v += float(P["att"]) * aggr * peso_q
 			if m.puo_attaccare(d, q, p):
-				v -= (0.45 if p["tipo"] == "eroe" else 0.12) * prud * (1.4 if (lontano and p["dist"] and dist <= 1) else 1.0)
+				v -= (float(P["esp_eroe"]) if p["tipo"] == "eroe" else float(P["esp_gr"])) * prud * (1.4 if (lontano and p["dist"] and dist <= 1) else 1.0)
 		if vicino < 99 and not (lontano and p["dist"]):
-			v -= 0.12 * aggr * float(vicino)
+			v -= float(P["vic"]) * aggr * float(vicino)
 	return v
 
 

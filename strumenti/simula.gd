@@ -14,10 +14,13 @@ func _init() -> void:
 	var partite = int(arg.get("partite", "100"))
 	var ng = int(arg.get("giocatori", "2"))
 	var livelli = []
+	var usa_b = []  # "1b" = livello 1 con i pesi alternativi (p_nome=valore): per tarare l'IA
 	for x in str(arg.get("livelli", "1,1")).split(","):
-		livelli.append(int(x))
+		livelli.append(int(x.trim_suffix("b")))
+		usa_b.append(x.ends_with("b"))
 	while livelli.size() < ng:
 		livelli.append(livelli[0])
+		usa_b.append(usa_b[0])
 	var seme0 = int(arg.get("seme", "1"))
 	var controlli = arg.get("controlli", "1") != "0"
 	var squadre = arg.get("squadre", "0") == "1"
@@ -27,6 +30,10 @@ func _init() -> void:
 		print("CONTENUTI: ", q)
 	var m = Motore.new(cat)
 	var ia = IA.new(m)
+	var ia_b = IA.new(m)
+	for k2 in arg:
+		if str(k2).begins_with("p_") and ia_b.P.has(str(k2).substr(2)):
+			ia_b.P[str(k2).substr(2)] = float(arg[k2])
 	var ids = []
 	for k in cat["combattenti"]:
 		if bool(cat["combattenti"][k].get("effetti_completi", false)) or arg.get("tutti", "0") == "1":
@@ -55,7 +62,15 @@ func _init() -> void:
 				else:
 					c = ids[(k + j * 2) % ids.size()]
 			# chi comincia cambia a ogni partita, così si misura il vantaggio del primo
-			cfg["giocatori"].append({"combattente": c, "squadra": (j % 2) if squadre else j, "bot": livelli[j], "nome": "%s%d" % [c, j]})
+			cfg["giocatori"].append({"combattente": c, "squadra": (j % 2) if squadre else j, "bot": livelli[j], "ia_b": usa_b[j], "nome": "%s%d" % [c, j]})
+		# a metà delle partite i livelli si scambiano fra i combattenti: ognuno li gioca entrambi
+		if ng == 2 and (k / 2) % 2 == 1:
+			var t1 = cfg["giocatori"][0]["bot"]
+			var t2 = cfg["giocatori"][0]["ia_b"]
+			cfg["giocatori"][0]["bot"] = cfg["giocatori"][1]["bot"]
+			cfg["giocatori"][0]["ia_b"] = cfg["giocatori"][1]["ia_b"]
+			cfg["giocatori"][1]["bot"] = t1
+			cfg["giocatori"][1]["ia_b"] = t2
 		if k % 2 == 1:
 			cfg["giocatori"].reverse()
 		var s = m.nuova_partita(cfg)
@@ -66,7 +81,7 @@ func _init() -> void:
 				s["fine"] = "errore"
 				break
 			var g = int(s["attesa"]["g"])
-			m.applica(s, ia.scegli(s, int(s["giocatori"][g]["bot"])))
+			m.applica(s, (ia_b if bool(s["giocatori"][g].get("ia_b", false)) else ia).scegli(s, int(s["giocatori"][g]["bot"])))
 			mosse += 1
 			if controlli:
 				var e = _controlla(m, s)
@@ -144,10 +159,11 @@ func _registra(st: Dictionary, s: Dictionary, cfg: Dictionary, mosse: int) -> vo
 		c["n"] += 1
 		c["v"] += 1 if vinto else 0
 		st["comb"][gj["comb"]] = c
-		var lv = st["livello"].get(str(gj["bot"]), {"n": 0, "v": 0})
+		var chiave = str(gj["bot"]) + ("b" if bool(gj.get("ia_b", false)) else "")
+		var lv = st["livello"].get(chiave, {"n": 0, "v": 0})
 		lv["n"] += 1
 		lv["v"] += 1 if vinto else 0
-		st["livello"][str(gj["bot"])] = lv
+		st["livello"][chiave] = lv
 		if s["giocatori"].size() == 2:
 			var altro = s["giocatori"][1 - j]["comb"]
 			var k = "%s>%s" % [gj["comb"], altro]

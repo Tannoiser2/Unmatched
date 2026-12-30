@@ -43,7 +43,7 @@ func nuova_partita(cfg: Dictionary) -> Dictionary:
 		var cd = Contenuti.comb(cat, str(cg["combattente"]))
 		var g = {
 			"nome": str(cg.get("nome", cd["nome"])), "squadra": int(cg.get("squadra", i)), "comb": cg["combattente"],
-			"mazzo": [], "mano": [], "scarti": [], "fuori": false, "bot": int(cg.get("bot", -1)), "abil_usata": false,
+			"mazzo": [], "mano": [], "scarti": [], "fuori": false, "bot": int(cg.get("bot", -1)), "ia_b": bool(cg.get("ia_b", false)), "abil_usata": false,
 			"postura": str(cd.get("postura_iniziale", "")),
 		}
 		for voce in cd["mazzo"]:
