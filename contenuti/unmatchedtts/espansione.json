@@ -14119,9 +14119,21 @@
    "abilita": [
     {
      "nome": "La fame",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Dopo che hai attaccato, puoi pescare 1 carta."
+     "quando": "dopo_attacco",
+     "fai": [
+      {
+       "op": "facoltativo",
+       "msg": "Pescare 1 carta?",
+       "fai": [
+        {
+         "op": "pesca",
+         "n": 1
+        }
+       ]
+      }
+     ],
+     "testo": "Dopo che hai attaccato, puoi pescare 1 carta.",
+     "auto": "completa"
     }
    ],
    "mazzo": [
@@ -14514,9 +14526,21 @@
    "abilita": [
     {
      "nome": "Re della Caccia Selvaggia",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Finché tutti i tuoi Cavalieri Rossi sono sconfitti, Eredin è INFURIATO. Se Eredin è INFURIATO, +1 al valore delle tue carte combattimento e il suo movimento è 3."
+     "quando": [
+      "attacca",
+      "difende"
+     ],
+     "fai": [
+      {
+       "op": "valore",
+       "n": 1
+      }
+     ],
+     "testo": "Finché tutti i tuoi Cavalieri Rossi sono sconfitti, Eredin è INFURIATO. Se Eredin è INFURIATO, +1 al valore delle tue carte combattimento e il suo movimento è 3.",
+     "se": {
+      "gregari_max": 0
+     },
+     "auto": "parziale"
     }
    ],
    "mazzo": [
@@ -15023,9 +15047,21 @@
    "abilita": [
     {
      "nome": "Maestro stratega",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Gli altri combattenti amici nella zona di Oda Nobunaga aggiungono +1 al valore delle loro carte combattimento giocate. (Oda Nobunaga non ne beneficia.)"
+     "quando": [
+      "attacca",
+      "difende"
+     ],
+     "fai": [
+      {
+       "op": "valore",
+       "n": 1
+      }
+     ],
+     "testo": "Gli altri combattenti amici nella zona di Oda Nobunaga aggiungono +1 al valore delle loro carte combattimento giocate. (Oda Nobunaga non ne beneficia.)",
+     "se": {
+      "eroe_stessa_zona": true
+     },
+     "auto": "completa"
     }
    ],
    "mazzo": [
@@ -15352,16 +15388,18 @@
     {
      "nome": "Il primo supereroe",
      "quando": "attacca",
-     "se": {
-      "senza_manovra": true
-     },
      "fai": [
       {
        "op": "valore",
        "n": 2
       }
      ],
-     "testo": "Se in questo turno non hai fatto l'azione Manovra, gli attacchi di Golden Bat hanno +2."
+     "testo": "Se in questo turno non hai fatto l'azione Manovra, gli attacchi di Golden Bat hanno +2.",
+     "se": {
+      "io_tipo": "eroe",
+      "senza_manovra": true
+     },
+     "auto": "completa"
     }
    ],
    "mazzo": [
@@ -15447,9 +15485,19 @@
    "abilita": [
     {
      "nome": "Collana di perle",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "+2 al valore degli attacchi di Annie se ha meno punti vita del difensore."
+     "quando": "attacca",
+     "fai": [
+      {
+       "op": "valore",
+       "n": 2
+      }
+     ],
+     "testo": "+2 al valore degli attacchi di Annie se ha meno punti vita del difensore.",
+     "se": {
+      "io_tipo": "eroe",
+      "pv_meno_avv": true
+     },
+     "auto": "completa"
     }
    ],
    "mazzo": [
@@ -15781,7 +15829,9 @@
      "nome": "Lavaggio del cervello",
      "quando": "passiva",
      "fai": [],
-     "testo": "Gli effetti delle carte del Soldato d'Inverno non possono essere annullati."
+     "testo": "Gli effetti delle carte del Soldato d'Inverno non possono essere annullati.",
+     "immune_annulla": true,
+     "auto": "completa"
     }
    ],
    "mazzo": [
@@ -16070,7 +16120,11 @@
        "n": 1,
        "dove": "adiacente"
       }
-     ]
+     ],
+     "se": {
+      "riserva_min": 1
+     },
+     "auto": "completa"
     }
    ],
    "mazzo": [
@@ -16315,9 +16369,29 @@
    "abilita": [
     {
      "nome": "Potere infinito",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "All'inizio del tuo turno puoi scartare 1 carta per guadagnare 1 azione."
+     "quando": "inizio_turno",
+     "fai": [
+      {
+       "op": "facoltativo",
+       "msg": "Scartare 1 carta per guadagnare 1 azione?",
+       "fai": [
+        {
+         "op": "scarta",
+         "n": 1,
+         "modo": "scelta"
+        },
+        {
+         "op": "azione",
+         "n": 1
+        }
+       ]
+      }
+     ],
+     "testo": "All'inizio del tuo turno puoi scartare 1 carta per guadagnare 1 azione.",
+     "se": {
+      "mano_min": 1
+     },
+     "auto": "completa"
     }
    ],
    "mazzo": [
@@ -16489,9 +16563,15 @@
    "abilita": [
     {
      "nome": "Combattente grande",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Il T. Rex è un combattente grande: occupa due spazi, ignora le frecce a senso unico, non usa i passaggi segreti e può attaccare fino a 2 spazi di distanza, anche oltre altri combattenti. Alla fine del tuo turno pesca una carta."
+     "quando": "fine_turno",
+     "fai": [
+      {
+       "op": "pesca",
+       "n": 1
+      }
+     ],
+     "testo": "Il T. Rex è un combattente grande: occupa due spazi, ignora le frecce a senso unico, non usa i passaggi segreti e può attaccare fino a 2 spazi di distanza, anche oltre altri combattenti. Alla fine del tuo turno pesca una carta.",
+     "auto": "parziale"
     }
    ],
    "mazzo": [
@@ -16973,7 +17053,9 @@
      "nome": "Pelle impenetrabile",
      "quando": "passiva",
      "fai": [],
-     "testo": "Luke Cage subisce 2 danni in meno dagli attacchi in combattimento."
+     "testo": "Luke Cage subisce 2 danni in meno dagli attacchi in combattimento.",
+     "riduci_danno": 2,
+     "auto": "completa"
     }
    ],
    "mazzo": [
@@ -17057,15 +17139,37 @@
     {
      "nome": "Cloni",
      "pv": 1,
-     "n": 3
+     "n": 3,
+     "riserva": true
     }
    ],
    "abilita": [
     {
      "nome": "Evocazione di cloni",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "All'inizio del tuo turno puoi subire 1 danno per evocare un Clone in uno spazio vuoto adiacente a Sun Wukong. A inizio partita non ci sono Cloni sul tabellone."
+     "quando": "inizio_turno",
+     "fai": [
+      {
+       "op": "facoltativo",
+       "msg": "Subire 1 danno per evocare un Clone?",
+       "fai": [
+        {
+         "op": "danno",
+         "n": 1,
+         "a": "io"
+        },
+        {
+         "op": "evoca",
+         "n": 1,
+         "dove": "adiacente"
+        }
+       ]
+      }
+     ],
+     "testo": "All'inizio del tuo turno puoi subire 1 danno per evocare un Clone in uno spazio vuoto adiacente a Sun Wukong. A inizio partita non ci sono Cloni sul tabellone.",
+     "se": {
+      "riserva_min": 1
+     },
+     "auto": "completa"
     }
    ],
    "mazzo": [
@@ -17144,9 +17248,19 @@
    "abilita": [
     {
      "nome": "Specchio",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "All'inizio del tuo turno, se hai esattamente 3 carte in mano, guadagna 1 azione."
+     "quando": "inizio_turno",
+     "fai": [
+      {
+       "op": "azione",
+       "n": 1
+      }
+     ],
+     "testo": "All'inizio del tuo turno, se hai esattamente 3 carte in mano, guadagna 1 azione.",
+     "se": {
+      "mano_min": 3,
+      "mano_max": 3
+     },
+     "auto": "completa"
     }
    ],
    "mazzo": [
@@ -17324,9 +17438,34 @@
    "abilita": [
     {
      "nome": "Patroclo",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Quando Patroclo viene sconfitto, scarta 2 carte a caso dalla tua mano. Da quando Patroclo è sconfitto: +2 al valore di tutti gli attacchi di Achille; quando Achille vince un combattimento, pesca 1 carta."
+     "quando": "attacca",
+     "fai": [
+      {
+       "op": "valore",
+       "n": 2
+      }
+     ],
+     "testo": "Quando Patroclo viene sconfitto, scarta 2 carte a caso dalla tua mano. Da quando Patroclo è sconfitto: +2 al valore di tutti gli attacchi di Achille; quando Achille vince un combattimento, pesca 1 carta.",
+     "se": {
+      "io_tipo": "eroe",
+      "gregari_max": 0
+     },
+     "auto": "parziale",
+     "extra": [
+      {
+       "quando": "combattimento_vinto",
+       "se": {
+        "io_tipo": "eroe",
+        "gregari_max": 0
+       },
+       "fai": [
+        {
+         "op": "pesca",
+         "n": 1
+        }
+       ]
+      }
+     ]
     }
    ],
    "mazzo": [
@@ -17772,9 +17911,18 @@
    "abilita": [
     {
      "nome": "Redenzione",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Dopo che Angel o Faith attaccano, se hai perso il combattimento pesca 1 carta."
+     "quando": "dopo_attacco",
+     "fai": [
+      {
+       "op": "pesca",
+       "n": 1
+      }
+     ],
+     "testo": "Dopo che Angel o Faith attaccano, se hai perso il combattimento pesca 1 carta.",
+     "se": {
+      "combattimento_perso": true
+     },
+     "auto": "completa"
     }
    ],
    "mazzo": [
@@ -18037,9 +18185,29 @@
    "abilita": [
     {
      "nome": "Sete di sangue",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "All'inizio del tuo turno, puoi infliggere 1 danno a un combattente adiacente a Dracula. Se lo fai, pesca 1 carta."
+     "quando": "inizio_turno",
+     "fai": [
+      {
+       "op": "facoltativo",
+       "msg": "Infliggere 1 danno a un nemico adiacente e pescare 1 carta?",
+       "fai": [
+        {
+         "op": "danno",
+         "n": 1,
+         "a": "scelta_nemico_adiacente"
+        },
+        {
+         "op": "pesca",
+         "n": 1
+        }
+       ]
+      }
+     ],
+     "testo": "All'inizio del tuo turno, puoi infliggere 1 danno a un combattente adiacente a Dracula. Se lo fai, pesca 1 carta.",
+     "se": {
+      "nemico_adiacente": true
+     },
+     "auto": "completa"
     }
    ],
    "mazzo": [
@@ -18392,9 +18560,24 @@
    "abilita": [
     {
      "nome": "Solitario",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Alla fine del tuo turno, se nella zona di Bigfoot non ci sono combattenti avversari, puoi pescare 1 carta."
+     "quando": "fine_turno",
+     "fai": [
+      {
+       "op": "facoltativo",
+       "msg": "Pescare 1 carta?",
+       "fai": [
+        {
+         "op": "pesca",
+         "n": 1
+        }
+       ]
+      }
+     ],
+     "testo": "Alla fine del tuo turno, se nella zona di Bigfoot non ci sono combattenti avversari, puoi pescare 1 carta.",
+     "se": {
+      "nemico_zona": false
+     },
+     "auto": "completa"
     }
    ],
    "mazzo": [
@@ -18476,9 +18659,22 @@
    "abilita": [
     {
      "nome": "Tiro e fuga",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Dopo che attacchi, puoi muovere il combattente che ha attaccato fino a 2 spazi."
+     "quando": "dopo_attacco",
+     "fai": [
+      {
+       "op": "facoltativo",
+       "msg": "Muovere il combattente che ha attaccato fino a 2 spazi?",
+       "fai": [
+        {
+         "op": "muovi",
+         "n": 2,
+         "a": "io"
+        }
+       ]
+      }
+     ],
+     "testo": "Dopo che attacchi, puoi muovere il combattente che ha attaccato fino a 2 spazi.",
+     "auto": "completa"
     }
    ],
    "mazzo": [
@@ -18759,9 +18955,25 @@
    "abilita": [
     {
      "nome": "Sguardo",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "All'inizio del tuo turno puoi infliggere 1 danno a un combattente avversario nella zona di Medusa."
+     "quando": "inizio_turno",
+     "fai": [
+      {
+       "op": "facoltativo",
+       "msg": "Infliggere 1 danno a un nemico nella tua zona?",
+       "fai": [
+        {
+         "op": "danno",
+         "n": 1,
+         "a": "scelta_nemico_zona"
+        }
+       ]
+      }
+     ],
+     "testo": "All'inizio del tuo turno puoi infliggere 1 danno a un combattente avversario nella zona di Medusa.",
+     "se": {
+      "nemico_zona": true
+     },
+     "auto": "completa"
     }
    ],
    "mazzo": [

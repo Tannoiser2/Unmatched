@@ -646,7 +646,7 @@ func _opz_azione(s: Dictionary, g: int) -> Array:
 	if not s["giocatori"][g]["abil_usata"] and viva(_eroe(s, g)):
 		for i in abil.size():
 			var ab = abil[i]
-			if ab.get("quando", "") == "attiva" and int(ab.get("costo_azioni", 0)) <= int(s["turno"]["azioni"]) \
+			if str(ab.get("quando", "")) == "attiva" and int(ab.get("costo_azioni", 0)) <= int(s["turno"]["azioni"]) \
 					and mano.size() >= int(ab.get("scarta", 0)) and _cond(s, ab.get("se", {}), {"g": g, "p": int(_eroe(s, g)["id"]), "avv": -1}):
 				opz.append({"t": "abilita", "i": i})
 	return opz
@@ -707,9 +707,14 @@ func _risolvi(s: Dictionary, f: Dictionary) -> void:
 					danno += _stato(dif, "vulnerabile")
 				if cb.has("tetto"):
 					danno = min(danno, int(cb["tetto"]))
-				cb["danno"] = danno
 				# regola ufficiale: senza danni vince il difensore, anche se non ha giocato carte
 				cb["vinto"] = "a" if danno > 0 else "d"
+				if danno > 0 and dif["tipo"] == "eroe":
+					for ab in def_comb(s, gd).get("abilita", []):
+						if int(ab.get("riduci_danno", 0)) > 0:
+							danno = max(0, danno - int(ab["riduci_danno"]))
+							_nota(s, "%s: %s riduce il danno." % [dif["nome"], ab["nome"]])
+				cb["danno"] = danno
 				if danno > 0:
 					_danno(s, int(dif["id"]), danno, ga)
 				else:
@@ -722,6 +727,7 @@ func _risolvi(s: Dictionary, f: Dictionary) -> void:
 				_spingi_fx(s, _ops(dd, "dopo"), ctxd, "d")
 				_spingi_fx(s, _ops(da, "dopo"), ctxa, "a")
 		4:
+			_innesca(s, ga, "dopo_attacco", ctxa)
 			var vinti = s["turno"].get("vinti", {})
 			if cb["vinto"] in ["a", "d"]:
 				var chi_v = str(ga if cb["vinto"] == "a" else gd)
@@ -757,9 +763,16 @@ func _innesca(s: Dictionary, g: int, quando: String, ctx: Dictionary) -> void:
 	var e = _eroe(s, g)
 	if not viva(e):
 		return
-	var abil = def_comb(s, g).get("abilita", [])
+	var abil = []
+	for ab0 in def_comb(s, g).get("abilita", []):
+		abil.append(ab0)
+		for x in ab0.get("extra", []):
+			var y = x.duplicate(true)
+			y["nome"] = ab0["nome"]
+			abil.append(y)
 	for ab in abil:
-		if str(ab.get("quando", "")) == quando:
+		var qd = ab.get("quando", "")
+		if (qd is Array and quando in qd) or str(qd) == quando:
 			var c = {"g": g, "p": int(ctx.get("p", e["id"])), "avv": int(ctx.get("avv", -1)), "carta": "", "abil": ab["nome"]}
 			if _cond(s, ab.get("se", {}), c):
 				_spingi_fx(s, ab.get("fai", []), c)
@@ -847,6 +860,23 @@ func _cond(s: Dictionary, c: Dictionary, ctx: Dictionary) -> bool:
 				ok = cav != "" and int(def_carta(s, cav).get("val", 0)) >= int(v)
 			"avv_vivo":
 				ok = not a.is_empty() and viva(a) == bool(v)
+			"nemico_adiacente":
+				ok = (not _bersagli(s, "nemici_adiacenti", ctx).is_empty()) == bool(v)
+			"nemico_zona":
+				ok = (not _bersagli(s, "nemici_zona", ctx).is_empty()) == bool(v)
+			"pv_meno_avv":
+				ok = not p.is_empty() and not a.is_empty() and (int(p["pv"]) < int(a["pv"])) == bool(v)
+			"combattimento_perso":
+				ok = not cb.is_empty() and ((cb.get("vinto", "") != "" and cb["vinto"] != ctx.get("lato", "")) == bool(v))
+			"eroe_stessa_zona":
+				var er = _eroe(s, int(ctx["g"]))
+				ok = (not p.is_empty() and p["tipo"] != "eroe" and viva(er) and stessa_zona(s, str(er["nodo"]), str(p["nodo"]))) == bool(v)
+			"riserva_min":
+				var nr = 0
+				for q in s["pedine"]:
+					if int(q["g"]) == int(ctx["g"]) and q.get("riserva", false):
+						nr += 1
+				ok = nr >= int(v)
 			"alleato_vicino":
 				ok = not a.is_empty() and (_alleati_adiacenti(s, int(ctx["g"]), a["nodo"], int(ctx.get("p", -1))) > 0) == bool(v)
 		if not ok:
@@ -948,6 +978,11 @@ func _op(s: Dictionary, op: Dictionary, ctx: Dictionary) -> void:
 			var cb = s["comb"]
 			if cb.is_empty():
 				return
+			var gb = int(s["pedine"][int(cb["dif"] if ctx.get("lato", "") == "a" else cb["att"])]["g"])
+			for ab in def_comb(s, gb).get("abilita", []):
+				if bool(ab.get("immune_annulla", false)):
+					_nota(s, "%s: gli effetti delle carte non possono essere annullati." % ab["nome"])
+					return
 			if ctx.get("lato", "") == "a":
 				cb["annulla_d"] = true
 			else:

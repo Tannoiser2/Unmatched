@@ -1,0 +1,76 @@
+#!/usr/bin/env python3
+"""Rende automatiche le abilità degli eroi dell'espansione unmatchedtts che il motore sa eseguire.
+Idempotente: si può rilanciare. Ogni abilità riceve "auto": "completa" oppure "parziale"
+(parziale = una parte del testo non è ancora eseguita dal motore; il testo resta visibile).
+uso: python3 strumenti/abilita_automatiche.py [contenuti/unmatchedtts/espansione.json]
+"""
+import json, sys
+
+PATH = sys.argv[1] if len(sys.argv) > 1 else "contenuti/unmatchedtts/espansione.json"
+EROE = {"io_tipo": "eroe"}
+
+
+def fac(msg, fai):
+    return {"op": "facoltativo", "msg": msg, "fai": fai}
+
+
+# id breve -> {nome abilità: (auto, campi)}
+A = {
+    "the_genie": {"Potere infinito": ("completa", {"quando": "inizio_turno", "se": {"mano_min": 1},
+        "fai": [fac("Scartare 1 carta per guadagnare 1 azione?", [{"op": "scarta", "n": 1, "modo": "scelta"}, {"op": "azione", "n": 1}])]})},
+    "bloody_mary": {"Specchio": ("completa", {"quando": "inizio_turno", "se": {"mano_min": 3, "mano_max": 3}, "fai": [{"op": "azione", "n": 1}]})},
+    "golden_bat": {"Il primo supereroe": ("completa", {"quando": "attacca", "se": {**EROE, "senza_manovra": True}, "fai": [{"op": "valore", "n": 2}]})},
+    "annie_christmas": {"Collana di perle": ("completa", {"quando": "attacca", "se": {**EROE, "pv_meno_avv": True}, "fai": [{"op": "valore", "n": 2}]})},
+    "luke_cage": {"Pelle impenetrabile": ("completa", {"quando": "passiva", "riduci_danno": 2, "fai": []})},
+    "dracula": {"Sete di sangue": ("completa", {"quando": "inizio_turno", "se": {"nemico_adiacente": True},
+        "fai": [fac("Infliggere 1 danno a un nemico adiacente e pescare 1 carta?", [{"op": "danno", "n": 1, "a": "scelta_nemico_adiacente"}, {"op": "pesca", "n": 1}])]})},
+    "medusa": {"Sguardo": ("completa", {"quando": "inizio_turno", "se": {"nemico_zona": True},
+        "fai": [fac("Infliggere 1 danno a un nemico nella tua zona?", [{"op": "danno", "n": 1, "a": "scelta_nemico_zona"}])]})},
+    "chupacabra": {"La fame": ("completa", {"quando": "dopo_attacco", "fai": [fac("Pescare 1 carta?", [{"op": "pesca", "n": 1}])]})},
+    "robin_hood": {"Tiro e fuga": ("completa", {"quando": "dopo_attacco",
+        "fai": [fac("Muovere il combattente che ha attaccato fino a 2 spazi?", [{"op": "muovi", "n": 2, "a": "io"}])]})},
+    "angel": {"Redenzione": ("completa", {"quando": "dopo_attacco", "se": {"combattimento_perso": True}, "fai": [{"op": "pesca", "n": 1}]})},
+    "bigfoot": {"Solitario": ("completa", {"quando": "fine_turno", "se": {"nemico_zona": False}, "fai": [fac("Pescare 1 carta?", [{"op": "pesca", "n": 1}])]})},
+    "t_rex": {"Combattente grande": ("parziale", {"quando": "fine_turno", "fai": [{"op": "pesca", "n": 1}]})},
+    "squirrel_girl": {"Go Nuts!": ("completa", {"quando": "inizio_turno", "se": {"riserva_min": 1}, "fai": [{"op": "evoca", "n": 1, "dove": "adiacente"}]})},
+    "sun_wukong": {"Evocazione di cloni": ("completa", {"quando": "inizio_turno", "se": {"riserva_min": 1},
+        "fai": [fac("Subire 1 danno per evocare un Clone?", [{"op": "danno", "n": 1, "a": "io"}, {"op": "evoca", "n": 1, "dove": "adiacente"}])]})},
+    "eredin": {"Re della Caccia Selvaggia": ("parziale", {"quando": ["attacca", "difende"], "se": {"gregari_max": 0}, "fai": [{"op": "valore", "n": 1}]})},
+    "oda_nobunaga": {"Maestro stratega": ("completa", {"quando": ["attacca", "difende"], "se": {"eroe_stessa_zona": True}, "fai": [{"op": "valore", "n": 1}]})},
+    "achilles": {"Patroclo": ("parziale", {"quando": ["attacca", "combattimento_vinto"], "se": {"gregari_max": 0}, "fai": []})},
+    "winter_soldier": {"Lavaggio del cervello": ("completa", {"quando": "passiva", "immune_annulla": True, "fai": []})},
+}
+# Achille ha due effetti diversi in due momenti: si spezzano in due abilità tecniche
+ACHILLE = [
+    {"quando": "attacca", "se": {**EROE, "gregari_max": 0}, "fai": [{"op": "valore", "n": 2}]},
+    {"quando": "combattimento_vinto", "se": {**EROE, "gregari_max": 0}, "fai": [{"op": "pesca", "n": 1}]},
+]
+RISERVA = {"sun_wukong": "Cloni"}
+
+d = json.load(open(PATH, encoding="utf-8"))
+fatte = {"completa": [], "parziale": []}
+for k, c in d["combattenti"].items():
+    key = k.replace("unmatchedt_", "")
+    if key not in A:
+        continue
+    for ab in c["abilita"]:
+        if ab["nome"] not in A[key]:
+            continue
+        auto, campi = A[key][ab["nome"]]
+        for x in ("se", "riduci_danno", "immune_annulla"):
+            ab.pop(x, None)
+        ab.update(campi)
+        ab["auto"] = auto
+        if key == "achilles":
+            ab["quando"] = "attacca"
+            ab["se"] = ACHILLE[0]["se"]
+            ab["fai"] = ACHILLE[0]["fai"]
+            ab["extra"] = [ACHILLE[1]]
+        fatte[auto].append(key)
+    if key in RISERVA:
+        for g in c["gregari"]:
+            if g["nome"] == RISERVA[key]:
+                g["riserva"] = True
+json.dump(d, open(PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+print("complete:", len(fatte["completa"]), " parziali:", len(fatte["parziale"]))
+print("parziali:", ", ".join(fatte["parziale"]))

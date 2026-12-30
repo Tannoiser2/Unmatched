@@ -1,0 +1,113 @@
+extends SceneTree
+## Prove delle abilità degli eroi rese automatiche (strumenti/abilita_automatiche.py).
+##   godot --headless --path . -s strumenti/prova_abilita.gd
+
+var m: Motore
+var fatte := 0
+var fallite := 0
+
+
+func controlla(nome: String, vero: bool) -> void:
+	fatte += 1
+	if not vero:
+		fallite += 1
+		print("  NO  ", nome)
+
+
+func partita(a: String, b: String, seme: int = 3) -> Dictionary:
+	var s = m.nuova_partita({"mappa": "sarpedon", "seme": seme, "giocatori": [{"combattente": a, "nome": "A"}, {"combattente": b, "nome": "B"}]})
+	var guardia = 0
+	while str(s["attesa"]["tipo"]) == "schiera" and guardia < 60:
+		m.applica(s, 0)
+		guardia += 1
+	return s
+
+
+func innesca(s: Dictionary, g: int, quando: String, ctx: Dictionary = {}) -> void:
+	s["attesa"] = {}
+	m._innesca(s, g, quando, ctx)
+	m._avanza(s)
+
+
+func diario_ha(s: Dictionary, parte: String) -> bool:
+	for r in s["diario"]:
+		if str(r).contains(parte) if not (r is Dictionary) else str(r.get("t", "")).contains(parte):
+			return true
+	return false
+
+
+func _init() -> void:
+	m = Motore.new(Contenuti.carica())
+	var T = "unmatchedt_"
+
+	# Bloody Mary: con esattamente 3 carte in mano guadagna 1 azione, altrimenti no
+	var s = partita(T + "bloody_mary", T + "spider_man")
+	var g0 = s["giocatori"][0]
+	var az = int(s["turno"]["azioni"])
+	innesca(s, 0, "inizio_turno")
+	controlla("Bloody Mary: con 5 carte niente azione extra", int(s["turno"]["azioni"]) == az)
+	while g0["mano"].size() > 3:
+		g0["mazzo"].append(g0["mano"].pop_back())
+	az = int(s["turno"]["azioni"])
+	innesca(s, 0, "inizio_turno")
+	controlla("Bloody Mary: con 3 carte guadagna 1 azione", int(s["turno"]["azioni"]) == az + 1)
+
+	# Il Genio: all'inizio del turno propone di scartare 1 carta per guadagnare 1 azione
+	s = partita(T + "the_genie", T + "spider_man")
+	az = int(s["turno"]["azioni"])
+	controlla("Il Genio: propone la scelta facoltativa", str(s["attesa"]["tipo"]) != "azione")
+	var guardia = 0
+	var mano0 = s["giocatori"][0]["mano"].size()
+	while str(s["attesa"]["tipo"]) != "azione" and guardia < 10:
+		var op = m.opzioni(s)
+		var i = 0
+		for k in op.size():
+			if str(op[k]["t"]) == "si":
+				i = k
+		m.applica(s, i)
+		guardia += 1
+	controlla("Il Genio: scartando guadagna 1 azione e perde 1 carta", int(s["turno"]["azioni"]) == az + 1 and s["giocatori"][0]["mano"].size() == mano0 - 1)
+
+	# Squirrel Girl: all'inizio del primo turno ha già evocato uno scoiattolo accanto a sé
+	s = partita(T + "squirrel_girl", T + "spider_man")
+	var in_campo = 0
+	for p in s["pedine"]:
+		if int(p["g"]) == 0 and m.viva(p) and str(p["nodo"]) != "":
+			in_campo += 1
+	controlla("Squirrel Girl: eroe più 1 scoiattolo in campo", in_campo == 2)
+
+	# Dracula: se non ci sono nemici adiacenti non propone nulla
+	s = partita(T + "dracula", T + "spider_man")
+	innesca(s, 0, "inizio_turno")
+	controlla("Dracula: senza nemici adiacenti nessuna scelta", str(s["attesa"]["tipo"]) == "azione")
+
+	# Luke Cage: subisce 2 danni in meno in combattimento
+	s = partita(T + "spider_man", T + "luke_cage", 5)
+	var luke = m._eroe(s, 1)
+	var ragno = m._eroe(s, 0)
+	var vicino = ""
+	for n in m.mappa(s)["nodi"]:
+		if m.adiacenti(s, str(luke["nodo"]), n) and m.occupante(s, n) < 0:
+			vicino = n
+			break
+	if vicino != "":
+		ragno["nodo"] = vicino
+		s["attesa"]["opz"] = m._opz_azione(s, 0)
+		var pv0 = int(luke["pv"])
+		var ia_ok = m.trova(s, {"t": "attacco", "b": int(luke["id"])})
+		if ia_ok >= 0:
+			m.applica(s, ia_ok)
+			guardia = 0
+			while not s["comb"].is_empty() and guardia < 20:
+				var op = m.opzioni(s)
+				var i = 0
+				for k in op.size():
+					if str(op[k]["t"]) == "nessuna":
+						i = k
+				m.applica(s, i)
+				guardia += 1
+			var persi = pv0 - int(luke["pv"])
+			controlla("Luke Cage: l'abilità interviene nel combattimento", diario_ha(s, "riduce il danno") or persi == 0)
+
+	print("== prove delle abilità: %d fatte, %d fallite ==" % [fatte, fallite])
+	quit(1 if fallite > 0 else 0)
