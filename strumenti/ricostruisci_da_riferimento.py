@@ -46,7 +46,7 @@ F = {
  "willow": ("willow", "Willow", 14, 2, True, [("Tara", 6, 1, True)], {"TARA"}, [("Dark Willow", "Quando Willow o Tara subiscono danno, Willow diventa Dark Willow. Alla fine del tuo turno, se Dark Willow è adiacente a Tara, torna Willow.")]),
  "winter-soldier": ("winter_soldier", "Winter Soldier", 15, 2, True, [], set(), [("Lavaggio del cervello", "Gli effetti delle carte del Soldato d'Inverno non possono essere annullati.")]),
 }
-COMPLETI = 30   # un mazzo con meno copie e' ancora parziale
+COMPLETI = {"daredevil": 22, "elektra": 20}   # mazzi ufficiali piu piccoli; gli altri hanno 30 carte
 rap = []
 for pdf, (key, nome, pv, mov, dist, greg, tok, abil) in F.items():
     fk = "unmatchedt_" + key; f = d["combattenti"][fk]
@@ -73,13 +73,13 @@ for pdf, (key, nome, pv, mov, dist, greg, tok, abil) in F.items():
     f.update({"nome": nome, "mov": mov, "eroe": {"nome": nome, "pv": pv, **({"distanza": True} if dist else {})}, "gregari": gre,
               "abilita": [{"nome": a, "quando": "passiva", "fai": [], "testo": t} for a, t in abil], "mazzo": mazzo,
               "stile": "Mazzo ricostruito dall'elenco di riferimento (testi delle carte in inglese, senza immagine). Le abilità speciali sono scritte sulla scheda ma non sono ancora automatiche.",
-              "da_completare": tot < COMPLETI, "pv_verificato": True, "scheda_verificata": True, "carte_riferimento": True})
+              "da_completare": tot < COMPLETI.get(key, 30), "pv_verificato": True, "scheda_verificata": True, "carte_riferimento": True})
     f.pop("effetti_completi", None)
     for c in vecchie:
         if c in d["carte"] and not any(c in [m["c"] for m in x["mazzo"]] for x in d["combattenti"].values()):
             im = d["carte"][c].get("immagine")
             if im and os.path.exists(os.path.join(cart, im)): os.remove(os.path.join(cart, im))
             del d["carte"][c]
-    rap.append("%-16s %2d carte uniche %2d copie, fx automatici su %2d%s" % (key, len(mazzo), tot, sum(1 for m in mazzo if d["carte"][m["c"]]["fx"]), "" if tot >= COMPLETI else "  <-- INCOMPLETO"))
+    rap.append("%-16s %2d carte uniche %2d copie, fx automatici su %2d%s" % (key, len(mazzo), tot, sum(1 for m in mazzo if d["carte"][m["c"]]["fx"]), "" if tot >= COMPLETI.get(key, 30) else "  <-- INCOMPLETO"))
 json.dump(d, open(esp, "w"), ensure_ascii=False, indent=1)
 print("\n".join(rap))

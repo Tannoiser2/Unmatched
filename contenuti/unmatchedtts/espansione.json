@@ -19657,7 +19657,7 @@
      "n": 2
     }
    ],
-   "da_completare": true,
+   "da_completare": false,
    "ritratto": "pedine/hand_ninja.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
@@ -19723,7 +19723,7 @@
      "n": 3
     }
    ],
-   "da_completare": true,
+   "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
    "carte_riferimento": true
