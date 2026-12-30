@@ -2,7 +2,7 @@
 
 Generato da `strumenti/copertura.py`. «Carte»: carte del mazzo con un testo, di cui il motore applica gli effetti da solo (le altre contano solo i valori). «Abilità»: automatica, parziale (una parte resta solo testo) o solo testo.
 
-Totali: abilità automatiche 27, parziali 8, solo testo 28. Carte con testo applicato in automatico: 745 su 1844 (copie nei mazzi).
+Totali: abilità automatiche 28, parziali 8, solo testo 27. Carte con testo applicato in automatico: 745 su 1844 (copie nei mazzi).
 
 | Combattente | Set | Carte | Abilità |
 |---|---|---|---|
@@ -28,7 +28,7 @@ Totali: abilità automatiche 27, parziali 8, solo testo 28. Carte con testo appl
 | Corvo, Maestro di Lama | base | 30 su 30 | Slancio: completa |
 | Dama Vesper, Arciera delle Brume | base | 27 su 30 | Occhio di falco: completa |
 | Daredevil | TTS | 9 su 22 | Senso radar: testo |
-| Doctor Strange | TTS | 4 su 30 | Patto oscuro: testo |
+| Doctor Strange | TTS | 4 su 30 | Patto oscuro: completa |
 | Dottor Malachia, l'Alchimista | base | 27 su 30 | Esperimento: completa |
 | Dr. Ellie Sattler | TTS | 12 su 30 | Intuizione: testo |
 | Dr. Jill Trent | TTS | 13 su 30 | Gadgetologia: testo |

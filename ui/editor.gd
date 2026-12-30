@@ -18,7 +18,7 @@ const NOMI_CONDIZIONI := ["sempre", "se ho vinto", "se non ho vinto", "se adiace
 const TIPI := ["attacco", "difesa", "versatile", "stratagemma"]
 const CHI := ["tutti", "eroe", "gregario"]
 const EMBLEMI := ["martello", "piuma", "arco", "ampolla", "ancora", "loto", "scudo"]
-const INNESCHI := ["attiva", "inizio_turno", "fine_turno", "dopo_manovra", "attacca", "difende", "combattimento_vinto", "dopo_attacco", "scatto"]
+const INNESCHI := ["attiva", "inizio_turno", "fine_turno", "dopo_manovra", "attacca", "difende", "combattimento_vinto", "dopo_attacco", "dopo_combattimento", "scatto"]
 const NOMI_INNESCHI := ["A comando (una volta per turno)", "All'inizio del turno", "Alla fine del turno", "Dopo una manovra", "Quando attacca", "Quando difende", "Quando vince un combattimento", "Dopo che attacca", "Quando fa SCATTO"]
 
 var esp := {}

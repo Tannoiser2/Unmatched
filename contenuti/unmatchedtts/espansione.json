@@ -16688,11 +16688,11 @@
       }
      ],
      "testo": "All'inizio del tuo turno puoi scartare una carta per infliggere danni pari al suo valore SCATTO a un combattente nella tua zona.",
+     "auto": "completa",
      "se": {
       "mano_min": 1,
       "nemico_zona": true
-     },
-     "auto": "completa"
+     }
     }
    ],
    "mazzo": [
@@ -16861,9 +16861,29 @@
    "abilita": [
     {
      "nome": "Patto oscuro",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Dopo ogni combattimento, se Doctor Strange ha giocato una carta, puoi infliggergli 1 danno: in tal caso la carta giocata va in fondo al mazzo invece che negli scarti, e pesca una carta."
+     "quando": "dopo_combattimento",
+     "fai": [
+      {
+       "op": "facoltativo",
+       "msg": "Subire 1 danno: la carta giocata va in fondo al mazzo e pesca 1 carta?",
+       "fai": [
+        {
+         "op": "danno",
+         "n": 1,
+         "a": "io"
+        },
+        {
+         "op": "carta_in_fondo"
+        },
+        {
+         "op": "pesca",
+         "n": 1
+        }
+       ]
+      }
+     ],
+     "testo": "Dopo ogni combattimento, se Doctor Strange ha giocato una carta, puoi infliggergli 1 danno: in tal caso la carta giocata va in fondo al mazzo invece che negli scarti, e pesca una carta.",
+     "auto": "completa"
     }
    ],
    "mazzo": [
@@ -19557,8 +19577,8 @@
      "quando": "passiva",
      "fai": [],
      "testo": "Gli effetti su Holmes e Dr. Watson non possono essere cancellati da un avversario. Gli effetti su carte CHIUNQUE possono essere cancellati.",
-     "immune_annulla": true,
-     "auto": "parziale"
+     "auto": "parziale",
+     "immune_annulla": true
     }
    ],
    "mazzo": [
@@ -20797,10 +20817,10 @@
       }
      ],
      "testo": "Dopo che attacchi e vinci il combattimento, scegli un effetto (non lo stesso due volte nello stesso turno): pesca 1 carta; guadagna 1 azione gratuita per attaccare; muovi il tuo combattente di 1 spazio.",
+     "auto": "completa",
      "se": {
       "vinto": true
-     },
-     "auto": "completa"
+     }
     }
    ],
    "mazzo": [

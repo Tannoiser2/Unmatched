@@ -826,10 +826,18 @@ func _risolvi(s: Dictionary, f: Dictionary) -> void:
 				_innesca(s, ga, "combattimento_vinto", ctxa)
 			elif cb["vinto"] == "d":
 				_innesca(s, gd, "combattimento_vinto", ctxd)
+			_innesca(s, ga, "dopo_combattimento", ctxa)
+			_innesca(s, gd, "dopo_combattimento", ctxd)
 		_:
-			s["giocatori"][ga]["scarti"].append(cb["ca"])
+			if cb.get("fondo_a", false):
+				s["giocatori"][ga]["mazzo"].push_front(cb["ca"])
+			else:
+				s["giocatori"][ga]["scarti"].append(cb["ca"])
 			if str(cb["cd"]) != "":
-				s["giocatori"][gd]["scarti"].append(cb["cd"])
+				if cb.get("fondo_d", false):
+					s["giocatori"][gd]["mazzo"].push_front(cb["cd"])
+				else:
+					s["giocatori"][gd]["scarti"].append(cb["cd"])
 			s["comb"] = {}
 			s["pila"].pop_back()
 
@@ -1189,6 +1197,12 @@ func _op(s: Dictionary, op: Dictionary, ctx: Dictionary) -> void:
 				"fondo":
 					if cc != "":
 						s["pila"].append({"t": "facolt", "ops": [{"op": "cima_in_fondo"}], "ctx": ctx, "msg": "Prima carta del mazzo avversario: %s. La metti in fondo?" % def_carta(s, cc)["nome"]})
+		"carta_in_fondo":
+			if not s["comb"].is_empty():
+				var kf = "fondo_a" if ctx.get("lato", "") == "a" else "fondo_d"
+				if kf == "fondo_a" or str(s["comb"].get("cd", "")) != "":
+					s["comb"][kf] = true
+					_nota(s, "La carta giocata andrà in fondo al mazzo.")
 		"mano_nel_mazzo":
 			var gm = s["giocatori"][g]
 			for c in gm["mano"]:

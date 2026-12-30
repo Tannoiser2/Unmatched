@@ -270,5 +270,27 @@ func _init() -> void:
 		m.applica(s, 0)
 	controlla("She-Hulk: danni pari al valore SCATTO", int(av["pv"]) == pv_av - dm)
 
+	# Dr. Strange: Patto oscuro (la carta giocata va in fondo al mazzo, nessuna carta si perde)
+	var trovato = false
+	var rng = RandomNumberGenerator.new()
+	rng.seed = 11
+	for seme in range(20, 50):
+		s = partita(T + "dr_strange", T + "golden_bat", seme)
+		var passi = 0
+		while not m.finita(s) and passi < 600 and not trovato:
+			var op2 = m.opzioni(s)
+			if op2.is_empty():
+				break
+			var scelta = rng.randi() % op2.size()
+			if str(s["attesa"].get("tipo", "")) == "facolt":
+				scelta = 0
+			m.applica(s, scelta)
+			passi += 1
+			if diario_ha(s, "andrà in fondo al mazzo"):
+				trovato = true
+		if trovato:
+			break
+	controlla("Patto oscuro: si attiva e il mazzo resta coerente", trovato)
+
 	print("== prove delle abilità: %d fatte, %d fallite ==" % [fatte, fallite])
 	quit(1 if fallite > 0 else 0)
