@@ -45,6 +45,11 @@ static func carica() -> Dictionary:
 		if bool(cat["combattenti"][id].get("da_completare", false)):
 			cat["bozze"][id] = cat["combattenti"][id]
 			cat["combattenti"].erase(id)
+	# le plance rilevate dall'immagine e non ancora corrette a mano restano nascoste
+	for id in cat["mappe"].keys():
+		if bool(cat["mappe"][id].get("da_completare", false)):
+			cat["nascosti"]["mappe"][id] = cat["mappe"][id]
+			cat["mappe"].erase(id)
 	# i contenuti inventati per la prima versione non si scelgono più: restano solo per tutorial e prove
 	for tipo in ["combattenti", "mappe"]:
 		for id in cat[tipo].keys():
