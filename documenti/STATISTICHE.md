@@ -88,3 +88,15 @@ Il salto fra Principiante e Intermedio è netto. Fra Intermedio, Esperto e Maest
 | Tre giocatori, tutti contro tutti | 300 | 0 | 0 | 28,3 turni |
 
 Nel due contro due la squadra di chi comincia ha vinto il 60,3% delle partite.
+
+## Livelli dell'IA (tre livelli, confronto equo)
+
+Nel confronto fra livelli il simulatore scambia i livelli a metà partite e inverte l'ordine dei posti, così nessuno parte avvantaggiato (`livelli=a,b`).
+
+| Confronto | Risultato |
+| --- | --- |
+| Intermedio contro Principiante | circa 65% per l'Intermedio |
+| Maestro contro Principiante | circa 71% per il Maestro |
+| Maestro contro Intermedio | circa 55% per il Maestro |
+
+Il vecchio livello «Esperto» faceva 50,8% contro 49,2% con l'Intermedio su 240 partite: era equivalente ed è stato accorpato. Anche la messa a punto di 12 pesi di valutazione e di 10 parametri di gioco simulato ha dato solo rumore (± 3 punti), quindi non ha cambiato nulla. Per rendere la IA più forte restano la ricerca più profonda e l'apprendimento dai log scaricabili a fine partita.
