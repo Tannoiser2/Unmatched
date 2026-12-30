@@ -126,4 +126,5 @@ Restano parziali: Beowulf (la sua carta 02 non è «non annullabile», 03 e 11 n
 - Black Widow: la carta Il Protocollo Mosca entra nella mano iniziale (6 carte), chiave `mano_inizio_carta`.
 - Houdini (parziale): sullo scatto può piazzarsi in qualsiasi spazio (non distingue manovra/attacco).
 - Cloak & Dagger (parziale): con 2+ danni da combattimento l'avversario scarta 1 carta e si guadagna 1 azione (un'unica pedina, non due).
-- Lasciati a testo, per regole o dati mancanti: Ciri (carte Caos non marcate), Elektra (salute dopo la resurrezione non nota), Yennenga (serve una scelta durante il danno), Willow, Martian Invader, Pandora, Geralt, Jill Trent, Little Red (simboli del cestino), Loki, Daredevil, Spider-Man, Re Artù.
+- Yennenga: lo scudo di frecce apre una scelta quando subisce danno (nessuno o 1..N agli Arcieri). Willow (parziale): diventa Dark Willow quando lei o Tara subiscono danno, torna Willow a fine turno se adiacente a Tara; gli effetti delle carte Dark Willow non sono distinti.
+- Lasciati a testo: Ciri (carte Caos non marcate), Elektra (salute dopo la resurrezione non nota), Martian Invader, Pandora, Geralt, Jill Trent, Little Red (simboli del cestino), Loki, Daredevil, Spider-Man, Re Artù.

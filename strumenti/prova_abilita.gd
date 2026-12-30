@@ -340,5 +340,20 @@ func _init() -> void:
 	m._op(s, {"op": "segnalino_togli_tutti", "tipo": "intuizione"}, {"g": 0, "p": int(ero["id"])})
 	controlla("segnalini tolti", m._segn_conta(s, "intuizione") == 0)
 
+	s = partita(T + "yennenga", T + "golden_bat", 18)
+	var yen = m._eroe(s, 0)
+	var vp = int(yen["pv"])
+	m._danno(s, int(yen["id"]), 3, 1)
+	controlla("Yennenga: il danno apre la scelta dello scudo", str(s["pila"].back().get("t", "")) == "scudo")
+	s["attesa"] = {}
+	m._avanza(s)
+	controlla("lo scudo offre 'nessuno' + 1..N", s["attesa"]["opz"].size() >= 2)
+	m.applica(s, 1)
+	controlla("1 danno agli Arcieri, 2 a Yennenga", int(m._eroe(s, 0)["pv"]) == vp - 2)
+	s = partita(T + "willow", T + "golden_bat", 19)
+	controlla("Willow parte come Willow", str(s["giocatori"][0]["postura"]) == "willow")
+	m._danno(s, int(m._eroe(s, 0)["id"]), 1, 1)
+	controlla("subendo danno diventa Dark Willow", str(s["giocatori"][0]["postura"]) == "dark_willow")
+
 	print("== prove delle abilità: %d fatte, %d fallite ==" % [fatte, fallite])
 	quit(1 if fallite > 0 else 0)

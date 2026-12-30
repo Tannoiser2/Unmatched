@@ -548,6 +548,11 @@ func _passo(s: Dictionary) -> void:
 			if bool(f.get("opzionale", false)):
 				opz.append({"t": "no"})
 			_chiedi(s, int(f["g"]), "scegli_fx", opz, str(f.get("msg", "Scegli un effetto.")))
+		"scudo":
+			var opz_sc = [{"t": "scudo_no"}]
+			for k in range(1, int(f["max"]) + 1):
+				opz_sc.append({"t": "scudo_k", "k": k})
+			_chiedi(s, int(s["pedine"][int(f["p"])]["g"]), "scudo", opz_sc, "Assegnare danni agli Arcieri al posto di Yennenga?")
 		"scegli_nodo":
 			var opz = []
 			for n in f["nodi"]:
@@ -731,6 +736,19 @@ func _decidi(s: Dictionary, f: Dictionary, o: Dictionary) -> void:
 			if scelta_fx.has("costo"):
 				_ris_aggiungi(s, int(f["g"]), str(scelta_fx["costo"]["risorsa"]), -int(scelta_fx["costo"]["n"]))
 			_spingi_fx(s, scelta_fx["fai"], f["ctx"])
+		"scudo_no", "scudo_k":
+			s["pila"].pop_back()
+			var ky = int(o.get("k", 0)) if o["t"] == "scudo_k" else 0
+			var resto = int(f["n"]) - ky
+			for qid in f["arc"]:
+				while ky > 0 and viva(s["pedine"][qid]):
+					_danno(s, int(qid), 1, int(f["da"]))
+					ky -= 1
+			var pe = s["pedine"][int(f["p"])]
+			pe["_scudo_ok"] = true
+			if resto > 0:
+				_danno(s, int(f["p"]), resto, int(f["da"]))
+			pe["_scudo_ok"] = false
 		"nodo_segn":
 			s["pila"].pop_back()
 			_segn_metti(s, str(f["tipo"]), str(o["n"]))
@@ -1021,6 +1039,12 @@ func _cond(s: Dictionary, c: Dictionary, ctx: Dictionary) -> bool:
 				ok = su_io if chi_s == "io" else (su_av if chi_s == "avv" else (su_io or su_av))
 				if bool(v.get("assente", false)):
 					ok = not ok
+			"alleato_adiacente":
+				ok = false
+				if not p.is_empty() and viva(p):
+					for q in s["pedine"]:
+						if int(q["g"]) == int(p["g"]) and q["id"] != p["id"] and viva(q) and not q.get("riserva", false) and adiacenti(s, str(p["nodo"]), str(q["nodo"])):
+							ok = true
 			"segn_rango":
 				var nsg = _segn_conta(s, str(v["tipo"]))
 				ok = nsg >= int(v.get("min", 0)) and nsg <= int(v.get("max", 99))
@@ -1764,6 +1788,22 @@ func _danno(s: Dictionary, pid: int, n: int, da_g: int) -> void:
 	var p = s["pedine"][pid]
 	if not viva(p):
 		return
+	if p["tipo"] == "eroe" and not bool(p.get("_scudo_ok", false)):
+		for abs_ in def_comb(s, int(p["g"])).get("abilita", []):
+			if abs_.has("scudo_gregari"):
+				var arc = []
+				var tot = 0
+				for q in s["pedine"]:
+					if int(q["g"]) == int(p["g"]) and q["tipo"] != "eroe" and viva(q) and not q.get("riserva", false) \
+							and stessa_zona(s, str(p["nodo"]), str(q["nodo"])):
+						arc.append(int(q["id"]))
+						tot += int(q["pv"])
+				if not arc.is_empty():
+					s["pila"].append({"t": "scudo", "p": pid, "n": n, "da": da_g, "arc": arc, "max": min(n, tot)})
+					return
+	for abp in def_comb(s, int(p["g"])).get("abilita", []):
+		if abp.has("postura_su_danno"):
+			s["giocatori"][int(p["g"])]["postura"] = str(abp["postura_su_danno"])
 	p["pv"] = max(0, int(p["pv"]) - n)
 	if da_g >= 0:
 		s["stat"]["danni"][da_g] = int(s["stat"]["danni"][da_g]) + n

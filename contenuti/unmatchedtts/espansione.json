@@ -18043,8 +18043,8 @@
      "quando": "passiva",
      "fai": [],
      "testo": "Prima di pescare la mano iniziale, aggiungi alla mano la carta Il Protocollo Mosca; poi mescola il mazzo e pesca 5 carte: parti con 6 carte.",
-     "mano_inizio_carta": "_14",
-     "auto": "completa"
+     "auto": "completa",
+     "mano_inizio_carta": "_14"
     }
    ],
    "mazzo": [
@@ -18536,10 +18536,10 @@
       }
      ],
      "testo": "Quando fai manovra e fai SCATTO, puoi piazzare Houdini in qualsiasi spazio invece di muoverlo (Bess si muove normalmente).",
+     "auto": "parziale",
      "se": {
       "io_tipo": "eroe"
-     },
-     "auto": "parziale"
+     }
     }
    ],
    "mazzo": [
@@ -19429,7 +19429,9 @@
      "nome": "Scudo di frecce",
      "quando": "passiva",
      "fai": [],
-     "testo": "Quando Yennenga deve subire danni, puoi assegnare invece un qualsiasi numero di quei danni a uno o più Arcieri nella sua zona (non più danni della sua salute attuale)."
+     "testo": "Quando Yennenga deve subire danni, puoi assegnare invece un qualsiasi numero di quei danni a uno o più Arcieri nella sua zona (non più danni della sua salute attuale).",
+     "scudo_gregari": true,
+     "auto": "completa"
     }
    ],
    "mazzo": [
@@ -19815,9 +19817,21 @@
    "abilita": [
     {
      "nome": "Dark Willow",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Quando Willow o Tara subiscono danno, Willow diventa Dark Willow. Alla fine del tuo turno, se Dark Willow è adiacente a Tara, torna Willow."
+     "quando": "fine_turno",
+     "fai": [
+      {
+       "op": "postura",
+       "nome": "willow"
+      }
+     ],
+     "testo": "Quando Willow o Tara subiscono danno, Willow diventa Dark Willow. Alla fine del tuo turno, se Dark Willow è adiacente a Tara, torna Willow.",
+     "postura_su_danno": "dark_willow",
+     "se": {
+      "io_tipo": "eroe",
+      "postura": "dark_willow",
+      "alleato_adiacente": true
+     },
+     "auto": "parziale"
     }
    ],
    "mazzo": [
@@ -19878,7 +19892,8 @@
    "ritratto": "pedine/tara.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "postura_iniziale": "willow"
   },
   "unmatchedt_spike": {
    "nome": "Spike",

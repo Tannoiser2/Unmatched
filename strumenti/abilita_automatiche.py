@@ -83,6 +83,9 @@ A = {
         "fai": [fac("Piazzare Houdini in qualsiasi spazio?", [{"op": "piazza", "a": "io", "dove": "ovunque"}])]})},
     "cloak_dagger": {"Umbra e Rifrazione": ("parziale", {"quando": "dopo_attacco", "se": {**EROE, "danno_min": 2},
         "fai": [{"op": "scarta", "n": 1, "chi": "avv", "modo": "scelta"}, {"op": "azione", "n": 1}]})},
+    "yennenga": {"Scudo di frecce": ("completa", {"quando": "passiva", "scudo_gregari": True, "fai": []})},
+    "willow": {"Dark Willow": ("parziale", {"quando": "fine_turno", "postura_su_danno": "dark_willow",
+        "se": {**EROE, "postura": "dark_willow", "alleato_adiacente": True}, "fai": [{"op": "postura", "nome": "willow"}]})},
     "raptors": {"Branco": ("completa", {"quando": "attacca", "fai": [{"op": "valore", "n": 1, "per": "alleati_adiacenti"}]})},
     "sherlock_holmes": {"Mente imbattibile": ("parziale", {"quando": "passiva", "immune_annulla": True, "fai": []})},
     "wyatt_earp": {"Resa dei conti": ("completa", {"quando": "dopo_attacco", "se": {"vinto": True},
@@ -99,7 +102,7 @@ ACHILLE = [
     {"quando": "combattimento_vinto", "se": {**EROE, "gregari_max": 0}, "fai": [{"op": "pesca", "n": 1}]},
 ]
 RISERVA = {"sun_wukong": "Cloni"}
-POSTURA_INIZIALE = {"muhammad_ali": "farfalla", "moon_knight": "moon_knight", "dr_jekyll_mr_hyde": "jekyll", "alice": "grande"}
+POSTURA_INIZIALE = {"muhammad_ali": "farfalla", "moon_knight": "moon_knight", "dr_jekyll_mr_hyde": "jekyll", "willow": "willow", "alice": "grande"}
 
 d = json.load(open(PATH, encoding="utf-8"))
 fatte = {"completa": [], "parziale": []}
@@ -111,7 +114,7 @@ for k, c in d["combattenti"].items():
         if ab["nome"] not in A[key]:
             continue
         auto, campi = A[key][ab["nome"]]
-        for x in ("se", "riduci_danno", "immune_annulla", "extra", "portata", "postura", "attraversa", "ris_inizio", "ris_su_danno", "segn_inizio", "salto_segnalini", "mano_inizio_carta"):
+        for x in ("se", "riduci_danno", "immune_annulla", "extra", "portata", "postura", "attraversa", "ris_inizio", "ris_su_danno", "segn_inizio", "salto_segnalini", "mano_inizio_carta", "scudo_gregari", "postura_su_danno"):
             ab.pop(x, None)
         ab.update(campi)
         ab["auto"] = auto

@@ -151,6 +151,8 @@
     var n = { manovra: 'Manovra', fine_mov: 'Fine movimento', no: 'Non scarto', nessuna: 'Nessuna difesa', resta: 'Resta qui', si: 'Sì', no_fx: 'No', no_potenzia: 'Non potenziare' }[o.t];
     if (o.t === 'effetto') n = o.nome;
     if (o.t === 'quanti') n = 'Spendo ' + o.n;
+    if (o.t === 'scudo_no') n = 'Subisco tutto io';
+    if (o.t === 'scudo_k') n = o.k + ' agli Arcieri';
     if ((o.t === 'scarto' || o.t === 'vedi' || o.t === 'vedi_scarta' || o.t === 'lancia_carta') && stato.carte[o.s] && cat.carte[stato.carte[o.s]]) n = cat.carte[stato.carte[o.s]].nome;
     if (o.t === 'abilita') { var ab = cat.combattenti[stato.giocatori[posto].comb].abilita; n = ab[o.i] ? ab[o.i].nome : 'Abilità'; }
     return n || o.t;

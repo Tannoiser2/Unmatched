@@ -2,7 +2,7 @@
 
 Generato da `strumenti/copertura.py`. «Carte»: carte del mazzo con un testo, di cui il motore applica gli effetti da solo (le altre contano solo i valori). «Abilità»: automatica, parziale (una parte resta solo testo) o solo testo.
 
-Totali: abilità automatiche 31, parziali 15, solo testo 17. Carte con testo applicato in automatico: 848 su 1844 (copie nei mazzi).
+Totali: abilità automatiche 32, parziali 16, solo testo 15. Carte con testo applicato in automatico: 848 su 1844 (copie nei mazzi).
 
 | Combattente | Set | Carte | Abilità |
 |---|---|---|---|
@@ -71,7 +71,7 @@ Totali: abilità automatiche 31, parziali 15, solo testo 17. Carte con testo app
 | The Wayward Sisters | TTS | 0 su 0 | nessuna registrata |
 | Tomoe Gozen | TTS | 0 su 0 | nessuna registrata |
 | William Shakespeare | TTS | 0 su 0 | nessuna registrata |
-| Willow | TTS | 10 su 30 | Dark Willow: testo |
+| Willow | TTS | 10 su 30 | Dark Willow: parziale |
 | Winter Soldier | TTS | 7 su 30 | Lavaggio del cervello: completa |
 | Wyatt Earp | TTS | 10 su 27 | Resa dei conti: completa |
-| Yennenga | TTS | 0 su 30 | Scudo di frecce: testo |
+| Yennenga | TTS | 0 su 30 | Scudo di frecce: completa |

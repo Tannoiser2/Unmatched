@@ -469,6 +469,10 @@ func _nome_opzione(o: Dictionary) -> String:
 			return str(o["nome"])
 		"quanti":
 			return "Spendo %d" % int(o["n"])
+		"scudo_no":
+			return "Subisco tutto io"
+		"scudo_k":
+			return "%d agli Arcieri" % int(o["k"])
 		"scarto", "vedi", "vedi_scarta", "lancia_carta":
 			return m.def_carta(s, o["s"])["nome"]
 	return str(o["t"]).capitalize()
