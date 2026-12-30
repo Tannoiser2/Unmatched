@@ -1032,6 +1032,13 @@ func _cond(s: Dictionary, c: Dictionary, ctx: Dictionary) -> bool:
 				if not cb.is_empty():
 					cav = str(cb["cd"]) if ctx.get("lato", "") == "a" else str(cb["ca"])
 				ok = cav != "" and int(def_carta(s, cav).get("val", 0)) >= int(v)
+			"val_avv_is":
+				var cav2 = ""
+				if not cb.is_empty():
+					cav2 = str(cb["cd"]) if ctx.get("lato", "") == "a" else str(cb["ca"])
+				ok = cav2 != "" and int(def_carta(s, cav2).get("val", 0)) == int(v)
+			"avv_pv_min":
+				ok = not a.is_empty() and int(a["pv"]) >= int(v)
 			"su_segnalino":
 				var chi_s = str(v.get("chi", "io"))
 				var su_io = not p.is_empty() and viva(p) and segn_ha(s, str(v["tipo"]), str(p["nodo"]))

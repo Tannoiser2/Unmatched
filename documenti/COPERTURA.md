@@ -2,7 +2,7 @@
 
 Generato da `strumenti/copertura.py`. «Carte»: carte del mazzo con un testo, di cui il motore applica gli effetti da solo (le altre contano solo i valori). «Abilità»: automatica, parziale (una parte resta solo testo) o solo testo.
 
-Totali: abilità automatiche 32, parziali 16, solo testo 15. Carte con testo applicato in automatico: 848 su 1844 (copie nei mazzi).
+Totali: abilità automatiche 32, parziali 16, solo testo 15. Carte con testo applicato in automatico: 879 su 1844 (copie nei mazzi).
 
 | Combattente | Set | Carte | Abilità |
 |---|---|---|---|
@@ -35,7 +35,7 @@ Totali: abilità automatiche 32, parziali 16, solo testo 15. Carte con testo app
 | Dracula | TTS | 5 su 30 | Sete di sangue: completa |
 | Elektra | TTS | 0 su 18 | Resurrezione: testo |
 | Eredin | TTS | 6 su 30 | Re della Caccia Selvaggia: parziale |
-| Geralt di Rivia | TTS | 9 su 27 | Sempre preparato: testo |
+| Geralt di Rivia | TTS | 23 su 27 | Sempre preparato: testo |
 | Ghost Rider | TTS | 26 su 30 | Fuoco infernale: parziale |
 | Golden Bat | TTS | 26 su 26 | Il primo supereroe: completa |
 | Hamlet | TTS | 0 su 0 | nessuna registrata |
@@ -55,7 +55,7 @@ Totali: abilità automatiche 32, parziali 16, solo testo 15. Carte con testo app
 | Muhammad Ali | TTS | 9 su 31 | Un bellissimo montante: completa |
 | Nikola Tesla | TTS | 25 su 30 | Sovraccarico elettrico: parziale |
 | Oda Nobunaga | TTS | 9 su 31 | Maestro stratega: completa |
-| Pandora | TTS | 0 su 30 | Vaso di Pandora: testo |
+| Pandora | TTS | 17 su 30 | Vaso di Pandora: testo |
 | Philippa | TTS | 0 su 0 | nessuna registrata |
 | Raptor | TTS | 12 su 28 | Branco: completa |
 | Re Artù | TTS | 18 su 29 | Scatto del re: testo |

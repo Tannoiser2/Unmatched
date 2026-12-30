@@ -4117,13 +4117,19 @@
    "slancio": 3,
    "chi": "tutti",
    "testo": "IMMEDIATAMENTE: Annulla tutti gli effetti sulla carta del tuo avversario. DOPO IL COMBATTIMENTO: Pandora recupera 1 salute per ogni",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_pandora_00.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_471.dat"
+   "dorso": "dorsi/mazzo_471.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_pandora_01": {
    "nome": "Offerta agli dei",
@@ -4132,13 +4138,24 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "DURANTE IL COMBATTIMENTO: Puoi POTENZIARE questa carta. DOPO IL COMBATTIMENTO: Se hai vinto il combattimento, infliggi 2 danni al combattente avversario.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 2,
+     "a": "avv",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_pandora_01.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_471.dat"
+   "dorso": "dorsi/mazzo_471.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_pandora_02": {
    "nome": "Senno di poi",
@@ -4162,13 +4179,26 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Colloca iltuo combattente su un qualsiasi spazio. Ottieni lazione. .",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "piazza",
+     "a": "io",
+     "dove": "ovunque"
+    },
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_pandora_03.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_471.dat"
+   "dorso": "dorsi/mazzo_471.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_pandora_04": {
    "nome": "Finta",
@@ -4177,13 +4207,19 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "IMMEDIATAMENTE: Annulla tutti gli effetti sulla carta del tuo avversario.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_pandora_04.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_471.dat"
+   "dorso": "dorsi/mazzo_471.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_pandora_05": {
    "nome": "Crudeltà",
@@ -4192,13 +4228,22 @@
    "slancio": 2,
    "chi": "gregario",
    "testo": "DOPO IL COMBATTIMENTO: Il tuo avversario scarta ] carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "scarta",
+     "n": 1,
+     "chi": "avv",
+     "modo": "scelta"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_pandora_05.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_471.dat"
+   "dorso": "dorsi/mazzo_471.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_pandora_06": {
    "nome": "Guidata dal fato",
@@ -4252,13 +4297,21 @@
    "slancio": 2,
    "chi": "gregario",
    "testo": "DOPO IL COMBATTIMENTO: Infliggi 1 danno a ogni combattente adiacente al tuo combattente.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "nemici_adiacenti"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_pandora_09.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_471.dat"
+   "dorso": "dorsi/mazzo_471.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_pandora_10": {
    "nome": "Intervento divino",
@@ -4267,13 +4320,21 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "DOPO IL COMBATTIMENTO: Muovi Pandora di un massimo di 5 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 5,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_pandora_10.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_471.dat"
+   "dorso": "dorsi/mazzo_471.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_sherlock_holmes_00": {
    "nome": "La caccia è aperta",
@@ -14371,15 +14432,28 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Pesca 1 carta. Muovi Geralt fino a 3 spazi. IN CORSO: gli avversari non possono guadagnare azioni. Scarta questa carta alla fine del tuo turno se non hai attaccato.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "pesca",
+     "n": 1
+    },
+    {
+     "quando": "subito",
+     "op": "muovi",
+     "n": 3,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_geralt_of_rivia_00",
    "testo_en": "Draw 1 card. Move Geralt up to 3 spaces. Ongoing: Opponents can't gain actions. Discard this card at the end of your turn if you didn't attack.",
-   "nome_en": "Gear: Blizzard"
+   "nome_en": "Gear: Blizzard",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_geralt_of_rivia_01": {
    "nome": "Equipaggiamento: Armatura del Lupo Dimenticato",
@@ -14405,15 +14479,30 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Dopo il combattimento: guadagna 1 azione. Se il combattente avversario ha 8 o più salute, guadagna invece 2 azioni.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "azione",
+     "n": 1
+    },
+    {
+     "quando": "dopo",
+     "op": "azione",
+     "n": 1,
+     "se": {
+      "avv_pv_min": 8
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_geralt_of_rivia_02",
    "testo_en": "After combat: Gain 1 action. If the opposing fighter has 8 or more health, gain 2 actions instead.",
-   "nome_en": "Gear: Sword of Steel"
+   "nome_en": "Gear: Sword of Steel",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_geralt_of_rivia_03": {
    "nome": "Sensi da witcher",
@@ -14495,15 +14584,23 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Immediatamente: il combattente avversario non può lasciare il proprio spazio in questo turno. Dopo il combattimento: muovi Geralt fino a 2 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_geralt_of_rivia_06",
    "testo_en": "Immediately: The opposing fighter cannot leave their space this turn. After combat: Move Geralt up to 2 spaces.",
-   "nome_en": "Yrden"
+   "nome_en": "Yrden",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_geralt_of_rivia_07": {
    "nome": "Contrattacco",
@@ -14512,15 +14609,23 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Dopo il combattimento: scegli uno: infliggi 1 danno a un combattente adiacente; Geralt scambia di posto con un combattente adiacente.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "scelta_nemico_adiacente"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_geralt_of_rivia_07",
    "testo_en": "After combat: Choose one: deal 1 damage to an adjacent fighter; Geralt swaps spaces with an adjacent fighter.",
-   "nome_en": "Riposte"
+   "nome_en": "Riposte",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_geralt_of_rivia_08": {
    "nome": "Lacerare",
@@ -14553,15 +14658,57 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Dopo il combattimento: se il valore stampato della carta dell'avversario è... 2: puoi pescare 1 carta; 3: infliggi 1 danno al combattente avversario; 4: l'avversario scarta 1 carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "scegli_fx",
+     "chiave": "ge9",
+     "msg": "Pescare 1 carta (valore stampato 2)?",
+     "opzionale": true,
+     "opzioni": [
+      {
+       "nome": "Pesca 1",
+       "fai": [
+        {
+         "op": "pesca",
+         "n": 1
+        }
+       ]
+      }
+     ],
+     "se": {
+      "val_avv_is": 2
+     }
+    },
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "avv",
+     "se": {
+      "val_avv_is": 3
+     }
+    },
+    {
+     "quando": "dopo",
+     "op": "scarta",
+     "n": 1,
+     "chi": "avv",
+     "modo": "scelta",
+     "se": {
+      "val_avv_is": 4
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_geralt_of_rivia_09",
    "testo_en": "After combat: If the printed value of your opponent's card is... 2: you may draw 1 card; 3: deal 1 damage to the opposing fighter; 4: your opponent discards 1 card.",
-   "nome_en": "Disciplined Duelist"
+   "nome_en": "Disciplined Duelist",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_geralt_of_rivia_10": {
    "nome": "Accidenti, sei brutto",
@@ -14587,15 +14734,23 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Dopo il combattimento: infliggi 2 danni al combattente avversario e 1 danno a ogni altro combattente adiacente a Geralt.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 2,
+     "a": "avv"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_geralt_of_rivia_11",
    "testo_en": "After combat: Deal 2 damage to the opposing fighter and 1 damage to each other fighter adjacent to Geralt.",
-   "nome_en": "Igni"
+   "nome_en": "Igni",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_martian_invader_00": {
    "nome": "Raggio gravitonico",

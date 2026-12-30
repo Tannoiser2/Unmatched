@@ -75,12 +75,30 @@ FX.update({
                 {"quando": "dopo", "op": "scarta", "n": 1, "chi": "avv", "modo": "caso", "se": su(SC, "io")}],
 })
 
+FX.update({
+ "geralt_of_rivia_00": [{"quando": "subito", "op": "pesca", "n": 1}, {"quando": "subito", "op": "muovi", "n": 3, "a": "io"}],
+ "geralt_of_rivia_02": [{"quando": "dopo", "op": "azione", "n": 1}, {"quando": "dopo", "op": "azione", "n": 1, "se": {"avv_pv_min": 8}}],
+ "geralt_of_rivia_06": [{"quando": "dopo", "op": "muovi", "n": 2, "a": "io"}],
+ "geralt_of_rivia_07": [{"quando": "dopo", "op": "danno", "n": 1, "a": "scelta_nemico_adiacente"}],
+ "geralt_of_rivia_09": [opz("dopo", "ge9", "Pescare 1 carta (valore stampato 2)?", [{"nome": "Pesca 1", "fai": [{"op": "pesca", "n": 1}]}]) | {"se": {"val_avv_is": 2}},
+                        {"quando": "dopo", "op": "danno", "n": 1, "a": "avv", "se": {"val_avv_is": 3}},
+                        {"quando": "dopo", "op": "scarta", "n": 1, "chi": "avv", "modo": "scelta", "se": {"val_avv_is": 4}}],
+ "geralt_of_rivia_11": [{"quando": "dopo", "op": "danno", "n": 2, "a": "avv"}],
+ "pandora_00": [{"quando": "subito", "op": "annulla"}],
+ "pandora_01": [{"quando": "dopo", "op": "danno", "n": 2, "a": "avv", "se": {"vinto": True}}],
+ "pandora_03": [{"quando": "gioco", "op": "piazza", "a": "io", "dove": "ovunque"}, {"quando": "gioco", "op": "azione", "n": 1}],
+ "pandora_04": [{"quando": "subito", "op": "annulla"}],
+ "pandora_05": [{"quando": "dopo", "op": "scarta", "n": 1, "chi": "avv", "modo": "scelta"}],
+ "pandora_09": [{"quando": "dopo", "op": "danno", "n": 1, "a": "nemici_adiacenti"}],
+ "pandora_10": [{"quando": "dopo", "op": "muovi", "n": 5, "a": "io"}],
+})
+
 if __name__ == "__main__":
     path = next((a for a in sys.argv[1:] if not a.startswith("--")), "contenuti/unmatchedtts/espansione.json")
     d = json.load(open(path, encoding="utf-8"))
     n = 0
     for k, fx in FX.items():
-        c = d["carte"].get("unmatchedt_en_" + k)
+        c = d["carte"].get("unmatchedt_en_" + k) or d["carte"].get("unmatchedt_it_" + k)
         if c is None: print("manca", k); continue
         c["fx"] = json.loads(json.dumps(fx)); c["solo_valori"] = False; c["effetti_a_mano"] = True; n += 1
     json.dump(d, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
