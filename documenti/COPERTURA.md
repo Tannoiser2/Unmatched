@@ -2,12 +2,12 @@
 
 Generato da `strumenti/copertura.py`. «Carte»: carte del mazzo con un testo, di cui il motore applica gli effetti da solo (le altre contano solo i valori). «Abilità»: automatica, parziale (una parte resta solo testo) o solo testo.
 
-Totali: abilità automatiche 24, parziali 7, solo testo 32. Carte con testo applicato in automatico: 734 su 1844 (copie nei mazzi).
+Totali: abilità automatiche 27, parziali 8, solo testo 28. Carte con testo applicato in automatico: 745 su 1844 (copie nei mazzi).
 
 | Combattente | Set | Carte | Abilità |
 |---|---|---|---|
 | Achille | TTS | 3 su 30 | Patroclo: parziale |
-| Alice | TTS | 14 su 30 | Grande e piccola: parziale |
+| Alice | TTS | 25 su 30 | Grande e piccola: parziale |
 | Angel | TTS | 20 su 27 | Redenzione: completa |
 | Annie Christmas | TTS | 7 su 30 | Collana di perle: completa |
 | Barbanera | TTS | 0 su 30 | Da corsaro a pirata: testo |
@@ -57,11 +57,11 @@ Totali: abilità automatiche 24, parziali 7, solo testo 32. Carte con testo appl
 | Oda Nobunaga | TTS | 9 su 31 | Maestro stratega: completa |
 | Pandora | TTS | 0 su 30 | Vaso di Pandora: testo |
 | Philippa | TTS | 0 su 0 | nessuna registrata |
-| Raptor | TTS | 12 su 28 | Branco: testo |
+| Raptor | TTS | 12 su 28 | Branco: completa |
 | Re Artù | TTS | 18 su 29 | Scatto del re: testo |
 | Robin Hood | TTS | 13 su 27 | Tiro e fuga: completa |
-| She-Hulk | TTS | 2 su 30 | Lancia qualcosa: testo |
-| Sherlock Holmes | TTS | 5 su 28 | Mente imbattibile: testo |
+| She-Hulk | TTS | 2 su 30 | Lancia qualcosa: completa |
+| Sherlock Holmes | TTS | 5 su 28 | Mente imbattibile: parziale |
 | Sinbad | TTS | 30 su 30 | Viaggi: testo |
 | Spider-Man | TTS | 30 su 30 | Senso di ragno: testo |
 | Spike | TTS | 10 su 30 | Ombre: testo |
@@ -73,5 +73,5 @@ Totali: abilità automatiche 24, parziali 7, solo testo 32. Carte con testo appl
 | William Shakespeare | TTS | 0 su 0 | nessuna registrata |
 | Willow | TTS | 10 su 30 | Dark Willow: testo |
 | Winter Soldier | TTS | 7 su 30 | Lavaggio del cervello: completa |
-| Wyatt Earp | TTS | 10 su 27 | Resa dei conti: testo |
+| Wyatt Earp | TTS | 10 su 27 | Resa dei conti: completa |
 | Yennenga | TTS | 0 su 30 | Scudo di frecce: testo |

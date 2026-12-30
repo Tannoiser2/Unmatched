@@ -230,5 +230,45 @@ func _init() -> void:
 	m._op(s, {"op": "postura", "a": "ciclo", "fra": ["grande", "piccola"]}, {"g": 0, "p": 0})
 	controlla("cambia taglia: piccola", str(s["giocatori"][0]["postura"]) == "piccola")
 
+	# Wyatt Earp: scelta di un effetto, mai lo stesso due volte nel turno
+	s = partita(T + "wyatt_earp", T + "golden_bat", 8)
+	s["attesa"] = {}
+	var op_resa = {"op": "scegli_fx", "chiave": "resa", "opzioni": [
+		{"nome": "A", "fai": [{"op": "pesca", "n": 1}]}, {"nome": "B", "fai": [{"op": "azione", "n": 1}]}, {"nome": "C", "fai": []}]}
+	var mano_w = s["giocatori"][0]["mano"].size()
+	m._op(s, op_resa, {"g": 0, "p": 0})
+	m._avanza(s)
+	controlla("Resa dei conti: 3 effetti da scegliere", str(s["attesa"].get("tipo", "")) == "scegli_fx" and s["attesa"]["opz"].size() == 3)
+	m.applica(s, 0)
+	controlla("l'effetto scelto viene applicato (pesca)", s["giocatori"][0]["mano"].size() == mano_w + 1)
+	s["attesa"] = {}
+	m._op(s, op_resa, {"g": 0, "p": 0})
+	m._avanza(s)
+	controlla("lo stesso effetto non si ripete nel turno", s["attesa"]["opz"].size() == 2)
+
+	# She-Hulk: scarta una carta per danni pari al suo SCATTO
+	s = partita(T + "she_hulk", T + "golden_bat", 9)
+	s["attesa"] = {}
+	var sh = m._eroe(s, 0)
+	var av = m._eroe(s, 1)
+	var zz = null
+	for n1 in m.mappa(s)["nodi"]:
+		if zz == null and m.stessa_zona(s, str(sh["nodo"]), n1) and n1 != str(sh["nodo"]):
+			zz = n1
+	for p in s["pedine"]:
+		if p != av and p != sh and str(p["nodo"]) == str(zz):
+			p["nodo"] = "x_" + str(p["id"])
+	av["nodo"] = zz
+	var pv_av = int(av["pv"])
+	m._op(s, {"op": "lancia"}, {"g": 0, "p": int(sh["id"]), "avv": int(av["id"])})
+	m._avanza(s)
+	controlla("She-Hulk: scelta della carta da scagliare", str(s["attesa"].get("tipo", "")) == "lancia")
+	var cart = str(s["attesa"]["opz"][0]["s"])
+	var dm = int(m.def_carta(s, cart).get("slancio", 0))
+	m.applica(s, 0)
+	if dm > 0 and str(s["attesa"].get("tipo", "")) == "bersaglio":
+		m.applica(s, 0)
+	controlla("She-Hulk: danni pari al valore SCATTO", int(av["pv"]) == pv_av - dm)
+
 	print("== prove delle abilità: %d fatte, %d fallite ==" % [fatte, fallite])
 	quit(1 if fallite > 0 else 0)

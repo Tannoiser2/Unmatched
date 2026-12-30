@@ -386,6 +386,7 @@ func _passo(s: Dictionary) -> void:
 			s["turno"]["vinti"] = {}
 			s["turno"]["fermi"] = false
 			s["turno"]["no_pesca"] = []
+			s["turno"]["usati"] = {}
 			s["giocatori"][g]["abil_usata"] = false
 			_scadi(s, g, "inizio")
 			_nota(s, "Turno di %s." % s["giocatori"][g]["nome"])
@@ -509,6 +510,30 @@ func _passo(s: Dictionary) -> void:
 				s["pila"].pop_back()
 				return
 			_chiedi(s, g, "scegli_scarto", opz, "Scegli una carta dai tuoi scarti.")
+		"scegli_fx":
+			var usati = s["turno"].get("usati", {}).get(str(f["chiave"]), [])
+			var opz = []
+			for k in f["opzioni"].size():
+				if not (k in usati):
+					opz.append({"t": "effetto", "i": k, "nome": str(f["opzioni"][k]["nome"])})
+			if opz.is_empty():
+				s["pila"].pop_back()
+				return
+			_chiedi(s, int(f["g"]), "scegli_fx", opz, "Scegli un effetto.")
+		"lancia":
+			var opz = []
+			var viste = {}
+			for c in s["giocatori"][int(f["g"])]["mano"]:
+				var d = s["carte"][c]
+				if viste.has(d):
+					continue
+				viste[d] = true
+				opz.append({"t": "lancia_carta", "s": c})
+			if opz.is_empty():
+				s["pila"].pop_back()
+				return
+			opz.append({"t": "no"})
+			_chiedi(s, int(f["g"]), "lancia", opz, "Scarta una carta per infliggere danni pari al suo valore SCATTO?")
 		"guarda":
 			var da = int(f["da"])
 			var opz = []
@@ -654,6 +679,24 @@ func _decidi(s: Dictionary, f: Dictionary, o: Dictionary) -> void:
 			else:
 				gg["mano"].append(o["s"])
 				_nota(s, "%s riprende %s dagli scarti." % [gg["nome"], def_carta(s, o["s"])["nome"]])
+		"effetto":
+			s["pila"].pop_back()
+			var us = s["turno"].get("usati", {})
+			var lst = us.get(str(f["chiave"]), [])
+			lst.append(int(o["i"]))
+			us[str(f["chiave"])] = lst
+			s["turno"]["usati"] = us
+			_nota(s, "%s sceglie: %s." % [s["giocatori"][int(f["g"])]["nome"], str(o["nome"])])
+			_spingi_fx(s, f["opzioni"][int(o["i"])]["fai"], f["ctx"])
+		"lancia_carta":
+			s["pila"].pop_back()
+			var gl = int(f["g"])
+			var dl = def_carta(s, o["s"])
+			var dmg = int(dl.get("slancio", 0))
+			_scarta(s, gl, o["s"])
+			_nota(s, "%s scaglia %s: %d danni." % [s["giocatori"][gl]["nome"], dl["nome"], dmg])
+			if dmg > 0:
+				_spingi_fx(s, [{"op": "danno", "n": dmg, "a": "scelta_nemico_zona"}], f["ctx"])
 		"vedi":
 			s["pila"].pop_back()
 		"vedi_scarta":
@@ -1088,6 +1131,10 @@ func _op(s: Dictionary, op: Dictionary, ctx: Dictionary) -> void:
 				_nota(s, "%s riprende una carta a caso dagli scarti." % gg2["nome"])
 			else:
 				s["pila"].append({"t": "scegli_scarto", "g": g, "dove": str(op.get("dove", "mano")), "filtro": str(op.get("filtro", ""))})
+		"scegli_fx":
+			s["pila"].append({"t": "scegli_fx", "g": g, "chiave": str(op.get("chiave", "")), "opzioni": op.get("opzioni", []), "ctx": ctx})
+		"lancia":
+			s["pila"].append({"t": "lancia", "g": g, "ctx": ctx})
 		"da_boost":
 			var av2 = _g_avv(s, ctx)
 			var mio = s["giocatori"][g]

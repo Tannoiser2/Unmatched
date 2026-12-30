@@ -54,6 +54,14 @@ A = {
         "extra": [{"quando": "dopo_manovra", "se": {**EROE, "postura": "hyde"}, "fai": [{"op": "danno", "n": 1, "a": "io"}]}]})},
     "alice": {"Grande e piccola": ("parziale", {"quando": "attacca", "se": {**EROE, "postura": "grande"}, "fai": [{"op": "valore", "n": 2}],
         "extra": [{"quando": "difende", "se": {**EROE, "postura": "piccola"}, "fai": [{"op": "valore", "n": 1}]}]})},
+    "raptors": {"Branco": ("completa", {"quando": "attacca", "fai": [{"op": "valore", "n": 1, "per": "alleati_adiacenti"}]})},
+    "sherlock_holmes": {"Mente imbattibile": ("parziale", {"quando": "passiva", "immune_annulla": True, "fai": []})},
+    "wyatt_earp": {"Resa dei conti": ("completa", {"quando": "dopo_attacco", "se": {"vinto": True},
+        "fai": [{"op": "scegli_fx", "chiave": "resa_dei_conti", "opzioni": [
+            {"nome": "Pesca 1 carta", "fai": [{"op": "pesca", "n": 1}]},
+            {"nome": "1 azione gratuita", "fai": [{"op": "azione", "n": 1}]},
+            {"nome": "Muovi di 1 spazio", "fai": [{"op": "muovi", "n": 1, "a": "io"}]}]}]})},
+    "she_hulk": {"Lancia qualcosa": ("completa", {"quando": "inizio_turno", "se": {"mano_min": 1, "nemico_zona": True}, "fai": [{"op": "lancia"}]})},
     "winter_soldier": {"Lavaggio del cervello": ("completa", {"quando": "passiva", "immune_annulla": True, "fai": []})},
 }
 # Achille ha due effetti diversi in due momenti: si spezzano in due abilità tecniche

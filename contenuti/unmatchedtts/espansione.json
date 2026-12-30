@@ -16681,9 +16681,18 @@
    "abilita": [
     {
      "nome": "Lancia qualcosa",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "All'inizio del tuo turno puoi scartare una carta per infliggere danni pari al suo valore SCATTO a un combattente nella tua zona."
+     "quando": "inizio_turno",
+     "fai": [
+      {
+       "op": "lancia"
+      }
+     ],
+     "testo": "All'inizio del tuo turno puoi scartare una carta per infliggere danni pari al suo valore SCATTO a un combattente nella tua zona.",
+     "se": {
+      "mano_min": 1,
+      "nemico_zona": true
+     },
+     "auto": "completa"
     }
    ],
    "mazzo": [
@@ -19547,7 +19556,9 @@
      "nome": "Mente imbattibile",
      "quando": "passiva",
      "fai": [],
-     "testo": "Gli effetti su Holmes e Dr. Watson non possono essere cancellati da un avversario. Gli effetti su carte CHIUNQUE possono essere cancellati."
+     "testo": "Gli effetti su Holmes e Dr. Watson non possono essere cancellati da un avversario. Gli effetti su carte CHIUNQUE possono essere cancellati.",
+     "immune_annulla": true,
+     "auto": "parziale"
     }
    ],
    "mazzo": [
@@ -19636,9 +19647,16 @@
    "abilita": [
     {
      "nome": "Branco",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "I Raptor aggiungono 1 al valore dei loro attacchi per ogni altro tuo Raptor adiacente al difensore."
+     "quando": "attacca",
+     "fai": [
+      {
+       "op": "valore",
+       "n": 1,
+       "per": "alleati_adiacenti"
+      }
+     ],
+     "testo": "I Raptor aggiungono 1 al valore dei loro attacchi per ogni altro tuo Raptor adiacente al difensore.",
+     "auto": "completa"
     }
    ],
    "mazzo": [
@@ -20741,9 +20759,48 @@
    "abilita": [
     {
      "nome": "Resa dei conti",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Dopo che attacchi e vinci il combattimento, scegli un effetto (non lo stesso due volte nello stesso turno): pesca 1 carta; guadagna 1 azione gratuita per attaccare; muovi il tuo combattente di 1 spazio."
+     "quando": "dopo_attacco",
+     "fai": [
+      {
+       "op": "scegli_fx",
+       "chiave": "resa_dei_conti",
+       "opzioni": [
+        {
+         "nome": "Pesca 1 carta",
+         "fai": [
+          {
+           "op": "pesca",
+           "n": 1
+          }
+         ]
+        },
+        {
+         "nome": "1 azione gratuita",
+         "fai": [
+          {
+           "op": "azione",
+           "n": 1
+          }
+         ]
+        },
+        {
+         "nome": "Muovi di 1 spazio",
+         "fai": [
+          {
+           "op": "muovi",
+           "n": 1,
+           "a": "io"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "testo": "Dopo che attacchi e vinci il combattimento, scegli un effetto (non lo stesso due volte nello stesso turno): pesca 1 carta; guadagna 1 azione gratuita per attaccare; muovi il tuo combattente di 1 spazio.",
+     "se": {
+      "vinto": true
+     },
+     "auto": "completa"
     }
    ],
    "mazzo": [
