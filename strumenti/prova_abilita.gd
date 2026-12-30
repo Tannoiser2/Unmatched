@@ -318,5 +318,13 @@ func _init() -> void:
 	s = partita(T + "nikola_tesla", T + "golden_bat", 14)
 	controlla("Tesla comincia con 1 bobina", int(s["giocatori"][0]["ris"].get("bobine", 0)) == 1)
 
+	s = partita(T + "blackbeard", T + "golden_bat", 15)
+	controlla("Barbanera comincia con 2 dobloni", int(s["giocatori"][0]["ris"].get("dobloni", 0)) == 2)
+	m._danno(s, int(m._eroe(s, 0)["id"]), 2, 1)
+	controlla("subendo danno paga 1 doblone", int(s["giocatori"][0]["ris"]["dobloni"]) == 1)
+	for _k in 3:
+		m._danno(s, int(m._eroe(s, 0)["id"]), 1, 1)
+	controlla("i dobloni non vanno sotto zero", int(s["giocatori"][0]["ris"]["dobloni"]) == 0)
+
 	print("== prove delle abilità: %d fatte, %d fallite ==" % [fatte, fallite])
 	quit(1 if fallite > 0 else 0)

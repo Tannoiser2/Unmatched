@@ -2,7 +2,7 @@
 
 Generato da `strumenti/copertura.py`. «Carte»: carte del mazzo con un testo, di cui il motore applica gli effetti da solo (le altre contano solo i valori). «Abilità»: automatica, parziale (una parte resta solo testo) o solo testo.
 
-Totali: abilità automatiche 28, parziali 11, solo testo 24. Carte con testo applicato in automatico: 807 su 1844 (copie nei mazzi).
+Totali: abilità automatiche 28, parziali 12, solo testo 23. Carte con testo applicato in automatico: 807 su 1844 (copie nei mazzi).
 
 | Combattente | Set | Carte | Abilità |
 |---|---|---|---|
@@ -10,7 +10,7 @@ Totali: abilità automatiche 28, parziali 11, solo testo 24. Carte con testo app
 | Alice | TTS | 25 su 30 | Grande e piccola: parziale |
 | Angel | TTS | 20 su 27 | Redenzione: completa |
 | Annie Christmas | TTS | 7 su 30 | Collana di perle: completa |
-| Barbanera | TTS | 0 su 30 | Da corsaro a pirata: testo |
+| Barbanera | TTS | 0 su 30 | Da corsaro a pirata: parziale |
 | Beowulf | TTS | 19 su 30 | Furia: parziale |
 | Bigfoot | TTS | 19 su 27 | Solitario: completa |
 | Black Panther | TTS | 15 su 30 | Tuta di vibranio: parziale |

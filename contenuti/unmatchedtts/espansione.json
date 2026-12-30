@@ -15709,9 +15709,46 @@
    "abilita": [
     {
      "nome": "Da corsaro a pirata",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Inizi la partita con 1 doblone sullo Scrigno e gli altri 2 in tuo possesso. All'inizio del tuo turno puoi pagare 1 doblone per ottenere 1 azione. Quando Barbanera subisce danni da combattimento, paga 1 doblone."
+     "quando": "inizio_turno",
+     "fai": [
+      {
+       "op": "scegli_fx",
+       "chiave": "dobl",
+       "msg": "Pagare 1 doblone per ottenere 1 azione?",
+       "opzionale": true,
+       "opzioni": [
+        {
+         "nome": "Paga 1 doblone: 1 azione",
+         "costo": {
+          "risorsa": "dobloni",
+          "n": 1
+         },
+         "fai": [
+          {
+           "op": "azione",
+           "n": 1
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "testo": "Inizi la partita con 1 doblone sullo Scrigno e gli altri 2 in tuo possesso. All'inizio del tuo turno puoi pagare 1 doblone per ottenere 1 azione. Quando Barbanera subisce danni da combattimento, paga 1 doblone.",
+     "ris_inizio": {
+      "dobloni": 2
+     },
+     "ris_su_danno": {
+      "risorsa": "dobloni",
+      "n": -1,
+      "max": 99
+     },
+     "se": {
+      "ris_min": {
+       "risorsa": "dobloni",
+       "n": 1
+      }
+     },
+     "auto": "parziale"
     }
    ],
    "mazzo": [
@@ -16992,6 +17029,7 @@
       }
      ],
      "testo": "Comincia con 1 bobina carica; alla fine del tuo turno carica 1 bobina. All'inizio del tuo turno, se entrambe le bobine sono cariche, infliggi 1 danno a ogni combattente avversario adiacente a Tesla e spostalo di 1 spazio.",
+     "auto": "parziale",
      "ris_inizio": {
       "bobine": 1
      },
@@ -17013,8 +17051,7 @@
         }
        ]
       }
-     ],
-     "auto": "parziale"
+     ]
     }
    ],
    "mazzo": [
@@ -18718,10 +18755,10 @@
      "quando": "passiva",
      "fai": [],
      "testo": "Ghost Rider comincia con 5 Fuoco infernale. Quando fai manovra puoi spenderne 1: il movimento di Ghost Rider diventa 4, può attraversare combattenti avversari e infligge 1 danno a ciascuno di quelli attraversati.",
+     "auto": "parziale",
      "ris_inizio": {
       "fuoco": 5
-     },
-     "auto": "parziale"
+     }
     }
    ],
    "mazzo": [
@@ -19309,6 +19346,7 @@
      "quando": "passiva",
      "fai": [],
      "testo": "Beowulf comincia con 1 Furia. Quando subisce danno guadagna 1 Furia, fino a un massimo di 3.",
+     "auto": "parziale",
      "ris_inizio": {
       "furia": 1
      },
@@ -19316,8 +19354,7 @@
       "risorsa": "furia",
       "n": 1,
       "max": 3
-     },
-     "auto": "parziale"
+     }
     }
    ],
    "mazzo": [

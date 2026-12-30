@@ -109,3 +109,9 @@ Meccaniche nuove nel motore, tutte con prove in `strumenti/prova_abilita.gd`:
 - `pesca` con `fino_a`, bersaglio `scelta_qualsiasi`, `mano_nel_mazzo`, postura `ciclo` per «Cambia taglia».
 
 Ancora senza automazione: le abilità con risorse o segnalini (Beowulf, Blackbeard, Tesla, Spike, Uomo Invisibile, Mothman, Invasore Marziano, Ghost Rider, Sattler, Little Red), quelle con equipaggiamento o carte non nel modulo (Geralt, Black Widow, Jill Trent) e le 8 figure senza testo dell'abilità (servono i cartoncini). Il tocco sulla mappa è provato con eventi simulati, non su un iPad vero.
+
+### Risorse (31 dicembre)
+
+Nel motore ogni giocatore ha ora un contenitore di risorse (`ris`), mostrato nel pannello insieme alla postura: Furia di Beowulf (massimo 3, cresce subendo danno), Fuoco infernale di Ghost Rider (comincia a 5), bobine di Tesla (si caricano a fine turno), dobloni di Barbanera (pagano un'azione, si perdono subendo danno). Operazioni nuove: `ris_guadagna`, `ris_imposta`, `spendi_quanti` (si sceglie quante spenderne), `scegli_fx` con costo e opzione di rinuncia, condizione `ris_min`, valore per risorsa e per valore stampato della carta avversaria. Le 23 carte relative sono scritte a mano in `strumenti/carte_a_mano.py`.
+
+Restano parziali: Beowulf (la sua carta 02 non è «non annullabile», 03 e 11 non sono fatte), Ghost Rider (il movimento 4 attraverso i nemici con danno, la carta 02 e la 10), Tesla (lo spostamento di 1 spazio all'inizio del turno, la 06 non ignora il valore, la 08), Barbanera (il doblone sullo Scrigno non è modellato e perde un doblone a ogni danno, non solo da combattimento).
