@@ -72,7 +72,7 @@
       if (st === 'lobby') {
         fase = 'sala'; stato = null; cat = null;
         A.db('GET', stanza, 'cfg', null, function (ok2, c) {
-          try { cfg = c ? JSON.parse(c) : cfg; } catch (e) { }
+          try { cfg = c ? JSON.parse(c) : cfg; if (cfg && cfg.comb) cfg.comb.forEach(function (k) { if (!k.colore) k.colore = '#557799'; if (!k.dif) k.dif = 2; if (!k.stile) k.stile = ''; }); } catch (e) { }
           A.db('GET', stanza, 'seats', null, function (ok3, s) { posti = normalizza(s); A.db('GET', stanza, 'open', null, function (ok4, ap) { var lista = []; if (ap) for (var k in ap) lista.push(+ap[k]); mostraSala(lista); dopo(1500); }); });
         });
       } else {
@@ -106,13 +106,24 @@
     pagina.appendChild(el('p', 'Sei al posto ' + (posto + 1) + '. Scegli il tuo combattente: il duello parte dal tavolo.', 'centro'));
     var box = el('div'); box.className = 'centro'; pagina.appendChild(box);
     var scelto = null;
-    for (var j = 0; j < cfg.comb.length && j < 8; j++) (function (c) {
-      var b = el('button', c.nome.split(',')[0], 'comb' + (c.id === comb ? ' scelto' : ''));
-      b.style.borderColor = c.colore;
-      b.onclick = function () { comb = c.id; siedi(posto); mostraSala(aperti); };
-      box.appendChild(b);
-      if (c.id === comb) scelto = c;
-    })(cfg.comb[j]);
+    if (cfg.comb.length <= 8) {
+      for (var j = 0; j < cfg.comb.length; j++) (function (c) {
+        var b = el('button', c.nome.split(',')[0], 'comb' + (c.id === comb ? ' scelto' : ''));
+        b.style.borderColor = c.colore;
+        b.onclick = function () { comb = c.id; siedi(posto); mostraSala(aperti); };
+        box.appendChild(b);
+        if (c.id === comb) scelto = c;
+      })(cfg.comb[j]);
+    } else {
+      // molti combattenti: un elenco a discesa, in ordine alfabetico
+      var elenco = cfg.comb.slice().sort(function (a, b) { return a.nome.localeCompare(b.nome); });
+      var sc = document.createElement('select'); sc.className = 'comb';
+      sc.style.cssText = 'width:86%;font-size:20px;padding:10px;background:#0f0d12;color:#f0e2c0;border:2px solid #8a6a2a;border-radius:10px;font-family:inherit';
+      var vuoto = document.createElement('option'); vuoto.value = ''; vuoto.textContent = 'Scegli il combattente'; sc.appendChild(vuoto);
+      elenco.forEach(function (c) { var o = document.createElement('option'); o.value = c.id; o.textContent = c.nome.split(',')[0]; if (c.id === comb) { o.selected = true; scelto = c; } sc.appendChild(o); });
+      sc.onchange = function () { if (sc.value) { comb = sc.value; siedi(posto); mostraSala(aperti); } };
+      box.appendChild(sc);
+    }
     if (scelto) pagina.appendChild(el('p', scelto.stile + ' Difficoltà ' + scelto.dif + ' su 3.'));
     else pagina.appendChild(el('p', 'Se non scegli, giocherai il combattente indicato sul tavolo.', 'centro'));
   }

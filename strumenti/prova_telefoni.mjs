@@ -12,7 +12,8 @@ console.log('stanza', stanza);
 const R = (uid, p) => `${FB}/arena/rooms/${stanza}${p ? '/' + p : ''}.json?auth=${uid}`;
 const esiti = { mosse: [0, 0], rifiutate_giuste: 0, errori: [] };
 const tel = [];
-for (let i = 0; i < 2; i++) { const u = (await j('POST', FB + '/aut/accounts:signUp', {})).d.localId; tel.push({ uid: u, posto: i, comb: ['corvo', 'riva'][i] }); }
+const ospite = (await j('GET', `${FB}/arena/rooms/${stanza}/host.json?auth=x`)).d;
+for (let i = 0; i < 2; i++) { let u = (await j('POST', FB + '/aut/accounts:signUp', {})).d.localId; while (u === ospite) u = (await j('POST', FB + '/aut/accounts:signUp', {})).d.localId; tel.push({ uid: u, posto: i, comb: ['unmatchedt_spider_man', 'unmatchedt_golden_bat'][i] }); }
 for (const t of tel) { const r = await j('PUT', R(t.uid, 'seats/' + t.posto), { uid: t.uid, name: 'Telefono ' + (t.posto + 1), comb: t.comb, t: { '.sv': 'timestamp' } }); if (!r.ok) esiti.errori.push('posto negato'); }
 // tentativi di barare in sala
 if ((await j('PUT', R(tel[1].uid, 'seats/0'), { uid: tel[1].uid, name: 'ladro' })).ok) esiti.errori.push('ha rubato il posto 0'); else esiti.rifiutate_giuste++;
@@ -37,7 +38,7 @@ while (!finita && giri < 4000) {
         // a nome dell'altro: devono fermarla le regole
         if ((await j('PUT', R(t.uid, 'acts/' + Date.now() + '222'), { s: 1 - t.posto, k: 'm', v: s.seq + ':0' })).ok) esiti.errori.push('mossa a nome dell\'altro accettata'); else esiti.rifiutate_giuste++;
         if ((await j('GET', R(t.uid, 'labels/' + tel[1 - t.posto].uid))).ok) esiti.errori.push('letta la mano dell\'altro'); else esiti.rifiutate_giuste++;
-        if ((await j('GET', R(t.uid, 'acts'))).ok) esiti.errori.push('lette le mosse altrui'); else esiti.rifiutate_giuste++;
+        { const rr = await j('GET', R(t.uid, 'acts')); if (rr.ok) { const ho = (await j('GET', R(t.uid, 'host'))).d; esiti.errori.push('lette le mosse altrui (uid ' + t.uid + ', host ' + ho + ')'); } else esiti.rifiutate_giuste++; }
         if ((await j('PUT', R(t.uid, 'game/s'), '{}')).ok) esiti.errori.push('un telefono ha riscritto lo stato'); else esiti.rifiutate_giuste++;
       }
       continue;

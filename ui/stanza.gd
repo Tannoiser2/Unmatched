@@ -68,6 +68,10 @@ var _auto := 0
 ## Per le prove automatiche: parte da sola quando si sono seduti `auto` telefoni.
 func prova(arg: Dictionary) -> void:
 	_auto = int(arg.get("auto", "0"))
+	if _auto > 0:
+		for q in posti:
+			q["tipo"] = 0  # in prova tutti i posti sono per i telefoni
+		_cambiato()
 
 
 func _process(_dt: float) -> void:
@@ -223,14 +227,20 @@ func _scrivi_cfg() -> void:
 	var comb = []
 	for id in Gioco.cat["combattenti"]:
 		var d = Gioco.cat["combattenti"][id]
-		comb.append({"id": id, "nome": d["nome"], "colore": d.get("colore", "#555555"), "dif": d.get("difficolta", 1), "stile": d.get("stile", "")})
+		# compatto: colore, difficoltà e stile solo se diversi dal comune (la pagina del telefono mette i valori di base)
+		var voce = {"id": id, "nome": str(d["nome"]).split(",")[0]}
+		if str(d.get("colore", "#557799")) != "#557799":
+			voce["colore"] = d["colore"]
+		if int(d.get("difficolta", 2)) != 2:
+			voce["dif"] = int(d["difficolta"])
+		comb.append(voce)
 	var cfg = {"mappa": Gioco.cat["mappe"][mappa_id]["nome"], "posti": posti.size(), "squadre": squadre, "comb": comb, "ripresa": not ripresa.is_empty()}
 	var testo = JSON.stringify(cfg)
-	if testo.length() > 3900:
-		for c in comb:
-			c["stile"] = ""
+	# la regola del database accetta al massimo 4000 caratteri: un JSON tagliato non si leggerebbe più
+	while testo.length() > 3950 and comb.size() > 8:
+		comb.pop_back()
 		testo = JSON.stringify(cfg)
-	rete.aggiorna({"cfg": testo.substr(0, 3990), "open": aperti if not aperti.is_empty() else [-1]})
+	rete.aggiorna({"cfg": testo, "open": aperti if not aperti.is_empty() else [-1]})
 
 
 func _comincia() -> void:

@@ -30,14 +30,14 @@ await tel.screenshot({ path: FOTO + '/tel_codice.png' });
 await tel.click('button');
 await tel.waitForSelector('button.posto', { timeout: 15000 });
 await tel.click('button.posto >> nth=0');
-await tel.waitForSelector('button.comb', { timeout: 15000 });
-await tel.click('button.comb >> nth=2');
+await tel.waitForSelector('select.comb', { timeout: 15000 });
+await tel.selectOption('select.comb', { index: 3 });
 await dormi(1800);
 await tel.screenshot({ path: FOTO + '/tel_sala.png' });
 const uid0 = await tel.evaluate(() => Arena.io.uid);
 // il secondo telefono, simulato
 const uid1 = (await j('POST', FB + '/aut/accounts:signUp', {})).d.localId;
-await j('PUT', R(uid1, 'seats/1'), { uid: uid1, name: 'Marta', comb: 'brunilde', t: { '.sv': 'timestamp' } });
+await j('PUT', R(uid1, 'seats/1'), { uid: uid1, name: 'Marta', comb: 'unmatchedt_golden_bat', t: { '.sv': 'timestamp' } });
 const batti = setInterval(() => j('PATCH', R(uid1, 'seats/1'), { t: { '.sv': 'timestamp' } }), 4000);
 let toccato = false, fotoGioco = false, fotoTv = false, finita = false, visti = {}, giri = 0;
 while (!finita && giri < 3000) {

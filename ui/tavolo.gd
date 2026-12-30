@@ -23,6 +23,7 @@ var plance: Array = []
 var sel := {}                 # scelta parziale: carta (def), pedina
 var visto_nd := 0
 var occupato := false
+var _coda_remota: Array = []
 var vista_g := -1             # di chi è la mano mostrata
 var tenda: Control
 var anteprima: Control
@@ -310,6 +311,12 @@ func _dopo() -> void:
 
 
 func _process(dt: float) -> void:
+	# mosse dei telefoni arrivate mentre il tavolo era occupato (animazioni): si applicano appena libero
+	if not _coda_remota.is_empty() and not occupato and not s.is_empty() and not m.finita(s) and not s["attesa"].is_empty():
+		var q = _coda_remota.pop_front()
+		if int(s["attesa"]["g"]) == int(q[0]) and int(s["seq"]) == int(q[1]):
+			_applica(int(q[2]))
+		return
 	if occupato or s.is_empty() or m.finita(s) or s["attesa"].is_empty() or (tenda != null and tenda.visible):
 		return
 	var g = int(s["attesa"]["g"])
@@ -324,7 +331,11 @@ func _process(dt: float) -> void:
 
 ## Mossa arrivata da un telefono: vale solo se è il suo turno e la mossa è quella attesa adesso.
 func mossa_remota(g: int, seq: int, indice: int) -> bool:
-	if occupato or m.finita(s) or s["attesa"].is_empty():
+	if m.finita(s):
+		return false
+	if occupato or s["attesa"].is_empty():
+		# la mossa non va persa: resta in coda e si applica quando il tavolo è libero
+		_coda_remota.append([g, seq, indice])
 		return false
 	if int(s["attesa"]["g"]) != g or int(s["seq"]) != seq:
 		return false

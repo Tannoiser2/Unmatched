@@ -128,6 +128,8 @@ func _prova(arg: Dictionary) -> void:
 			t._applica(Gioco.ia.scegli(t.s, 1))
 		for i in 150:
 			await get_tree().process_frame
+	if arg.has("resta"):
+		return  # per le prove in rete: il gioco resta aperto e fa da banco
 	if arg.has("foto"):
 		await RenderingServer.frame_post_draw
 		get_viewport().get_texture().get_image().save_png(str(arg["foto"]))

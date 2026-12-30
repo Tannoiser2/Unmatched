@@ -16,6 +16,7 @@ const get = (t, p) => { for (const k of p) { if (t === null || typeof t !== 'obj
 const set = (t, p, v) => { if (!p.length) return v; const o = (t && typeof t === 'object') ? { ...t } : {}; const n = set(o[p[0]] ?? null, p.slice(1), v); if (n === null) delete o[p[0]]; else o[p[0]] = n; return Object.keys(o).length ? o : null; };
 const norm = (v) => { if (v === null || v === undefined) return null; if (Array.isArray(v)) { const o = {}; v.forEach((x, i) => { const n = norm(x); if (n !== null) o[i] = n; }); return Object.keys(o).length ? o : null; } if (typeof v === 'object') { if (v['.sv'] === 'timestamp') return Date.now(); const o = {}; for (const k of Object.keys(v)) { const n = norm(v[k]); if (n !== null) o[k] = n; } return Object.keys(o).length ? o : null; } return v; };
 http.createServer((rq, rs) => {
+  if (process.env.LOG) console.log(rq.method, rq.url.split('?')[0]);
   let corpo = '';
   rq.on('data', (d) => corpo += d);
   rq.on('end', () => {
