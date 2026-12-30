@@ -33,7 +33,7 @@ func nuova_partita(cfg: Dictionary) -> Dictionary:
 	var s = {
 		"v": 1, "rng": (int(cfg.get("seme", 1)) * 7919 + 17) & 0x7fffffff, "regole": reg, "mappa": cfg["mappa"],
 		"giocatori": [], "pedine": [], "carte": {}, "turno": {"g": 0, "azioni": 0, "n": 0},
-		"attesa": {}, "pila": [], "comb": {}, "diario": [], "nd": 0, "vincitore": -1, "fine": "", "seq": 0,
+		"attesa": {}, "pila": [], "comb": {}, "diario": [], "nd": 0, "segn": {}, "segn_pronto": false, "vincitore": -1, "fine": "", "seq": 0,
 		"stat": {"azioni": {}, "carte": {}, "danni": [], "fatica": 0},
 	}
 	var nc = 0
@@ -301,15 +301,24 @@ func raggiungibili(s: Dictionary, pid: int, passi: int, per_g: int = -1) -> Arra
 	var coda = [p["nodo"]]
 	var out = []
 	var attraversa = false  # alcuni eroi (Buffy) passano attraverso i nemici
+	var salto = ""  # segnalini fra i quali ci si muove come se fossero adiacenti (nebbia)
 	if p["tipo"] == "eroe" and int(p["g"]) >= 0:
 		for ab in def_comb(s, int(p["g"])).get("abilita", []):
 			if bool(ab.get("attraversa", false)):
 				attraversa = true
+			if ab.has("salto_segnalini"):
+				salto = str(ab["salto_segnalini"])
 	while not coda.is_empty():
 		var n = coda.pop_front()
 		if int(visti[n]) >= passi:
 			continue
-		for v in vicini(s, n):
+		var vic_n = vicini(s, n)
+		if salto != "" and segn_ha(s, salto, n):
+			vic_n = vic_n.duplicate()
+			for fn in s["segn"][salto]:
+				if fn != n and not (fn in vic_n):
+					vic_n.append(fn)
+		for v in vic_n:
 			if visti.has(v):
 				continue
 			var o = occupante(s, v)
@@ -392,6 +401,7 @@ func _passo(s: Dictionary) -> void:
 			s["turno"]["usati"] = {}
 			s["giocatori"][g]["abil_usata"] = false
 			_scadi(s, g, "inizio")
+			_segn_inizio(s)
 			_nota(s, "Turno di %s." % s["giocatori"][g]["nome"])
 			s["pila"].append({"t": "azione"})
 			_innesca(s, g, "inizio_turno", {})
@@ -529,6 +539,11 @@ func _passo(s: Dictionary) -> void:
 			if bool(f.get("opzionale", false)):
 				opz.append({"t": "no"})
 			_chiedi(s, int(f["g"]), "scegli_fx", opz, str(f.get("msg", "Scegli un effetto.")))
+		"scegli_nodo":
+			var opz = []
+			for n in f["nodi"]:
+				opz.append({"t": "nodo_segn", "n": n})
+			_chiedi(s, int(f["g"]), "scegli_nodo", opz, "Scegli lo spazio per il segnalino %s." % str(f["tipo"]))
 		"spendi_quanti":
 			var gq = int(f["g"])
 			var opz = []
@@ -707,6 +722,11 @@ func _decidi(s: Dictionary, f: Dictionary, o: Dictionary) -> void:
 			if scelta_fx.has("costo"):
 				_ris_aggiungi(s, int(f["g"]), str(scelta_fx["costo"]["risorsa"]), -int(scelta_fx["costo"]["n"]))
 			_spingi_fx(s, scelta_fx["fai"], f["ctx"])
+		"nodo_segn":
+			s["pila"].pop_back()
+			_segn_metti(s, str(f["tipo"]), str(o["n"]))
+			if str(f.get("riserva", "")) != "":
+				_ris_aggiungi(s, int(f["g"]), str(f["riserva"]), -1)
 		"quanti":
 			s["pila"].pop_back()
 			var gq2 = int(f["g"])
@@ -985,6 +1005,13 @@ func _cond(s: Dictionary, c: Dictionary, ctx: Dictionary) -> bool:
 				if not cb.is_empty():
 					cav = str(cb["cd"]) if ctx.get("lato", "") == "a" else str(cb["ca"])
 				ok = cav != "" and int(def_carta(s, cav).get("val", 0)) >= int(v)
+			"su_segnalino":
+				var chi_s = str(v.get("chi", "io"))
+				var su_io = not p.is_empty() and viva(p) and segn_ha(s, str(v["tipo"]), str(p["nodo"]))
+				var su_av = not a.is_empty() and viva(a) and segn_ha(s, str(v["tipo"]), str(a["nodo"]))
+				ok = su_io if chi_s == "io" else (su_av if chi_s == "avv" else (su_io or su_av))
+				if bool(v.get("assente", false)):
+					ok = not ok
 			"ris_min":
 				ok = _ris(s, int(ctx["g"]), str(v["risorsa"])) >= int(v["n"])
 			"avv_vivo":
@@ -1025,6 +1052,15 @@ func _quanto(s: Dictionary, op: Dictionary, ctx: Dictionary) -> int:
 			n *= int((int(e["pvmax"]) - int(e["pv"])) / max(1, int(op.get("ogni", 4))))
 		"carte_mano":
 			n *= s["giocatori"][int(ctx["g"])]["mano"].size() / max(1, int(op.get("ogni", 2)))
+		"segnalini":
+			n *= _segn_conta(s, str(op.get("tipo", "")))
+		"segn_adiacenti_avv":
+			var cnt = 0
+			if int(ctx.get("avv", -1)) >= 0:
+				for v in vicini(s, str(s["pedine"][int(ctx["avv"])]["nodo"])):
+					if segn_ha(s, str(op.get("tipo", "")), v):
+						cnt += 1
+			n *= cnt
 		"risorsa":
 			n *= _ris(s, int(ctx["g"]), str(op.get("risorsa", "")))
 		"val_avv":
@@ -1178,6 +1214,34 @@ func _op(s: Dictionary, op: Dictionary, ctx: Dictionary) -> void:
 				_nota(s, "%s riprende una carta a caso dagli scarti." % gg2["nome"])
 			else:
 				s["pila"].append({"t": "scegli_scarto", "g": g, "dove": str(op.get("dove", "mano")), "filtro": str(op.get("filtro", ""))})
+		"segnalino_metti":
+			var tp = str(op.get("tipo", ""))
+			var rs = str(op.get("riserva", ""))
+			if rs != "" and _ris(s, g, rs) < 1:
+				return
+			var nodi_s = _nodi_segn(s, str(op.get("dove", "io")), ctx)
+			if str(op.get("dove", "io")).begins_with("scelta_"):
+				var lib = []
+				for nn in nodi_s:
+					if not segn_ha(s, tp, nn) and not (nn in lib):
+						lib.append(nn)
+				if lib.size() == 1:
+					_segn_metti(s, tp, lib[0])
+					if rs != "":
+						_ris_aggiungi(s, g, rs, -1)
+				elif lib.size() > 1:
+					s["pila"].append({"t": "scegli_nodo", "g": g, "tipo": tp, "nodi": lib, "riserva": rs})
+			else:
+				var messo = false
+				for nn in nodi_s:
+					if not segn_ha(s, tp, nn):
+						_segn_metti(s, tp, nn)
+						messo = true
+				if messo and rs != "":
+					_ris_aggiungi(s, g, rs, -1)
+		"segnalino_togli_tutti":
+			s["segn"].erase(str(op.get("tipo", "")))
+			_nota(s, "Tolti tutti i segnalini %s." % str(op.get("tipo", "")))
 		"ris_guadagna":
 			_ris_aggiungi(s, g, str(op.get("risorsa", "")), int(op.get("n", 1)), int(op.get("max", 99)))
 		"ris_imposta":
@@ -1366,6 +1430,18 @@ func _bersagli(s: Dictionary, sel: String, ctx: Dictionary) -> Array:
 	var out = []
 	if sel.begins_with("pid:"):
 		return [int(sel.substr(4))]
+	if sel.begins_with("nemici_segn:"):
+		var tps = sel.get_slice(":", 1)
+		for q in s["pedine"]:
+			if viva(q) and nemici(s, g, int(q["g"])) and not q.get("riserva", false):
+				var qn = str(q["nodo"])
+				var vic = segn_ha(s, tps, qn)
+				for v in vicini(s, qn):
+					if segn_ha(s, tps, v):
+						vic = true
+				if vic:
+					out.append(int(q["id"]))
+		return out
 	match sel:
 		"io":
 			if io >= 0:
@@ -1604,6 +1680,10 @@ func _nodi_piazza(s: Dictionary, dove: String, p: Dictionary, ctx: Dictionary) -
 	for n in mappa(s)["nodi"]:
 		if occupante(s, n) >= 0:
 			continue
+		if dove.begins_with("segn:"):
+			if segn_ha(s, dove.get_slice(":", 1), n):
+				out.append(n)
+			continue
 		match dove:
 			"zona":
 				if viva(p) and stessa_zona(s, p["nodo"], n):
@@ -1688,6 +1768,87 @@ func _danno(s: Dictionary, pid: int, n: int, da_g: int) -> void:
 			p["riserva"] = true
 			p["pv"] = int(p["pvmax"])
 		_verifica_fine(s)
+
+
+# ───────────────────────── segnalini sul tabellone ─────────────────────────
+
+func segn_ha(s: Dictionary, tipo: String, nodo: String) -> bool:
+	return nodo != "" and s["segn"].has(tipo) and nodo in s["segn"][tipo]
+
+
+func _segn_metti(s: Dictionary, tipo: String, nodo: String) -> void:
+	if nodo == "" or segn_ha(s, tipo, nodo):
+		return
+	if not s["segn"].has(tipo):
+		s["segn"][tipo] = []
+	s["segn"][tipo].append(nodo)
+	_nota(s, "Segnalino %s piazzato." % tipo)
+
+
+func _segn_conta(s: Dictionary, tipo: String) -> int:
+	return s["segn"][tipo].size() if s["segn"].has(tipo) else 0
+
+
+## All'inizio della prima partita: segnalini di partenza di alcuni eroi (la nebbia dell'Uomo Invisibile).
+func _segn_inizio(s: Dictionary) -> void:
+	if bool(s["segn_pronto"]):
+		return
+	s["segn_pronto"] = true
+	for g in s["giocatori"].size():
+		var e = _eroe(s, g)
+		if not viva(e):
+			continue
+		for ab in def_comb(s, g).get("abilita", []):
+			if not ab.has("segn_inizio"):
+				continue
+			var si = ab["segn_inizio"]
+			var cand = []
+			for n in mappa(s)["nodi"]:
+				if stessa_zona(s, str(e["nodo"]), n):
+					cand.append(n)
+			for _k in int(si.get("n", 1)):
+				if cand.is_empty():
+					break
+				var i = _caso(s, cand.size())
+				_segn_metti(s, str(si["tipo"]), cand[i])
+				cand.remove_at(i)
+
+
+func _nodi_segn(s: Dictionary, dove: String, ctx: Dictionary) -> Array:
+	var out = []
+	var io = s["pedine"][int(ctx["p"])] if int(ctx.get("p", -1)) >= 0 else {}
+	var av = s["pedine"][int(ctx["avv"])] if int(ctx.get("avv", -1)) >= 0 else {}
+	match dove.trim_prefix("scelta_"):
+		"io":
+			if not io.is_empty() and viva(io):
+				out.append(str(io["nodo"]))
+		"avv":
+			if not av.is_empty() and viva(av):
+				out.append(str(av["nodo"]))
+		"io_e_adiacenti":
+			if not io.is_empty() and viva(io):
+				out.append(str(io["nodo"]))
+				out.append_array(vicini(s, str(io["nodo"])))
+		"adiacenti_io_o_alleato":
+			for q in s["pedine"]:
+				if int(q["g"]) == int(ctx["g"]) and viva(q) and not q.get("riserva", false):
+					for v in vicini(s, str(q["nodo"])):
+						if not (v in out):
+							out.append(v)
+		"zona_io":
+			if not io.is_empty() and viva(io):
+				for n in mappa(s)["nodi"]:
+					if stessa_zona(s, str(io["nodo"]), n):
+						out.append(n)
+		"alleato_gregario":
+			for q in s["pedine"]:
+				if int(q["g"]) == int(ctx["g"]) and viva(q) and q["tipo"] != "eroe" and not q.get("riserva", false):
+					out.append(str(q["nodo"]))
+					break
+		_:
+			for n in mappa(s)["nodi"]:
+				out.append(n)
+	return out
 
 
 func _ris(s: Dictionary, g: int, nome: String) -> int:

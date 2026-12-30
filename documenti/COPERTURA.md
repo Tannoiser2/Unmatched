@@ -2,7 +2,7 @@
 
 Generato da `strumenti/copertura.py`. «Carte»: carte del mazzo con un testo, di cui il motore applica gli effetti da solo (le altre contano solo i valori). «Abilità»: automatica, parziale (una parte resta solo testo) o solo testo.
 
-Totali: abilità automatiche 28, parziali 12, solo testo 23. Carte con testo applicato in automatico: 807 su 1844 (copie nei mazzi).
+Totali: abilità automatiche 30, parziali 13, solo testo 20. Carte con testo applicato in automatico: 848 su 1844 (copie nei mazzi).
 
 | Combattente | Set | Carte | Abilità |
 |---|---|---|---|
@@ -30,7 +30,7 @@ Totali: abilità automatiche 28, parziali 12, solo testo 23. Carte con testo app
 | Daredevil | TTS | 9 su 22 | Senso radar: testo |
 | Doctor Strange | TTS | 4 su 30 | Patto oscuro: completa |
 | Dottor Malachia, l'Alchimista | base | 27 su 30 | Esperimento: completa |
-| Dr. Ellie Sattler | TTS | 12 su 30 | Intuizione: testo |
+| Dr. Ellie Sattler | TTS | 26 su 30 | Intuizione: parziale |
 | Dr. Jill Trent | TTS | 13 su 30 | Gadgetologia: testo |
 | Dracula | TTS | 5 su 30 | Sete di sangue: completa |
 | Elektra | TTS | 0 su 18 | Resurrezione: testo |
@@ -44,13 +44,13 @@ Totali: abilità automatiche 28, parziali 12, solo testo 23. Carte con testo app
 | Il Monaco Senzanome | base | 30 su 30 | Mente quieta: completa |
 | Invasore Marziano | TTS | 0 su 30 | Terrore dall'alto: testo; Ondate d'invasione: testo |
 | Jekyll & Hyde | TTS | 5 su 30 | La doppia natura: parziale |
-| L'Uomo Invisibile | TTS | 0 su 30 | Nebbia: testo |
+| L'Uomo Invisibile | TTS | 0 su 30 | Nebbia: completa |
 | Leonardo | TTS | 0 su 0 | nessuna registrata |
 | Loki | TTS | 0 su 30 | Dispettoso: testo |
 | Luke Cage | TTS | 13 su 28 | Pelle impenetrabile: completa |
 | Medusa | TTS | 21 su 30 | Sguardo: completa |
 | Moon Knight | TTS | 13 su 30 | Identità: parziale |
-| Mothman | TTS | 5 su 27 | L'araldo della sciagura: testo |
+| Mothman | TTS | 18 su 27 | L'araldo della sciagura: testo |
 | Ms. Marvel | TTS | 9 su 30 | Elastica: completa |
 | Muhammad Ali | TTS | 9 su 31 | Un bellissimo montante: completa |
 | Nikola Tesla | TTS | 25 su 30 | Sovraccarico elettrico: parziale |
@@ -64,7 +64,7 @@ Totali: abilità automatiche 28, parziali 12, solo testo 23. Carte con testo app
 | Sherlock Holmes | TTS | 5 su 28 | Mente imbattibile: parziale |
 | Sinbad | TTS | 30 su 30 | Viaggi: testo |
 | Spider-Man | TTS | 30 su 30 | Senso di ragno: testo |
-| Spike | TTS | 10 su 30 | Ombre: testo |
+| Spike | TTS | 24 su 30 | Ombre: completa |
 | Squirrel Girl | TTS | 27 su 27 | Go Nuts!: completa |
 | Sun Wukong | TTS | 0 su 30 | Evocazione di cloni: completa |
 | T. Rex | TTS | 6 su 30 | Combattente grande: parziale |

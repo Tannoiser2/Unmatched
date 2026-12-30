@@ -8105,15 +8105,29 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Durante il combattimento: aumenta il valore di questa carta del numero di segnalini Intuizione sul tabellone. Rimuovi tutti i segnalini Intuizione dal tabellone.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "valore",
+     "n": 1,
+     "per": "segnalini",
+     "tipo": "intuizione"
+    },
+    {
+     "quando": "durante",
+     "op": "segnalino_togli_tutti",
+     "tipo": "intuizione"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_sattler_00",
    "testo_en": "During combat: Increase the value of this card by the number of insight tokens on the board. Remove all insight tokens from the board.",
-   "nome_en": "You Never Had Control, That's the Illusion"
+   "nome_en": "You Never Had Control, That's the Illusion",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_dr_sattler_01": {
    "nome": "Chiudete le porte!",
@@ -8154,15 +8168,29 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Dopo il combattimento: puoi piazzare il tuo combattente su uno spazio qualsiasi con un segnalino Intuizione.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "facoltativo",
+     "msg": "Piazzare il tuo combattente su uno spazio con un segnalino Intuizione?",
+     "fai": [
+      {
+       "op": "piazza",
+       "a": "io",
+       "dove": "segn:intuizione"
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_sattler_02",
    "testo_en": "After combat: You may place your fighter on any space with an insight token.",
-   "nome_en": "The Concept of Attraction"
+   "nome_en": "The Concept of Attraction",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_dr_sattler_03": {
    "nome": "La donna erediterà la terra",
@@ -8171,15 +8199,35 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Immediatamente: pesca 1 carta. Dr Sattler recupera salute pari al numero di segnalini Intuizione sul tabellone. Rimuovi tutti i segnalini Intuizione dal tabellone.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "pesca",
+     "n": 1
+    },
+    {
+     "quando": "subito",
+     "op": "cura",
+     "n": 1,
+     "per": "segnalini",
+     "tipo": "intuizione",
+     "a": "io"
+    },
+    {
+     "quando": "subito",
+     "op": "segnalino_togli_tutti",
+     "tipo": "intuizione"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_sattler_03",
    "testo_en": "Immediately: Draw 1 card. Dr Sattler recovers health equal to the number of insight tokens on the board. Remove all insight tokens from the board.",
-   "nome_en": "Woman Inherits the Earth"
+   "nome_en": "Woman Inherits the Earth",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_dr_sattler_04": {
    "nome": "Con violenza, se necessario",
@@ -8188,15 +8236,23 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Dopo il combattimento: infliggi 2 danni a ogni combattente avversario su uno spazio con un segnalino Intuizione o adiacente a esso.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 2,
+     "a": "nemici_segn:intuizione"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_sattler_04",
    "testo_en": "After combat: Deal 2 damage to each opposing fighter on or adjacent to a space with an insight token.",
-   "nome_en": "Violently, If Necessary"
+   "nome_en": "Violently, If Necessary",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_dr_sattler_05": {
    "nome": "Sessismo nelle situazioni di sopravvivenza",
@@ -8249,15 +8305,24 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Dopo il combattimento: piazza un segnalino Intuizione in uno spazio qualsiasi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "segnalino_metti",
+     "tipo": "intuizione",
+     "dove": "scelta_qualsiasi",
+     "riserva": "intuizione"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_sattler_07",
    "testo_en": "After combat: Place an insight token in any space.",
-   "nome_en": "Chaotician"
+   "nome_en": "Chaotician",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_dr_sattler_08": {
    "nome": "La vita trova sempre una strada",
@@ -8381,15 +8446,34 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Pesca 2 carte. Piazza un segnalino Intuizione nello spazio di Dr Malcolm. Ottieni 1 azione.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 2
+    },
+    {
+     "quando": "gioco",
+     "op": "segnalino_metti",
+     "tipo": "intuizione",
+     "dove": "alleato_gregario",
+     "riserva": "intuizione"
+    },
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_sattler_13",
    "testo_en": "Draw 2 cards. Place an insight token in Dr Malcolm's space. Gain 1 action.",
-   "nome_en": "The Future Ex-Mrs. Malcolm"
+   "nome_en": "The Future Ex-Mrs. Malcolm",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_dr_jill_trent_00": {
    "nome": "Battaglia di ingegni",
@@ -12614,15 +12698,28 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Durante il combattimento: se Spike o il combattente avversario è in uno spazio con un segnalino Ombra, il valore di questa carta è 5.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 5,
+     "se": {
+      "su_segnalino": {
+       "tipo": "ombra",
+       "chi": "uno"
+      }
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_spike_00",
    "testo_en": "During combat: If Spike or the opposing fighter is in a space with a shadow token, the value of this card is 5 instead.",
-   "nome_en": "The Rush"
+   "nome_en": "The Rush",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_spike_01": {
    "nome": "Arroganza",
@@ -12648,15 +12745,31 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Dopo il combattimento: infliggi 1 danno al combattente avversario, poi infliggi 1 danno in più per ogni spazio con un segnalino Ombra adiacente a lui.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "avv"
+    },
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "avv",
+     "per": "segn_adiacenti_avv",
+     "tipo": "ombra"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_spike_02",
    "testo_en": "After combat: Deal 1 damage to the opposing fighter, then deal an additional 1 damage for each space with a shadow token adjacent to them.",
-   "nome_en": "Bloody Hell!"
+   "nome_en": "Bloody Hell!",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_spike_03": {
    "nome": "Balliamo",
@@ -12665,15 +12778,27 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Durante il combattimento: se Spike o il combattente avversario è in uno spazio con un segnalino Ombra, puoi fare SLANCIO con questa carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "potenzia_attacco",
+     "se": {
+      "su_segnalino": {
+       "tipo": "ombra",
+       "chi": "uno"
+      }
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_spike_03",
    "testo_en": "During combat: If Spike or the opposing fighter is in a space with a shadow token, you may BOOST this card.",
-   "nome_en": "Let's Dance"
+   "nome_en": "Let's Dance",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_spike_04": {
    "nome": "Empatia",
@@ -12682,15 +12807,33 @@
    "slancio": 3,
    "chi": "gregario",
    "testo": "Dopo il combattimento: pesca 1 carta. Se il combattente avversario è in uno spazio con un segnalino Ombra, pesca invece 3 carte.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1
+    },
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 2,
+     "se": {
+      "su_segnalino": {
+       "tipo": "ombra",
+       "chi": "avv"
+      }
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_spike_04",
    "testo_en": "After combat: Draw 1 card. If the opposing fighter is in a space with a shadow token, draw 3 cards instead.",
-   "nome_en": "Empathy"
+   "nome_en": "Empathy",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_spike_05": {
    "nome": "Sempre sorprendente",
@@ -12829,15 +12972,28 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Pesca 2 carte. Piazza un segnalino Ombra nello spazio di Spike e in ogni spazio adiacente.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 2
+    },
+    {
+     "quando": "gioco",
+     "op": "segnalino_metti",
+     "tipo": "ombra",
+     "dove": "io_e_adiacenti"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_spike_10",
    "testo_en": "Draw 2 cards. Place a shadow token in Spike's space and each space adjacent to it.",
-   "nome_en": "Seek the Shadows"
+   "nome_en": "Seek the Shadows",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_spike_11": {
    "nome": "La Vista",
@@ -14652,15 +14808,30 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Immediatamente: se il valore stampato della carta dell'avversario è 4 o più, ignora il suo valore. Dopo il combattimento: piazza un segnalino sciagura in uno spazio della zona di Mothman.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "azzera_avv",
+     "se": {
+      "val_avv_min": 4
+     }
+    },
+    {
+     "quando": "dopo",
+     "op": "segnalino_metti",
+     "tipo": "sciagura",
+     "dove": "scelta_zona_io"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_mothman_00",
    "testo_en": "Immediately: If the printed value of your opponent's card is 4 or higher, ignore its value. After combat: Place a doom token in a space in Mothman's zone.",
-   "nome_en": "Visage of Impending Doom"
+   "nome_en": "Visage of Impending Doom",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_mothman_01": {
    "nome": "Il disastro colpisce",
@@ -14669,15 +14840,28 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Durante il combattimento: se nello spazio del combattente avversario c'è un segnalino sciagura, il valore di questa carta è 5.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 5,
+     "se": {
+      "su_segnalino": {
+       "tipo": "sciagura",
+       "chi": "avv"
+      }
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_mothman_01",
    "testo_en": "During combat: If there is a doom token in the opposing fighter's space, this card's value is 5 instead.",
-   "nome_en": "Disaster Strikes"
+   "nome_en": "Disaster Strikes",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_mothman_02": {
    "nome": "Uccello... creatura... qualcosa!",
@@ -14754,15 +14938,29 @@
    "slancio": 3,
    "chi": "gregario",
    "testo": "Dopo il combattimento: puoi piazzare il combattente avversario in uno spazio con un segnalino sciagura.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "facoltativo",
+     "msg": "Piazzare l'avversario su uno spazio con un segnalino Sciagura?",
+     "fai": [
+      {
+       "op": "piazza",
+       "a": "avv",
+       "dove": "segn:sciagura"
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_mothman_06",
    "testo_en": "After combat: You may place the opposing fighter in a space with a doom token.",
-   "nome_en": "Tongue Lash"
+   "nome_en": "Tongue Lash",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_mothman_07": {
    "nome": "Terrore inimmaginabile",
@@ -14771,15 +14969,42 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Dopo il combattimento: infliggi 1 danno a un combattente avversario adiacente. Se nello spazio del tuo combattente c'è un segnalino sciagura, infliggi invece 1 danno a ogni combattente avversario adiacente.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "scelta_nemico_adiacente",
+     "se": {
+      "su_segnalino": {
+       "tipo": "sciagura",
+       "chi": "io",
+       "assente": true
+      }
+     }
+    },
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "nemici_adiacenti",
+     "se": {
+      "su_segnalino": {
+       "tipo": "sciagura",
+       "chi": "io"
+      }
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_mothman_07",
    "testo_en": "After combat: Deal 1 damage to an adjacent opposing fighter. If there is a doom token in your fighter's space, deal 1 damage to each adjacent opposing fighter instead.",
-   "nome_en": "Unimaginable Terror"
+   "nome_en": "Unimaginable Terror",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_mothman_08": {
    "nome": "Quegli occhi!",
@@ -14788,15 +15013,44 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Dopo il combattimento: l'avversario scarta 1 carta. Se nello spazio del tuo combattente c'è un segnalino sciagura, l'avversario scarta invece 1 carta a caso.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "scarta",
+     "n": 1,
+     "chi": "avv",
+     "modo": "scelta",
+     "se": {
+      "su_segnalino": {
+       "tipo": "sciagura",
+       "chi": "io",
+       "assente": true
+      }
+     }
+    },
+    {
+     "quando": "dopo",
+     "op": "scarta",
+     "n": 1,
+     "chi": "avv",
+     "modo": "caso",
+     "se": {
+      "su_segnalino": {
+       "tipo": "sciagura",
+       "chi": "io"
+      }
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_mothman_08",
    "testo_en": "After combat: Your opponent discards 1 card. If there is a doom token in your fighter's space, your opponent discards 1 random card instead.",
-   "nome_en": "Those Eyes!"
+   "nome_en": "Those Eyes!",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_mothman_09": {
    "nome": "Bufala",
@@ -15734,6 +15988,7 @@
       }
      ],
      "testo": "Inizi la partita con 1 doblone sullo Scrigno e gli altri 2 in tuo possesso. All'inizio del tuo turno puoi pagare 1 doblone per ottenere 1 azione. Quando Barbanera subisce danni da combattimento, paga 1 doblone.",
+     "auto": "parziale",
      "ris_inizio": {
       "dobloni": 2
      },
@@ -15747,8 +16002,7 @@
        "risorsa": "dobloni",
        "n": 1
       }
-     },
-     "auto": "parziale"
+     }
     }
    ],
    "mazzo": [
@@ -18443,9 +18697,20 @@
    "abilita": [
     {
      "nome": "Intuizione",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Ogni volta che la Dr. Sattler o il Dr. Malcolm si muovono, piazza un segnalino Intuizione nel loro nuovo spazio. Sattler comincia con 5 segnalini; non si possono spostare una volta piazzati."
+     "quando": "dopo_manovra",
+     "fai": [
+      {
+       "op": "segnalino_metti",
+       "tipo": "intuizione",
+       "dove": "io",
+       "riserva": "intuizione"
+      }
+     ],
+     "testo": "Ogni volta che la Dr. Sattler o il Dr. Malcolm si muovono, piazza un segnalino Intuizione nel loro nuovo spazio. Sattler comincia con 5 segnalini; non si possono spostare una volta piazzati.",
+     "ris_inizio": {
+      "intuizione": 5
+     },
+     "auto": "parziale"
     }
    ],
    "mazzo": [
@@ -19624,9 +19889,22 @@
    "abilita": [
     {
      "nome": "Ombre",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "All'inizio del tuo turno puoi piazzare un segnalino Ombra in uno spazio qualsiasi adiacente a Spike o a Drusilla."
+     "quando": "inizio_turno",
+     "fai": [
+      {
+       "op": "facoltativo",
+       "msg": "Piazzare un segnalino Ombra accanto a Spike o a Drusilla?",
+       "fai": [
+        {
+         "op": "segnalino_metti",
+         "tipo": "ombra",
+         "dove": "scelta_adiacenti_io_o_alleato"
+        }
+       ]
+      }
+     ],
+     "testo": "All'inizio del tuo turno puoi piazzare un segnalino Ombra in uno spazio qualsiasi adiacente a Spike o a Drusilla.",
+     "auto": "completa"
     }
    ],
    "mazzo": [
@@ -20127,9 +20405,27 @@
    "abilita": [
     {
      "nome": "Nebbia",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "All'inizio della partita, dopo aver posizionato l'Uomo Invisibile, posiziona 3 segnalini nebbia in spazi differenti della sua zona. Quando è in uno spazio con un segnalino nebbia, aggiungi 1 al valore delle sue carte difesa. Può muoversi tra due spazi contenenti segnalini nebbia come se fossero tra loro adiacenti."
+     "quando": "difende",
+     "fai": [
+      {
+       "op": "valore",
+       "n": 1
+      }
+     ],
+     "testo": "All'inizio della partita, dopo aver posizionato l'Uomo Invisibile, posiziona 3 segnalini nebbia in spazi differenti della sua zona. Quando è in uno spazio con un segnalino nebbia, aggiungi 1 al valore delle sue carte difesa. Può muoversi tra due spazi contenenti segnalini nebbia come se fossero tra loro adiacenti.",
+     "se": {
+      "io_tipo": "eroe",
+      "su_segnalino": {
+       "tipo": "nebbia",
+       "chi": "io"
+      }
+     },
+     "segn_inizio": {
+      "tipo": "nebbia",
+      "n": 3
+     },
+     "salto_segnalini": "nebbia",
+     "auto": "completa"
     }
    ],
    "mazzo": [

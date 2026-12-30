@@ -67,6 +67,12 @@ A = {
         "se": {"ris_min": {"risorsa": "dobloni", "n": 1}},
         "fai": [{"op": "scegli_fx", "chiave": "dobl", "msg": "Pagare 1 doblone per ottenere 1 azione?", "opzionale": True,
                  "opzioni": [{"nome": "Paga 1 doblone: 1 azione", "costo": {"risorsa": "dobloni", "n": 1}, "fai": [{"op": "azione", "n": 1}]}]}]})},
+    "spike": {"Ombre": ("completa", {"quando": "inizio_turno",
+        "fai": [fac("Piazzare un segnalino Ombra accanto a Spike o a Drusilla?", [{"op": "segnalino_metti", "tipo": "ombra", "dove": "scelta_adiacenti_io_o_alleato"}])]})},
+    "invisible_man": {"Nebbia": ("completa", {"quando": "difende", "se": {**EROE, "su_segnalino": {"tipo": "nebbia", "chi": "io"}},
+        "segn_inizio": {"tipo": "nebbia", "n": 3}, "salto_segnalini": "nebbia", "fai": [{"op": "valore", "n": 1}]})},
+    "dr_sattler": {"Intuizione": ("parziale", {"quando": "dopo_manovra", "ris_inizio": {"intuizione": 5},
+        "fai": [{"op": "segnalino_metti", "tipo": "intuizione", "dove": "io", "riserva": "intuizione"}]})},
     "raptors": {"Branco": ("completa", {"quando": "attacca", "fai": [{"op": "valore", "n": 1, "per": "alleati_adiacenti"}]})},
     "sherlock_holmes": {"Mente imbattibile": ("parziale", {"quando": "passiva", "immune_annulla": True, "fai": []})},
     "wyatt_earp": {"Resa dei conti": ("completa", {"quando": "dopo_attacco", "se": {"vinto": True},
@@ -95,7 +101,7 @@ for k, c in d["combattenti"].items():
         if ab["nome"] not in A[key]:
             continue
         auto, campi = A[key][ab["nome"]]
-        for x in ("se", "riduci_danno", "immune_annulla", "extra", "portata", "postura", "attraversa", "ris_inizio", "ris_su_danno"):
+        for x in ("se", "riduci_danno", "immune_annulla", "extra", "portata", "postura", "attraversa", "ris_inizio", "ris_su_danno", "segn_inizio", "salto_segnalini"):
             ab.pop(x, None)
         ab.update(campi)
         ab["auto"] = auto

@@ -155,6 +155,35 @@ func _zoom_su(punto: Vector2, fattore: float) -> void:
 	queue_redraw()
 
 
+## Segnalini sul tabellone: disegnati a codice, uno stile per tipo.
+func _segnalini() -> void:
+	if s.is_empty() or not s.has("segn"):
+		return
+	var r = _raggio()
+	for tipo in s["segn"]:
+		for n in s["segn"][tipo]:
+			if not m.mappa(s)["nodi"].has(n):
+				continue
+			var c = a_schermo(_pos_nodo(n)) + Vector2(r * 0.55, -r * 0.55)
+			var q = r * 0.42
+			match str(tipo):
+				"ombra":
+					draw_circle(c, q, Color(0.12, 0.05, 0.2, 0.92))
+					draw_arc(c, q, 0, TAU, 20, Color(0.6, 0.35, 0.85), 2.0)
+				"nebbia":
+					draw_circle(c, q * 1.15, Color(0.85, 0.9, 0.95, 0.55))
+					draw_arc(c, q * 1.15, 0, TAU, 20, Color(1, 1, 1, 0.9), 2.0)
+				"intuizione":
+					draw_colored_polygon(PackedVector2Array([c + Vector2(0, -q), c + Vector2(q, 0), c + Vector2(0, q), c + Vector2(-q, 0)]), Color(0.95, 0.78, 0.25))
+					draw_polyline(PackedVector2Array([c + Vector2(0, -q), c + Vector2(q, 0), c + Vector2(0, q), c + Vector2(-q, 0), c + Vector2(0, -q)]), Color(0.4, 0.25, 0.05), 2.0)
+				"sciagura":
+					draw_circle(c, q, Color(0.55, 0.08, 0.08, 0.95))
+					draw_line(c + Vector2(-q, -q) * 0.6, c + Vector2(q, q) * 0.6, Color(1, 0.85, 0.7), 2.5)
+					draw_line(c + Vector2(q, -q) * 0.6, c + Vector2(-q, q) * 0.6, Color(1, 0.85, 0.7), 2.5)
+				_:
+					draw_circle(c, q, Color(0.8, 0.8, 0.8, 0.8))
+
+
 func _clic(pos: Vector2) -> void:
 	if not interattiva or s.is_empty():
 		return
@@ -228,6 +257,7 @@ func _draw() -> void:
 			draw_circle(c, r * 0.72, Color(Gioco.ORO, 0.35 + 0.3 * p))
 			draw_arc(c, r * (1.08 + 0.06 * p), 0, TAU, 32, Color(1, 0.95, 0.7, 0.9), 3.0 * sc)
 	# pedine
+	_segnalini()
 	var ordine = mostra_nodo.keys()
 	ordine.sort_custom(func(a, b): return mostra_nodo[a].y < mostra_nodo[b].y)
 	for pid in ordine:

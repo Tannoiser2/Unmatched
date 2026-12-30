@@ -49,6 +49,32 @@ FX = {
  "nikola_tesla_09": [{"quando": "gioco", "op": "ris_imposta", "risorsa": B, "n": 2}, {"quando": "gioco", "op": "azione", "n": 1}],
 }
 
+OM, IN, SC = "ombra", "intuizione", "sciagura"
+def su(t, chi, assente=False):
+    d = {"tipo": t, "chi": chi}
+    if assente: d["assente"] = True
+    return {"su_segnalino": d}
+FX.update({
+ "spike_00": [{"quando": "durante", "op": "imposta", "n": 5, "se": su(OM, "uno")}],
+ "spike_02": [{"quando": "dopo", "op": "danno", "n": 1, "a": "avv"}, {"quando": "dopo", "op": "danno", "n": 1, "a": "avv", "per": "segn_adiacenti_avv", "tipo": OM}],
+ "spike_03": [{"quando": "durante", "op": "potenzia_attacco", "se": su(OM, "uno")}],
+ "spike_04": [{"quando": "dopo", "op": "pesca", "n": 1}, {"quando": "dopo", "op": "pesca", "n": 2, "se": su(OM, "avv")}],
+ "spike_10": [{"quando": "gioco", "op": "pesca", "n": 2}, {"quando": "gioco", "op": "segnalino_metti", "tipo": OM, "dove": "io_e_adiacenti"}],
+ "dr_sattler_00": [{"quando": "durante", "op": "valore", "n": 1, "per": "segnalini", "tipo": IN}, {"quando": "durante", "op": "segnalino_togli_tutti", "tipo": IN}],
+ "dr_sattler_02": [{"quando": "dopo", "op": "facoltativo", "msg": "Piazzare il tuo combattente su uno spazio con un segnalino Intuizione?", "fai": [{"op": "piazza", "a": "io", "dove": "segn:" + IN}]}],
+ "dr_sattler_03": [{"quando": "subito", "op": "pesca", "n": 1}, {"quando": "subito", "op": "cura", "n": 1, "per": "segnalini", "tipo": IN, "a": "io"}, {"quando": "subito", "op": "segnalino_togli_tutti", "tipo": IN}],
+ "dr_sattler_04": [{"quando": "dopo", "op": "danno", "n": 2, "a": "nemici_segn:" + IN}],
+ "dr_sattler_07": [{"quando": "dopo", "op": "segnalino_metti", "tipo": IN, "dove": "scelta_qualsiasi", "riserva": IN}],
+ "dr_sattler_13": [{"quando": "gioco", "op": "pesca", "n": 2}, {"quando": "gioco", "op": "segnalino_metti", "tipo": IN, "dove": "alleato_gregario", "riserva": IN}, {"quando": "gioco", "op": "azione", "n": 1}],
+ "mothman_00": [{"quando": "subito", "op": "azzera_avv", "se": {"val_avv_min": 4}}, {"quando": "dopo", "op": "segnalino_metti", "tipo": SC, "dove": "scelta_zona_io"}],
+ "mothman_01": [{"quando": "durante", "op": "imposta", "n": 5, "se": su(SC, "avv")}],
+ "mothman_06": [{"quando": "dopo", "op": "facoltativo", "msg": "Piazzare l'avversario su uno spazio con un segnalino Sciagura?", "fai": [{"op": "piazza", "a": "avv", "dove": "segn:" + SC}]}],
+ "mothman_07": [{"quando": "dopo", "op": "danno", "n": 1, "a": "scelta_nemico_adiacente", "se": su(SC, "io", True)},
+                {"quando": "dopo", "op": "danno", "n": 1, "a": "nemici_adiacenti", "se": su(SC, "io")}],
+ "mothman_08": [{"quando": "dopo", "op": "scarta", "n": 1, "chi": "avv", "modo": "scelta", "se": su(SC, "io", True)},
+                {"quando": "dopo", "op": "scarta", "n": 1, "chi": "avv", "modo": "caso", "se": su(SC, "io")}],
+})
+
 if __name__ == "__main__":
     path = next((a for a in sys.argv[1:] if not a.startswith("--")), "contenuti/unmatchedtts/espansione.json")
     d = json.load(open(path, encoding="utf-8"))

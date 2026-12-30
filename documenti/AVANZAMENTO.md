@@ -115,3 +115,9 @@ Ancora senza automazione: le abilità con risorse o segnalini (Beowulf, Blackbea
 Nel motore ogni giocatore ha ora un contenitore di risorse (`ris`), mostrato nel pannello insieme alla postura: Furia di Beowulf (massimo 3, cresce subendo danno), Fuoco infernale di Ghost Rider (comincia a 5), bobine di Tesla (si caricano a fine turno), dobloni di Barbanera (pagano un'azione, si perdono subendo danno). Operazioni nuove: `ris_guadagna`, `ris_imposta`, `spendi_quanti` (si sceglie quante spenderne), `scegli_fx` con costo e opzione di rinuncia, condizione `ris_min`, valore per risorsa e per valore stampato della carta avversaria. Le 23 carte relative sono scritte a mano in `strumenti/carte_a_mano.py`.
 
 Restano parziali: Beowulf (la sua carta 02 non è «non annullabile», 03 e 11 non sono fatte), Ghost Rider (il movimento 4 attraverso i nemici con danno, la carta 02 e la 10), Tesla (lo spostamento di 1 spazio all'inizio del turno, la 06 non ignora il valore, la 08), Barbanera (il doblone sullo Scrigno non è modellato e perde un doblone a ogni danno, non solo da combattimento).
+
+## Segnalini sulla mappa (31 dicembre)
+- Nuovo stato pubblico `segn` (tipo -> spazi), operazioni `segnalino_metti` / `segnalino_togli_tutti`, condizione `su_segnalino`, moltiplicatori `segnalini` e `segn_adiacenti_avv`, selettore `nemici_segn:<tipo>`, piazzamento su spazi con segnalino.
+- Automatizzati: Spike (Ombre), L'Uomo Invisibile (3 nebbie a inizio partita, +1 difesa, salto fra spazi di nebbia), Dr. Sattler (Intuizione, parziale) e le carte con segnalini di Spike, Sattler e Mothman.
+- Disegno a codice dei segnalini in `ui/mappa_vista.gd` (nessun glifo Unicode). Prove: 59/59 motore, 51/51 abilità, 3/3 tocco.
+- Non coperto: Mothman (abilità), carte Spike 05/11, Mothman 00/02/05.
