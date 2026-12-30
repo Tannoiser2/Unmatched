@@ -58,6 +58,14 @@ def frasi(s, q, tipo, prima, icona=""):
     if m and num(m.group(1)): return mk("danno", n=num(m.group(1)), a="nemici_zona")
     m = re.fullmatch(r"Deal (\w+) damages? to an opposing fighter in (?:your fighter's|this fighter's|" + NOME + r"'s) zone", s)
     if m and num(m.group(1)): return mk("danno", n=num(m.group(1)), a="scelta_nemico_zona")
+    m = re.fullmatch(r"This card's value is \+(\w+) for each other (\w+) card in your discard pile", s)
+    if m and num(m.group(1)) and q == "durante": return mk("valore", n=num(m.group(1)), per="gruppo_scarti", gruppo=m.group(2))
+    m = re.fullmatch(r"Take all other (\w+) cards from your discard pile and add them to your hand", s)
+    if m: return mk("recupera", modo="tutte", gruppo=m.group(1))
+    m = re.fullmatch(r"You may move (?:your fighter|this fighter|" + NOME + r") up to (\w+) spaces?", s)
+    if m and num(m.group(1)):
+        e = mk("facoltativo", msg="Muovere fino a %d spazi?" % num(m.group(1)), fai=[{"op": "muovi", "n": num(m.group(1)), "a": "io"}])
+        return e
     m = re.fullmatch(r"Draw until you have (\w+) cards in your hand", s)
     if m and num(m.group(1)): return mk("pesca", fino_a=num(m.group(1)))
     m = re.fullmatch(r"Deal (\w+) damages? to any (?:one )?fighter", s)
@@ -119,6 +127,9 @@ if __name__ == "__main__":
     for k, c in d["carte"].items():
         if c.get("fx") or not c.get("testo_en", "").strip(): continue
         fx = compila(c)
+        mg = re.search(r"\b([A-Z]{4,}) card", c["testo_en"])
+        if fx and mg and "each other" in c["testo_en"] or fx and mg and "Take all other" in c["testo_en"]:
+            c["gruppo"] = mg.group(1)
         if fx:
             c["fx"] = fx; c["solo_valori"] = False; c["effetti_compilati"] = True; c["effetti_da_inglese"] = True
             nuove += 1

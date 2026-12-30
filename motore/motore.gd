@@ -915,6 +915,12 @@ func _quanto(s: Dictionary, op: Dictionary, ctx: Dictionary) -> int:
 			n *= int((int(e["pvmax"]) - int(e["pv"])) / max(1, int(op.get("ogni", 4))))
 		"carte_mano":
 			n *= s["giocatori"][int(ctx["g"])]["mano"].size() / max(1, int(op.get("ogni", 2)))
+		"gruppo_scarti":
+			var qt = 0
+			for c in s["giocatori"][int(ctx["g"])]["scarti"]:
+				if str(def_carta(s, c).get("gruppo", "")) == str(op.get("gruppo", "")):
+					qt += 1
+			n *= qt
 		"gregari_adiacenti":
 			if int(ctx.get("avv", -1)) >= 0:
 				n *= _gregari_adiacenti(s, int(ctx["g"]), s["pedine"][int(ctx["avv"])]["nodo"])
@@ -1036,7 +1042,17 @@ func _op(s: Dictionary, op: Dictionary, ctx: Dictionary) -> void:
 				s["pila"].append({"t": "potenzia_att", "g": g, "pesca_se_no": bool(op.get("pesca_se_no", false))})
 		"recupera":
 			var gg2 = s["giocatori"][g]
-			if str(op.get("modo", "scelta")) == "caso":
+			if str(op.get("modo", "scelta")) == "tutte":
+				var presi = []
+				for c in gg2["scarti"]:
+					if str(def_carta(s, c).get("gruppo", "")) == str(op.get("gruppo", "")):
+						presi.append(c)
+				for c in presi:
+					gg2["scarti"].erase(c)
+					gg2["mano"].append(c)
+				if not presi.is_empty():
+					_nota(s, "%s riprende %d carte dagli scarti." % [gg2["nome"], presi.size()])
+			elif str(op.get("modo", "scelta")) == "caso":
 				if gg2["scarti"].is_empty():
 					return
 				var c = gg2["scarti"][_caso(s, gg2["scarti"].size())]

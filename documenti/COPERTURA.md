@@ -2,7 +2,7 @@
 
 Generato da `strumenti/copertura.py`. «Carte»: carte del mazzo con un testo, di cui il motore applica gli effetti da solo (le altre contano solo i valori). «Abilità»: automatica, parziale (una parte resta solo testo) o solo testo.
 
-Totali: abilità automatiche 24, parziali 7, solo testo 32. Carte con testo applicato in automatico: 679 su 1844 (copie nei mazzi).
+Totali: abilità automatiche 24, parziali 7, solo testo 32. Carte con testo applicato in automatico: 685 su 1844 (copie nei mazzi).
 
 | Combattente | Set | Carte | Abilità |
 |---|---|---|---|
@@ -62,7 +62,7 @@ Totali: abilità automatiche 24, parziali 7, solo testo 32. Carte con testo appl
 | Robin Hood | TTS | 11 su 27 | Tiro e fuga: completa |
 | She-Hulk | TTS | 2 su 30 | Lancia qualcosa: testo |
 | Sherlock Holmes | TTS | 5 su 28 | Mente imbattibile: testo |
-| Sinbad | TTS | 23 su 30 | Viaggi: testo |
+| Sinbad | TTS | 29 su 30 | Viaggi: testo |
 | Spider-Man | TTS | 30 su 30 | Senso di ragno: testo |
 | Spike | TTS | 10 su 30 | Ombre: testo |
 | Squirrel Girl | TTS | 27 su 27 | Go Nuts!: completa |

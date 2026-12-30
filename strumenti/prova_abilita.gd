@@ -173,5 +173,23 @@ func _init() -> void:
 			else:
 				controlla("un altro eroe non passa attraverso il nemico", not (terna[2] in arr))
 
+	# Carte VIAGGIO di Sinbad: il valore cresce con le altre carte VIAGGIO negli scarti; la 00 le riprende
+	s = partita(T + "sinbad", T + "spider_man", 4)
+	var gs = s["giocatori"][0]
+	var voy = []
+	for c in gs["mano"] + gs["mazzo"]:
+		if str(m.def_carta(s, c).get("gruppo", "")) == "VOYAGE":
+			voy.append(c)
+	controlla("Sinbad ha carte VIAGGIO", voy.size() >= 3)
+	if voy.size() >= 3:
+		for c in voy.slice(0, 3):
+			gs["mano"].erase(c)
+			gs["mazzo"].erase(c)
+			gs["scarti"].append(c)
+		var q0 = m._quanto(s, {"n": 1, "per": "gruppo_scarti", "gruppo": "VOYAGE"}, {"g": 0})
+		controlla("conta 3 carte VIAGGIO negli scarti", q0 == 3)
+		m._op(s, {"op": "recupera", "modo": "tutte", "gruppo": "VOYAGE"}, {"g": 0})
+		controlla("le riprende tutte in mano", gs["scarti"].is_empty() and voy.slice(0, 3).all(func(c): return c in gs["mano"]))
+
 	print("== prove delle abilità: %d fatte, %d fallite ==" % [fatte, fallite])
 	quit(1 if fallite > 0 else 0)
