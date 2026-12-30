@@ -2,7 +2,7 @@
 
 Generato da `strumenti/copertura.py`. «Carte»: carte del mazzo con un testo, di cui il motore applica gli effetti da solo (le altre contano solo i valori). «Abilità»: automatica, parziale (una parte resta solo testo) o solo testo.
 
-Totali: abilità automatiche 30, parziali 13, solo testo 20. Carte con testo applicato in automatico: 848 su 1844 (copie nei mazzi).
+Totali: abilità automatiche 30, parziali 14, solo testo 19. Carte con testo applicato in automatico: 848 su 1844 (copie nei mazzi).
 
 | Combattente | Set | Carte | Abilità |
 |---|---|---|---|
@@ -50,7 +50,7 @@ Totali: abilità automatiche 30, parziali 13, solo testo 20. Carte con testo app
 | Luke Cage | TTS | 13 su 28 | Pelle impenetrabile: completa |
 | Medusa | TTS | 21 su 30 | Sguardo: completa |
 | Moon Knight | TTS | 13 su 30 | Identità: parziale |
-| Mothman | TTS | 18 su 27 | L'araldo della sciagura: testo |
+| Mothman | TTS | 18 su 27 | L'araldo della sciagura: parziale |
 | Ms. Marvel | TTS | 9 su 30 | Elastica: completa |
 | Muhammad Ali | TTS | 9 su 31 | Un bellissimo montante: completa |
 | Nikola Tesla | TTS | 25 su 30 | Sovraccarico elettrico: parziale |

@@ -1012,6 +1012,9 @@ func _cond(s: Dictionary, c: Dictionary, ctx: Dictionary) -> bool:
 				ok = su_io if chi_s == "io" else (su_av if chi_s == "avv" else (su_io or su_av))
 				if bool(v.get("assente", false)):
 					ok = not ok
+			"segn_rango":
+				var nsg = _segn_conta(s, str(v["tipo"]))
+				ok = nsg >= int(v.get("min", 0)) and nsg <= int(v.get("max", 99))
 			"ris_min":
 				ok = _ris(s, int(ctx["g"]), str(v["risorsa"])) >= int(v["n"])
 			"avv_vivo":

@@ -18707,10 +18707,10 @@
       }
      ],
      "testo": "Ogni volta che la Dr. Sattler o il Dr. Malcolm si muovono, piazza un segnalino Intuizione nel loro nuovo spazio. Sattler comincia con 5 segnalini; non si possono spostare una volta piazzati.",
+     "auto": "parziale",
      "ris_inizio": {
       "intuizione": 5
-     },
-     "auto": "parziale"
+     }
     }
    ],
    "mazzo": [
@@ -20413,6 +20413,7 @@
       }
      ],
      "testo": "All'inizio della partita, dopo aver posizionato l'Uomo Invisibile, posiziona 3 segnalini nebbia in spazi differenti della sua zona. Quando è in uno spazio con un segnalino nebbia, aggiungi 1 al valore delle sue carte difesa. Può muoversi tra due spazi contenenti segnalini nebbia come se fossero tra loro adiacenti.",
+     "auto": "completa",
      "se": {
       "io_tipo": "eroe",
       "su_segnalino": {
@@ -20424,8 +20425,7 @@
       "tipo": "nebbia",
       "n": 3
      },
-     "salto_segnalini": "nebbia",
-     "auto": "completa"
+     "salto_segnalini": "nebbia"
     }
    ],
    "mazzo": [
@@ -21521,9 +21521,72 @@
    "abilita": [
     {
      "nome": "L'araldo della sciagura",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Cominci con 2 segnalini sciagura su ogni abilità speciale della carta CATASTROFI. Quando piazzi un segnalino sciagura sul tabellone puoi pescare 1 carta. Mothman ottiene abilità aggiuntive man mano che i segnalini sono piazzati: 1-2 a inizio turno puoi muovere Mothman di 1 spazio; 3-4 può attaccare fino a 2 spazi di distanza; 5-6 +2 al valore delle sue carte attacco; 7-8 quando attacca puoi piazzare un segnalino sciagura in uno spazio della sua zona."
+     "quando": "inizio_turno",
+     "fai": [
+      {
+       "op": "facoltativo",
+       "msg": "Muovere Mothman di 1 spazio?",
+       "fai": [
+        {
+         "op": "muovi",
+         "n": 1,
+         "a": "io"
+        }
+       ]
+      }
+     ],
+     "testo": "Cominci con 2 segnalini sciagura su ogni abilità speciale della carta CATASTROFI. Quando piazzi un segnalino sciagura sul tabellone puoi pescare 1 carta. Mothman ottiene abilità aggiuntive man mano che i segnalini sono piazzati: 1-2 a inizio turno puoi muovere Mothman di 1 spazio; 3-4 può attaccare fino a 2 spazi di distanza; 5-6 +2 al valore delle sue carte attacco; 7-8 quando attacca puoi piazzare un segnalino sciagura in uno spazio della sua zona.",
+     "se": {
+      "segn_rango": {
+       "tipo": "sciagura",
+       "min": 1,
+       "max": 99
+      }
+     },
+     "extra": [
+      {
+       "quando": "attacca",
+       "se": {
+        "io_tipo": "eroe",
+        "segn_rango": {
+         "tipo": "sciagura",
+         "min": 5,
+         "max": 99
+        }
+       },
+       "fai": [
+        {
+         "op": "valore",
+         "n": 2
+        }
+       ]
+      },
+      {
+       "quando": "dopo_attacco",
+       "se": {
+        "io_tipo": "eroe",
+        "segn_rango": {
+         "tipo": "sciagura",
+         "min": 7,
+         "max": 99
+        }
+       },
+       "fai": [
+        {
+         "op": "facoltativo",
+         "msg": "Piazzare un segnalino Sciagura in uno spazio della zona di Mothman?",
+         "fai": [
+          {
+           "op": "segnalino_metti",
+           "tipo": "sciagura",
+           "dove": "scelta_zona_io"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "auto": "parziale"
     }
    ],
    "mazzo": [

@@ -120,4 +120,4 @@ Restano parziali: Beowulf (la sua carta 02 non è «non annullabile», 03 e 11 n
 - Nuovo stato pubblico `segn` (tipo -> spazi), operazioni `segnalino_metti` / `segnalino_togli_tutti`, condizione `su_segnalino`, moltiplicatori `segnalini` e `segn_adiacenti_avv`, selettore `nemici_segn:<tipo>`, piazzamento su spazi con segnalino.
 - Automatizzati: Spike (Ombre), L'Uomo Invisibile (3 nebbie a inizio partita, +1 difesa, salto fra spazi di nebbia), Dr. Sattler (Intuizione, parziale) e le carte con segnalini di Spike, Sattler e Mothman.
 - Disegno a codice dei segnalini in `ui/mappa_vista.gd` (nessun glifo Unicode). Prove: 59/59 motore, 51/51 abilità, 3/3 tocco.
-- Non coperto: Mothman (abilità), carte Spike 05/11, Mothman 00/02/05.
+- Mothman (parziale): muove 1 a inizio turno con 1+ sciagure, +2 attacco con 5+, piazza sciagura con 7+. Mancano portata 2 (3-4), pescata alla posa e le 2 sciagure iniziali; carte Spike 05/11 e Mothman 00/02/05 non coperte.
