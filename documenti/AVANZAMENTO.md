@@ -94,3 +94,18 @@ Aggiornato il 27 dicembre 2026.
 3. Rete: stanze, QR, pagina telefono, tavolo TV, regole.
 4. Editor, importatore, prove, documentazione, versione web.
 5. Collaudo: 10.000 partite, confronti fra livelli, prove nel browser.
+
+## Aggiornamento del 30 dicembre: abilità e carte automatiche
+
+Abilità degli eroi: 28 automatiche, 8 parziali, 27 solo testo (`COPERTURA.md`, rigenerabile con `strumenti/copertura.py`). Carte con effetti: 248 su 783.
+
+Meccaniche nuove nel motore, tutte con prove in `strumenti/prova_abilita.gd`:
+- passiva `attraversa` (Buffy passa attraverso i nemici);
+- `gruppo_scarti` e `recupera` con `modo: tutte` (carte VIAGGIO di Sinbad);
+- `guarda_mano`: la mano avversaria si vede in privato solo a chi guarda, con scarto a scelta;
+- `da_boost`: valore BOOST di una carta scartata, rivelata o dell'avversario, usato come valore, cura, pescate, danno o per mandare la cima in fondo al mazzo;
+- `scegli_fx` (Wyatt Earp: un effetto a scelta, mai lo stesso due volte nel turno) e `lancia` (She-Hulk);
+- innesco `dopo_combattimento` con `carta_in_fondo` (Doctor Strange);
+- `pesca` con `fino_a`, bersaglio `scelta_qualsiasi`, `mano_nel_mazzo`, postura `ciclo` per «Cambia taglia».
+
+Ancora senza automazione: le abilità con risorse o segnalini (Beowulf, Blackbeard, Tesla, Spike, Uomo Invisibile, Mothman, Invasore Marziano, Ghost Rider, Sattler, Little Red), quelle con equipaggiamento o carte non nel modulo (Geralt, Black Widow, Jill Trent) e le 8 figure senza testo dell'abilità (servono i cartoncini). Il tocco sulla mappa è provato con eventi simulati, non su un iPad vero.
