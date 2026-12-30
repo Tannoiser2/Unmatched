@@ -78,6 +78,11 @@ A = {
         "extra": [{"quando": "attacca", "se": {**EROE, "segn_rango": {"tipo": "sciagura", "min": 5, "max": 99}}, "fai": [{"op": "valore", "n": 2}]},
                   {"quando": "dopo_attacco", "se": {**EROE, "segn_rango": {"tipo": "sciagura", "min": 7, "max": 99}},
                    "fai": [fac("Piazzare un segnalino Sciagura in uno spazio della zona di Mothman?", [{"op": "segnalino_metti", "tipo": "sciagura", "dove": "scelta_zona_io"}])]}]})},
+    "black_widow": {"Missione pronta": ("completa", {"quando": "passiva", "mano_inizio_carta": "_14", "fai": []})},
+    "harry_houdini": {"Grande fuga": ("parziale", {"quando": "scatto", "se": EROE,
+        "fai": [fac("Piazzare Houdini in qualsiasi spazio?", [{"op": "piazza", "a": "io", "dove": "ovunque"}])]})},
+    "cloak_dagger": {"Umbra e Rifrazione": ("parziale", {"quando": "dopo_attacco", "se": {**EROE, "danno_min": 2},
+        "fai": [{"op": "scarta", "n": 1, "chi": "avv", "modo": "scelta"}, {"op": "azione", "n": 1}]})},
     "raptors": {"Branco": ("completa", {"quando": "attacca", "fai": [{"op": "valore", "n": 1, "per": "alleati_adiacenti"}]})},
     "sherlock_holmes": {"Mente imbattibile": ("parziale", {"quando": "passiva", "immune_annulla": True, "fai": []})},
     "wyatt_earp": {"Resa dei conti": ("completa", {"quando": "dopo_attacco", "se": {"vinto": True},
@@ -106,7 +111,7 @@ for k, c in d["combattenti"].items():
         if ab["nome"] not in A[key]:
             continue
         auto, campi = A[key][ab["nome"]]
-        for x in ("se", "riduci_danno", "immune_annulla", "extra", "portata", "postura", "attraversa", "ris_inizio", "ris_su_danno", "segn_inizio", "salto_segnalini"):
+        for x in ("se", "riduci_danno", "immune_annulla", "extra", "portata", "postura", "attraversa", "ris_inizio", "ris_su_danno", "segn_inizio", "salto_segnalini", "mano_inizio_carta"):
             ab.pop(x, None)
         ab.update(campi)
         ab["auto"] = auto

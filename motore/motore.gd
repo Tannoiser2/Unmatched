@@ -382,6 +382,15 @@ func _passo(s: Dictionary) -> void:
 		"inizio_partita":
 			s["pila"].pop_back()
 			for g in s["giocatori"].size():
+				for ab in def_comb(s, g).get("abilita", []):
+					if ab.has("mano_inizio_carta"):
+						var gi = s["giocatori"][g]
+						for ci in gi["mazzo"].size():
+							if str(gi["mazzo"][ci]).ends_with(str(ab["mano_inizio_carta"])):
+								gi["mano"].append(gi["mazzo"][ci])
+								gi["mazzo"].remove_at(ci)
+								_nota(s, "%s aggiunge una carta alla mano iniziale." % ab["nome"])
+								break
 				_pesca(s, g, int(s["regole"]["mano_iniziale"]), false)
 			s["turno"] = {"g": 0, "azioni": 0, "n": 1}
 			s["pila"].append({"t": "inizio_turno"})

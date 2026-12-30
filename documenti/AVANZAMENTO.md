@@ -121,3 +121,9 @@ Restano parziali: Beowulf (la sua carta 02 non è «non annullabile», 03 e 11 n
 - Automatizzati: Spike (Ombre), L'Uomo Invisibile (3 nebbie a inizio partita, +1 difesa, salto fra spazi di nebbia), Dr. Sattler (Intuizione, parziale) e le carte con segnalini di Spike, Sattler e Mothman.
 - Disegno a codice dei segnalini in `ui/mappa_vista.gd` (nessun glifo Unicode). Prove: 59/59 motore, 51/51 abilità, 3/3 tocco.
 - Mothman (parziale): muove 1 a inizio turno con 1+ sciagure, +2 attacco con 5+, piazza sciagura con 7+. Mancano portata 2 (3-4), pescata alla posa e le 2 sciagure iniziali; carte Spike 05/11 e Mothman 00/02/05 non coperte.
+
+## Altri eroi (31 dicembre)
+- Black Widow: la carta Il Protocollo Mosca entra nella mano iniziale (6 carte), chiave `mano_inizio_carta`.
+- Houdini (parziale): sullo scatto può piazzarsi in qualsiasi spazio (non distingue manovra/attacco).
+- Cloak & Dagger (parziale): con 2+ danni da combattimento l'avversario scarta 1 carta e si guadagna 1 azione (un'unica pedina, non due).
+- Lasciati a testo, per regole o dati mancanti: Ciri (carte Caos non marcate), Elektra (salute dopo la resurrezione non nota), Yennenga (serve una scelta durante il danno), Willow, Martian Invader, Pandora, Geralt, Jill Trent, Little Red (simboli del cestino), Loki, Daredevil, Spider-Man, Re Artù.

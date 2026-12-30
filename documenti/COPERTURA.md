@@ -2,7 +2,7 @@
 
 Generato da `strumenti/copertura.py`. «Carte»: carte del mazzo con un testo, di cui il motore applica gli effetti da solo (le altre contano solo i valori). «Abilità»: automatica, parziale (una parte resta solo testo) o solo testo.
 
-Totali: abilità automatiche 30, parziali 14, solo testo 19. Carte con testo applicato in automatico: 848 su 1844 (copie nei mazzi).
+Totali: abilità automatiche 31, parziali 15, solo testo 17. Carte con testo applicato in automatico: 848 su 1844 (copie nei mazzi).
 
 | Combattente | Set | Carte | Abilità |
 |---|---|---|---|
@@ -14,7 +14,7 @@ Totali: abilità automatiche 30, parziali 14, solo testo 19. Carte con testo app
 | Beowulf | TTS | 19 su 30 | Furia: parziale |
 | Bigfoot | TTS | 19 su 27 | Solitario: completa |
 | Black Panther | TTS | 15 su 30 | Tuta di vibranio: parziale |
-| Black Widow | TTS | 13 su 31 | Missione pronta: testo |
+| Black Widow | TTS | 13 su 31 | Missione pronta: completa |
 | Bloody Mary | TTS | 5 su 30 | Specchio: completa |
 | Bruce Lee | TTS | 30 su 30 | nessuna registrata |
 | Brunilde la Fabbra | base | 24 su 30 | Forgiata nel fuoco: completa |
@@ -39,7 +39,7 @@ Totali: abilità automatiche 30, parziali 14, solo testo 19. Carte con testo app
 | Ghost Rider | TTS | 26 su 30 | Fuoco infernale: parziale |
 | Golden Bat | TTS | 26 su 26 | Il primo supereroe: completa |
 | Hamlet | TTS | 0 su 0 | nessuna registrata |
-| Harry Houdini | TTS | 0 su 30 | Grande fuga: testo |
+| Harry Houdini | TTS | 0 su 30 | Grande fuga: parziale |
 | Il Genio | TTS | 11 su 30 | Potere infinito: completa |
 | Il Monaco Senzanome | base | 30 su 30 | Mente quieta: completa |
 | Invasore Marziano | TTS | 0 su 30 | Terrore dall'alto: testo; Ondate d'invasione: testo |

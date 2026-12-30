@@ -18042,7 +18042,9 @@
      "nome": "Missione pronta",
      "quando": "passiva",
      "fai": [],
-     "testo": "Prima di pescare la mano iniziale, aggiungi alla mano la carta Il Protocollo Mosca; poi mescola il mazzo e pesca 5 carte: parti con 6 carte."
+     "testo": "Prima di pescare la mano iniziale, aggiungi alla mano la carta Il Protocollo Mosca; poi mescola il mazzo e pesca 5 carte: parti con 6 carte.",
+     "mano_inizio_carta": "_14",
+     "auto": "completa"
     }
    ],
    "mazzo": [
@@ -18519,9 +18521,25 @@
    "abilita": [
     {
      "nome": "Grande fuga",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Quando fai manovra e fai SCATTO, puoi piazzare Houdini in qualsiasi spazio invece di muoverlo (Bess si muove normalmente)."
+     "quando": "scatto",
+     "fai": [
+      {
+       "op": "facoltativo",
+       "msg": "Piazzare Houdini in qualsiasi spazio?",
+       "fai": [
+        {
+         "op": "piazza",
+         "a": "io",
+         "dove": "ovunque"
+        }
+       ]
+      }
+     ],
+     "testo": "Quando fai manovra e fai SCATTO, puoi piazzare Houdini in qualsiasi spazio invece di muoverlo (Bess si muove normalmente).",
+     "se": {
+      "io_tipo": "eroe"
+     },
+     "auto": "parziale"
     }
    ],
    "mazzo": [
@@ -21536,6 +21554,7 @@
       }
      ],
      "testo": "Cominci con 2 segnalini sciagura su ogni abilità speciale della carta CATASTROFI. Quando piazzi un segnalino sciagura sul tabellone puoi pescare 1 carta. Mothman ottiene abilità aggiuntive man mano che i segnalini sono piazzati: 1-2 a inizio turno puoi muovere Mothman di 1 spazio; 3-4 può attaccare fino a 2 spazi di distanza; 5-6 +2 al valore delle sue carte attacco; 7-8 quando attacca puoi piazzare un segnalino sciagura in uno spazio della sua zona.",
+     "auto": "parziale",
      "se": {
       "segn_rango": {
        "tipo": "sciagura",
@@ -21585,8 +21604,7 @@
         }
        ]
       }
-     ],
-     "auto": "parziale"
+     ]
     }
    ],
    "mazzo": [
