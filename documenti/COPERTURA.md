@@ -2,7 +2,7 @@
 
 Generato da `strumenti/copertura.py`. «Carte»: carte del mazzo con un testo, di cui il motore applica gli effetti da solo (le altre contano solo i valori). «Abilità»: automatica, parziale (una parte resta solo testo) o solo testo.
 
-Totali: abilità automatiche 24, parziali 7, solo testo 32. Carte con testo applicato in automatico: 685 su 1844 (copie nei mazzi).
+Totali: abilità automatiche 24, parziali 7, solo testo 32. Carte con testo applicato in automatico: 697 su 1844 (copie nei mazzi).
 
 | Combattente | Set | Carte | Abilità |
 |---|---|---|---|
@@ -18,7 +18,7 @@ Totali: abilità automatiche 24, parziali 7, solo testo 32. Carte con testo appl
 | Bloody Mary | TTS | 5 su 30 | Specchio: completa |
 | Bruce Lee | TTS | 30 su 30 | nessuna registrata |
 | Brunilde la Fabbra | base | 24 su 30 | Forgiata nel fuoco: completa |
-| Buffy | TTS | 20 su 33 | Passo da Cacciatrice: completa |
+| Buffy | TTS | 23 su 33 | Passo da Cacciatrice: completa |
 | Bullseye | TTS | 30 su 30 | nessuna registrata |
 | Capitana Riva Tempesta | base | 22 su 30 | Ciurma: completa |
 | Cappuccetto Rosso | TTS | 5 su 30 | Cestino: testo |
@@ -35,12 +35,12 @@ Totali: abilità automatiche 24, parziali 7, solo testo 32. Carte con testo appl
 | Dracula | TTS | 5 su 30 | Sete di sangue: completa |
 | Elektra | TTS | 0 su 18 | Resurrezione: testo |
 | Eredin | TTS | 6 su 30 | Re della Caccia Selvaggia: parziale |
-| Geralt di Rivia | TTS | 6 su 27 | Sempre preparato: testo |
+| Geralt di Rivia | TTS | 9 su 27 | Sempre preparato: testo |
 | Ghost Rider | TTS | 2 su 30 | Fuoco infernale: testo |
 | Golden Bat | TTS | 26 su 26 | Il primo supereroe: completa |
 | Hamlet | TTS | 0 su 0 | nessuna registrata |
 | Harry Houdini | TTS | 0 su 30 | Grande fuga: testo |
-| Il Genio | TTS | 6 su 30 | Potere infinito: completa |
+| Il Genio | TTS | 8 su 30 | Potere infinito: completa |
 | Il Monaco Senzanome | base | 30 su 30 | Mente quieta: completa |
 | Invasore Marziano | TTS | 0 su 30 | Terrore dall'alto: testo; Ondate d'invasione: testo |
 | Jekyll & Hyde | TTS | 5 su 30 | La doppia natura: parziale |
@@ -52,7 +52,7 @@ Totali: abilità automatiche 24, parziali 7, solo testo 32. Carte con testo appl
 | Moon Knight | TTS | 11 su 30 | Identità: parziale |
 | Mothman | TTS | 5 su 27 | L'araldo della sciagura: testo |
 | Ms. Marvel | TTS | 9 su 30 | Elastica: completa |
-| Muhammad Ali | TTS | 6 su 31 | Un bellissimo montante: completa |
+| Muhammad Ali | TTS | 9 su 31 | Un bellissimo montante: completa |
 | Nikola Tesla | TTS | 0 su 30 | Sovraccarico elettrico: testo |
 | Oda Nobunaga | TTS | 5 su 31 | Maestro stratega: completa |
 | Pandora | TTS | 0 su 30 | Vaso di Pandora: testo |
@@ -62,7 +62,7 @@ Totali: abilità automatiche 24, parziali 7, solo testo 32. Carte con testo appl
 | Robin Hood | TTS | 11 su 27 | Tiro e fuga: completa |
 | She-Hulk | TTS | 2 su 30 | Lancia qualcosa: testo |
 | Sherlock Holmes | TTS | 5 su 28 | Mente imbattibile: testo |
-| Sinbad | TTS | 29 su 30 | Viaggi: testo |
+| Sinbad | TTS | 30 su 30 | Viaggi: testo |
 | Spider-Man | TTS | 30 su 30 | Senso di ragno: testo |
 | Spike | TTS | 10 su 30 | Ombre: testo |
 | Squirrel Girl | TTS | 27 su 27 | Go Nuts!: completa |

@@ -8,7 +8,7 @@ signal stato_cambiato(stato)
 
 const SEZIONE_REGOLE := {"azione": "turno", "mov": "manovra", "potenzia": "manovra", "difesa": "combattimento", "scarta": "mano",
 	"schiera": "preparazione", "sposta_fx": "effetti", "bersaglio": "effetti", "facolt": "effetti",
-	"potenzia_att": "combattimento", "scegli_scarto": "effetti"}
+	"potenzia_att": "combattimento", "scegli_scarto": "effetti", "guarda": "effetti"}
 
 var m: Motore
 var s: Dictionary
@@ -465,7 +465,7 @@ func _nome_opzione(o: Dictionary) -> String:
 			return "No"
 		"no_potenzia":
 			return "Non potenziare"
-		"scarto":
+		"scarto", "vedi", "vedi_scarta":
 			return m.def_carta(s, o["s"])["nome"]
 	return str(o["t"]).capitalize()
 

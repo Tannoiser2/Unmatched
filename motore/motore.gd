@@ -168,6 +168,11 @@ func vista(s: Dictionary, g: int) -> Dictionary:
 				visibili[cb["cd"]] = true
 			else:
 				cb["cd"] = "?"
+	var att0 = v["attesa"]
+	if not att0.is_empty() and int(att0["g"]) == g:
+		for o in att0.get("opz", []):
+			if o.has("s"):
+				visibili[o["s"]] = true
 	var carte = {}
 	for c in visibili:
 		carte[c] = s["carte"][c]
@@ -504,6 +509,20 @@ func _passo(s: Dictionary) -> void:
 				s["pila"].pop_back()
 				return
 			_chiedi(s, g, "scegli_scarto", opz, "Scegli una carta dai tuoi scarti.")
+		"guarda":
+			var da = int(f["da"])
+			var opz = []
+			var viste = {}
+			for c in s["giocatori"][da]["mano"]:
+				var d = s["carte"][c]
+				if viste.has(d):
+					continue
+				viste[d] = true
+				opz.append({"t": "vedi_scarta" if bool(f.get("scarta", false)) else "vedi", "s": c})
+			if opz.is_empty():
+				s["pila"].pop_back()
+				return
+			_chiedi(s, int(f["g"]), "guarda", opz, "Mano dell'avversario: scegli la carta che scarta." if bool(f.get("scarta", false)) else "Mano dell'avversario: tocca una carta per chiudere.")
 		"bersaglio":
 			var opz = []
 			for pid in f["cand"]:
@@ -635,6 +654,14 @@ func _decidi(s: Dictionary, f: Dictionary, o: Dictionary) -> void:
 			else:
 				gg["mano"].append(o["s"])
 				_nota(s, "%s riprende %s dagli scarti." % [gg["nome"], def_carta(s, o["s"])["nome"]])
+		"vedi":
+			s["pila"].pop_back()
+		"vedi_scarta":
+			s["pila"].pop_back()
+			var da2 = int(f["da"])
+			s["giocatori"][da2]["mano"].erase(o["s"])
+			_nota(s, "%s costringe %s a scartare %s." % [s["giocatori"][int(f["g"])]["nome"], s["giocatori"][da2]["nome"], def_carta(s, o["s"])["nome"]])
+			_scarta(s, da2, o["s"])
 		"bersaglio":
 			s["pila"].pop_back()
 			var op = f["op"].duplicate(true)
@@ -1061,6 +1088,10 @@ func _op(s: Dictionary, op: Dictionary, ctx: Dictionary) -> void:
 				_nota(s, "%s riprende una carta a caso dagli scarti." % gg2["nome"])
 			else:
 				s["pila"].append({"t": "scegli_scarto", "g": g, "dove": str(op.get("dove", "mano")), "filtro": str(op.get("filtro", ""))})
+		"guarda_mano":
+			var av = _g_avv(s, ctx)
+			if av >= 0 and not s["giocatori"][av]["mano"].is_empty():
+				s["pila"].append({"t": "guarda", "g": g, "da": av, "scarta": bool(op.get("scarta", false))})
 		"scambia_avv":
 			if _fermi(s) or int(ctx.get("avv", -1)) < 0 or int(ctx.get("p", -1)) < 0:
 				return

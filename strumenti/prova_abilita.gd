@@ -191,5 +191,19 @@ func _init() -> void:
 		m._op(s, {"op": "recupera", "modo": "tutte", "gruppo": "VOYAGE"}, {"g": 0})
 		controlla("le riprende tutte in mano", gs["scarti"].is_empty() and voy.slice(0, 3).all(func(c): return c in gs["mano"]))
 
+	# Guardare la mano avversaria e farne scartare una carta
+	s = partita(T + "spider_man", T + "golden_bat", 5)
+	s["attesa"] = {}
+	var mano_b0 = s["giocatori"][1]["mano"].size()
+	m._op(s, {"op": "guarda_mano", "scarta": true}, {"g": 0, "p": 0})
+	m._avanza(s)
+	controlla("guarda la mano: attesa del giocatore 0", str(s["attesa"].get("tipo", "")) == "guarda" and int(s["attesa"]["g"]) == 0)
+	controlla("le opzioni sono carte della mano avversaria", s["attesa"]["opz"].size() > 0 and s["giocatori"][1]["mano"].has(s["attesa"]["opz"][0]["s"]))
+	var vis0 = m.vista(s, 0)
+	controlla("la vista di chi guarda contiene le carte", vis0["carte"].has(s["attesa"]["opz"][0]["s"]))
+	controlla("l'avversario non vede la scelta in corso", not m.vista(s, 1)["attesa"].has("opz"))
+	m.applica(s, 0)
+	controlla("la carta scelta viene scartata", s["giocatori"][1]["mano"].size() == mano_b0 - 1)
+
 	print("== prove delle abilità: %d fatte, %d fallite ==" % [fatte, fallite])
 	quit(1 if fallite > 0 else 0)

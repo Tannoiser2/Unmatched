@@ -66,6 +66,15 @@ def frasi(s, q, tipo, prima, icona=""):
     if m and num(m.group(1)):
         e = mk("facoltativo", msg="Muovere fino a %d spazi?" % num(m.group(1)), fai=[{"op": "muovi", "n": num(m.group(1)), "a": "io"}])
         return e
+    LOOK = r"(?:Choose an opponent and l|L)ook at (?:your opponent's|their) hand"
+    DISC = r"(?:1|a|one) card (?:in their hand )?for them to discard"
+    if re.fullmatch(LOOK, s): return mk("guarda_mano")
+    if re.fullmatch(LOOK + r"(?: and c| C|, then c)hoose " + DISC, s): return mk("guarda_mano", scarta=True)
+    if re.fullmatch(r"[Cc]hoose " + DISC, s):
+        g = [e for e in prima if e["op"] == "guarda_mano"]
+        if not g: return None
+        g[-1]["scarta"] = True
+        return []
     m = re.fullmatch(r"Draw until you have (\w+) cards in your hand", s)
     if m and num(m.group(1)): return mk("pesca", fino_a=num(m.group(1)))
     m = re.fullmatch(r"Deal (\w+) damages? to any (?:one )?fighter", s)

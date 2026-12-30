@@ -7213,15 +7213,23 @@
    "slancio": 3,
    "chi": "gregario",
    "testo": "Scegli un avversario e guarda la sua mano. Scegli 1 carta della sua mano che deve scartare.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "guarda_mano",
+     "scarta": true
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_buffy_11",
    "testo_en": "Choose an opponent and look at their hand. Choose 1 card in their hand for them to discard.",
-   "nome_en": "Insight"
+   "nome_en": "Insight",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_buffy_12": {
    "nome": "Addestramento",
@@ -11425,15 +11433,30 @@
    "slancio": 0,
    "chi": "eroe",
    "testo": "Durante il combattimento: il valore di questa carta aumenta di 1 per ogni altra carta VIAGGIO nei tuoi scarti. Dopo il combattimento: guarda la mano del tuo avversario.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "valore",
+     "n": 1,
+     "per": "gruppo_scarti",
+     "gruppo": "VOYAGE"
+    },
+    {
+     "quando": "dopo",
+     "op": "guarda_mano"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_sinbad_02",
    "testo_en": "During combat: This card's value is +1 for each other VOYAGE card in your discard pile. After combat: Look at your opponent's hand.",
-   "nome_en": "Voyage to the Valley of the Giant Snakes"
+   "nome_en": "Voyage to the Valley of the Giant Snakes",
+   "gruppo": "VOYAGE",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_sinbad_03": {
    "nome": "Viaggio alla creatura dagli occhi di brace",
@@ -12416,15 +12439,23 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Dopo il combattimento: guarda la mano del tuo avversario e scegli una carta che deve scartare.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "guarda_mano",
+     "scarta": true
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_the_genie_08",
    "testo_en": "After combat: Look at your opponent's hand and choose a card for them to discard.",
-   "nome_en": "I've Made Sultans Out of Less"
+   "nome_en": "I've Made Sultans Out of Less",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_the_genie_09": {
    "nome": "Ti concedo la morte",
@@ -13465,15 +13496,28 @@
    "slancio": 2,
    "chi": "gregario",
    "testo": "Dopo il combattimento: guarda la mano dell'avversario e scegli 1 carta che deve scartare. Pesca 1 carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "guarda_mano",
+     "scarta": true
+    },
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_geralt_of_rivia_04",
    "testo_en": "After combat: Look at your opponent's hand and choose 1 card for them to discard. Draw 1 card.",
-   "nome_en": "Plot Twist"
+   "nome_en": "Plot Twist",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_geralt_of_rivia_05": {
    "nome": "Melodia irritante",
@@ -14199,15 +14243,34 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "[FARFALLA] Durante il combattimento: guarda la mano dell'avversario. Dopo il combattimento: muovi Ali fino a 2 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "guarda_mano",
+     "se": {
+      "postura": "farfalla"
+     }
+    },
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "io",
+     "se": {
+      "postura": "farfalla"
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_muhammad_ali_09",
    "testo_en": "[FARFALLA] During combat: Look at your opponent's hand. After combat: Move Ali up to 2 spaces.",
-   "nome_en": "Hard to Be Humble"
+   "nome_en": "Hard to Be Humble",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_muhammad_ali_10": {
    "nome": "Rope-a-dope",
