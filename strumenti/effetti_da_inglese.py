@@ -1,0 +1,114 @@
+#!/usr/bin/env python3
+"""Traduce in effetti del motore il testo inglese (testo_en) delle carte importate che non hanno ancora effetti.
+Regola: una carta riceve gli effetti solo se OGNI sua frase è riconosciuta; altrimenti resta com'è (solo valori).
+Idempotente. uso: python3 strumenti/effetti_da_inglese.py [contenuti/unmatchedtts/espansione.json] [--elenco]"""
+import json, re, sys, collections
+sys.path.insert(0, __file__.rsplit("/", 1)[0])
+import compila_da_testo as C
+
+NUM = {"a": 1, "an": 1, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6}
+def num(w):
+    w = w.lower()
+    return int(w) if w.isdigit() else NUM.get(w)
+NOME = r"(?:[A-Z][\w\.']*(?: [A-Z][\w\.']*)*)"
+
+def frasi(s, q, tipo, prima):
+    """Una frase -> lista di fx, oppure None se non riconosciuta. 'prima' = fx già prodotti dallo stesso blocco."""
+    s = re.sub(r"\s+", " ", s.strip().rstrip(".")).replace("\u2019", "'")
+    se = {}
+    for pre, val in (("If you won the combat, ", True), ("If you lost the combat, ", False)):
+        if s.startswith(pre):
+            s = s[len(pre):]; se = {"vinto": val}
+    def mk(op, **k):
+        e = {"quando": q, "op": op}; e.update(k)
+        if se: e["se"] = dict(se)
+        return [e]
+    m = re.fullmatch(r"Gain (\w+) actions?", s)
+    if m and num(m.group(1)): return mk("azione", n=num(m.group(1)))
+    m = re.fullmatch(r"Draw (\w+) cards?", s)
+    if m and num(m.group(1)): return mk("pesca", n=num(m.group(1)))
+    m = re.fullmatch(r"(?:" + NOME + r" recovers|[Rr]ecover) (\w+) health", s)
+    if m and num(m.group(1)): return mk("cura", n=num(m.group(1)), a="io")
+    m = re.fullmatch(r"Move (?:your fighter|this fighter|" + NOME + r") up to (\w+) spaces?", s)
+    if m and num(m.group(1)): return mk("muovi", n=num(m.group(1)), a="io")
+    m = re.fullmatch(r"Move the opposing fighter up to (\w+) spaces?", s)
+    if m and num(m.group(1)): return mk("muovi", n=num(m.group(1)), a="avv")
+    m = re.fullmatch(r"Move each of your fighters up to (\w+) spaces?", s)
+    if m and num(m.group(1)): return mk("muovi", n=num(m.group(1)), a="alleati")
+    m = re.fullmatch(r"[Cc]hoose one of the fighters in the combat and move them up to (\w+) spaces?", s)
+    if m and num(m.group(1)): return mk("muovi", n=num(m.group(1)), a="scelta_combattenti")
+    m = re.fullmatch(r"[Mm]ove one of the fighters in the combat up to (\w+) spaces?", s)
+    if m and num(m.group(1)): return mk("muovi", n=num(m.group(1)), a="scelta_combattenti")
+    m = re.fullmatch(r"[Ii]f the opposing fighter is a hero, this card's value is (\w+) instead", s)
+    if m and num(m.group(1)) is not None and q == "durante": return mk("imposta", n=num(m.group(1)), se={"avv_tipo": "eroe"})
+    m = re.fullmatch(r"[Ii]f the opposing fighter is not adjacent to your fighter, this card's value is (\w+) instead", s)
+    if m and num(m.group(1)) is not None and q == "durante": return mk("imposta", n=num(m.group(1)), se={"adiacente": False})
+    m = re.fullmatch(r"(?:You|They|She|He) may move (?:them |that fighter |it |him |her )?through (?:spaces containing )?opposing fighters", s)
+    if m:
+        mov = [e for e in prima if e["op"] == "muovi"]
+        if not mov: return None
+        for e in mov: e["attraversa"] = True
+        return []
+    m = re.fullmatch(r"Deal (\w+) damages? to each opposing fighter adjacent to (?:your fighter|this fighter|" + NOME + r")", s)
+    if m and num(m.group(1)): return mk("danno", n=num(m.group(1)), a="nemici_adiacenti")
+    m = re.fullmatch(r"Deal (\w+) damages? to each opposing fighter in (?:your fighter's|this fighter's|" + NOME + r"'s) zone", s)
+    if m and num(m.group(1)): return mk("danno", n=num(m.group(1)), a="nemici_zona")
+    m = re.fullmatch(r"Deal (\w+) damages? to an opposing fighter in (?:your fighter's|this fighter's|" + NOME + r"'s) zone", s)
+    if m and num(m.group(1)): return mk("danno", n=num(m.group(1)), a="scelta_nemico_zona")
+    m = re.fullmatch(r"Deal (\w+) damages? to the opposing fighter", s)
+    if m and num(m.group(1)): return mk("danno", n=num(m.group(1)), a="avv")
+    m = re.fullmatch(r"Your opponent discards (\w+) (random )?cards?", s)
+    if m and num(m.group(1)): return mk("scarta", n=num(m.group(1)), chi="avv", modo="caso" if m.group(2) else "scelta")
+    if s == "Cancel all effects on your opponent's card": return [{"quando": "subito", "op": "annulla"}]
+    if s == "You may BOOST this card" or s == "You may BOOST this attack":
+        if tipo in ("attacco", "versatile") and q == "durante": return mk("potenzia_attacco")
+        return None
+    m = re.fullmatch(r"If your fighter started this turn in a different space, this card's value is (\w+) instead", s)
+    if m and num(m.group(1)) is not None and q == "durante": return mk("imposta", n=num(m.group(1)), se={"mosso_turno": True})
+    if s == "The value of this card is equal to the number of cards in your hand" and q == "durante":
+        return mk("imposta", n=1, per="carte_mano", ogni=1)
+    if " and " in s and not re.search(r"\b(fighter|them|adjacent)\b.*\band\b", s.split(" and ")[0]):
+        a, b = s.split(" and ", 1)
+        ra = frasi(("If you won the combat, " if se.get("vinto") is True else "If you lost the combat, " if se.get("vinto") is False else "") + a, q, tipo, prima)
+        rb = frasi(("If you won the combat, " if se.get("vinto") is True else "If you lost the combat, " if se.get("vinto") is False else "") + b[0].upper() + b[1:], q, tipo, prima)
+        if ra and rb: return ra + rb
+    if s == "Choose an empty space in this fighter's zone": return []
+    if s == "Place this fighter in that space":
+        return mk("piazza", dove="zona", a="io")
+    return None
+
+def traduci(t):
+    t = t.replace("\u2019", "'")
+    parti = re.split(r"(During combat:|After combat:|Immediately:)", t)
+    blocchi = []
+    if parti[0].strip(): blocchi.append(("gioco", parti[0]))
+    for i in range(1, len(parti), 2):
+        blocchi.append(({"During combat:": "durante", "After combat:": "dopo", "Immediately:": "subito"}[parti[i]], parti[i + 1]))
+    return blocchi
+
+def compila(c):
+    fx = []
+    for q, testo in traduci(c["testo_en"]):
+        blocco = []
+        for f in [x for x in re.split(r"(?<=[.!?])\s+", testo.strip()) if x.strip()]:
+            r = frasi(f, q, c.get("tipo", ""), blocco)
+            if r is None: return None
+            blocco += r
+        fx += blocco
+    return fx
+
+if __name__ == "__main__":
+    path = next((a for a in sys.argv[1:] if not a.startswith("--")), "contenuti/unmatchedtts/espansione.json")
+    d = json.load(open(path, encoding="utf-8"))
+    nuove = 0; non = collections.Counter()
+    for k, c in d["carte"].items():
+        if c.get("fx") or not c.get("testo_en", "").strip(): continue
+        fx = compila(c)
+        if fx:
+            c["fx"] = fx; c["solo_valori"] = False; c["effetti_compilati"] = True; c["effetti_da_inglese"] = True
+            nuove += 1
+        else:
+            non[c["testo_en"][:70]] += 1
+    json.dump(d, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    tot = len(d["carte"]); con = sum(1 for c in d["carte"].values() if c.get("fx"))
+    print("carte con effetti nuovi:", nuove, "| in tutto con effetti:", con, "su", tot)

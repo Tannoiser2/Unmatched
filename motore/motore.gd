@@ -218,7 +218,10 @@ func determinizza(s: Dictionary, g: int, seme: int) -> Dictionary:
 # ───────────────────────── geometria della mappa ─────────────────────────
 
 func vicini(s: Dictionary, nodo: String) -> Array:
-	return mappa(s)["nodi"][nodo].get("vicini", [])
+	var nodi = mappa(s)["nodi"]
+	if not nodi.has(nodo):
+		return []
+	return nodi[nodo].get("vicini", [])
 
 
 func occupante(s: Dictionary, nodo: String) -> int:
@@ -1125,6 +1128,8 @@ func _bersagli(s: Dictionary, sel: String, ctx: Dictionary) -> Array:
 			if io < 0:
 				return out
 			var qui = s["pedine"][io]["nodo"]
+			if str(qui) == "" or not viva(s["pedine"][io]):
+				return out
 			for p in s["pedine"]:
 				if viva(p) and nemici(s, g, int(p["g"])):
 					if sel == "nemici" or (sel == "nemici_adiacenti" and adiacenti(s, qui, p["nodo"])) \

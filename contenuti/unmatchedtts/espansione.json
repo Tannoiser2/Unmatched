@@ -5076,15 +5076,26 @@
    "slancio": 2,
    "chi": "gregario",
    "testo": "Durante il combattimento: se il combattente avversario è un eroe, il valore di questa carta è 5.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 5,
+     "se": {
+      "avv_tipo": "eroe"
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_alice_00",
    "testo_en": "During combat: if the opposing fighter is a hero, this card's value is 5 instead.",
-   "nome_en": "Claws That Catch"
+   "nome_en": "Claws That Catch",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_alice_01": {
    "nome": "Fauci che mordono",
@@ -5178,15 +5189,26 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Durante il combattimento: se il tuo combattente ha iniziato questo turno in uno spazio diverso, il valore di questa carta è 5.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 5,
+     "se": {
+      "mosso_turno": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_alice_06",
    "testo_en": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead.",
-   "nome_en": "Momentous Shift"
+   "nome_en": "Momentous Shift",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_alice_07": {
    "nome": "Schermaglia",
@@ -5195,15 +5217,27 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Dopo il combattimento: se hai vinto il combattimento, scegli uno dei combattenti impegnati e spostalo di un massimo di 2 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "scelta_combattenti",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_alice_07",
    "testo_en": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces.",
-   "nome_en": "Skirmish"
+   "nome_en": "Skirmish",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_alice_08": {
    "nome": "Il nemico vorpal",
@@ -5352,15 +5386,25 @@
    "slancio": 3,
    "chi": "gregario",
    "testo": "Dopo il combattimento: muovi Faith di un massimo di 5 spazi. Può attraversare i combattenti avversari.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 5,
+     "a": "io",
+     "attraversa": true
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_angel_00",
    "testo_en": "After combat: Move Faith up to 5 spaces. She may move through opposing fighters.",
-   "nome_en": "Five by Five"
+   "nome_en": "Five by Five",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_angel_01": {
    "nome": "Disimpegno",
@@ -5369,15 +5413,24 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Dopo il combattimento: scegli uno spazio vuoto nella zona di questo combattente. Piazza questo combattente in quello spazio.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "piazza",
+     "dove": "zona",
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_angel_01",
    "testo_en": "After combat: Choose an empty space in this fighter's zone. Place this fighter in that space.",
-   "nome_en": "Disengage"
+   "nome_en": "Disengage",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_angel_02": {
    "nome": "Saggezza dei secoli",
@@ -5410,15 +5463,27 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Dopo il combattimento: se hai perso il combattimento, recupera 1 salute.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "cura",
+     "n": 1,
+     "a": "io",
+     "se": {
+      "vinto": false
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_angel_03",
    "testo_en": "After combat: If you lost the combat, recover 1 health.",
-   "nome_en": "Cursed with a Soul"
+   "nome_en": "Cursed with a Soul",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_angel_04": {
    "nome": "Angelus, flagello d'Europa",
@@ -5461,15 +5526,24 @@
    "slancio": 3,
    "chi": "gregario",
    "testo": "Dopo il combattimento: infliggi 1 danno a ogni combattente avversario adiacente a Faith.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "nemici_adiacenti"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_angel_06",
    "testo_en": "After combat: Deal 1 damage to each opposing fighter adjacent to Faith.",
-   "nome_en": "The Rogue Slayer"
+   "nome_en": "The Rogue Slayer",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_angel_07": {
    "nome": "Finta",
@@ -5533,15 +5607,26 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Durante il combattimento: se il tuo combattente ha iniziato questo turno in uno spazio diverso, il valore di questa carta è 5.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 5,
+     "se": {
+      "mosso_turno": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_angel_09",
    "testo_en": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead.",
-   "nome_en": "Momentous Shift"
+   "nome_en": "Momentous Shift",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_angel_10": {
    "nome": "Rimuginare",
@@ -5693,15 +5778,26 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Durante il combattimento: se il combattente avversario non è adiacente al tuo combattente, il valore di questa carta è 5.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 5,
+     "se": {
+      "adiacente": false
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_annie_christmas_06",
    "testo_en": "During combat: If the opposing fighter is not adjacent to your fighter, this card's value is 5 instead.",
-   "nome_en": "Long Shot"
+   "nome_en": "Long Shot",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_annie_christmas_07": {
    "nome": "Proprio una bella coppia",
@@ -5761,15 +5857,24 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Infliggi 2 danni a ogni combattente avversario adiacente ad Annie.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "danno",
+     "n": 2,
+     "a": "nemici_adiacenti"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_annie_christmas_10",
    "testo_en": "Deal 2 damage to each opposing fighter adjacent to Annie.",
-   "nome_en": "A Few More Pearls"
+   "nome_en": "A Few More Pearls",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_annie_christmas_11": {
    "nome": "Ordini del capitano",
@@ -5937,15 +6042,27 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Dopo il combattimento: se hai vinto il combattimento, scegli uno dei combattenti impegnati e spostalo di un massimo di 2 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "scelta_combattenti",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_beowulf_08",
    "testo_en": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces.",
-   "nome_en": "Skirmish"
+   "nome_en": "Skirmish",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_beowulf_09": {
    "nome": "Resto di valore",
@@ -6039,15 +6156,24 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Dopo il combattimento: scegli uno spazio vuoto nella zona di questo combattente. Piazza questo combattente in quello spazio.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "piazza",
+     "dove": "zona",
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_bigfoot_02",
    "testo_en": "After combat: Choose an empty space in this fighter's zone. Place this fighter in that space.",
-   "nome_en": "Disengage"
+   "nome_en": "Disengage",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_bigfoot_03": {
    "nome": "È solo la tua immaginazione",
@@ -6079,15 +6205,27 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Dopo il combattimento: se hai vinto il combattimento, scegli uno dei combattenti impegnati e spostalo di un massimo di 2 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "scelta_combattenti",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_bigfoot_04",
    "testo_en": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces.",
-   "nome_en": "Skirmish"
+   "nome_en": "Skirmish",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_bigfoot_05": {
    "nome": "Bufala",
@@ -6096,15 +6234,25 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Dopo il combattimento: muovi il tuo combattente di un massimo di 5 spazi. Puoi muoverlo attraverso spazi occupati da combattenti avversari.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 5,
+     "a": "io",
+     "attraversa": true
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_bigfoot_05",
    "testo_en": "After combat: Move your fighter up to 5 spaces. You may move that fighter through spaces containing opposing fighters.",
-   "nome_en": "Hoax"
+   "nome_en": "Hoax",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_bigfoot_06": {
    "nome": "Cambiamento improvviso",
@@ -6113,15 +6261,26 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Durante il combattimento: se il tuo combattente ha iniziato questo turno in uno spazio diverso, il valore di questa carta è 5.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 5,
+     "se": {
+      "mosso_turno": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_bigfoot_06",
    "testo_en": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead.",
-   "nome_en": "Momentous Shift"
+   "nome_en": "Momentous Shift",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_bigfoot_07": {
    "nome": "Finta",
@@ -6219,15 +6378,22 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Durante il combattimento: puoi fare SLANCIO con questa carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "potenzia_attacco"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_black_panther_00",
    "testo_en": "During combat: You may BOOST this card.",
-   "nome_en": "Vibranium Shockwave"
+   "nome_en": "Vibranium Shockwave",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_black_panther_01": {
    "nome": "Analizza e correggi",
@@ -6362,15 +6528,27 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Dopo il combattimento: se hai vinto il combattimento, muovi uno dei combattenti impegnati di un massimo di 3 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 3,
+     "a": "scelta_combattenti",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_black_panther_08",
    "testo_en": "After combat: If you won the combat, move one of the fighters in the combat up to 3 spaces.",
-   "nome_en": "Cat-Like Reflexes"
+   "nome_en": "Cat-Like Reflexes",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_black_panther_09": {
    "nome": "Finta",
@@ -6451,15 +6629,30 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Muovi ciascuno dei tuoi combattenti di un massimo di 3 spazi. Possono attraversare i combattenti avversari. Ottieni 1 azione.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "muovi",
+     "n": 3,
+     "a": "alleati",
+     "attraversa": true
+    },
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_black_panther_12",
    "testo_en": "Move each of your fighters up to 3 spaces. They may move through opposing fighters. Gain 1 action.",
-   "nome_en": "Stalking Panther"
+   "nome_en": "Stalking Panther",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_black_widow_00": {
    "nome": "Il pungiglione della Vedova",
@@ -6623,15 +6816,24 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Dopo il combattimento: muovi il combattente avversario di un massimo di 2 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "avv"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_black_widow_08",
    "testo_en": "After combat: Move the opposing fighter up to 2 spaces.",
-   "nome_en": "Widow's Line"
+   "nome_en": "Widow's Line",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_black_widow_09": {
    "nome": "Finta",
@@ -6806,15 +7008,24 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Dopo il combattimento: muovi il tuo combattente di un massimo di 4 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 4,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_buffy_03",
    "testo_en": "After combat: Move your fighter up to 4 spaces.",
-   "nome_en": "Swift Strike"
+   "nome_en": "Swift Strike",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_buffy_04": {
    "nome": "Calcio a ruota",
@@ -6899,15 +7110,27 @@
    "slancio": 3,
    "chi": "tutti",
    "testo": "Dopo il combattimento: se hai vinto il combattimento, scegli uno dei combattenti impegnati e spostalo di un massimo di 2 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "scelta_combattenti",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_buffy_08",
    "testo_en": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces.",
-   "nome_en": "Skirmish"
+   "nome_en": "Skirmish",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_buffy_09": {
    "nome": "Riorganizzarsi",
@@ -6988,15 +7211,23 @@
    "slancio": 3,
    "chi": "gregario",
    "testo": "Pesca 3 carte.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 3
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_buffy_12",
    "testo_en": "Draw 3 cards.",
-   "nome_en": "Training"
+   "nome_en": "Training",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_cloak_dagger_00": {
    "nome": "Raffica di Forza Chiara",
@@ -7056,15 +7287,22 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Durante il combattimento: puoi fare SLANCIO con questo attacco.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "potenzia_attacco"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_cloak_dagger_03",
    "testo_en": "During combat: You may BOOST this attack.",
-   "nome_en": "Into the Void"
+   "nome_en": "Into the Void",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_cloak_dagger_04": {
    "nome": "Impatto imperioso",
@@ -7114,15 +7352,24 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Dopo il combattimento: scegli uno dei combattenti impegnati e spostalo di un massimo di 3 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 3,
+     "a": "scelta_combattenti"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_cloak_dagger_06",
    "testo_en": "After combat: Choose one of the fighters in the combat and move them up to 3 spaces.",
-   "nome_en": "Into Darkness"
+   "nome_en": "Into Darkness",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_cloak_dagger_07": {
    "nome": "Equilibrio perfetto",
@@ -7165,15 +7412,24 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Dopo il combattimento: muovi ciascuno dei tuoi combattenti di un massimo di 2 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "alleati"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_cloak_dagger_09",
    "testo_en": "After combat: Move each of your fighters up to 2 spaces.",
-   "nome_en": "Traverse the Darkforce"
+   "nome_en": "Traverse the Darkforce",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_cloak_dagger_10": {
    "nome": "Finta",
@@ -7582,15 +7838,30 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Dopo il combattimento: infliggi 2 danni al combattente avversario. Muovi il tuo combattente di un massimo di 2 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 2,
+     "a": "avv"
+    },
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_sattler_01",
    "testo_en": "After combat: Deal 2 damage to the opposing fighter. Move your fighter up to 2 spaces.",
-   "nome_en": "Lock The Doors!"
+   "nome_en": "Lock The Doors!",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_dr_sattler_02": {
    "nome": "Il concetto di attrazione",
@@ -7667,15 +7938,25 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Durante il combattimento: il valore di questa carta è pari al numero di carte nella tua mano.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 1,
+     "per": "carte_mano",
+     "ogni": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_sattler_06",
    "testo_en": "During combat: The value of this card is equal to the number of cards in your hand.",
-   "nome_en": "I Think We're Back In Business"
+   "nome_en": "I Think We're Back In Business",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_dr_sattler_07": {
    "nome": "Caoticista",
@@ -7974,15 +8255,25 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Dopo il combattimento: muovi il tuo combattente di un massimo di 2 spazi. Può attraversare i combattenti avversari.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "io",
+     "attraversa": true
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_jill_trent_08",
    "testo_en": "After combat: Move your fighter up to 2 spaces. They may move through opposing fighters.",
-   "nome_en": "Gyroscopic Jetpack"
+   "nome_en": "Gyroscopic Jetpack",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_dr_jill_trent_09": {
    "nome": "Penna laser",
@@ -8753,15 +9044,24 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Dopo il combattimento: muovi il tuo combattente di un massimo di 4 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 4,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_king_arthur_04",
    "testo_en": "After combat: Move your fighter up to 4 spaces.",
-   "nome_en": "Swift Strike"
+   "nome_en": "Swift Strike",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_king_arthur_05": {
    "nome": "Smarrimento",
@@ -8829,15 +9129,27 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Dopo il combattimento: se hai vinto il combattimento, scegli uno dei combattenti impegnati e spostalo di un massimo di 2 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "scelta_combattenti",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_king_arthur_08",
    "testo_en": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces.",
-   "nome_en": "Skirmish"
+   "nome_en": "Skirmish",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_king_arthur_09": {
    "nome": "Cambiamento improvviso",
@@ -8846,15 +9158,26 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Durante il combattimento: se il tuo combattente ha iniziato questo turno in uno spazio diverso, il valore di questa carta è 5.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 5,
+     "se": {
+      "mosso_turno": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_king_arthur_09",
    "testo_en": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead.",
-   "nome_en": "Momentous Shift"
+   "nome_en": "Momentous Shift",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_king_arthur_10": {
    "nome": "Finta",
@@ -9249,15 +9572,22 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Durante il combattimento: puoi fare SLANCIO con questo attacco.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "potenzia_attacco"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_luke_cage_02",
    "testo_en": "During combat: You may BOOST this attack.",
-   "nome_en": "Hero For Hire"
+   "nome_en": "Hero For Hire",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_luke_cage_03": {
    "nome": "Impatto imperioso",
@@ -9375,15 +9705,24 @@
    "slancio": 3,
    "chi": "gregario",
    "testo": "Dopo il combattimento: muovi il combattente avversario di un massimo di 3 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 3,
+     "a": "avv"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_luke_cage_09",
    "testo_en": "After combat: Move the opposing fighter up to 3 spaces.",
-   "nome_en": "Pushback"
+   "nome_en": "Pushback",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_luke_cage_10": {
    "nome": "Figlia del Drago",
@@ -9475,15 +9814,22 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Durante il combattimento: puoi fare SLANCIO con questo attacco.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "potenzia_attacco"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_medusa_01",
    "testo_en": "During combat: You may BOOST this attack.",
-   "nome_en": "Second Shot"
+   "nome_en": "Second Shot",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_medusa_02": {
    "nome": "Sibilo e strisciata",
@@ -9559,15 +9905,24 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Dopo il combattimento: muovi il tuo combattente di un massimo di 3 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 3,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_medusa_05",
    "testo_en": "After combat: Move your fighter up to 3 spaces.",
-   "nome_en": "Dash"
+   "nome_en": "Dash",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_medusa_06": {
    "nome": "Colpo da cecchino",
@@ -9706,15 +10061,22 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Durante il combattimento: puoi fare SLANCIO con questo attacco.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "potenzia_attacco"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_moon_knight_01",
    "testo_en": "During combat: You may BOOST this attack.",
-   "nome_en": "That's Why I Always Win"
+   "nome_en": "That's Why I Always Win",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_moon_knight_02": {
    "nome": "Siamo tutti sulla stessa barca",
@@ -9892,15 +10254,30 @@
    "slancio": 3,
    "chi": "tutti",
    "testo": "Muovi il tuo combattente di un massimo di 4 spazi. Può attraversare i combattenti avversari. Ottieni 1 azione.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "muovi",
+     "n": 4,
+     "a": "io",
+     "attraversa": true
+    },
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_moon_knight_11",
    "testo_en": "Move your fighter up to 4 spaces. They may move through opposing fighters. Gain 1 action.",
-   "nome_en": "Travelers of The Night"
+   "nome_en": "Travelers of The Night",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_ms_marvel_00": {
    "nome": "Gran carica",
@@ -9943,15 +10320,25 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Durante il combattimento: il valore di questa carta è pari al numero di carte nella tua mano.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 1,
+     "per": "carte_mano",
+     "ogni": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_ms_marvel_02",
    "testo_en": "During combat: The value of this card is equal to the number of cards in your hand.",
-   "nome_en": "Fangirl"
+   "nome_en": "Fangirl",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_ms_marvel_03": {
    "nome": "Fionda",
@@ -10051,15 +10438,26 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Durante il combattimento: se il tuo combattente ha iniziato questo turno in uno spazio diverso, il valore di questa carta è 5.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 5,
+     "se": {
+      "mosso_turno": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_ms_marvel_08",
    "testo_en": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead.",
-   "nome_en": "Momentous Shift"
+   "nome_en": "Momentous Shift",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_ms_marvel_09": {
    "nome": "Amici e famiglia",
@@ -10289,15 +10687,24 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Dopo il combattimento: scegli uno spazio vuoto nella zona di questo combattente. Piazza questo combattente in quello spazio.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "piazza",
+     "dove": "zona",
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_raptors_00",
    "testo_en": "After combat: Choose an empty space in this fighter's zone. Place this fighter in that space.",
-   "nome_en": "Disengage"
+   "nome_en": "Disengage",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_raptors_01": {
    "nome": "Che furba!",
@@ -10615,15 +11022,24 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Dopo il combattimento: infliggi 1 danno a ogni combattente avversario adiacente al tuo combattente.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "nemici_adiacenti"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_robin_hood_07",
    "testo_en": "After combat: Deal 1 damage to each opposing fighter adjacent to your fighter.",
-   "nome_en": "Wily Fighting"
+   "nome_en": "Wily Fighting",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_robin_hood_08": {
    "nome": "Finta",
@@ -10857,15 +11273,29 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Pesca 2 carte e recupera 2 salute.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 2
+    },
+    {
+     "quando": "gioco",
+     "op": "cura",
+     "n": 2,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_she_hulk_09",
    "testo_en": "Draw 2 cards and recover 2 health.",
-   "nome_en": "Double Jeopardy"
+   "nome_en": "Double Jeopardy",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_she_hulk_10": {
    "nome": "Jennifer Walters, avvocato",
@@ -11124,15 +11554,27 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Dopo il combattimento: se hai vinto il combattimento, scegli uno dei combattenti impegnati e spostalo di un massimo di 4 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 4,
+     "a": "scelta_combattenti",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_sinbad_11",
    "testo_en": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 4 spaces.",
-   "nome_en": "Leap Away"
+   "nome_en": "Leap Away",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_sinbad_12": {
    "nome": "Cambiamento improvviso",
@@ -11141,15 +11583,26 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Durante il combattimento: se il tuo combattente ha iniziato questo turno in uno spazio diverso, il valore di questa carta è 5.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 5,
+     "se": {
+      "mosso_turno": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_sinbad_12",
    "testo_en": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead.",
-   "nome_en": "Momentous Shift"
+   "nome_en": "Momentous Shift",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_sinbad_13": {
    "nome": "Finta",
@@ -11213,15 +11666,23 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Pesca 3 carte.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 3
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_sinbad_15",
    "testo_en": "Draw 3 cards.",
-   "nome_en": "Riches Beyond Compare"
+   "nome_en": "Riches Beyond Compare",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_spike_00": {
    "nome": "L'assalto",
@@ -11332,15 +11793,27 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Dopo il combattimento: se hai vinto il combattimento, scegli uno dei combattenti impegnati e spostalo di un massimo di 4 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 4,
+     "a": "scelta_combattenti",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_spike_06",
    "testo_en": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 4 spaces.",
-   "nome_en": "Leap Away"
+   "nome_en": "Leap Away",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_spike_07": {
    "nome": "Finta",
@@ -11372,15 +11845,27 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Dopo il combattimento: se hai vinto il combattimento, scegli uno dei combattenti impegnati e spostalo di un massimo di 2 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "scelta_combattenti",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_spike_08",
    "testo_en": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces.",
-   "nome_en": "Skirmish"
+   "nome_en": "Skirmish",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_spike_09": {
    "nome": "Riorganizzarsi",
@@ -11581,15 +12066,26 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Durante il combattimento: se il tuo combattente ha iniziato questo turno in uno spazio diverso, il valore di questa carta è 5.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 5,
+     "se": {
+      "mosso_turno": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_t_rex_07",
    "testo_en": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead.",
-   "nome_en": "Momentous Shift"
+   "nome_en": "Momentous Shift",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_t_rex_08": {
    "nome": "Più vicina di quanto sembri",
@@ -11901,15 +12397,24 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Dopo il combattimento: muovi il combattente avversario di un massimo di 3 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 3,
+     "a": "avv"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_willow_02",
    "testo_en": "After combat: Move the opposing fighter up to 3 spaces.",
-   "nome_en": "Rending Shot"
+   "nome_en": "Rending Shot",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_willow_03": {
    "nome": "Colpo fulmineo",
@@ -11918,15 +12423,24 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Dopo il combattimento: muovi il tuo combattente di un massimo di 4 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 4,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_willow_03",
    "testo_en": "After combat: Move your fighter up to 4 spaces.",
-   "nome_en": "Swift Strike"
+   "nome_en": "Swift Strike",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_willow_04": {
    "nome": "Meditazione",
@@ -12251,15 +12765,24 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Dopo il combattimento: infliggi 1 danno a ogni combattente avversario adiacente al tuo combattente.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "nemici_adiacenti"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_winter_soldier_08",
    "testo_en": "After combat: Deal 1 damage to each opposing fighter adjacent to your fighter.",
-   "nome_en": "Wily Fighting"
+   "nome_en": "Wily Fighting",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_winter_soldier_09": {
    "nome": "Nato in caserma",
@@ -12330,15 +12853,30 @@
    "slancio": 4,
    "chi": "tutti",
    "testo": "Pesca 2 carte. Muovi ognuno dei tuoi combattenti fino a 3 spazi. Possono attraversare i combattenti avversari.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 2
+    },
+    {
+     "quando": "gioco",
+     "op": "muovi",
+     "n": 3,
+     "a": "alleati",
+     "attraversa": true
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_eredin_00",
    "testo_en": "Draw 2 cards. Move each of your fighters up to 3 spaces. They may move through opposing fighters.",
-   "nome_en": "Close for the Kill"
+   "nome_en": "Close for the Kill",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_eredin_01": {
    "nome": "Potenza degli Aen Elle",
@@ -12432,15 +12970,27 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Dopo il combattimento: se hai vinto il combattimento, muovi uno dei combattenti coinvolti fino a 2 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "scelta_combattenti",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_eredin_06",
    "testo_en": "After combat: If you won the combat, move one of the fighters in the combat up to 2 spaces.",
-   "nome_en": "Skirmish"
+   "nome_en": "Skirmish",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_eredin_07": {
    "nome": "Orde inarrestabili",
@@ -12625,15 +13175,25 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Dopo il combattimento: muovi Ciri fino a 3 spazi. Può attraversare i combattenti avversari.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 3,
+     "a": "io",
+     "attraversa": true
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_ciri_06",
    "testo_en": "After combat: Move Ciri up to 3 spaces. She may move through opposing fighters.",
-   "nome_en": "Blink"
+   "nome_en": "Blink",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_ciri_07": {
    "nome": "Zireael",
@@ -12795,15 +13355,24 @@
    "slancio": 3,
    "chi": "gregario",
    "testo": "Dopo il combattimento: muovi il combattente avversario fino a 4 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 4,
+     "a": "avv"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_geralt_of_rivia_05",
    "testo_en": "After combat: Move the opposing fighter up to 4 spaces.",
-   "nome_en": "Annoying Tune"
+   "nome_en": "Annoying Tune",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_geralt_of_rivia_06": {
    "nome": "Yrden",
@@ -12846,15 +13415,22 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Durante il combattimento: puoi fare SLANCIO con questa carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "potenzia_attacco"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_geralt_of_rivia_08",
    "testo_en": "During combat: You may BOOST this card.",
-   "nome_en": "Rend"
+   "nome_en": "Rend",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_geralt_of_rivia_09": {
    "nome": "Duellante disciplinato",
@@ -13271,15 +13847,25 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Dopo il combattimento: muovi il tuo combattente di un massimo di 5 spazi. Puoi muoverlo attraverso spazi occupati da combattenti avversari.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 5,
+     "a": "io",
+     "attraversa": true
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_mothman_09",
    "testo_en": "After combat: Move your fighter up to 5 spaces. You may move that fighter through spaces containing opposing fighters.",
-   "nome_en": "Hoax"
+   "nome_en": "Hoax",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_mothman_10": {
    "nome": "Finta",
@@ -13515,15 +14101,35 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Muovi Ali fino a 3 spazi. Ali recupera 2 salute. Guadagna 1 azione.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "muovi",
+     "n": 3,
+     "a": "io"
+    },
+    {
+     "quando": "gioco",
+     "op": "cura",
+     "n": 2,
+     "a": "io"
+    },
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_muhammad_ali_12",
    "testo_en": "Move Ali up to 3 spaces. Ali recovers 2 health. Gain 1 action.",
-   "nome_en": "Answer the Bell"
+   "nome_en": "Answer the Bell",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_wyatt_earp_00": {
    "nome": "Te ne starai lì a sanguinare?",
@@ -13566,15 +14172,22 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Durante il combattimento: puoi fare SLANCIO con questa carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "potenzia_attacco"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_wyatt_earp_02",
    "testo_en": "During combat: You may BOOST this card.",
-   "nome_en": "Second Shot"
+   "nome_en": "Second Shot",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_wyatt_earp_03": {
    "nome": "Ho due pistole, una per ciascuno di voi",
@@ -13851,15 +14464,26 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Durante il combattimento: se il tuo combattente ha iniziato questo turno in uno spazio diverso, il valore di questa carta è 5.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 5,
+     "se": {
+      "mosso_turno": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_oda_nobunaga_06",
    "testo_en": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead.",
-   "nome_en": "Momentous Shift"
+   "nome_en": "Momentous Shift",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_oda_nobunaga_07": {
    "nome": "Fuoco e fiamme",
