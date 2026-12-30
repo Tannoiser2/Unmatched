@@ -49,7 +49,7 @@ Aggiornato il 27 dicembre 2026.
 | --- | --- | --- |
 | Motore parametrico | fatto | 59 controlli automatici; 10.000 partite senza errori né stalli |
 | Sei combattenti, tre arene | fatto | bilanciati sulle simulazioni: fra 45% e 53% di vittorie |
-| IA a quattro livelli | fatto | confronti in `STATISTICHE.md`; non vede le carte nascoste (prova dedicata) |
+| IA a tre livelli | fatto | confronti in `STATISTICHE.md`; non vede le carte nascoste (prova dedicata) |
 | Partita locale, contro IA, a squadre, sole IA | fatto | simulazioni a 2, 3 e 4 giocatori; schermate reali |
 | Salvataggio automatico e ripresa | fatto | andata e ritorno in JSON con partita portata a termine |
 | Menu, selezione, tavolo | fatto | schermate reali a 1600x900, 1024x768 e 420x860 |
@@ -78,7 +78,7 @@ Aggiornato il 27 dicembre 2026.
    slancio ed effetti vanno inseriti dall'Editor o con un file di valori.
 5. **Televisore TCL e telefoni veri non provati.** Solo Chrome su computer, con schermo simulato.
 6. **Nessun client Godot per i giocatori remoti.** Online, chi non è al tavolo gioca dalla pagina web.
-7. **Esperto e Maestro quasi alla pari.** Vedi `STATISTICHE.md`.
+7. **Intermedio e Maestro quasi alla pari.** I vecchi livelli Intermedio ed Esperto erano equivalenti e sono stati accorpati (confronto equo, 240 partite: 50,8% a 49,2%). Vedi `STATISTICHE.md`.
 8. **Vantaggio di chi comincia** (55,6%) non compensato.
 9. **Grafica**: disegnata a codice (medaglioni, fondali, carte), senza illustrazioni dipinte.
 10. **Editor**: un tipo di gregario e un'abilità per combattente, quattro effetti per carta,

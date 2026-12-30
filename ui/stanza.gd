@@ -6,7 +6,7 @@ extends Control
 
 signal vai(nome, dati)
 
-const TIPI := ["Telefono", "Questo schermo", "IA Principiante", "IA Intermedia", "IA Esperta", "IA Maestra"]
+const TIPI := ["Telefono", "Questo schermo", "IA Principiante", "IA Intermedia", "IA Maestra"]
 
 var modo := "online"
 var rete: Rete

@@ -15,7 +15,7 @@ si possono aggiungere contenuti con l'editor o importandoli **in locale** da Tab
   Squirrel Girl, Bullseye e Bruce Lee con tutte le carte attive; gli altri con i soli valori (vedi `documenti/AVANZAMENTO.md`).
 - I sei combattenti e le tre arene inventati all'inizio (`contenuti/base/`) non si scelgono più: servono al tutorial e alle prove.
 - **Regole ufficiali di Unmatched**: fatica a tutte le pedine, senza danni vince il difensore, nessun limite di giri.
-- **IA a quattro livelli** (Principiante, Intermedio, Esperto, Maestro) che non vede le carte nascoste.
+- **IA a tre livelli** (Principiante, Intermedio, Maestro) che non vede le carte nascoste.
 - **Modalità**: partita rapida, contro IA, più umani sullo stesso schermo, squadre 2 contro 2,
   sole IA da guardare, online, TV come tavolo con i telefoni come plancia (QR, niente da installare).
 - **Tutorial** in nove lezioni a turni guidati, **regolamento** con indice, ricerca e schemi,

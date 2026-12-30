@@ -4,7 +4,7 @@
 
 ```
 motore/motore.gd      regole: stato, scelte permesse, effetti, viste per giocatore
-motore/ia.gd          IA a quattro livelli
+motore/ia.gd          IA a tre livelli
 motore/contenuti.gd   caricamento e verifica delle espansioni
 contenuti/base/       espansione originale (generata da strumenti/genera_base.py)
 ui/                   schermate Godot (menu, selezione, tavolo, tutorial, regolamento, editor…)
@@ -63,8 +63,7 @@ proprio mazzo, carta d'attacco coperta. Conta le carte uscite, non sbircia.
 - **Principiante**: scelta rapida a regole, con molta casualità.
 - **Intermedio**: per azioni e difese prova ogni scelta su un campione delle carte nascoste e guarda
   la posizione a fine turno (Monte Carlo a un campione).
-- **Esperto**: tre campioni, previsione fino alla risposta avversaria.
-- **Maestro**: sei campioni, due giri di previsione.
+- **Maestro**: otto campioni delle carte nascoste, previsione fino alla risposta avversaria.
 
 La valutazione pesa punti vita, eroi, carte in mano e nel mazzo, condizioni, minacce subite e
 portate, distanza dal bersaglio; i pesi cambiano con lo stile del combattente (`aggressivita`,

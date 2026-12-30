@@ -4,8 +4,8 @@ extends Control
 
 signal vai(nome, dati)
 
-const TIPI := ["Umano", "IA Principiante", "IA Intermedia", "IA Esperta", "IA Maestra", "Nessuno"]
-const NESSUNO := 5
+const TIPI := ["Umano", "IA Principiante", "IA Intermedia", "IA Maestra", "Nessuno"]
+const NESSUNO := 4
 
 var modo := "rapida"
 var posti: Array = []          # {tipo: 0 umano, 1..4 IA, 5 nessuno; comb: id, nome}

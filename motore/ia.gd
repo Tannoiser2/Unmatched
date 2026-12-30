@@ -6,13 +6,12 @@ extends RefCounted
 ## Quindi conta le carte uscite, ma non sbircia mani e mazzi.
 ##   0 Principiante: sceglie con un po' di buon senso e molto caso.
 ##   1 Intermedio:   prova ogni scelta e guarda come finisce il proprio turno.
-##   2 Esperto:      più campioni delle carte nascoste, guarda anche la risposta avversaria.
-##   3 Maestro:      stessa profondità dell'Esperto, ma molti più campioni delle carte nascoste.
+##   2 Maestro:      più campioni delle carte nascoste e guarda anche la risposta avversaria.
 ## Lo stile (aggressività, prudenza, gusto per la distanza) viene dalla scheda del combattente.
 
-const NOMI := ["Principiante", "Intermedio", "Esperto", "Maestro"]
-const CAMPIONI := [0, 1, 3, 8]
-const ORIZZONTE := [0, 1, 2, 2]
+const NOMI := ["Principiante", "Intermedio", "Maestro"]
+const CAMPIONI := [0, 1, 8]
+const ORIZZONTE := [0, 1, 2]
 
 var m: Motore
 var conta := 0
@@ -26,6 +25,7 @@ func _init(motore: Motore) -> void:
 
 
 func scegli(s: Dictionary, livello: int) -> int:
+	livello = clampi(livello, 0, NOMI.size() - 1)  # i salvataggi vecchi avevano un livello in più
 	var opz = m.opzioni(s)
 	if opz.size() <= 1:
 		return 0
@@ -51,7 +51,7 @@ func consiglio(s: Dictionary) -> String:
 	var opz = m.opzioni(s)
 	if opz.is_empty():
 		return ""
-	var i = scegli(s, 2)
+	var i = scegli(s, 1)
 	return descrivi(s, opz[i])
 
 
