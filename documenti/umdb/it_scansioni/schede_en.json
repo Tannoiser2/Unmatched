@@ -1,0 +1,5505 @@
+{
+ "achilles": [
+  {
+   "n": 2,
+   "nome": "Battle Frenzy",
+   "pers": "PATROCLU",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Deal 2 damage to both fighters in the combat."
+  },
+  {
+   "n": 2,
+   "nome": "The Day of Your Doom",
+   "pers": "PATROCLU",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 2,
+   "testo": "During combat: You may deal 2 damage to Patroclus. If you do, the value of this attack is 5 instead."
+  },
+  {
+   "n": 3,
+   "nome": "Test For Weakness",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 1,
+   "slancio": 3,
+   "testo": "After combat: RELENTLESS ASSAULT: 3 ATK"
+  },
+  {
+   "n": 3,
+   "nome": "Brothers In Arms",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: If Patroclus is not defeated, gain 1 action."
+  },
+  {
+   "n": 3,
+   "nome": "Under Achilles' Helm",
+   "pers": "ACHILLES",
+   "tipo": "DEFENSE",
+   "val": 2,
+   "slancio": 4,
+   "testo": "Immediately: If Patroclus is not defeated, Achilles may swap spaces with him. If he does, Patroclus is now the defender."
+  },
+  {
+   "n": 3,
+   "nome": "Achilles' Heel",
+   "pers": "ACHILLES",
+   "tipo": "DEFENSE",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: If you lost the combat, your opponent gains 1 action."
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 2,
+   "nome": "Battle Hardened",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: Choose a card in your discard pile and return it to your hand."
+  },
+  {
+   "n": 2,
+   "nome": "Wily Fighting",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: Deal 1 damage to each opposing fighter adjacent to your fighter."
+  },
+  {
+   "n": 2,
+   "nome": "Blessed By Hermes",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: Move each of your fighters up to 3 spaces. They may move through opposing fighters."
+  },
+  {
+   "n": 3,
+   "nome": "Skirmish",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Spear Throw",
+   "pers": "ACHILLES",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 1,
+   "testo": "Deal 2 damage to an opposing fighter in Achilles' zone."
+  }
+ ],
+ "alice": [
+  {
+   "n": 2,
+   "nome": "Claws That Catch",
+   "pers": "JABBERWO",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 2,
+   "testo": "During combat: if the opposing fighter is a hero, this card's value is 5 instead."
+  },
+  {
+   "n": 2,
+   "nome": "Jaws That Bite",
+   "pers": "JABBERWO",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: Deal 2 damage to any one fighter adjacent to the Jabberwock."
+  },
+  {
+   "n": 1,
+   "nome": "Snicker-Snack",
+   "pers": "ALICE",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 4,
+   "testo": "After combat: If you won the combat, look at your opponent's hand and choose 1 card for them to discard."
+  },
+  {
+   "n": 1,
+   "nome": "O Frabjous Day!",
+   "pers": "ALICE",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 4,
+   "testo": "After combat: Change size."
+  },
+  {
+   "n": 1,
+   "nome": "The Other Side of the Mushroom",
+   "pers": "ALICE",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 4,
+   "testo": "After combat: Move Alice up to 3 spaces. Change size."
+  },
+  {
+   "n": 2,
+   "nome": "Looking Glass",
+   "pers": "ALICE",
+   "tipo": "DEFENSE",
+   "val": 2,
+   "slancio": 4,
+   "testo": "After combat: Choose 2 different effects: - draw 2 cards - Alice recovers 3 health - place Alice in any other space"
+  },
+  {
+   "n": 2,
+   "nome": "Momentous Shift",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead."
+  },
+  {
+   "n": 2,
+   "nome": "Skirmish",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Manxome Foe",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "During combat: Discard the top card of your deck. Add its BOOST value to this card's value."
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 3,
+   "nome": "Regroup",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 1,
+   "slancio": 2,
+   "testo": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead."
+  },
+  {
+   "n": 2,
+   "nome": "Mad as a Hatter",
+   "pers": "ALICE",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: Move each of your fighters up to 2 spaces. Change size."
+  },
+  {
+   "n": 3,
+   "nome": "I'm Late, I'm Late",
+   "pers": "ALICE",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 3,
+   "testo": "After combat: Move Alice up to 5 spaces. Change size."
+  },
+  {
+   "n": 2,
+   "nome": "Eat Me",
+   "pers": "ALICE",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Move Alice up to 3 spaces. Change size."
+  },
+  {
+   "n": 2,
+   "nome": "Drink Me",
+   "pers": "ALICE",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Draw 2 cards. Change size."
+  }
+ ],
+ "angel": [
+  {
+   "n": 2,
+   "nome": "Five by Five",
+   "pers": "FAITH",
+   "tipo": "ATTACK",
+   "val": 5,
+   "slancio": 3,
+   "testo": "After combat: Move Faith up to 5 spaces. She may move through opposing fighters."
+  },
+  {
+   "n": 3,
+   "nome": "Disengage",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: Choose an empty space in this fighter's zone. Place this fighter in that space."
+  },
+  {
+   "n": 2,
+   "nome": "Wisdom of Ages",
+   "pers": "ANGEL",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Draw 1 card."
+  },
+  {
+   "n": 2,
+   "nome": "Cursed with a Soul",
+   "pers": "ANGEL",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 3,
+   "testo": "After combat: If you lost the combat, recover 1 health."
+  },
+  {
+   "n": 3,
+   "nome": "Angelus, Scourge of Europe",
+   "pers": "ANGEL",
+   "tipo": "ATTACK",
+   "val": 5,
+   "slancio": 3,
+   "testo": ""
+  },
+  {
+   "n": 2,
+   "nome": "Haunted by the Faces",
+   "pers": "ANGEL",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: If you lost the combat, you may place Angel in any space in his zone."
+  },
+  {
+   "n": 2,
+   "nome": "The Rogue Slayer",
+   "pers": "FAITH",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 3,
+   "testo": "After combat: Deal 1 damage to each opposing fighter adjacent to Faith."
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 3,
+   "nome": "Regroup",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 1,
+   "slancio": 1,
+   "testo": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead."
+  },
+  {
+   "n": 3,
+   "nome": "Momentous Shift",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead."
+  },
+  {
+   "n": 2,
+   "nome": "Brooding",
+   "pers": "ANGEL",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: If you lost the combat, the opposing fighter takes 1 damage."
+  },
+  {
+   "n": 3,
+   "nome": "Killer of the Dead",
+   "pers": "FAITH",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Deal 2 damage to one opposing fighter adjacent to Faith."
+  }
+ ],
+ "annie-christmas": [
+  {
+   "n": 2,
+   "nome": "Bottom Dealing",
+   "pers": "CHARLIE",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 2,
+   "testo": "During combat: Reveal the bottom card of your deck. Increase the value of this card by the BOOST value of the revealed card, then put the revealed card on the top or the bottom of your deck."
+  },
+  {
+   "n": 3,
+   "nome": "Lagniappe",
+   "pers": "ANNIE",
+   "tipo": "ATTACK",
+   "val": 5,
+   "slancio": 2,
+   "testo": "Immediately: Deal up to 2 damage to Annie to draw that many cards. (This may cause her special ability to apply.)"
+  },
+  {
+   "n": 2,
+   "nome": "Slick Talker",
+   "pers": "ANY",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 3,
+   "testo": "Immediately: Annie and Charlie may swap spaces. If they do, your other fighter is now the defender."
+  },
+  {
+   "n": 3,
+   "nome": "Mississippi Queen",
+   "pers": "ANNIE",
+   "tipo": "DEFENSE",
+   "val": 2,
+   "slancio": 3,
+   "testo": "Immediately: Damage cannot reduce Annie's health below 1 this turn."
+  },
+  {
+   "n": 2,
+   "nome": "The Turn and the River",
+   "pers": "CHARLIE",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 3,
+   "testo": "After combat: Draw 2 cards."
+  },
+  {
+   "n": 4,
+   "nome": "Better Together",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: If your fighter is adjacent to a friendly fighter, your fighter and each friendly fighter adjacent to them recover 1 health."
+  },
+  {
+   "n": 2,
+   "nome": "Long Shot",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "During combat: If the opposing fighter is not adjacent to your fighter, this card's value is 5 instead."
+  },
+  {
+   "n": 2,
+   "nome": "Quite a Pair",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "Immediately: You may reveal two cards from your hand with the same name. If you do, cancel all effects on your opponent's card."
+  },
+  {
+   "n": 3,
+   "nome": "Keep Your Hands to Yourself",
+   "pers": "ANNIE",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Move each fighter in the combat up to 2 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Striking Beauty",
+   "pers": "ANNIE",
+   "tipo": "VERSATILE",
+   "val": 1,
+   "slancio": 3,
+   "testo": "After combat: Deal 1 damage to the opposing fighter. If you won the combat, deal 2 damage instead."
+  },
+  {
+   "n": 3,
+   "nome": "A Few More Pearls",
+   "pers": "ANNIE",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Deal 2 damage to each opposing fighter adjacent to Annie."
+  },
+  {
+   "n": 2,
+   "nome": "Captain's Orders",
+   "pers": "ANNIE",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Place Annie in any space in her zone. Then, place another friendly fighter in any space in Annie's zone. Gain 1 action."
+  }
+ ],
+ "beowulf": [
+  {
+   "n": 2,
+   "nome": "Hot for the Battle",
+   "pers": "WIGLAF",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 3,
+   "testo": "After combat: Wiglaf may swap spaces with Beowulf."
+  },
+  {
+   "n": 2,
+   "nome": "Epic Poem",
+   "pers": "BEOWULF",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 2,
+   "testo": "Immediately: Gain 1 Rage. During combat: This card's value is +1 for each Rage you have. (You do not spend Rage for this effect.)"
+  },
+  {
+   "n": 2,
+   "nome": "The Ancient Heirloom",
+   "pers": "BEOWULF",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 1,
+   "testo": "This card's effects cannot be canceled. During combat: You may spend 2 Rage to make this card's value 5 instead. You may spend 1 Rage to BOOST this card. (You may do both.)"
+  },
+  {
+   "n": 2,
+   "nome": "No Contest Expecteth",
+   "pers": "BEOWULF",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 3,
+   "testo": "After combat: If you attacked a sidekick and won the combat, you may spend 3 Rage to defeat that sidekick."
+  },
+  {
+   "n": 3,
+   "nome": "Fatal Struggle",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: If you won the combat, draw 2 cards. If you lost the combat, your opponent draws 2 cards."
+  },
+  {
+   "n": 3,
+   "nome": "The Equal of Grendel",
+   "pers": "BEOWULF",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "Immediately: You may spend 2 Rage to deal damage to the opposing fighter equal to the printed value of their card."
+  },
+  {
+   "n": 3,
+   "nome": "The War-King",
+   "pers": "BEOWULF",
+   "tipo": "VERSATILE",
+   "val": 1,
+   "slancio": 3,
+   "testo": "During combat: Spend any amount of Rage. This card's value is +2 for each Rage spent."
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 3,
+   "nome": "Skirmish",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Remnant of Valor",
+   "pers": "WIGLAF",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Wiglaf deals 1 damage to each adjacent fighter. If Beowulf was dealt damage this way, gain 1 action."
+  },
+  {
+   "n": 3,
+   "nome": "Vigor and Courage",
+   "pers": "BEOWULF",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Choose an opponent. They discard 1 random card. Gain rage equal to its BOOST value."
+  },
+  {
+   "n": 2,
+   "nome": "Golden Drinking Horn",
+   "pers": "BEOWULF",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Spend any amount of Rage. Choose a different effect for each Rage spent: - draw 2 cards - move Beowulf up to 4 spaces - Beowulf recovers 2 health."
+  }
+ ],
+ "bigfoot": [
+  {
+   "n": 3,
+   "nome": "Larger Than Life",
+   "pers": "BIGFOOT",
+   "tipo": "ATTACK",
+   "val": 6,
+   "slancio": 3,
+   "testo": ""
+  },
+  {
+   "n": 3,
+   "nome": "Savagery",
+   "pers": "BIGFOOT",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 3,
+   "testo": "After combat: If you won the combat, deal 1 damage to each fighter adjacent to Bigfoot."
+  },
+  {
+   "n": 2,
+   "nome": "Disengage",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: Choose an empty space in this fighter's zone. Place this fighter in that space."
+  },
+  {
+   "n": 2,
+   "nome": "It's Just Your Imagination",
+   "pers": "ANY",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 3,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 3,
+   "nome": "Skirmish",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces."
+  },
+  {
+   "n": 3,
+   "nome": "Hoax",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: Move your fighter up to 5 spaces. You may move that fighter through spaces containing opposing fighters."
+  },
+  {
+   "n": 3,
+   "nome": "Momentous Shift",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead."
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 3,
+   "nome": "Regroup",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 1,
+   "slancio": 2,
+   "testo": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead."
+  },
+  {
+   "n": 3,
+   "nome": "Jackalope Horns",
+   "pers": "JACKALOPE",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Move the Jackalope up to 5 spaces. You may move the Jackalope through spaces containing opposing fighters. Then deal 2 damage to any one fighter adjacent to the Jackalope."
+  },
+  {
+   "n": 2,
+   "nome": "Crash Through the Trees",
+   "pers": "BIGFOOT",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Move Bigfoot up to 5 spaces. You may move Bigfoot through spaces containing opposing fighters."
+  }
+ ],
+ "black-panther": [
+  {
+   "n": 2,
+   "nome": "Vibranium Shockwave",
+   "pers": "BLACK",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 2,
+   "testo": "During combat: You may BOOST this card."
+  },
+  {
+   "n": 3,
+   "nome": "Analyze and Adjust",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 3,
+   "testo": "After combat: Reveal the top card of your opponent's deck and store it in your Vibranium Suit."
+  },
+  {
+   "n": 2,
+   "nome": "Microweave Mesh",
+   "pers": "BLACK",
+   "tipo": "DEFENSE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "During combat: You may BOOST this card."
+  },
+  {
+   "n": 2,
+   "nome": "Evade",
+   "pers": "ANY",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Draw 1 card."
+  },
+  {
+   "n": 2,
+   "nome": "Nanotriage Processor",
+   "pers": "SHURI",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: Shuri recovers 1 health. If Black Panther is in the same zone as Shuri, he also recovers 1 health."
+  },
+  {
+   "n": 3,
+   "nome": "Ancestral Insight",
+   "pers": "BLACK",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: If you won the combat, reveal the top card of your opponent's deck and store it in your Vibranium Suit."
+  },
+  {
+   "n": 2,
+   "nome": "Anti-Metal Claws",
+   "pers": "BLACK",
+   "tipo": "VERSATILE",
+   "val": 1,
+   "slancio": 2,
+   "testo": "During combat: Add the BOOST value of the opposing fighter's card to this card's value. Then, You may BOOST this card."
+  },
+  {
+   "n": 3,
+   "nome": "Wakanda Forever!",
+   "pers": "BLACK",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 3,
+   "testo": "During combat: You may BOOST this card up to two times. (Draw a card for Black Panther's special ability each time you BOOST.)"
+  },
+  {
+   "n": 2,
+   "nome": "Cat-Like Reflexes",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: If you won the combat, move one of the fighters in the combat up to 3 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Feint",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 2,
+   "nome": "Regroup",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 1,
+   "slancio": 2,
+   "testo": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead."
+  },
+  {
+   "n": 2,
+   "nome": "Tactical Remote Scanning",
+   "pers": "SHURI",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Choose an opponent. Reveal the top 2 cards of their deck and store them in your Vibranium Suit."
+  },
+  {
+   "n": 3,
+   "nome": "Stalking Panther",
+   "pers": "ANY",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Move each of your fighters up to 3 spaces. They may move through opposing fighters. Gain 1 action."
+  }
+ ],
+ "black-widow": [
+  {
+   "n": 2,
+   "nome": "Widow's Sting",
+   "pers": "BLACK",
+   "tipo": "ATTACK",
+   "val": 5,
+   "slancio": 2,
+   "testo": "After combat: Move Black Widow up to 3 spaces."
+  },
+  {
+   "n": 3,
+   "nome": "Widow's Bite",
+   "pers": "BLACK",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: If you won the combat, your opponent discards 1 card."
+  },
+  {
+   "n": 2,
+   "nome": "Fake Out",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 1,
+   "slancio": 1,
+   "testo": "After combat: If you lost the combat, draw 1 card and gain 1 action."
+  },
+  {
+   "n": 2,
+   "nome": "Life Model Decoy",
+   "pers": "MARIA HILL",
+   "tipo": "DEFENSE",
+   "val": 0,
+   "slancio": 2,
+   "testo": "After combat: If Maria Hill was defeated, place her adjacent to Black Widow. If you do, set Maria Hill's health to 3."
+  },
+  {
+   "n": 3,
+   "nome": "Double Identity",
+   "pers": "ANY",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "Immediately: Black Widow and Maria Hill may swap spaces. If they do, your other fighter is now the defender."
+  },
+  {
+   "n": 3,
+   "nome": "Acting Director of S.H.I.E.L.D.",
+   "pers": "MARIA HILL",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 3,
+   "testo": "After combat: Move each of your fighters up to 3 spaces. They may move through opposing fighters. Then, shuffle 1 scheme from your discard pile into your deck."
+  },
+  {
+   "n": 3,
+   "nome": "Caught in a Web",
+   "pers": "BLACK",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "During combat: Cancel all AFTER COMBAT effects on your opponent's card."
+  },
+  {
+   "n": 2,
+   "nome": "Widow's Kiss",
+   "pers": "BLACK",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 2,
+   "testo": "Immediately: The opposing fighter may not leave their space for the rest of the turn."
+  },
+  {
+   "n": 3,
+   "nome": "Widow's Line",
+   "pers": "BLACK",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Move the opposing fighter up to 2 spaces."
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 1,
+   "nome": "The Budapest Gambit",
+   "pers": "BLACK",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 4,
+   "testo": "Mission: You have 2 or fewer other cards in your hand. Draw 5 cards. Each opponent discards 1 random card. Acquire a new mission."
+  },
+  {
+   "n": 1,
+   "nome": "The Firenze Agenda",
+   "pers": "BLACK",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 4,
+   "testo": "Mission: Black Widow is adjacent to an opposing hero. Deal 2 damage to each opposing fighter in Black Widow's zone. Acquire a new mission."
+  },
+  {
+   "n": 1,
+   "nome": "The Kinshasa Directive",
+   "pers": "BLACK",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 4,
+   "testo": "Mission: Black Widow is in your starting space. Choose an opponent. They discard 2 cards. Acquire a new mission."
+  },
+  {
+   "n": 1,
+   "nome": "The Madripoor Sanction",
+   "pers": "BLACK",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 4,
+   "testo": "Mission: Black Widow is in an opponent's starting space. Deal 2 damage to each of that opponent's fighters. Acquire a new mission."
+  },
+  {
+   "n": 1,
+   "nome": "The Moscow Protocol",
+   "pers": "BLACK",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 4,
+   "testo": "Mission: An opposing fighter took damage this turn. Draw 1 card and gain 1 action. Acquire a new mission."
+  }
+ ],
+ "bloody-mary": [
+  {
+   "n": 2,
+   "nome": "Out Of The Mirror",
+   "pers": "BLOODY",
+   "tipo": "ATTACK",
+   "val": 1,
+   "slancio": 2,
+   "testo": "During combat: Your opponent discards 1 random card. Add its BOOST value to this card's value. After combat: If this is your third action, draw 1 card."
+  },
+  {
+   "n": 2,
+   "nome": "Ghostly Touch",
+   "pers": "BLOODY",
+   "tipo": "ATTACK",
+   "val": 1,
+   "slancio": 2,
+   "testo": "During combat: You may BOOST this attack. After combat: If this is your third action this turn, recover 3 health."
+  },
+  {
+   "n": 2,
+   "nome": "Speak Three Times",
+   "pers": "BLOODY",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 2,
+   "testo": "During combat: If this is your third action this turn, this card's value is 7 instead."
+  },
+  {
+   "n": 3,
+   "nome": "Bloody Requiem",
+   "pers": "BLOODY",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 4,
+   "testo": "After combat: BLOODY REPRISE: 0 ATK DURING COMBAT: If your opponent played a card against BLOODY REQUIEM, this attack's value is that card's printed value."
+  },
+  {
+   "n": 2,
+   "nome": "Mirror Image",
+   "pers": "BLOODY",
+   "tipo": "DEFENSE",
+   "val": 0,
+   "slancio": 2,
+   "testo": "During combat: The value of this card is equal to the printed value of your opponent's card."
+  },
+  {
+   "n": 3,
+   "nome": "Evade",
+   "pers": "BLOODY",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: Draw 1 card."
+  },
+  {
+   "n": 2,
+   "nome": "Feint",
+   "pers": "BLOODY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 3,
+   "nome": "Trick of the Light",
+   "pers": "BLOODY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 3,
+   "testo": "After combat: You may place Bloody Mary in any empty space adjacent to the opposing fighter."
+  },
+  {
+   "n": 3,
+   "nome": "Broken Glass",
+   "pers": "BLOODY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "During combat: You may increase or decrease the value of this card by 1. After combat: If the value of this card matches your opponent's card, draw 1 card and the opposing fighter takes 2 damage."
+  },
+  {
+   "n": 2,
+   "nome": "Jump Scare",
+   "pers": "BLOODY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "During combat: If Bloody Mary shares no zones with the space she started in this turn, this card's value is 6 instead."
+  },
+  {
+   "n": 2,
+   "nome": "Infinity Mirror",
+   "pers": "BLOODY",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: Choose one of the fighters in the combat and move them up to 4 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Stolen Memories",
+   "pers": "BLOODY",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Look at an opponent's hand and choose a card. Your opponent may discard it. If they don't, their hero takes damage equal to its BOOST value."
+  },
+  {
+   "n": 2,
+   "nome": "Closer Than She Appears",
+   "pers": "BLOODY",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Move your fighter up to 1 space. Draw 1 card. Gain 1 action. Notes Versions of this card feature the fighter's name instead of \"your fighter\" in the text."
+  }
+ ],
+ "bruce-lee": [
+  {
+   "n": 1,
+   "nome": "Jeet Kune Do: High Straight Lead",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 3,
+   "testo": "During combat: If either fighter started this turn in a different space, this card's value is 5 instead. After combat: Gain 1 action."
+  },
+  {
+   "n": 1,
+   "nome": "Jeet Kune Do: Downward Side Kick",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Your opponent discards 1 random card. Gain 1 action."
+  },
+  {
+   "n": 1,
+   "nome": "Jeet Kune Do: Wrist Lock",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Draw 1 card. Gain 1 action."
+  },
+  {
+   "n": 1,
+   "nome": "Jeet Kune Do: Intercepting Fist",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 2,
+   "testo": "Immediately: Cancel all effects on your opponent's card. After combat: Gain 1 action."
+  },
+  {
+   "n": 1,
+   "nome": "Jeet Kune Do: Corkscrew Finger Jab",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Deal 1 damage to the opposing fighter. Gain 1 action."
+  },
+  {
+   "n": 1,
+   "nome": "Jeet Kune Do: Short Lead Hook",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 3,
+   "testo": "After combat: Bruce Lee may swap spaces with the opposing fighter. Gain 1 action."
+  },
+  {
+   "n": 1,
+   "nome": "Taste of Blood",
+   "pers": "ANY",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 3,
+   "testo": "After combat: If Bruce Lee has 5 or less health, draw 3 cards."
+  },
+  {
+   "n": 4,
+   "nome": "Be Like Water",
+   "pers": "ANY",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 4,
+   "testo": "After combat: Choose a JEET KUNE DO card in your discard pile and add it to your hand."
+  },
+  {
+   "n": 3,
+   "nome": "Skirmish",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Little Dragon",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 3,
+   "testo": "During combat: If your hand is empty, the value of this card is 6 instead. After combat: Draw 2 cards."
+  },
+  {
+   "n": 3,
+   "nome": "Momentous Shift",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead."
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 3,
+   "nome": "Regroup",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 1,
+   "slancio": 2,
+   "testo": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead."
+  },
+  {
+   "n": 1,
+   "nome": "\"HOO! WHAAAAAA!\"",
+   "pers": "ANY",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Choose a JEET KUNE DO card in your discard pile and add it to your hand. Gain 1 action."
+  },
+  {
+   "n": 1,
+   "nome": "Bring It On",
+   "pers": "ANY",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Choose an opposing fighter in Bruce Lee's zone. Place them in any space adjacent to Bruce Lee. Gain 1 action."
+  },
+  {
+   "n": 1,
+   "nome": "One-Inch Punch",
+   "pers": "ANY",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Deal 2 damage to an adjacent fighter. If this defeats that fighter, return this card to your hand instead of discarding it."
+  },
+  {
+   "n": 2,
+   "nome": "Nunchaku",
+   "pers": "ANY",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "All of Bruce Lee's attacks this turn are +1 value. Gain 1 action."
+  }
+ ],
+ "buffy": [
+  {
+   "n": 3,
+   "nome": "Military Knowledge",
+   "pers": "XANDER",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 3,
+   "testo": "After combat: Draw 1 card."
+  },
+  {
+   "n": 2,
+   "nome": "Mr. Pointy",
+   "pers": "BUFFY",
+   "tipo": "ATTACK",
+   "val": 5,
+   "slancio": 4,
+   "testo": ""
+  },
+  {
+   "n": 3,
+   "nome": "Daring Strike",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 3,
+   "testo": "After combat: If you won the combat, draw 2 cards. Otherwise, take 1 damage."
+  },
+  {
+   "n": 3,
+   "nome": "Swift Strike",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Move your fighter up to 4 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Cartwheel Kick",
+   "pers": "BUFFY",
+   "tipo": "DEFENSE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: You may move Buffy up to 3 spaces. Then, deal 1 damage to each opposing fighter adjacent to her."
+  },
+  {
+   "n": 2,
+   "nome": "Right-hand Man",
+   "pers": "XANDER",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 3,
+   "testo": "During combat: if Xander is adjacent to Buffy, the value of this card is 6 instead."
+  },
+  {
+   "n": 3,
+   "nome": "Rapid Recovery",
+   "pers": "BUFFY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 3,
+   "testo": "After combat: Buffy recovers 1 health."
+  },
+  {
+   "n": 3,
+   "nome": "Slayer's Strength",
+   "pers": "BUFFY",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 3,
+   "testo": "After combat: You may move all fighters adjacent to Buffy to another space in their zone. Then, deal 1 damage to each fighter you moved."
+  },
+  {
+   "n": 3,
+   "nome": "Skirmish",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 3,
+   "testo": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces."
+  },
+  {
+   "n": 3,
+   "nome": "Regroup",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 1,
+   "slancio": 1,
+   "testo": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead."
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 3,
+   "nome": "Insight",
+   "pers": "GILES",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Choose an opponent and look at their hand. Choose 1 card in their hand for them to discard."
+  },
+  {
+   "n": 2,
+   "nome": "Training",
+   "pers": "GILES",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Draw 3 cards."
+  }
+ ],
+ "bullseye": [
+  {
+   "n": 2,
+   "nome": "I Planned To Be Here",
+   "pers": "BULLSEYE",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 3,
+   "testo": "During combat: If you started your turn in your current space, the value of this card is 5 instead."
+  },
+  {
+   "n": 4,
+   "nome": "I Never Miss",
+   "pers": "BULLSEYE",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 2,
+   "testo": "During combat: You may BOOST this attack. If you don't BOOST this attack, draw 1 card."
+  },
+  {
+   "n": 3,
+   "nome": "For My Next Trick",
+   "pers": "BULLSEYE",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: Move one of your fighters up to 1 space. Draw 1 card. Gain 1 action."
+  },
+  {
+   "n": 2,
+   "nome": "World's Greatest Assassin",
+   "pers": "BULLSEYE",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 3,
+   "testo": "Immediately: If you already won a combat this turn, ignore the value of your opponent's card."
+  },
+  {
+   "n": 3,
+   "nome": "Tactical Retreat",
+   "pers": "BULLSEYE",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Place Bullseye in a space that shares no zones with his current space."
+  },
+  {
+   "n": 2,
+   "nome": "Master Strategist",
+   "pers": "BULLSEYE",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 3,
+   "testo": "After combat: Move Bullseye exactly 4 spaces. You may move through opposing fighters."
+  },
+  {
+   "n": 2,
+   "nome": "Feint",
+   "pers": "BULLSEYE",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 3,
+   "nome": "Arrogant But Effective",
+   "pers": "BULLSEYE",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: You are considered to have won this combat. Move Bullseye up to 2 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Right Between The Eyes",
+   "pers": "BULLSEYE",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 3,
+   "testo": "Immediately: If you already won a combat this turn, your opponent discards 1 card."
+  },
+  {
+   "n": 3,
+   "nome": "Ricochet",
+   "pers": "BULLSEYE",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: If the opposing fighter was not defeated, deal 1 damage to a fighter in the opposing fighter's zone."
+  },
+  {
+   "n": 2,
+   "nome": "I'm Better And I'll Prove It",
+   "pers": "BULLSEYE",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "During combat: If you already won a combat this turn, the value of this card is 6 instead."
+  },
+  {
+   "n": 2,
+   "nome": "Study The Target",
+   "pers": "BULLSEYE",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Draw 2 cards.If you won a combat this turn, draw 1 additional card and gain 1 action."
+  }
+ ],
+ "cloak-and-dagger": [
+  {
+   "n": 2,
+   "nome": "Lightforce Barrage",
+   "pers": "DAGGER",
+   "tipo": "ATTACK",
+   "val": 7,
+   "slancio": 3,
+   "testo": "This card's effects cannot be canceled. After combat: If you won the combat, your fighter takes damage equal to the amount of damage you dealt."
+  },
+  {
+   "n": 2,
+   "nome": "Darkforce Dimension",
+   "pers": "CLOAK",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 3,
+   "testo": "After combat: Place the opposing fighter in any space. Your opponent discards 1 card."
+  },
+  {
+   "n": 3,
+   "nome": "Channel the Dark",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: If Cloak played this card, place the opposing fighter adjacent to Dagger and gain 1 action."
+  },
+  {
+   "n": 3,
+   "nome": "Into the Void",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 1,
+   "testo": "During combat: You may BOOST this attack."
+  },
+  {
+   "n": 3,
+   "nome": "Commanding Impact",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 5,
+   "slancio": 2,
+   "testo": "After combat: Draw 1 card."
+  },
+  {
+   "n": 3,
+   "nome": "Living Shadow",
+   "pers": "ANY",
+   "tipo": "DEFENSE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "During combat: If Dagger played this card, she swaps spaces with Cloak, Cloak is now the defender, and the value of this card is 4 instead."
+  },
+  {
+   "n": 3,
+   "nome": "Into Darkness",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Choose one of the fighters in the combat and move them up to 3 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Perfect Balance",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 2,
+   "testo": "During combat: If Cloak and Dagger are both adjacent to the opposing fighter, the value of this card is 6 instead."
+  },
+  {
+   "n": 2,
+   "nome": "The Living Light",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: If Cloak played this to defend, Dagger recovers 2 health. If Dagger played this to attack, Cloak recovers 2 health."
+  },
+  {
+   "n": 2,
+   "nome": "Traverse the Darkforce",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "After combat: Move each of your fighters up to 2 spaces."
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 2,
+   "nome": "Chosen Fate",
+   "pers": "ANY",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 1,
+   "testo": "Deal up to 4 damage to one of your fighters. Your other fighter recovers that amount of health. Draw 2 cards"
+  }
+ ],
+ "daredevil": [
+  {
+   "n": 2,
+   "nome": "Man Without Fear",
+   "pers": "DAREDEVIL",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 3,
+   "testo": "During combat: You may BLIND BOOST this attack. (This is in addition to any BLIND BOOST from Daredevil's special ability.)"
+  },
+  {
+   "n": 2,
+   "nome": "Devil of Hell's Kitchen",
+   "pers": "DAREDEVIL",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 3,
+   "testo": "During combat: If you have no cards in your deck, the value of this card is 8 instead. After combat: Shuffle this card and the top four cards of your discard pile into your deck."
+  },
+  {
+   "n": 3,
+   "nome": "Son Of A Boxer",
+   "pers": "DAREDEVIL",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: If you lost the combat, deal 2 damage to a fighter adjacent to Daredevil."
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "DAREDEVIL",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 3,
+   "nome": "Take A Knee",
+   "pers": "DAREDEVIL",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Discard the top card of your deck. Recover health equal to its BOOST value."
+  },
+  {
+   "n": 3,
+   "nome": "Grappling Hook",
+   "pers": "DAREDEVIL",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Move Daredevil up to 2 spaces."
+  },
+  {
+   "n": 3,
+   "nome": "Through Adversity",
+   "pers": "DAREDEVIL",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Move Daredevil up to 4 spaces. He may move through opposing fighters. Deal 1 damage to each opposing fighter Daredevil moves through."
+  },
+  {
+   "n": 3,
+   "nome": "Breather",
+   "pers": "DAREDEVIL",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Choose an attack, defense, or versatile card from your discard pile and return it to your hand."
+  }
+ ],
+ "deadpool": [
+  {
+   "n": 1,
+   "nome": "Xavier Institute Professor Faculty             Deadpool",
+   "pers": "",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 2,
+   "testo": "You may play this card as a ranged attack."
+  },
+  {
+   "n": 1,
+   "nome": "Rob's Pouch & Deadpl Shoe Emporium",
+   "pers": "",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: Move the opposing fighter one space. Just one."
+  },
+  {
+   "n": 1,
+   "nome": "3 of Hearts Deadpl",
+   "pers": "",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 4,
+   "testo": "After combat: Draw 1 card."
+  },
+  {
+   "n": 1,
+   "nome": "Wanna bet? Deadpool",
+   "pers": "",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 1,
+   "testo": "After combat: If you won the game your opponent buys you a drink. If you lost the game, you buy them a drink. Notes Image is a Fijian 2 dollar bill with the Deadpool logo drawn over the seal."
+  },
+  {
+   "n": 1,
+   "nome": "Deadpool™ Merc Deadpool For Hire, LLC",
+   "pers": "",
+   "tipo": "ATTACK",
+   "val": 5,
+   "slancio": 1,
+   "testo": "After combat: Deal 1 damage to the opposing fighter if you own the Deadpool Unmatched set."
+  },
+  {
+   "n": 1,
+   "nome": "Exploding Card! Deadpool",
+   "pers": "",
+   "tipo": "ATTACK",
+   "val": 1,
+   "slancio": 4,
+   "testo": "During combat: If you made an exploding noise when you revealed the card the value of this card is 4."
+  },
+  {
+   "n": 1,
+   "nome": "Gaze of Stone Deadpool",
+   "pers": "",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 1,
+   "testo": "After combat: If you won the combat, deal 8 damage to the opposing fighter. Notes Art is from Deadpool: The Gauntlet #13."
+  },
+  {
+   "n": 1,
+   "nome": "Excuse me while I Deadpool grow some limbs.",
+   "pers": "",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: Your opponent discards a card. If you won the combat, they discard two instead. Notes Art is from a Deadpool (2015) #7 variant cover."
+  },
+  {
+   "n": 1,
+   "nome": "Underrated Super Deadpool Heroes",
+   "pers": "",
+   "tipo": "ATTACK",
+   "val": 6,
+   "slancio": 2,
+   "testo": "Notes The card art seems to be a modified form of the 1992 Impel X-Men trading cards #43."
+  },
+  {
+   "n": 1,
+   "nome": "Cha-Ching! Deadp$$l",
+   "pers": "",
+   "tipo": "ATTACK",
+   "val": 1,
+   "slancio": 3,
+   "testo": "During combat: You may BOOST this card."
+  },
+  {
+   "n": 1,
+   "nome": "Klunkin' Heads Cable's only True Friend",
+   "pers": "",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: If you won the combat, deal 3 damage to each other opposing fighter adjacent to the opposing fighter."
+  },
+  {
+   "n": 1,
+   "nome": "Transit Card Pool",
+   "pers": "",
+   "tipo": "DEFENSE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "After combat: Move to any space in your zone."
+  },
+  {
+   "n": 1,
+   "nome": "They Have An Deadpool Amazing Buffet      (stuck-out tongue drawing)",
+   "pers": "",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Recover 2 health. Then, if you are at full health, take 2 damage."
+  },
+  {
+   "n": 1,
+   "nome": "Eat Me Deadpool",
+   "pers": "",
+   "tipo": "DEFENSE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "Tee-hee! Immediately: Say \"eat me\" to your opponent. During combat: Say \"eat me\" to your opponent. After combat: If you lost combat, say \"eat me\" to your opponent. Notes The card is Eat Me from Alice's deck, with Deadpool's \"hand-made\" alterations."
+  },
+  {
+   "n": 1,
+   "nome": "Passwords Deadpool",
+   "pers": "",
+   "tipo": "DEFENSE",
+   "val": 5,
+   "slancio": 1,
+   "testo": "After combat: Your opponent looks at your hand and chooses a card for you to discard."
+  },
+  {
+   "n": 1,
+   "nome": "Super Feint Merc with a mouth",
+   "pers": "",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 2,
+   "testo": "This card can't be canceled! Immediately: Cancel all effects on your opponent's card. After combat: Draw 1 card. Notes The card art is a modified version of Robin Hood's Feint card."
+  },
+  {
+   "n": 1,
+   "nome": "Feint Deadpool",
+   "pers": "",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "Immediately: Cancel all effects on your opponent's card. Notes The card art is a modified version of Dracula's Feint card."
+  },
+  {
+   "n": 1,
+   "nome": "Chimichanga Break! Deadpool",
+   "pers": "",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "During combat: If there is food on the table, the value of this card is 5 instead."
+  },
+  {
+   "n": 1,
+   "nome": "And For My Next Deadpool Move...",
+   "pers": "",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "After combat: Deal 2 damage to the opposing fighter OR move your fighter up to 3 spaces. Notes Art is from the cover of Deadpool #58."
+  },
+  {
+   "n": 1,
+   "nome": "Gimme Gimme Deadpool Chimichanga",
+   "pers": "",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: Draw a card. Recover 1 health."
+  },
+  {
+   "n": 1,
+   "nome": "Non-Retinal Scan Deadpool Access to Danger Room",
+   "pers": "",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 4,
+   "testo": "After combat: Look at your opponent's hand. Recover 1 health."
+  },
+  {
+   "n": 1,
+   "nome": "Time out time out Deadpool time out!",
+   "pers": "",
+   "tipo": "VERSATILE",
+   "val": 0,
+   "slancio": 3,
+   "testo": "Immediately: Call time out. Look through your deck and pick a card you could play. Discard this card and play that one instead."
+  },
+  {
+   "n": 1,
+   "nome": "I Always Get The Deadpool Last Word",
+   "pers": "",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: If you attacked, deal 1 damage to the opposing fighter."
+  },
+  {
+   "n": 1,
+   "nome": "Call Me Deadpool",
+   "pers": "",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "During combat: If your opponent's name is on this card, its value is 4. After combat: Your opponent writes their name on this card if it's not there already."
+  },
+  {
+   "n": 1,
+   "nome": "I'm Not Wearing Deadpool Pants",
+   "pers": "",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "During combat: If this card isn't sleeved, its value is 5. After combat: If you're not wearing any pants, go put some on. Notes The card is a modified version of Invisible Man's Step Lightly."
+  },
+  {
+   "n": 1,
+   "nome": "Push to Teleport",
+   "pers": "DP",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 6,
+   "testo": "After combat: Draw 1 card."
+  },
+  {
+   "n": 1,
+   "nome": "Faint Dr. Deadpool",
+   "pers": "",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Tip your figure over. Make a fainting noise. Recover 2 health. Reset your figure. Notes The card is a painted-over version of Dr Watson's Administer Aid card from the Sherlock Holmes deck."
+  },
+  {
+   "n": 1,
+   "nome": "Dumpster Divin' Deadpool Deadpool",
+   "pers": "",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 1,
+   "testo": "Shuffle 5 cards from your discard pile into your deck. Recover 1 health."
+  },
+  {
+   "n": 1,
+   "nome": "Holy Mackerel! Deadpool",
+   "pers": "",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Guess the name of a card in your opponent's hand. Your opponent must discard all cards with that name. Otherwise they say \"go fish\" and you draw a card. Notes Card image is from Deadpool vs. Thanos #2."
+  },
+  {
+   "n": 1,
+   "nome": "Sweeet! Deadpool",
+   "pers": "",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Move to a space in a yellow-ish zone. Then move to a different space in a yellow-ish zone. Notes Card image is a modified double yellow card from Candy Land."
+  }
+ ],
+ "doctor_strange": [
+  {
+   "n": 3,
+   "nome": "The Winds of Watoomb",
+   "pers": "DOCTOR",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: Your opponent places Dr Strange in a starting space. Place the opposing fighter in another starting space. All players shuffle their decks."
+  },
+  {
+   "n": 4,
+   "nome": "Bolts of Balthakk",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 3,
+   "testo": "During combat: You may BLIND BOOST this card. After combat: If you won the combat, gain 1 action."
+  },
+  {
+   "n": 3,
+   "nome": "The Rings of Raggadorr",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: If you won the combat, your fighter and each friendly fighter adjacent to them recover health equal to the damage dealt."
+  },
+  {
+   "n": 3,
+   "nome": "The Mists of Munnopor",
+   "pers": "DOCTOR",
+   "tipo": "DEFENSE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "Immediately: Discard your opponent's card. They reveal cards from their deck until they reveal an attack or versatile card they can play. They play that card and randomly put the rest of the revealed cards on the bottom of their deck."
+  },
+  {
+   "n": 3,
+   "nome": "Steadfast Disciple",
+   "pers": "WONG",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: If Wong is adjacent to the opposing fighter, deal 1 damage to the opposing fighter and draw 1 card."
+  },
+  {
+   "n": 2,
+   "nome": "Cloak of Levitation",
+   "pers": "DOCTOR",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "During combat: If Dr Strange is adjacent to the opposing fighter, ignore the value of your opponent's card."
+  },
+  {
+   "n": 3,
+   "nome": "Seven Suns of Cinnibus",
+   "pers": "DOCTOR",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "If the value of this card is above 7, ignore its value. During combat: You may BLIND BOOST this card up to two times."
+  },
+  {
+   "n": 3,
+   "nome": "Master of Kamar-Taj",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "During combat: If Dr Strange and Wong are adjacent, this card's value is 4 instead."
+  },
+  {
+   "n": 2,
+   "nome": "Feint",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 2,
+   "nome": "Eye of Agamotto",
+   "pers": "DOCTOR",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Shuffle your hand into your deck. Draw 5 cards. Gain 1 action."
+  },
+  {
+   "n": 2,
+   "nome": "No Really, I'm a Doctor",
+   "pers": "DOCTOR",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Reveal a card from your hand and put it on top of your deck. Dr Strange or a friendly fighter adjacent to him recovers health equal to that card's boost value."
+  }
+ ],
+ "dr-ellie-sattler": [
+  {
+   "n": 3,
+   "nome": "You Never Had Control, That's the Illusion",
+   "pers": "DR.",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 2,
+   "testo": "During combat: Increase the value of this card by the number of insight tokens on the board. Remove all insight tokens from the board."
+  },
+  {
+   "n": 2,
+   "nome": "Lock The Doors!",
+   "pers": "ANY",
+   "tipo": "DEFENSE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: Deal 2 damage to the opposing fighter. Move your fighter up to 2 spaces."
+  },
+  {
+   "n": 3,
+   "nome": "The Concept of Attraction",
+   "pers": "ANY",
+   "tipo": "DEFENSE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: You may place your fighter on any space with an insight token."
+  },
+  {
+   "n": 3,
+   "nome": "Woman Inherits the Earth",
+   "pers": "DR.",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 3,
+   "testo": "Immediately: Draw 1 card. Dr Sattler recovers health equal to the number of insight tokens on the board. Remove all insight tokens from the board."
+  },
+  {
+   "n": 3,
+   "nome": "Violently, If Necessary",
+   "pers": "DR.",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 3,
+   "testo": "After combat: Deal 2 damage to each opposing fighter on or adjacent to a space with an insight token."
+  },
+  {
+   "n": 2,
+   "nome": "Sexism in Survival Situations",
+   "pers": "DR.",
+   "tipo": "VERSATILE",
+   "val": 1,
+   "slancio": 2,
+   "testo": "During combat: If the opposing fighter is a hero, the value of this card is 4 instead. After combat: You may move Dr Sattler 1 space."
+  },
+  {
+   "n": 3,
+   "nome": "I Think We're Back In Business",
+   "pers": "DR.",
+   "tipo": "VERSATILE",
+   "val": 0,
+   "slancio": 3,
+   "testo": "During combat: The value of this card is equal to the number of cards in your hand."
+  },
+  {
+   "n": 1,
+   "nome": "Chaotician",
+   "pers": "DR.",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 3,
+   "testo": "After combat: Place an insight token in any space."
+  },
+  {
+   "n": 2,
+   "nome": "Life Finds a Way",
+   "pers": "DR.",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 3,
+   "testo": "After combat: Your opponent discards the top card of their deck. Dr Malcolm and Dr Sattler recover health equal to that card's BOOST value."
+  },
+  {
+   "n": 1,
+   "nome": "Must Go Faster",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: If you won the combat, you may place Dr Malcolm and Dr Sattler in any space."
+  },
+  {
+   "n": 1,
+   "nome": "Hey! Hey! Hey!",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 3,
+   "testo": "After combat: Move your other fighter up to 4 spaces."
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 2,
+   "nome": "Regroup",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 1,
+   "slancio": 1,
+   "testo": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead."
+  },
+  {
+   "n": 1,
+   "nome": "The Future Ex-Mrs. Malcolm",
+   "pers": "DR.",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Draw 2 cards. Place an insight token in Dr Malcolm's space. Gain 1 action."
+  }
+ ],
+ "dr-jill-trent": [
+  {
+   "n": 3,
+   "nome": "Battle of Wits",
+   "pers": "JILL TRENT",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 4,
+   "testo": "After combat: Reveal the top card of your deck and your opponent's deck. If your card has a higher BOOST value, deal 3 damage to the opposing fighter."
+  },
+  {
+   "n": 2,
+   "nome": "Energizing Spray",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 5,
+   "slancio": 1,
+   "testo": "After combat: Gain 1 action."
+  },
+  {
+   "n": 2,
+   "nome": "Hypnotist",
+   "pers": "JILL TRENT",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "Immediately: If your active gadget is Hypnoray Blaster, cancel all effects on your opponent's card."
+  },
+  {
+   "n": 2,
+   "nome": "Indestructible Cloth",
+   "pers": "ANY",
+   "tipo": "DEFENSE",
+   "val": 5,
+   "slancio": 2,
+   "testo": "Immediately: This combat, your fighter does not take damage from effects other than combat damage."
+  },
+  {
+   "n": 3,
+   "nome": "Utility Belt",
+   "pers": "JILL TRENT",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 3,
+   "testo": "After combat: Choose one: -Jill Trent recovers 1 health, -Move Jill Trent 1 space, -Draw 1 card"
+  },
+  {
+   "n": 2,
+   "nome": "Sisters in Arms",
+   "pers": "DAISY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "This card's effects cannot be canceled. If Daisy and Jill Trent are adjacent and Daisy is attacking, Daisy gains the effect of Jill Trent's gadget."
+  },
+  {
+   "n": 2,
+   "nome": "Ace Fighter",
+   "pers": "DAISY",
+   "tipo": "VERSATILE",
+   "val": 5,
+   "slancio": 3,
+   "testo": "After combat: Draw 1 card."
+  },
+  {
+   "n": 2,
+   "nome": "Stasis Diffuser",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "Immediately: The value of your opponent's card is equal to its printed value and cannot be changed."
+  },
+  {
+   "n": 3,
+   "nome": "Gyroscopic Jetpack",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: Move your fighter up to 2 spaces. They may move through opposing fighters."
+  },
+  {
+   "n": 3,
+   "nome": "Laser Pen",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: Deal 1 damage to the opposing fighter."
+  },
+  {
+   "n": 2,
+   "nome": "Insightful Deduction",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Reveal the top 3 cards of your opponent's deck. Put one of them on the bottom of the deck and the rest on top in any order."
+  },
+  {
+   "n": 2,
+   "nome": "Caught Red- Handed",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 1,
+   "slancio": 2,
+   "testo": "After combat: Your opponent discards 1 card. If you won the combat, they discard 2 cards instead."
+  },
+  {
+   "n": 2,
+   "nome": "Helpful Assistant",
+   "pers": "DAISY",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Shuffle up to 3 Jill Trent cards in your discard pile back into your deck. Draw 1 card."
+  }
+ ],
+ "dracula": [
+  {
+   "n": 3,
+   "nome": "Thirst for Sustenance",
+   "pers": "SISTER",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 3,
+   "testo": "After combat: If you won the combat, place Dracula in any space adjacent to the opposing fighter."
+  },
+  {
+   "n": 2,
+   "nome": "Feeding Frenzy",
+   "pers": "DRACULA",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 3,
+   "testo": "During combat: This card's value is +1 for each Sister in the same zone as the opposing fighter."
+  },
+  {
+   "n": 2,
+   "nome": "Beastform",
+   "pers": "DRACULA",
+   "tipo": "ATTACK",
+   "val": 6,
+   "slancio": 4,
+   "testo": "During combat: You may discard any number of cards from your hand. This card's value is +1 for each card you discard."
+  },
+  {
+   "n": 2,
+   "nome": "Ambush",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 3,
+   "testo": "During combat: Your opponent discards 1 random card. Add its BOOST value to this card's attack value."
+  },
+  {
+   "n": 2,
+   "nome": "Do My Bidding",
+   "pers": "DRACULA",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 3,
+   "testo": "Immediately: Return your opponent's attack card to their hand. Look at their hand and choose an attack or versatile card for them to play. (It may be the same card.)"
+  },
+  {
+   "n": 2,
+   "nome": "Look Into My Eyes",
+   "pers": "DRACULA",
+   "tipo": "DEFENSE",
+   "val": 1,
+   "slancio": 2,
+   "testo": "During combat: Add the BOOST value from your opponent's attack card to the defense value of this card."
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 3,
+   "nome": "Dash",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: Move your fighter up to 3 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Exploit",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: Draw 1 card."
+  },
+  {
+   "n": 3,
+   "nome": "Ravening Seduction",
+   "pers": "SISTER",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Move any fighter up to 2 spaces. After moving, deal 1 damage to the moved fighter for each Sister adjacent to them."
+  },
+  {
+   "n": 2,
+   "nome": "Mistform",
+   "pers": "DRACULA",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Place Dracula in any space. Gain 1 action."
+  },
+  {
+   "n": 2,
+   "nome": "Prey Upon",
+   "pers": "DRACULA",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 4,
+   "testo": "Deal 1 damage to all opposing fighters adjacent to Dracula. Dracula recovers 1 health for each damage dealt."
+  },
+  {
+   "n": 2,
+   "nome": "Baptism of Blood",
+   "pers": "DRACULA",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Recover 2 health. Return a defeated Sister (if any) to any space in Dracula's zone."
+  }
+ ],
+ "elektra": [
+  {
+   "n": 2,
+   "nome": "The Fist",
+   "pers": "THE HAND",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 3,
+   "testo": "After combat: You may deal 1 damage to your attacking fighter. If you do, return this card to your hand and gain 1 action."
+  },
+  {
+   "n": 2,
+   "nome": "Mystic Assassin",
+   "pers": "ELEKTRA",
+   "tipo": "ATTACK",
+   "val": 6,
+   "slancio": 1,
+   "testo": "After combat: Elektra takes 3 damage.RESURRECTED: Elektra takes no damage instead."
+  },
+  {
+   "n": 2,
+   "nome": "Hands of Red",
+   "pers": "ELEKTRA",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: Return a defeated Hand to a space in Elektra's zone."
+  },
+  {
+   "n": 2,
+   "nome": "Intercept",
+   "pers": "ELEKTRA",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 4,
+   "testo": "During combat: RESURRECTED: You may reveal a card named SAI from your hand. If you do, the value of this card is 5 instead."
+  },
+  {
+   "n": 2,
+   "nome": "Snakeroot Clan",
+   "pers": "ELEKTRA",
+   "tipo": "DEFENSE",
+   "val": 1,
+   "slancio": 2,
+   "testo": "Immediately: Elektra may swap spaces with a Hand. If she does, that Hand is now the defender."
+  },
+  {
+   "n": 2,
+   "nome": "Whirlwind",
+   "pers": "ELEKTRA",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "After combat: RESURRECTED: Deal 1 damage to each adjacent opposing fighter."
+  },
+  {
+   "n": 2,
+   "nome": "Cloaked In Shadow",
+   "pers": "ELEKTRA",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "Immediately: Cancel all effects on your opponent's card. After combat: RESURRECTED: Move Elektra up to 3 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Sai",
+   "pers": "ELEKTRA",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 3,
+   "testo": ""
+  },
+  {
+   "n": 2,
+   "nome": "Ninjitsu",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Place your fighter in any space."
+  },
+  {
+   "n": 2,
+   "nome": "Mesmerize",
+   "pers": "ELEKTRA",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Choose an opponent and look at their hand. Gain 1 action.RESURRECTED: Choose 1 card for them to discard."
+  }
+ ],
+ "ghost-rider": [
+  {
+   "n": 3,
+   "nome": "Spirit Of Vengeance",
+   "pers": "GHOST",
+   "tipo": "ATTACK",
+   "val": 5,
+   "slancio": 2,
+   "testo": "After combat: You may spend 1 Hellfire to draw 2 cards."
+  },
+  {
+   "n": 3,
+   "nome": "I Brought The Devil With Me",
+   "pers": "GHOST",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: You may spend 2 Hellfire to gain 1 action."
+  },
+  {
+   "n": 2,
+   "nome": "Blaze of Glory",
+   "pers": "GHOST",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 3,
+   "testo": "After combat: Spend any amount of Hellfire, Deal that much damage to each fighter in Ghost Rider's zone (including Ghost Rider)."
+  },
+  {
+   "n": 3,
+   "nome": "Stoke The Flames",
+   "pers": "GHOST",
+   "tipo": "DEFENSE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: If you lost the combat, gain Hellfire equal to the combat damage you took."
+  },
+  {
+   "n": 2,
+   "nome": "Deal With The Devil",
+   "pers": "GHOST",
+   "tipo": "DEFENSE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "During combat: You may spend any amount of Hellfire. Increase the value of this card by that amount."
+  },
+  {
+   "n": 3,
+   "nome": "I Finally Escaped Hell",
+   "pers": "GHOST",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: You may spend 1 Hellfire to move Ghost Rider up to 2 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Feint",
+   "pers": "GHOST",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 3,
+   "nome": "Control The Demon",
+   "pers": "GHOST",
+   "tipo": "VERSATILE",
+   "val": 0,
+   "slancio": 1,
+   "testo": "During combat: This card's value is +1 for each Hellfire you have. (You do not spend Hellfire for this effect.)"
+  },
+  {
+   "n": 2,
+   "nome": "Penance Stare",
+   "pers": "GHOST",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "During combat: Add the BOOST value of the opposing fighter's card to this card's value. You may spend 2 Hellfire to do it a second time."
+  },
+  {
+   "n": 3,
+   "nome": "The Wicked Will Burn",
+   "pers": "GHOST",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: If Ghost Rider started this turn in a different space, gain 2 Hellfire."
+  },
+  {
+   "n": 2,
+   "nome": "Hell Rides With Me",
+   "pers": "GHOST",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Move Ghost Rider and up to one adjacent fighter up to 4 spaces each. Gain 2 Hellfire. Gain 1 action."
+  },
+  {
+   "n": 2,
+   "nome": "Chains of Hellfire",
+   "pers": "GHOST",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Set your Hellfire to 5."
+  }
+ ],
+ "golden-bat": [
+  {
+   "n": 3,
+   "nome": "A Punch to Shake the Earth",
+   "pers": "GOLDEN",
+   "tipo": "ATTACK",
+   "val": 1,
+   "slancio": 1,
+   "testo": "After combat: Deal 1 damage to each opposing fighter in Golden Bat's zone. If you won the combat, deal 2 damage instead."
+  },
+  {
+   "n": 2,
+   "nome": "Super Strength",
+   "pers": "GOLDEN",
+   "tipo": "ATTACK",
+   "val": 5,
+   "slancio": 1,
+   "testo": ""
+  },
+  {
+   "n": 3,
+   "nome": "Vaporizing Eyebeams",
+   "pers": "GOLDEN",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: Your opponent discards 1 random card."
+  },
+  {
+   "n": 2,
+   "nome": "He Laughs at Your Feebleness",
+   "pers": "GOLDEN",
+   "tipo": "DEFENSE",
+   "val": 5,
+   "slancio": 3,
+   "testo": ""
+  },
+  {
+   "n": 2,
+   "nome": "Imposing Presence",
+   "pers": "GOLDEN",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 2,
+   "nome": "Insight of the Ancients",
+   "pers": "GOLDEN",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: If you won the combat, return a random card in your discard pile to your hand."
+  },
+  {
+   "n": 3,
+   "nome": "Like a Flash of Golden Light",
+   "pers": "GOLDEN",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "During combat: If Golden Bat shares no zones with the space he started this turn in, this card's value is 4 instead. After combat: Move Golden Bat up to 5 spaces."
+  },
+  {
+   "n": 3,
+   "nome": "Sight Beyond Sight",
+   "pers": "GOLDEN",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "After combat: Look at the top 3 cards of your opponent's deck. Put them back in any order."
+  },
+  {
+   "n": 2,
+   "nome": "Skirmish",
+   "pers": "GOLDEN",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces."
+  },
+  {
+   "n": 3,
+   "nome": "Terrifying Roar",
+   "pers": "GOLDEN",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "Immediately: Fighters cannot leave their spaces for the rest of the turn."
+  },
+  {
+   "n": 3,
+   "nome": "Alpine Fortress",
+   "pers": "GOLDEN",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Choose a card in your discard pile and shuffle it into your deck. Draw 2 cards. Move Golden Bat up to 4 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Arrive Just in Time",
+   "pers": "GOLDEN",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Place Golden Bat in any space."
+  }
+ ],
+ "harry-houdini": [
+  {
+   "n": 2,
+   "nome": "The Big Reveal",
+   "pers": "HOUDINI",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 3,
+   "testo": "During combat: You may BOOST this card twice. After combat: Return one card you boosted with to your hand."
+  },
+  {
+   "n": 2,
+   "nome": "An Illusion of My Own Design",
+   "pers": "HOUDINI",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 1,
+   "testo": "Immediately: Your opponent may BOOST their card. During combat: You may BOOST this card."
+  },
+  {
+   "n": 2,
+   "nome": "Sleight of Hand",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 1,
+   "slancio": 3,
+   "testo": "BOOSTED WITH: Draw 1 card. Immediately: You may return this card to your hand and choose a different card to play. Resolve all effects on that card as normal."
+  },
+  {
+   "n": 4,
+   "nome": "Flourish",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 2,
+   "testo": "BOOSTED WITH: Draw 1 card. During combat: You may BOOST this card."
+  },
+  {
+   "n": 2,
+   "nome": "For My Next Trick",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: Move one of your fighters up to 1 space. Draw 1 card. Gain 1 action."
+  },
+  {
+   "n": 3,
+   "nome": "Grand Escape",
+   "pers": "HOUDINI",
+   "tipo": "DEFENSE",
+   "val": 2,
+   "slancio": 3,
+   "testo": "During combat: You may BOOST this card. After combat: If you won the combat, place your fighter in any space."
+  },
+  {
+   "n": 2,
+   "nome": "All Part of the Show",
+   "pers": "ANY",
+   "tipo": "DEFENSE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "This card's effect cannot be canceled. BOOSTED WITH: Houdini recovers 2 health. After combat: If your fighter was defeated, set their health to 4 instead and place them in any space. (This effect happens even if Houdini was defeated.)"
+  },
+  {
+   "n": 3,
+   "nome": "Vanishing Act",
+   "pers": "HOUDINI",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: Choose one of the fighters in the combat and move them up to 3 spaces. They may move through their opposing fighters."
+  },
+  {
+   "n": 2,
+   "nome": "And the Beautiful Bess!",
+   "pers": "BESS",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "If you discard this card as a result of an opponent's effect, draw 1 card. BOOSTED WITH: If it's your turn, gain 1 action."
+  },
+  {
+   "n": 2,
+   "nome": "Smoke and Mirrors",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "Immediately: Houdini and Bess may swap spaces. If they do, your other fighter is now in the combat."
+  },
+  {
+   "n": 3,
+   "nome": "Misdirection",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "BOOSTED WITH: Deal 2 damage to any fighter. Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 1,
+   "nome": "A Magician Never Reveals His Secrets",
+   "pers": "HOUDINI",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 4,
+   "testo": "Draw 2 cards. Gain 1 action. If an effect would let an opponent look at your hand, you may reveal this card and cancel that effect."
+  },
+  {
+   "n": 2,
+   "nome": "Set the Stage",
+   "pers": "BESS",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Draw 3 cards. Then, put a card in your hand on top of your deck. BOOSTED WITH: Look at an opponent's hand and choose a card for them to discard."
+  }
+ ],
+ "ingen": [
+  {
+   "n": 3,
+   "nome": "They Should All Be Destroyed",
+   "pers": "MULDOON",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 3,
+   "testo": "During combat: +1 to this attack for each trap token adjacent to the opposing fighter."
+  },
+  {
+   "n": 2,
+   "nome": "Shoot Her!",
+   "pers": "MULDOON",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 1,
+   "testo": "During combat: If this is your first action this turn, this card's value is 5 instead."
+  },
+  {
+   "n": 4,
+   "nome": "Rending Shot",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: Move the opposing fighter up to 3 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Second Shot",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 3,
+   "testo": "During combat: You may BOOST this attack."
+  },
+  {
+   "n": 2,
+   "nome": "I've Hunted Most Things That Can Hunt You",
+   "pers": "MULDOON",
+   "tipo": "DEFENSE",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: Move each of your fighters up to 5 spaces. You may move them through spaces containing opposing fighters."
+  },
+  {
+   "n": 3,
+   "nome": "Tactical Advance",
+   "pers": "INGEN",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 3,
+   "testo": "After combat: Move each of your InGen Workers up to 2 spaces."
+  },
+  {
+   "n": 3,
+   "nome": "Leap Away",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 4 spaces."
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 3,
+   "nome": "Regroup",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 1,
+   "slancio": 1,
+   "testo": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead."
+  },
+  {
+   "n": 2,
+   "nome": "Call for Backup",
+   "pers": "MULDOON",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Choose 2 different effects: - place up to 3 traps - place all of your defeated InGen Workers (if any) in Muldoon's zone - draw 2 cards"
+  },
+  {
+   "n": 3,
+   "nome": "Remote Detonation",
+   "pers": "ANY",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Choose a trap in the same zone as one of your Ingen Workers. Deal 1 damage to each opposing fighter adjacent to that trap. Return that trap."
+  }
+ ],
+ "invisible-man": [
+  {
+   "n": 2,
+   "nome": "Surprise Attack",
+   "pers": "INVISIBLE",
+   "tipo": "ATTACK",
+   "val": 5,
+   "slancio": 1,
+   "testo": "Immediately: Cancel all effects on your opponent's card. After combat: If Invisible Man is on a space with a fog token, move that fog token to another space."
+  },
+  {
+   "n": 3,
+   "nome": "Slip Away",
+   "pers": "INVISIBLE",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Move 1 fog token to a space without a fighter, then place Invisible Man on that space."
+  },
+  {
+   "n": 2,
+   "nome": "Emerge From Mist",
+   "pers": "INVISIBLE",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 2,
+   "testo": "During combat: If Invisible Man started this turn on a space with a fog token, this card's value is 5 instead."
+  },
+  {
+   "n": 2,
+   "nome": "Lurking",
+   "pers": "INVISIBLE",
+   "tipo": "DEFENSE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: Draw 1 card and choose 1 effect: - move Invisible Man to a space with a fog token - move 1 fog token up to 3 spaces"
+  },
+  {
+   "n": 2,
+   "nome": "Into Thin Air",
+   "pers": "INVISIBLE",
+   "tipo": "DEFENSE",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: Move Invisible Man up to 1 space. Your opponent then moves a fog token up to 3 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Coded Notes",
+   "pers": "INVISIBLE",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Draw 3 cards, then choose 2 cards from your hand and put them on top of your deck in any order."
+  },
+  {
+   "n": 3,
+   "nome": "Covert Preparation",
+   "pers": "INVISIBLE",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "After combat: Draw 1 card. Move 1 fog token up to 2 spaces, then your opponent moves a different fog token up to 2 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Dreaming of Revenge",
+   "pers": "INVISIBLE",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: If Invisible Man is on a space with a fog token, all opposing fighters on spaces with fog tokens take 1 damage."
+  },
+  {
+   "n": 2,
+   "nome": "Confound",
+   "pers": "INVISIBLE",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Your opponent may choose to discard 1 card. If they do not, you may move each fog token to any other space."
+  },
+  {
+   "n": 2,
+   "nome": "Impossible to See",
+   "pers": "INVISIBLE",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "Immediately: The value of your opponent's attack or defense is 0 and cannot be changed by card effects. (Other card effects still happen.)"
+  },
+  {
+   "n": 2,
+   "nome": "Reign of Terror",
+   "pers": "INVISIBLE",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 1,
+   "testo": "If Invisible Man is on a space with a fog token, deal 2 damage to any one opposing fighter."
+  },
+  {
+   "n": 2,
+   "nome": "Vanish",
+   "pers": "INVISIBLE",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Recover 1 health. Remove Invisible Man from the board. At the start of your next turn, place Invisible Man in any space. (If you played this as your first action, end your turn.)"
+  },
+  {
+   "n": 2,
+   "nome": "Step Lightly",
+   "pers": "INVISIBLE",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 1,
+   "testo": "Deal 1 damage to one adjacent fighter. If Invisible Man is on a space with a fog token, deal 3 damage instead. Your opponent then moves a fog token up to 2 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Rolling Fog",
+   "pers": "INVISIBLE",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 1,
+   "testo": "Move 1 fog token to another space. Gain 1 action."
+  }
+ ],
+ "jekyll-hyde": [
+  {
+   "n": 2,
+   "nome": "Recoiling Blow",
+   "pers": "MR. HYDE",
+   "tipo": "ATTACK",
+   "val": 5,
+   "slancio": 2,
+   "testo": "After combat: Place Mr Hyde in any space in his zone. Transform to Dr Jekyll."
+  },
+  {
+   "n": 2,
+   "nome": "Forever Hyde",
+   "pers": "MR. HYDE",
+   "tipo": "ATTACK",
+   "val": 5,
+   "slancio": 2,
+   "testo": "During combat: You may discard Dr Jekyll cards. Add 2 to this card's value for each card discarded."
+  },
+  {
+   "n": 2,
+   "nome": "With Haste!",
+   "pers": "DR. JEKYLL",
+   "tipo": "DEFENSE",
+   "val": 4,
+   "slancio": 3,
+   "testo": "After combat: Move Dr Jekyll up to 4 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Scientific Method",
+   "pers": "DR. JEKYLL",
+   "tipo": "DEFENSE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: Draw a number of cards equal to the damage you were dealt."
+  },
+  {
+   "n": 2,
+   "nome": "Madness Relents",
+   "pers": "MR. HYDE",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: Transform to Dr Jekyll."
+  },
+  {
+   "n": 2,
+   "nome": "Distracted Triage",
+   "pers": "DR. JEKYLL",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 3,
+   "testo": "After combat: If you won the combat, recover 2 health."
+  },
+  {
+   "n": 3,
+   "nome": "Succumb to Compulsion",
+   "pers": "DR. JEKYLL",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: Move up to 2 spaces. Transform to Mr Hyde"
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 3,
+   "nome": "Skirmish",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Duality of Man",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "During combat: If you are Dr Jekyll and playing this card to defend, this card's value is 6 instead. If you are Mr Hyde and playing this card to attack, this card's value is 6 instead."
+  },
+  {
+   "n": 3,
+   "nome": "Pure Evil",
+   "pers": "MR. HYDE",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Place Mr Hyde in any space in his zone. Mr Hyde deals 2 damage to all adjacent fighters."
+  },
+  {
+   "n": 2,
+   "nome": "Strange Case",
+   "pers": "MR. HYDE",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Reveal the top card of your deck. Deal damage equal to its BOOST value to one adjacent fighter. Put the card in your hand."
+  },
+  {
+   "n": 2,
+   "nome": "Calming Research",
+   "pers": "DR. JEKYLL",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Recover 2 health. Draw up to 3 cards. Keep one and put any others on the bottom of your deck in any order."
+  }
+ ],
+ "king-arthur": [
+  {
+   "n": 1,
+   "nome": "Aid the Chosen One",
+   "pers": "MERLIN",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: If you won the combat, draw 2 cards."
+  },
+  {
+   "n": 3,
+   "nome": "Noble Sacrifice",
+   "pers": "ARTHUR",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 3,
+   "testo": "During combat: You may BOOST this attack. (This is in addition to any boost from King Arthur's special ability.)"
+  },
+  {
+   "n": 1,
+   "nome": "Excalibur",
+   "pers": "ARTHUR",
+   "tipo": "ATTACK",
+   "val": 6,
+   "slancio": 3,
+   "testo": ""
+  },
+  {
+   "n": 1,
+   "nome": "The Aid of Morgana",
+   "pers": "ARTHUR",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: Draw 2 cards."
+  },
+  {
+   "n": 2,
+   "nome": "Swift Strike",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Move your fighter up to 4 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Bewilderment",
+   "pers": "MERLIN",
+   "tipo": "DEFENSE",
+   "val": 0,
+   "slancio": 2,
+   "testo": "During combat: Prevent all damage After combat: You may place your fighter in any space. Notes The Merlin version of this card says \"Merlin\" instead of \"your fighter\"."
+  },
+  {
+   "n": 1,
+   "nome": "The Holy Grail",
+   "pers": "ARTHUR",
+   "tipo": "DEFENSE",
+   "val": 1,
+   "slancio": 2,
+   "testo": "After combat: If King Arthur has 4 or less health but is not defeated, set his health to 8."
+  },
+  {
+   "n": 2,
+   "nome": "Divine Intervention",
+   "pers": "ARTHUR",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Move King Arthur up to 5 spaces."
+  },
+  {
+   "n": 3,
+   "nome": "Skirmish",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces."
+  },
+  {
+   "n": 3,
+   "nome": "Momentous Shift",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead."
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 3,
+   "nome": "Regroup",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 1,
+   "slancio": 1,
+   "testo": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead."
+  },
+  {
+   "n": 1,
+   "nome": "Prophecy",
+   "pers": "MERLIN",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Look at the top 4 cards of your deck. Add 2 of them to your hand and put the other 2 back on top of your deck, in any order."
+  },
+  {
+   "n": 1,
+   "nome": "Restless Spirits",
+   "pers": "MERLIN",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Choose any space in Merlin's zone. Deal 2 damage to each opposing fighter in that space and in one adjacent space. If at least one fighter is defeated this way, draw 1 card."
+  },
+  {
+   "n": 2,
+   "nome": "Command the Storms",
+   "pers": "MERLIN",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Move each fighter up to 3 spaces. (This includes opposing fighters.)"
+  },
+  {
+   "n": 1,
+   "nome": "The Lady of the Lake",
+   "pers": "ARTHUR",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Search your deck and discard pile for the EXCALIBUR card. Add it to your hand. If you searched your deck, shuffle it."
+  }
+ ],
+ "little-red": [
+  {
+   "n": 2,
+   "nome": "What Large Hands You Have",
+   "pers": "LITTLE RED",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 3,
+   "testo": "After combat: You may return this card to your hand. Instead, you may return the top card of your discard pile to your hand."
+  },
+  {
+   "n": 2,
+   "nome": "What Big Ears You Have",
+   "pers": "LITTLE RED",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 2,
+   "testo": "You may play this card as a defense card."
+  },
+  {
+   "n": 3,
+   "nome": "Long Have I Sought You",
+   "pers": "HUNTSMAN",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 2,
+   "testo": "During combat: If the Huntsman is adjacent to the opposing fighter, the value of this card is 6 instead."
+  },
+  {
+   "n": 2,
+   "nome": "What a Terrible Big Mouth You Have",
+   "pers": "LITTLE RED",
+   "tipo": "DEFENSE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: Deal damage to the opposing fighter equal to the printed value of their card."
+  },
+  {
+   "n": 3,
+   "nome": "The Wolf's Skin",
+   "pers": "ANY",
+   "tipo": "DEFENSE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: Draw 2 cards."
+  },
+  {
+   "n": 2,
+   "nome": "What Big Eyes You Have",
+   "pers": "LITTLE RED",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "Immediately: Cancel all effects on your opponent's card. Also ignore the value of your opponent's card."
+  },
+  {
+   "n": 4,
+   "nome": "What's That In My Basket?",
+   "pers": "LITTLE RED",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 3,
+   "testo": "( counts as any one symbol.)"
+  },
+  {
+   "n": 3,
+   "nome": "Stones in the Belly",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "During combat: Your opponent discards 1 random card. Add its BOOST value to this card's value."
+  },
+  {
+   "n": 2,
+   "nome": "Once Upon a Time",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "After combat: Deal 3 damage to the opposing fighter."
+  },
+  {
+   "n": 2,
+   "nome": "Never Leave the Path",
+   "pers": "LITTLE RED",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 1,
+   "testo": "Place Little Red in any space. Gain 1 action. Deal 2 damage to each opposing fighter in Little Red's zone. Draw 3 cards."
+  },
+  {
+   "n": 3,
+   "nome": "Into the Woods",
+   "pers": "LITTLE RED",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Move Little Red up to 3 spaces. Gain 1 action. Notes Each copy of INTO THE WOODS has one of the three symbols on it."
+  },
+  {
+   "n": 2,
+   "nome": "A Grimm Tale",
+   "pers": "HUNTSMAN",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Little Red Recovers 2 health. Little Red recovers 4 health instead."
+  }
+ ],
+ "luke-cage": [
+  {
+   "n": 2,
+   "nome": "Sweet Christmas!",
+   "pers": "LUKE CAGE",
+   "tipo": "ATTACK",
+   "val": 6,
+   "slancio": 1,
+   "testo": ""
+  },
+  {
+   "n": 2,
+   "nome": "Get Paid",
+   "pers": "LUKE CAGE",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: If you won the combat, draw 2 cards."
+  },
+  {
+   "n": 3,
+   "nome": "Hero For Hire",
+   "pers": "LUKE CAGE",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 1,
+   "testo": "During combat: You may BOOST this attack."
+  },
+  {
+   "n": 3,
+   "nome": "Commanding Impact",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 5,
+   "slancio": 1,
+   "testo": "After combat: Draw 1 card."
+  },
+  {
+   "n": 2,
+   "nome": "Still Standing",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: If you won the combat, choose 2 cards in your discard pile and shuffle them into your deck."
+  },
+  {
+   "n": 2,
+   "nome": "Got My Back?",
+   "pers": "MISTY",
+   "tipo": "DEFENSE",
+   "val": 1,
+   "slancio": 2,
+   "testo": "Immediately: Misty Knight may swap spaces with Luke Cage. If she does, Luke Cage is now the defender."
+  },
+  {
+   "n": 2,
+   "nome": "Skin Like Titanium",
+   "pers": "LUKE CAGE",
+   "tipo": "DEFENSE",
+   "val": 0,
+   "slancio": 1,
+   "testo": "After combat: If you lost the combat, deal damage to the opposing fighter equal to the amount of combat damage you took."
+  },
+  {
+   "n": 2,
+   "nome": "Power Man",
+   "pers": "LUKE CAGE",
+   "tipo": "DEFENSE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "After combat: Move the opposing fighter up to 3 spaces. You may move them through other opposing fighters. Deal 1 damage to them and each opposing fighter they moved through."
+  },
+  {
+   "n": 3,
+   "nome": "Trash Talk",
+   "pers": "ANY",
+   "tipo": "DEFENSE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "Immediately: Cancel all effects on your opponent's card. After combat: If you won the combat, end the turn."
+  },
+  {
+   "n": 2,
+   "nome": "Pushback",
+   "pers": "MISTY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 3,
+   "testo": "After combat: Move the opposing fighter up to 3 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Daughter of the Dragon",
+   "pers": "MISTY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "During combat: If Misty Knight is adjacent to the opposing fighter, the value of this card is 6 instead."
+  },
+  {
+   "n": 3,
+   "nome": "Regroup",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 1,
+   "slancio": 3,
+   "testo": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead."
+  },
+  {
+   "n": 2,
+   "nome": "Where's My Money?",
+   "pers": "LUKE CAGE",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 1,
+   "testo": "Place Luke Cage adjacent to the nearest opposing fighter. Gain 1 action."
+  }
+ ],
+ "medusa": [
+  {
+   "n": 3,
+   "nome": "Gaze of Stone",
+   "pers": "MEDUSA",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 4,
+   "testo": "After combat: If you won the combat, deal 8 damage to the opposing fighter."
+  },
+  {
+   "n": 3,
+   "nome": "Second Shot",
+   "pers": "MEDUSA",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 3,
+   "testo": "During combat: You may BOOST this attack."
+  },
+  {
+   "n": 3,
+   "nome": "Hiss and Slither",
+   "pers": "MEDUSA",
+   "tipo": "DEFENSE",
+   "val": 4,
+   "slancio": 3,
+   "testo": "After combat: Your opponent discards 1 card."
+  },
+  {
+   "n": 2,
+   "nome": "The Hounds of Mighty Zeus",
+   "pers": "HARPY",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 3,
+   "testo": "After combat: Move each Harpy up to 3 spaces."
+  },
+  {
+   "n": 3,
+   "nome": "Clutching Claws",
+   "pers": "HARPY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Your opponent discards 1 card."
+  },
+  {
+   "n": 3,
+   "nome": "Dash",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: Move your fighter up to 3 spaces."
+  },
+  {
+   "n": 3,
+   "nome": "Snipe",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: Draw 1 card."
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 3,
+   "nome": "Regroup",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 1,
+   "slancio": 2,
+   "testo": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead."
+  },
+  {
+   "n": 2,
+   "nome": "A Momentary Glance",
+   "pers": "MEDUSA",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 4,
+   "testo": "Deal 2 damage to any one fighter in Medusa's zone."
+  },
+  {
+   "n": 2,
+   "nome": "Winged Frenzy",
+   "pers": "ANY",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Move each of your fighters up to 3 spaces. You may move them through spaces containing opposing fighters. Then, return a defeated Harpy (if any) to any space in Medusa's zone."
+  }
+ ],
+ "moon-knight": [
+  {
+   "n": 3,
+   "nome": "I'm Not Real",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: You may change to your next identity."
+  },
+  {
+   "n": 3,
+   "nome": "That's Why I Always Win",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 2,
+   "testo": "During combat: You may BOOST this attack."
+  },
+  {
+   "n": 3,
+   "nome": "We're All In This Together",
+   "pers": "ANY",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: If you won the combat, draw 1 card."
+  },
+  {
+   "n": 2,
+   "nome": "Good Enough For Us",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: You may draw 2 cards. If you do, take 2 damage."
+  },
+  {
+   "n": 2,
+   "nome": "That's The Part",
+   "pers": "I ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: If you won the combat, you may look at the top 3 cards of your opponent's deck and discard one of them. Place the other 2 back in any order."
+  },
+  {
+   "n": 2,
+   "nome": "Fist of Khonshu",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: If you won the combat, move the opposing fighter up to 4 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Let Your Insanity Guide You",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 1,
+   "slancio": 2,
+   "testo": "After combat: Discard the top card of your deck. Draw cards equal to that card's BOOST value."
+  },
+  {
+   "n": 3,
+   "nome": "Past and Present Intermingle",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "During combat: Add the BOOST value of the top card of your discard pile to this card's value."
+  },
+  {
+   "n": 3,
+   "nome": "A Totally Sane Thing To Do",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "After combat: You may deal 2 damage to both fighters in the combat."
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 2,
+   "nome": "Madness Will Keep You Alive",
+   "pers": "ANY",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Recover 2 health. If you started your turn in a different space, gain 1 action."
+  },
+  {
+   "n": 2,
+   "nome": "Travelers of The Night",
+   "pers": "ANY",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Move your fighter up to 4 spaces. They may move through opposing fighters. Gain 1 action."
+  }
+ ],
+ "ms-marvel": [
+  {
+   "n": 3,
+   "nome": "Big Wind Up",
+   "pers": "MS.",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 2,
+   "testo": "During combat: If Ms Marvel's space shares no zones with the opposing fighter, you may BOOST this card."
+  },
+  {
+   "n": 3,
+   "nome": "I'm Not Touching You",
+   "pers": "MS.",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: If Ms Marvel's space shares no zones with the opposing fighter, draw 2 cards."
+  },
+  {
+   "n": 3,
+   "nome": "Fangirl",
+   "pers": "MS.",
+   "tipo": "ATTACK",
+   "val": 0,
+   "slancio": 2,
+   "testo": "During combat: The value of this card is equal to the number of cards in your hand."
+  },
+  {
+   "n": 3,
+   "nome": "Slingshot",
+   "pers": "MS.",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Place Ms Marvel in any space in her zone."
+  },
+  {
+   "n": 3,
+   "nome": "Easy Peasy",
+   "pers": "MS.",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Draw 1 card. Then, if you have 4 or more cards in your hand, deal 1 damage to an adjacent fighter."
+  },
+  {
+   "n": 3,
+   "nome": "Embiggen",
+   "pers": "MS.",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 3,
+   "testo": "During combat: If Ms Marvel is in more zones than the opposing fighter, the value of this card is 6 instead."
+  },
+  {
+   "n": 3,
+   "nome": "Shrink! Shrink! Shrink!",
+   "pers": "MS.",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: Choose one effect. If Ms Marvel's space shares no zones with the opposing fighter, do both: - your opponent discards 1 card - move the opposing fighter up to 3 spaces"
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "MS.",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 3,
+   "nome": "Momentous Shift",
+   "pers": "MS.",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead."
+  },
+  {
+   "n": 1,
+   "nome": "Friends and Family",
+   "pers": "MS.",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 4,
+   "testo": "Draw 2 cards. Then, you may spend an additional action to draw until you have 7 cards in your hand."
+  },
+  {
+   "n": 2,
+   "nome": "Gyro and Fries",
+   "pers": "MS.",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Recover 2 health. Then, if you have 4 or more cards in your hand, gain 1 action."
+  }
+ ],
+ "nikola-tesla": [
+  {
+   "n": 3,
+   "nome": "7 Hertz",
+   "pers": "TESLA",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 3,
+   "testo": "After combat: You may discharge coils: - 1 Coil: Gain 1 action. - 2 Coils: Also, draw 1 card."
+  },
+  {
+   "n": 2,
+   "nome": "The Alternating Current",
+   "pers": "TESLA",
+   "tipo": "ATTACK",
+   "val": 5,
+   "slancio": 3,
+   "testo": "After combat: Choose one: - Charge both coils - Discharge both coils to have Tesla recover 2 health"
+  },
+  {
+   "n": 3,
+   "nome": "Death Ray",
+   "pers": "TESLA",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 4,
+   "testo": "During combat: You may discharge coils: - 1 Coil: This card's value is 5. - 2 Coils: Instead, this card's value is 7."
+  },
+  {
+   "n": 3,
+   "nome": "Intense Experimentation",
+   "pers": "TESLA",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Draw 1 card. You may discharge coils: - 1 Coil: Instead, draw 2 cards. - 2 Coils: Instead, draw 3 cards and Tesla recovers 1 health."
+  },
+  {
+   "n": 3,
+   "nome": "Kinetic Induction",
+   "pers": "TESLA",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "After combat: Charge one coil. If you won the combat, charge both."
+  },
+  {
+   "n": 3,
+   "nome": "Lightning Storm",
+   "pers": "TESLA",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: You may discharge coils: - 1 Coil: Deal 1 damage to each opposing fighter in your zone. - 2 Coils: Instead, deal 2 damage."
+  },
+  {
+   "n": 3,
+   "nome": "Polyphase Coils",
+   "pers": "TESLA",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "Immediately: You may discharge coils: - 1 Coil: Cancel all effects on your opponent's card. - 2 Coils: Also, ignore that card's value."
+  },
+  {
+   "n": 3,
+   "nome": "Repulsion Blast",
+   "pers": "TESLA",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: Move the opposing fighter up to 2 spaces. You may discharge coils: - 1 Coil: Also, move Tesla up to 2 spaces. - 2 Coils: Also, your opponent discards 1 random card."
+  },
+  {
+   "n": 3,
+   "nome": "X-Ray Radiation",
+   "pers": "TESLA",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 1,
+   "testo": "During combat: Reveal the top card of your opponent's deck. You may discharge coils: - 1 Coil: Discard that card. - 2 Coils: Also, add its boost value to this card's value."
+  },
+  {
+   "n": 2,
+   "nome": "Fully Charged",
+   "pers": "TESLA",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 1,
+   "testo": "Charge both coils. Gain 1 action."
+  },
+  {
+   "n": 2,
+   "nome": "Remote Control",
+   "pers": "TESLA",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Move all opposing fighters up to 2 spaces. Gain 1 action."
+  }
+ ],
+ "raptors": [
+  {
+   "n": 2,
+   "nome": "Disengage",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: Choose an empty space in this fighter's zone. Place this fighter in that space."
+  },
+  {
+   "n": 3,
+   "nome": "Clever Girl",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 3,
+   "testo": "After combat: If one or more of your Raptors is adjacent to the opposing fighter, gain 1 action."
+  },
+  {
+   "n": 2,
+   "nome": "Pack Hunters",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: If you won the combat, deal 1 damage to the opposing fighter for each of your Raptors adjacent to them."
+  },
+  {
+   "n": 4,
+   "nome": "They Remember",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: Gain 1 action."
+  },
+  {
+   "n": 2,
+   "nome": "Eviscerate",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 5,
+   "slancio": 3,
+   "testo": ""
+  },
+  {
+   "n": 3,
+   "nome": "Ambush",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 3,
+   "testo": "During combat: Your opponent discards 1 random card. Add its BOOST value to this card's attack value."
+  },
+  {
+   "n": 4,
+   "nome": "Decoy",
+   "pers": "ANY",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "Immediately: Choose one of your other undefeated Raptors. You may place her adjacent to the opposing fighter."
+  },
+  {
+   "n": 3,
+   "nome": "Eaten Alive",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: If you won the combat, deal 1 damage to one adjacent opposing fighter."
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 2,
+   "nome": "Coordinated Attack Pattern",
+   "pers": "ANY",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Choose one of your Raptors. You may place each of your other Raptors in any space in the chosen Raptor's zone."
+  },
+  {
+   "n": 2,
+   "nome": "Working Things Out",
+   "pers": "ANY",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Move each of your Raptors up to 3 spaces. You may move them through spaces containing opposing fighters. Gain 1 action."
+  }
+ ],
+ "robin-hood": [
+  {
+   "n": 3,
+   "nome": "A Hunter's Eye",
+   "pers": "ROBIN",
+   "tipo": "ATTACK",
+   "val": 5,
+   "slancio": 4,
+   "testo": ""
+  },
+  {
+   "n": 2,
+   "nome": "Disarming Shot",
+   "pers": "ROBIN",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 3,
+   "testo": "After combat: Draw a number of cards equal to the amount of damage dealt to the opposing fighter."
+  },
+  {
+   "n": 2,
+   "nome": "Piercing Shot",
+   "pers": "ROBIN",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 3,
+   "testo": "After combat: Draw 2 cards."
+  },
+  {
+   "n": 4,
+   "nome": "Highway Robbery",
+   "pers": "OUTLAW",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 2,
+   "testo": "Immediately: Cancel all effects on your opponent's card and ignore its defense value."
+  },
+  {
+   "n": 2,
+   "nome": "Ambush",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 3,
+   "testo": "During combat: Your opponent discards 1 random card. Add its BOOST value to this card's attack value."
+  },
+  {
+   "n": 2,
+   "nome": "Defenders of Sherwood",
+   "pers": "ANY",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Draw 1 card. Return a defeated Outlaw (if any) to any space in Robin Hood's zone."
+  },
+  {
+   "n": 3,
+   "nome": "Snark",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: If your fighter is adjacent to the opposing fighter, draw 1 card."
+  },
+  {
+   "n": 3,
+   "nome": "Wily Fighting",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: Deal 1 damage to each opposing fighter adjacent to your fighter."
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 3,
+   "nome": "Regroup",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 1,
+   "slancio": 2,
+   "testo": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead."
+  },
+  {
+   "n": 3,
+   "nome": "Steal From the Rich",
+   "pers": "ROBIN",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Draw 1 card, then choose an opponent. They may choose to discard 1 card. If they do not, draw 1 more card."
+  }
+ ],
+ "she_hulk": [
+  {
+   "n": 2,
+   "nome": "The Savage She- Hulk",
+   "pers": "SHE-HULK",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 3,
+   "testo": "During combat: You may spend an additional action to make this card's value 9 instead."
+  },
+  {
+   "n": 3,
+   "nome": "Sensational",
+   "pers": "SHE-HULK",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: If you won the combat, you may choose a card in your discard pile and shuffle it into your deck."
+  },
+  {
+   "n": 2,
+   "nome": "Omega-Level Threat",
+   "pers": "SHE-HULK",
+   "tipo": "ATTACK",
+   "val": 5,
+   "slancio": 2,
+   "testo": "After combat: If you dealt 2 or more combat damage, your opponent discards 2 random cards."
+  },
+  {
+   "n": 3,
+   "nome": "Lady Justice",
+   "pers": "SHE-HULK",
+   "tipo": "DEFENSE",
+   "val": 0,
+   "slancio": 2,
+   "testo": "During combat: Discard the top card of your opponent's deck. Increase the value of this card by twice that card's boost value."
+  },
+  {
+   "n": 2,
+   "nome": "The Defense Rests",
+   "pers": "SHE-HULK",
+   "tipo": "DEFENSE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: Draw cards equal to the amount of combat damage you took."
+  },
+  {
+   "n": 3,
+   "nome": "Cease and Desist",
+   "pers": "SHE-HULK",
+   "tipo": "VERSATILE",
+   "val": 1,
+   "slancio": 2,
+   "testo": "Immediately: Cancel all effects on your opponent's card. During combat: If you are attacking, the value of this card is 4 instead."
+  },
+  {
+   "n": 3,
+   "nome": "Legalese",
+   "pers": "SHE-HULK",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "After combat: If you won the combat, your opponent chooses whether you both draw a card or both discard a card. If you lost the combat, you make the choice instead (see above)."
+  },
+  {
+   "n": 3,
+   "nome": "Nerve Cluster Strike",
+   "pers": "SHE-HULK",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "Immediately: If She-Hulk is adjacent to the opposing fighter, the opposing fighter may not leave their space this turn."
+  },
+  {
+   "n": 3,
+   "nome": "Green Energy",
+   "pers": "SHE-HULK",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: If you won the combat, deal 1 damage to each fighter adjacent to She-Hulk."
+  },
+  {
+   "n": 2,
+   "nome": "Double Jeopardy",
+   "pers": "SHE-HULK",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Draw 2 cards and recover 2 health."
+  },
+  {
+   "n": 2,
+   "nome": "Jennifer Walters, Esq.",
+   "pers": "SHE-HULK",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 1,
+   "testo": "Place She-Hulk in a starting space. Draw 1 card. Gain 1 action."
+  },
+  {
+   "n": 2,
+   "nome": "Leap Toward",
+   "pers": "SHE-HULK",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 1,
+   "testo": "Move She-Hulk up to 4 spaces. She may move through opposing fighters. Then, if she is adjacent to an opposing fighter, gain 1 action."
+  }
+ ],
+ "sherlock-holmes": [
+  {
+   "n": 2,
+   "nome": "The Game is Afoot",
+   "pers": "HOLMES",
+   "tipo": "ATTACK",
+   "val": 5,
+   "slancio": 2,
+   "testo": "After combat: Move Holmes up to 3 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Service Revolver",
+   "pers": "DR.",
+   "tipo": "ATTACK",
+   "val": 5,
+   "slancio": 3,
+   "testo": ""
+  },
+  {
+   "n": 2,
+   "nome": "Elementary",
+   "pers": "HOLMES",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 3,
+   "testo": "Play this card face up. Predict the printed attack value of the opponent's card. During combat: If you predicted the correct value, cancel all effects on your opponent's card and ignore its attack value."
+  },
+  {
+   "n": 3,
+   "nome": "Deduce Strategy",
+   "pers": "HOLMES",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "During combat: You may change the printed value of the opponent's card to its BOOST value. (If a card does not have a BOOST value, it is treated as 0.)"
+  },
+  {
+   "n": 3,
+   "nome": "Counterpunch",
+   "pers": "HOLMES",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: If Holmes is adjacent to the opposing fighter, deal 2 damage to that fighter."
+  },
+  {
+   "n": 2,
+   "nome": "Fixed Point in a Changing Age",
+   "pers": "DR.",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: If Dr Watson is adjacent to Holmes, they each recover 1 health."
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 2,
+   "nome": "Education Never Ends",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: If you won the combat, your opponent draws 1 card. If you lost the combat, you draw 2 cards."
+  },
+  {
+   "n": 2,
+   "nome": "Study Methods",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: If you won the combat, look at your opponent's hand."
+  },
+  {
+   "n": 3,
+   "nome": "Confirm Suspicion",
+   "pers": "HOLMES",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 1,
+   "testo": "Choose an opponent and name a value. Your opponent must choose and discard one card matching that attack or defense value. Their hero takes damage equal to the BOOST value of the discarded card. If they do not have a card of the named value, they must reveal their hand instead."
+  },
+  {
+   "n": 2,
+   "nome": "Eliminate the Impossible",
+   "pers": "HOLMES",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Choose an opponent. Look at their hand and choose 1 card for them to discard."
+  },
+  {
+   "n": 2,
+   "nome": "Master of Disguise",
+   "pers": "HOLMES",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Choose an opponent. Holmes swaps spaces with their hero. Deal 1 damage to that hero."
+  },
+  {
+   "n": 2,
+   "nome": "Administer Aid",
+   "pers": "DR.",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Place Dr Watson in a space adjacent to Holmes. Holmes recovers 1 health. Draw 1 card."
+  }
+ ],
+ "sinbad": [
+  {
+   "n": 1,
+   "nome": "Voyage Home",
+   "pers": "SINBAD",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 1,
+   "testo": "During combat: This card's value is +1 for each other VOYAGE card in your discard pile. After combat: Take all other VOYAGE cards from your discard pile and add them to your hand."
+  },
+  {
+   "n": 1,
+   "nome": "Voyage to the Island That Was a Whale",
+   "pers": "SINBAD",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 0,
+   "testo": "During combat: This card's value is +1 for each other VOYAGE card in your discard pile. After combat: Sinbad recovers 2 health."
+  },
+  {
+   "n": 1,
+   "nome": "Voyage to the Valley of the Giant Snakes",
+   "pers": "SINBAD",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 0,
+   "testo": "During combat: This card's value is +1 for each other VOYAGE card in your discard pile. After combat: Look at your opponent's hand."
+  },
+  {
+   "n": 1,
+   "nome": "Voyage to the Creature With Eyes Like Coals of Fire",
+   "pers": "SINBAD",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 0,
+   "testo": "During combat: This card's value is +1 for each other VOYAGE card in your discard pile. After combat: Your opponent discards 1 random card."
+  },
+  {
+   "n": 1,
+   "nome": "Voyage to the Cannibals With the Root of Madness",
+   "pers": "SINBAD",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 0,
+   "testo": "During combat: This card's value is +1 for each other VOYAGE card in your discard pile. After combat: You may move Sinbad up to 2 spaces."
+  },
+  {
+   "n": 1,
+   "nome": "Voyage to the City of the Man-Eating Apes",
+   "pers": "SINBAD",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 0,
+   "testo": "During combat: This card's value is +1 for each other VOYAGE card in your discard pile. After combat: Deal 2 damage to the opposing fighter."
+  },
+  {
+   "n": 1,
+   "nome": "Voyage to the City of the King of Serendib",
+   "pers": "SINBAD",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 0,
+   "testo": "During combat: This card's value is +1 for each other VOYAGE card in your discard pile. After combat: Draw 1 card."
+  },
+  {
+   "n": 3,
+   "nome": "By Fortune and Fate",
+   "pers": "PORTER",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: Draw 2 cards."
+  },
+  {
+   "n": 1,
+   "nome": "Commanding Impact",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 5,
+   "slancio": 2,
+   "testo": "After combat: Draw 1 card."
+  },
+  {
+   "n": 4,
+   "nome": "Toil and Danger",
+   "pers": "SINBAD",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: Move Sinbad up to 3 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Exploit",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: Draw 1 card."
+  },
+  {
+   "n": 2,
+   "nome": "Leap Away",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 4 spaces."
+  },
+  {
+   "n": 3,
+   "nome": "Momentous Shift",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead."
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 3,
+   "nome": "Regroup",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 1,
+   "slancio": 1,
+   "testo": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead."
+  },
+  {
+   "n": 2,
+   "nome": "Riches Beyond Compare",
+   "pers": "SINBAD",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 1,
+   "testo": "Draw 3 cards."
+  }
+ ],
+ "spider_man": [
+  {
+   "n": 2,
+   "nome": "Disarming Shot",
+   "pers": "SPIDER-",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 3,
+   "testo": "After combat: Draw a number of cards equal to the amount of damage dealt to the opposing fighter."
+  },
+  {
+   "n": 3,
+   "nome": "Swinging Kick",
+   "pers": "SPIDER-",
+   "tipo": "ATTACK",
+   "val": 6,
+   "slancio": 2,
+   "testo": "After combat: You may move the opposing fighter a number of spaces up to the amount of combat damage dealt."
+  },
+  {
+   "n": 3,
+   "nome": "Thwip!",
+   "pers": "SPIDER-",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: If you won the combat, place Spider-Man in any space in his zone."
+  },
+  {
+   "n": 3,
+   "nome": "Counter-Attack",
+   "pers": "SPIDER-",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: If the value of your opponent's card is 4 or higher, deal 2 damage to the opposing fighter."
+  },
+  {
+   "n": 3,
+   "nome": "Web Shooters",
+   "pers": "SPIDER-",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "During combat: Spider-Man cannot take more than 2 combat damage this combat."
+  },
+  {
+   "n": 3,
+   "nome": "Momentous Shift",
+   "pers": "SPIDER-",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead."
+  },
+  {
+   "n": 2,
+   "nome": "Right in the Face!",
+   "pers": "SPIDER-",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 2,
+   "testo": "Immediately: Your opponent can't draw cards this turn."
+  },
+  {
+   "n": 3,
+   "nome": "Spider-Sense Tingling!",
+   "pers": "SPIDER-",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "After combat: If the value of your opponent's card is 4 or higher, draw 2 cards."
+  },
+  {
+   "n": 2,
+   "nome": "Wall Crawler",
+   "pers": "SPIDER-",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: Place Spider-Man in any space in his zone."
+  },
+  {
+   "n": 2,
+   "nome": "Snark",
+   "pers": "SPIDER-",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: If your fighter is adjacent to the opposing fighter, draw 1 card."
+  },
+  {
+   "n": 2,
+   "nome": "Friendly Neighborhood Spider-Man",
+   "pers": "SPIDER-",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Recover 3 Health. Place Spider-Man in any space in his zone."
+  },
+  {
+   "n": 2,
+   "nome": "With Great Power",
+   "pers": "SPIDER-",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "All of Spider-Man's attacks this turn are +1 value. Draw 1 card. Gain 1 action."
+  }
+ ],
+ "spike": [
+  {
+   "n": 2,
+   "nome": "The Rush",
+   "pers": "SPIKE",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 3,
+   "testo": "During combat: If Spike or the opposing fighter is in a space with a shadow token, the value of this card is 5 instead."
+  },
+  {
+   "n": 1,
+   "nome": "Arrogance",
+   "pers": "SPIKE",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 2,
+   "testo": "During combat: You may discard your hand (even if your hand is empty). If you do, the value of this card is 6 instead."
+  },
+  {
+   "n": 3,
+   "nome": "Bloody Hell!",
+   "pers": "SPIKE",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Deal 1 damage to the opposing fighter, then deal an additional 1 damage for each space with a shadow token adjacent to them."
+  },
+  {
+   "n": 3,
+   "nome": "Let's Dance",
+   "pers": "SPIKE",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 3,
+   "testo": "During combat: If Spike or the opposing fighter is in a space with a shadow token, you may BOOST this card."
+  },
+  {
+   "n": 2,
+   "nome": "Empathy",
+   "pers": "DRUSILLA",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 3,
+   "testo": "After combat: Draw 1 card. If the opposing fighter is in a space with a shadow token, draw 3 cards instead."
+  },
+  {
+   "n": 3,
+   "nome": "Always Surprising",
+   "pers": "DRUSILLA",
+   "tipo": "VERSATILE",
+   "val": 1,
+   "slancio": 2,
+   "testo": "During combat: BLIND BOOST this card. If Drusilla's space has a shadow token, double the BOOST value."
+  },
+  {
+   "n": 2,
+   "nome": "Leap Away",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 4 spaces."
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 2,
+   "nome": "Skirmish",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces."
+  },
+  {
+   "n": 3,
+   "nome": "Regroup",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 1,
+   "slancio": 1,
+   "testo": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead."
+  },
+  {
+   "n": 4,
+   "nome": "Seek the Shadows",
+   "pers": "SPIKE",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Draw 2 cards. Place a shadow token in Spike's space and each space adjacent to it."
+  },
+  {
+   "n": 2,
+   "nome": "The Sight",
+   "pers": "DRUSILLA",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Choose an opponent and look at their hand. Choose a card for them to discard. If any of their fighters are in a space with a shadow token, choose 2 cards for them to discard instead."
+  }
+ ],
+ "squirrel-girl": [
+  {
+   "n": 2,
+   "nome": "Fuzzball Special",
+   "pers": "SQUIRREL",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: Move each squirrel up to 3 spaces."
+  },
+  {
+   "n": 3,
+   "nome": "Kick Butts",
+   "pers": "SQUIRREL",
+   "tipo": "ATTACK",
+   "val": 1,
+   "slancio": 1,
+   "testo": "During combat: Increase the value of this card by +1 for each squirrel adjacent to the opposing fighter."
+  },
+  {
+   "n": 3,
+   "nome": "Bite of Steel",
+   "pers": "SQUIRREL",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 2,
+   "testo": "During combat: If there are four or more squirrels in the opposing fighter's zone, the value of this card is 5 instead."
+  },
+  {
+   "n": 3,
+   "nome": "Squirgility",
+   "pers": "SQUIRREL",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Move Squirrel Girl up to 3 spaces. She may move through sidekicks. Do not count movement for spaces containing sidekicks."
+  },
+  {
+   "n": 3,
+   "nome": "Get 'Em Tippy-Toe!",
+   "pers": "SQUIRREL",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: Summon two squirrels in any space."
+  },
+  {
+   "n": 2,
+   "nome": "Unbeatable Squirrel Girl",
+   "pers": "SQUIRREL",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 1,
+   "testo": "Immediately: If there are four or more squirrels adjacent to the opposing fighter, cancel all effects on your opponent's card and ignore its value."
+  },
+  {
+   "n": 2,
+   "nome": "Squirmish",
+   "pers": "SQUIRREL",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 1,
+   "testo": "After combat: Summon a squirrel in Squirrel Girl's space. Then, you place Squirrel Girl in any space in her zone."
+  },
+  {
+   "n": 2,
+   "nome": "Feint",
+   "pers": "SQUIRREL",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 2,
+   "nome": "Dash",
+   "pers": "SQUIRREL",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Move your fighter up to 3 spaces."
+  },
+  {
+   "n": 3,
+   "nome": "Call of the Mild",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "During combat: If there are four or more squirrels in your fighter's zone, the value of this card is 4 instead After combat: If you won the combat, draw 2 cards."
+  },
+  {
+   "n": 2,
+   "nome": "Eat Nuts",
+   "pers": "SQUIRREL",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Squirrel Girl recovers 2 health. Summon a squirrel in a space adjacent to Squirrel Girl."
+  },
+  {
+   "n": 2,
+   "nome": "Horde of Squirrels",
+   "pers": "SQUIRREL",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Choose a space with four or more squirrels adjacent to it. Deal 2 damage to a fighter in that space."
+  },
+  {
+   "n": 1,
+   "nome": "Nutwork of Spies",
+   "pers": "SQUIRREL",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Look at an opponent's hand and choose 1 card for them to discard. If one of their fighters is adjacent to four or more squirrels, choose 2 cards instead."
+  }
+ ],
+ "sun-wukong": [
+  {
+   "n": 3,
+   "nome": "Infinite Strikes",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 2,
+   "testo": "During combat: For each other friendly fighter adjacent to the opposing fighter, increase the value of this card by +1. After combat: Gain 1 action."
+  },
+  {
+   "n": 3,
+   "nome": "Ruyi Jingo Bang",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 0,
+   "slancio": 3,
+   "testo": "After combat: If your opponent played a defense card, TRICKED YOU. TRICKED YOU: 4 ATK"
+  },
+  {
+   "n": 3,
+   "nome": "Taunting Laughter",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 2,
+   "testo": "Immediately: Your opponent may discard 1 card from their hand. If they don't, ignore their card's value."
+  },
+  {
+   "n": 2,
+   "nome": "Ox Form",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 7,
+   "slancio": 2,
+   "testo": "This card's effects cannot be canceled. During combat: If your opponent played a card, they may BOOST it."
+  },
+  {
+   "n": 2,
+   "nome": "Bewilderment",
+   "pers": "ANY",
+   "tipo": "DEFENSE",
+   "val": 0,
+   "slancio": 2,
+   "testo": "During combat: Prevent all damage After combat: You may place your fighter in any space. Notes The Merlin version of this card says \"Merlin\" instead of \"your fighter\"."
+  },
+  {
+   "n": 2,
+   "nome": "Golden Chain Mail",
+   "pers": "ANY",
+   "tipo": "DEFENSE",
+   "val": 4,
+   "slancio": 2,
+   "testo": "During combat: Any combat damage you would take is dealt to the opposing fighter instead."
+  },
+  {
+   "n": 2,
+   "nome": "Tortoise Form",
+   "pers": "ANY",
+   "tipo": "DEFENSE",
+   "val": 5,
+   "slancio": 2,
+   "testo": "During combat: Your opponent may BOOST their attack."
+  },
+  {
+   "n": 3,
+   "nome": "72 Transformations",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: Take an OX FORM, TORTOISE FORM, or PHOENIX FORM from your discard pile and return it to your hand."
+  },
+  {
+   "n": 4,
+   "nome": "Sly Monkey",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 3,
+   "testo": "After combat: If Sun Wukong played this card, summon a Clone in Sun Wukong's space, then place Sun Wukong in a space in his zone."
+  },
+  {
+   "n": 3,
+   "nome": "Wily Fighting",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: Deal 1 damage to each opposing fighter adjacent to your fighter."
+  },
+  {
+   "n": 2,
+   "nome": "Fiery Eyes That See",
+   "pers": "ANY",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 1,
+   "testo": "Look at an opponent's hand and choose a card. Put that card on the bottom of their deck. You each draw 1 card."
+  },
+  {
+   "n": 1,
+   "nome": "Phoenix Form",
+   "pers": "ANY",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 1,
+   "testo": "Sun Wukong recovers 1 health for each Clone on the board."
+  }
+ ],
+ "t-rex": [
+  {
+   "n": 3,
+   "nome": "Reckless Lunge",
+   "pers": "T-REX",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 4,
+   "testo": "After combat: Deal 3 damage to the opposing fighter. Then, take 3 damage."
+  },
+  {
+   "n": 4,
+   "nome": "When Dinosaurs Ruled the Earth",
+   "pers": "T-REX",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 3,
+   "testo": "During combat: You may BOOST this card. After combat: If you won the combat, draw 1 card, gain 1 action, and take 2 damage."
+  },
+  {
+   "n": 2,
+   "nome": "15,000 Pounds of Muscle",
+   "pers": "T-REX",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 3,
+   "testo": "During combat: Ignore the value of your opponent's card. After combat: Take 2 damage."
+  },
+  {
+   "n": 3,
+   "nome": "Commanding Impact",
+   "pers": "T-REX",
+   "tipo": "ATTACK",
+   "val": 5,
+   "slancio": 2,
+   "testo": "After combat: Draw 1 card."
+  },
+  {
+   "n": 2,
+   "nome": "You're Just Making Her Angry",
+   "pers": "T-REX",
+   "tipo": "DEFENSE",
+   "val": 1,
+   "slancio": 1,
+   "testo": "During combat: You may BOOST this card. After combat: If you won the combat, return this card to your hand."
+  },
+  {
+   "n": 3,
+   "nome": "Thrash",
+   "pers": "T-REX",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "During combat: You may BOOST this card. After combat: If you won the combat, deal 1 damage to each opposing fighter in T-Rex's zone."
+  },
+  {
+   "n": 2,
+   "nome": "Terrifying Roar",
+   "pers": "T-REX",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 3,
+   "testo": "Immediately: Fighters cannot leave their spaces for the rest of the turn."
+  },
+  {
+   "n": 3,
+   "nome": "Momentous Shift",
+   "pers": "T-REX",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead."
+  },
+  {
+   "n": 3,
+   "nome": "Closer Than She Appears",
+   "pers": "T-REX",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Move your fighter up to 1 space. Draw 1 card. Gain 1 action. Notes Versions of this card feature the fighter's name instead of \"your fighter\" in the text."
+  },
+  {
+   "n": 2,
+   "nome": "65 Million Years of Gut Instinct",
+   "pers": "T-REX",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Choose a card in your discard pile other than \"65 Million Years of Gut Instinct\" and return it to your hand."
+  },
+  {
+   "n": 3,
+   "nome": "Ripples in the Water",
+   "pers": "T-REX",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Place T-Rex in any space in her zone. Then, each opponent with a fighter adjacent to T-Rex discards 1 random card."
+  }
+ ],
+ "the-genie": [
+  {
+   "n": 2,
+   "nome": "Your Wish is My Command",
+   "pers": "THE GENIE",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: If you won the combat, you may discard 2 cards to gain 1 action."
+  },
+  {
+   "n": 2,
+   "nome": "Imprisoned Wrath",
+   "pers": "THE GENIE",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: You may discard 2 cards to deal 2 damage to an adjacent opposing fighter."
+  },
+  {
+   "n": 2,
+   "nome": "I Am Freed",
+   "pers": "THE GENIE",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Place the Genie in any empty space. Then, deal 1 damage to each adjacent fighter."
+  },
+  {
+   "n": 3,
+   "nome": "Careful What You Wish For",
+   "pers": "THE GENIE",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: If you lost the combat, deal 1 damage to an adjacent opposing fighter."
+  },
+  {
+   "n": 2,
+   "nome": "Prisoner's Torment",
+   "pers": "THE GENIE",
+   "tipo": "DEFENSE",
+   "val": 1,
+   "slancio": 2,
+   "testo": "After combat: Draw cards equal to the amount of combat damage you took."
+  },
+  {
+   "n": 3,
+   "nome": "Back In The Lamp",
+   "pers": "THE GENIE",
+   "tipo": "DEFENSE",
+   "val": 0,
+   "slancio": 1,
+   "testo": "Immediately: The Genie recovers 4 health."
+  },
+  {
+   "n": 3,
+   "nome": "Wishing For More Wishes",
+   "pers": "THE GENIE",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Your opponent draws 1 card. Draw 3 cards."
+  },
+  {
+   "n": 2,
+   "nome": "This is No Parlor Trick",
+   "pers": "THE GENIE",
+   "tipo": "VERSATILE",
+   "val": 1,
+   "slancio": 2,
+   "testo": "During combat: The value of your opponent's card is equal to its BOOST value."
+  },
+  {
+   "n": 2,
+   "nome": "I've Made Sultans Out of Less",
+   "pers": "THE GENIE",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "After combat: Look at your opponent's hand and choose a card for them to discard."
+  },
+  {
+   "n": 3,
+   "nome": "I Grant You Death",
+   "pers": "THE GENIE",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "After combat: You may deal 1 damage to an adjacent fighter."
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "THE GENIE",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 3,
+   "nome": "Three Wishes",
+   "pers": "THE GENIE",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Gain 1 action and choose one effect: - draw 5 cards - for the rest of your turn, your cards' values are 4 and cannot be changed - each opponent discards 2 cards"
+  }
+ ],
+ "willow": [
+  {
+   "n": 3,
+   "nome": "Flayed Alive",
+   "pers": "WILLOW",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 3,
+   "testo": "During combat: (DARK) BLIND BOOST this attack."
+  },
+  {
+   "n": 2,
+   "nome": "When Good Magic Fails",
+   "pers": "WILLOW",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 3,
+   "testo": "After combat: (DARK) Move Willow to any space in her zone. Discard the top card of your deck."
+  },
+  {
+   "n": 2,
+   "nome": "Rending Shot",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: Move the opposing fighter up to 3 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Swift Strike",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: Move your fighter up to 4 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "Meditation",
+   "pers": "WILLOW",
+   "tipo": "DEFENSE",
+   "val": 5,
+   "slancio": 2,
+   "testo": "After combat: (DARK) Become Willow."
+  },
+  {
+   "n": 3,
+   "nome": "Black Magic",
+   "pers": "WILLOW",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 3,
+   "testo": "During combat: (DARK) BLIND BOOST this card."
+  },
+  {
+   "n": 2,
+   "nome": "Knowledge of the Craft",
+   "pers": "TARA",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: If you won the combat, choose a card in your discard pile and add it to your hand."
+  },
+  {
+   "n": 2,
+   "nome": "Revoke",
+   "pers": "TARA",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "Immediately: Cancel any abilities on your opponent's card. Notes Even though the card text says abilities, the intention is for this card to cancel effects; this card was created before the wording was standardized."
+  },
+  {
+   "n": 2,
+   "nome": "Hacker",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: Look at the top card of your deck, then choose to put it on the top of your deck or the bottom of your deck."
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 3,
+   "nome": "Regroup",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 1,
+   "slancio": 1,
+   "testo": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead."
+  },
+  {
+   "n": 2,
+   "nome": "Love and Loss",
+   "pers": "WILLOW",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Draw 2 cards. (DARK) Discard the top 2 cards of your deck. Deal 3 damage to a sidekick in your zone (even if it's your own)."
+  },
+  {
+   "n": 2,
+   "nome": "Resurrect",
+   "pers": "WILLOW",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Choose a friendly fighter who has been defeated. Place that fighter in any space in Willow's zone and set their health to 3."
+  }
+ ],
+ "winter-soldier": [
+  {
+   "n": 3,
+   "nome": "Bionic Arm",
+   "pers": "WINTER",
+   "tipo": "ATTACK",
+   "val": 2,
+   "slancio": 1,
+   "testo": "During combat: If Winter Soldier is adjacent to the opposing fighter, the value of this card is 6 instead. After combat: {RED ROOM} Your opponent moves each of their fighters up to 5 spaces."
+  },
+  {
+   "n": 3,
+   "nome": "Marksman",
+   "pers": "WINTER",
+   "tipo": "ATTACK",
+   "val": 1,
+   "slancio": 1,
+   "testo": "During combat: Add +1 to this card's value for each space between you and the opposing fighter along the shortest path."
+  },
+  {
+   "n": 2,
+   "nome": "Programmed to Kill",
+   "pers": "WINTER",
+   "tipo": "ATTACK",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: {RED ROOM} If you won the combat, take 2 damage."
+  },
+  {
+   "n": 3,
+   "nome": "Without Remorse",
+   "pers": "WINTER",
+   "tipo": "ATTACK",
+   "val": 6,
+   "slancio": 2,
+   "testo": "After combat: {RED ROOM} Your opponent may draw 1 card."
+  },
+  {
+   "n": 3,
+   "nome": "Complete the Mission",
+   "pers": "WINTER",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "During combat: You may BOOST this card. After combat: Deal damage to the opposing fighter equal to the amount of combat damage you took."
+  },
+  {
+   "n": 3,
+   "nome": "Feint",
+   "pers": "WINTER",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "Immediately: Cancel all effects on your opponent's card."
+  },
+  {
+   "n": 2,
+   "nome": "Reflex Memories",
+   "pers": "WINTER",
+   "tipo": "VERSATILE",
+   "val": 5,
+   "slancio": 2,
+   "testo": "After combat: {RED ROOM} Discard 2 random cards, then draw 2 cards"
+  },
+  {
+   "n": 3,
+   "nome": "Reprogram",
+   "pers": "WINTER",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: Choose 3 cards in your discard pile and shuffle them into your deck."
+  },
+  {
+   "n": 2,
+   "nome": "Wily Fighting",
+   "pers": "WINTER",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 1,
+   "testo": "After combat: Deal 1 damage to each opposing fighter adjacent to your fighter."
+  },
+  {
+   "n": 2,
+   "nome": "Born in the Barracks",
+   "pers": "WINTER",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "After combat: If you won the combat, Winter Soldier recovers 2 health."
+  },
+  {
+   "n": 2,
+   "nome": "A Boy Named Bucky",
+   "pers": "WINTER",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Ignore any {RED ROOM} effects on your cards for the rest of your turn. Gain 1 action."
+  },
+  {
+   "n": 2,
+   "nome": "Manipulation",
+   "pers": "WINTER",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Draw until you have 5 cards in your hand. {RED ROOM} Each opponent may draw until they have 5 cards in their hand."
+  }
+ ],
+ "yennenga": [
+  {
+   "n": 3,
+   "nome": "Rain of Arrows",
+   "pers": "YENNENGA",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 3,
+   "testo": "After combat: VOLLEY: 3 ATK"
+  },
+  {
+   "n": 3,
+   "nome": "Surprise Volley",
+   "pers": "ANY",
+   "tipo": "ATTACK",
+   "val": 3,
+   "slancio": 3,
+   "testo": "Immediately: You may return a defeated Archer to a space in the opposing fighter's zone. If you do, that Archer is now the attacker. If not, gain 1 action."
+  },
+  {
+   "n": 2,
+   "nome": "Shield Formation",
+   "pers": "YENNENGA",
+   "tipo": "DEFENSE",
+   "val": 3,
+   "slancio": 3,
+   "testo": "Immediately: Your opponent may discard a card. If they don't, return a defeated Archer to a space in Yennenga's zone."
+  },
+  {
+   "n": 3,
+   "nome": "Point Blank",
+   "pers": "YENNENGA",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 2,
+   "testo": "After combat: If the opposing fighter is adjacent to Yennenga, deal them 2 damage."
+  },
+  {
+   "n": 3,
+   "nome": "Jaws of the Beast",
+   "pers": "YENNENGA",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 3,
+   "testo": "During combat: For each zone the opposing fighter is in, increase the value of this card by +1."
+  },
+  {
+   "n": 3,
+   "nome": "Stallion Charge",
+   "pers": "YENNENGA",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 3,
+   "testo": "After combat: Move Yennenga up to 5 spaces. She may move through opposing fighters. Then, deal 1 damage to each opposing fighter she moved through."
+  },
+  {
+   "n": 2,
+   "nome": "Pin the Prey",
+   "pers": "ARCHER",
+   "tipo": "VERSATILE",
+   "val": 1,
+   "slancio": 2,
+   "testo": "After combat: Move the opposing fighter up to 4 spaces. Your opponent discards 1 card."
+  },
+  {
+   "n": 2,
+   "nome": "Divide and Conquer",
+   "pers": "ARCHER",
+   "tipo": "VERSATILE",
+   "val": 2,
+   "slancio": 1,
+   "testo": "During combat: If your fighter is not in Yennenga's zone, the value of this card is a 4 instead."
+  },
+  {
+   "n": 3,
+   "nome": "Momentous Shift",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 3,
+   "slancio": 2,
+   "testo": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead."
+  },
+  {
+   "n": 2,
+   "nome": "Skirmish",
+   "pers": "ANY",
+   "tipo": "VERSATILE",
+   "val": 4,
+   "slancio": 2,
+   "testo": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces."
+  },
+  {
+   "n": 2,
+   "nome": "One With The Land",
+   "pers": "YENNENGA",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 2,
+   "testo": "Move each of your fighters up to 2 spaces. Each of your fighters recovers 1 health. Draw 1 card."
+  },
+  {
+   "n": 2,
+   "nome": "Master of the Hunt",
+   "pers": "YENNENGA",
+   "tipo": "SCHEME",
+   "val": null,
+   "slancio": 3,
+   "testo": "Gain 2 actions."
+  }
+ ]
+}

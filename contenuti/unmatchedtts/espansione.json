@@ -389,32 +389,6 @@
    "immagine": "carte/unmatchedt_838_00.dat",
    "dorso": "dorsi/mazzo_875.dat"
   },
-  "unmatchedt_497_00": {
-   "nome": "Carta 497-1",
-   "tipo": "stratagemma",
-   "val": 0,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_497_00.dat",
-   "dorso": "dorsi/mazzo_497.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_499_00": {
-   "nome": "Carta 499-1",
-   "tipo": "stratagemma",
-   "val": 0,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_499_00.dat",
-   "dorso": "dorsi/mazzo_497.dat",
-   "solo_valori": true
-  },
   "unmatchedt_493_00": {
    "nome": "Carta 493-1",
    "tipo": "attacco",
@@ -452,19 +426,6 @@
    "immagine": "carte/unmatchedt_491_00.dat",
    "dorso": "dorsi/mazzo_497.dat"
   },
-  "unmatchedt_495_00": {
-   "nome": "Carta 495-1",
-   "tipo": "versatile",
-   "val": 2,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_495_00.dat",
-   "dorso": "dorsi/mazzo_497.dat",
-   "solo_valori": true
-  },
   "unmatchedt_496_00": {
    "nome": "Carta 496-1",
    "tipo": "versatile",
@@ -475,32 +436,6 @@
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_496_00.dat",
-   "dorso": "dorsi/mazzo_497.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_498_00": {
-   "nome": "Carta 498-1",
-   "tipo": "versatile",
-   "val": 7,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_498_00.dat",
-   "dorso": "dorsi/mazzo_497.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_494_00": {
-   "nome": "Carta 494-1",
-   "tipo": "attacco",
-   "val": 2,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_494_00.dat",
    "dorso": "dorsi/mazzo_497.dat",
    "solo_valori": true
   },
@@ -977,18 +912,6 @@
    "immagine": "carte/unmatchedt_469_00.dat",
    "dorso": "dorsi/mazzo_469.dat"
   },
-  "unmatchedt_468_00": {
-   "nome": "Carta 468-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_468_00.dat",
-   "dorso": "dorsi/mazzo_469.dat"
-  },
   "unmatchedt_470_00": {
    "nome": "Carta 470-1",
    "tipo": "versatile",
@@ -1014,18 +937,6 @@
    "immagine": "carte/unmatchedt_460_00.dat",
    "dorso": "dorsi/mazzo_469.dat",
    "solo_valori": true
-  },
-  "unmatchedt_467_00": {
-   "nome": "Carta 467-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_467_00.dat",
-   "dorso": "dorsi/mazzo_469.dat"
   },
   "unmatchedt_463_00": {
    "nome": "Carta 463-1",
@@ -9041,6 +8952,2286 @@
    "immagine": "carte/unmatchedt_550_29.dat",
    "dorso": "dorsi/mazzo_550.dat",
    "solo_valori": true
+  },
+  "unmatchedt_it_achille_00": {
+   "nome": "Frenesia di battaglia",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Infliggi 2 danni a entrambi i combattenti impegnati nel combattimento.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_achille_00.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_achille_01": {
+   "nome": "Il giorno del tuo fato",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: Puoi infliggere 2 danni a Patroclo. Se lo fai, il valore di questo attacco è 5.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_achille_01.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_achille_02": {
+   "nome": "Cercare il punto debole",
+   "tipo": "attacco",
+   "val": 1,
+   "slancio": 3,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: ASSALTO IMPLACABILE WE 3° ASSALTO IMPLACABILE",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_achille_02.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_achille_03": {
+   "nome": "Fratelli d'armi",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: Se Patroclo non è stato sconfitto, guadagna 1 azione.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_achille_03.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_achille_04": {
+   "nome": "Sotto l'elmo di achille",
+   "tipo": "difesa",
+   "val": 2,
+   "slancio": 4,
+   "chi": "eroe",
+   "testo": "— IMMEDIATAMENTE: Se Patroclo non è stato sconfitto, Achille può scambiarsi di posto con esso. Se lo fa, Patroclo diventa il difensore. ACHILLE [x9",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_achille_04.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_achille_05": {
+   "nome": "Tallone di achille",
+   "tipo": "difesa",
+   "val": 4,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Se hai perso il combattimento, il tuo avversario guadagna 1 azione.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_achille_05.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_achille_06": {
+   "nome": "Finta",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "IMMEDIATAMENTE: Cancella tutti gli effetti sulla carta del tuo avversario.",
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla"
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_achille_06.dat",
+   "scheda_verificata": true,
+   "solo_valori": false,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_compilati": true
+  },
+  "unmatchedt_it_achille_07": {
+   "nome": "Indurito dalla battaglia",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: Scegli 1 carta nella tua pila degli scarti e rimettila nella tua mano. ue",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_achille_07.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_achille_08": {
+   "nome": "Combattente scaltro",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: Infliggi 1 danno a ciascun combattente avversario adiacente al tuo combattente.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_achille_08.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_achille_09": {
+   "nome": "Benedetti da hermes",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: Sposta ciascuno dei tuoi combattenti di un massimo di 3 spazi. Possono spostarsi anche attraverso combattenti",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_achille_09.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_achille_10": {
+   "nome": "Schermaglia",
+   "tipo": "versatile",
+   "val": 4,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: Se hai vinto il combattimento, scegli uno dei combattenti impegnati nel combattimento e spostalo di un massimo di 2 spazi.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_achille_10.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_achille_11": {
+   "nome": "Lancia",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Infliggi 2 danni a un combattente avversario nella zona di Achille.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_achille_11.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_barbanera_00": {
+   "nome": "Saccheggio",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Muovi ogni tuo combattente di un massimo di 3 spazi. Possono muoversi attraverso i combattenti avversari. Ruba 1 doblone dallo Scrigno.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_barbanera_00.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_497.dat"
+  },
+  "unmatchedt_it_barbanera_01": {
+   "nome": "Queen Anne's Revenge",
+   "tipo": "versatile",
+   "val": 7,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Gli effetti di questa carta non possono essere annullati. DURANTE IL COMBATTIMENTO: Riduci di 2 il valore di questa carta per ogni doblone pagato dal tuo avversario.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_barbanera_01.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_497.dat"
+  },
+  "unmatchedt_it_barbanera_02": {
+   "nome": "Simbolo di terrore",
+   "tipo": "difesa",
+   "val": 4,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Se è adiacente a un combattente avversario, Barbanera recupera 2 salute. ia",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_barbanera_02.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_497.dat"
+  },
+  "unmatchedt_it_barbanera_03": {
+   "nome": "Parlé",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "IMMEDIATAMENTE: Annulla tutti gli effetti sulla carta del tuo avversario a meno che non €@@.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_barbanera_03.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_497.dat"
+  },
+  "unmatchedt_it_barbanera_04": {
+   "nome": "Temibile e calcolatore",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "IMMEDIATAMENTE: Guarda la mano del tuo avversario e scegli 1 sua carta da fargli scartare a meno che non @.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_barbanera_04.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_497.dat"
+  },
+  "unmatchedt_it_barbanera_05": {
+   "nome": "Bandoliera di pistole cariche",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Infliggi 3 danni a un combattente avversario nella zona di Barbanera a meno",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_barbanera_05.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_497.dat"
+  },
+  "unmatchedt_it_barbanera_06": {
+   "nome": "Accendere la miccia",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 3,
+   "chi": "gregario",
+   "testo": "DOPO IL COMBATTIMENTO: Muovi il tuo combattente di un massimo di 2 spazi. Poi infliggi 1 danno a ogni combattente adiacente a lui.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_barbanera_06.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_497.dat"
+  },
+  "unmatchedt_it_barbanera_07": {
+   "nome": "Niente preda, niente paga",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DURANTE IL COMBATTIMENTO: Puoi POTENZIARE questa carta. DOPO IL COMBATTIMENTO: Se hai vinto il combattimento, pesca 1 carta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_barbanera_07.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_497.dat"
+  },
+  "unmatchedt_it_barbanera_08": {
+   "nome": "Giù dalle brande!",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: Evoca ] Lupo di Mare nella zona di Barbanera.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_barbanera_08.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_497.dat"
+  },
+  "unmatchedt_it_barbanera_09": {
+   "nome": "Nessuna pietà",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DURANTE IL COMBATTIMENTO: Se un altro combattente alleato è adiacente al combattente avversario, il valore di questa carta è invece 5. DOPO IL COMBATTIMENTO: Ottieni",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_barbanera_09.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_497.dat"
+  },
+  "unmatchedt_it_barbanera_10": {
+   "nome": "Flagello dei sette mari",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Barbanera recupera 2 salute a meno che non @. Evoca 1 Lupo di Mare in un qualsiasi spazio a meno che non @®. Ottieni 1 azione a meno che non @®.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_barbanera_10.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_497.dat"
+  },
+  "unmatchedt_it_barbanera_11": {
+   "nome": "Yo ho!",
+   "tipo": "attacco",
+   "val": 5,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "IMMEDIATAMENTE: Il tuo avversario scarta ] carta casuale a meno che non @. DOPO IL COMBATTIMENTO: Infliggi 1 danno a ogni combattente avversario nella zona di Barbanera a meno",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_barbanera_11.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_497.dat"
+  },
+  "unmatchedt_it_bloody_mary_00": {
+   "nome": "Uscita dallo specchio",
+   "tipo": "attacco",
+   "val": 1,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: Il tuo avversario scarta ] carta a caso. Aggiungi il valore di POTENZIAMENTO della carta scartata al valore di questa carta. DOPO IL COMBATTIMENTO: Se questa è la tua terza azione, pesca 1 carta. s.ooovwarvxe",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_bloody_mary_00.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_bloody_mary_01": {
+   "nome": "Tocco spettrale",
+   "tipo": "attacco",
+   "val": 1,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: Puoi POTENZIARE questo attacco. DOPO IL COMBATTIMENTO: Se questa è la tua terza azione in questo turno, recupera 3 salute.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_bloody_mary_01.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_bloody_mary_02": {
+   "nome": "Dillo tre volte",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: Se questa è la tua terza azione in questo turno, il valore di questa carta è 7.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_bloody_mary_02.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_bloody_mary_03": {
+   "nome": "Requiem di sangue",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 4,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: © RITORNO DI SANGUE ®K O RITORNO DI SANGUE DURANTE IL COMBATTIMENTO: se il tuo avversario ha giocato una carta contro il REQUIEM DI SANGUE, il valore di questo attacco è pari al valore stampato",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_bloody_mary_03.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_bloody_mary_04": {
+   "nome": "Immagine specchiata",
+   "tipo": "difesa",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: Il valore di questa carta è pari al valore stampato sulla carta del tuo» avversario.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_bloody_mary_04.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_bloody_mary_05": {
+   "nome": "Sfuggente",
+   "tipo": "difesa",
+   "val": 3,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Pesca 1 carta.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_bloody_mary_05.dat",
+   "scheda_verificata": true,
+   "solo_valori": false,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_compilati": true
+  },
+  "unmatchedt_it_bloody_mary_06": {
+   "nome": "Finta",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "IMMEDIATAMENTE: Cancella tutti gli effetti sulla carta del tuo avversario.",
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla"
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_bloody_mary_06.dat",
+   "scheda_verificata": true,
+   "solo_valori": false,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_compilati": true
+  },
+  "unmatchedt_it_bloody_mary_07": {
+   "nome": "Illusione ottica",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Puoi posizionare Bloody Mary in un qualsiasi spazio vuoto adiacente al combattente avversario.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_bloody_mary_07.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_bloody_mary_08": {
+   "nome": "Vetro infranto",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: Puoi aumentare 0 diminuire il valore di questa carta di 1. DOPO IL COMBATTIMENTO: Se il valore di questa carta è uguale al valore della carta del tuo avversario, pesca ] carta e il combattente avversario subisce 2 danni.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_bloody_mary_08.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_bloody_mary_09": {
+   "nome": "Spavento improvviso",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: Se Bloody Mary non è in nessuna zona dello spazio in cui ha iniziato questo turno, il valore di questa carta è 6.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_bloody_mary_09.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_bloody_mary_10": {
+   "nome": "Specchio dell'infinito",
+   "tipo": "versatile",
+   "val": 4,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Scegli uno dei combattenti impegnati nel combattimento e spostalo di un massimo di 4 spazi.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_bloody_mary_10.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_bloody_mary_11": {
+   "nome": "Ricordi rubati",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Guarda la mano di carte di un avversario e scegli 1 carta. Il tuo avversario può scartarla. Se non lo fa, il suo eroe subisce danni pari al valore di POTENZIAMENTO di quella.carta. ola",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_bloody_mary_11.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_bloody_mary_12": {
+   "nome": "Più vicina di quanto sembri",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Sposta Bloody Mary di un massimo di 1 spazio. Pesca 1 carta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_bloody_mary_12.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_chupacapra_00": {
+   "nome": "Odore di sangue",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 4,
+   "chi": "tutti",
+   "testo": "DURANTE IL COMBATTIMENTO: Se hai già vinto un combattimento in questo turno, puoi POTENZIARE questa carta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_chupacapra_00.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_437.dat"
+  },
+  "unmatchedt_it_chupacapra_01": {
+   "nome": "Zanne e coda",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: Infliggi 1 danno a un massimo di 2 combattenti adiacenti al Chupacabra. Il Chupacabra recupera 1 salute per ogni combattente danneggiato in",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_chupacapra_01.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_437.dat"
+  },
+  "unmatchedt_it_chupacapra_02": {
+   "nome": "Viaggiatore notturno",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 3,
+   "chi": "tutti",
+   "testo": "Muovi il tuo combattente di un massimo di 4 spazi. Può muoversi attraverso i combattenti avversari. Ottieni 1 azione.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_chupacapra_02.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_437.dat"
+  },
+  "unmatchedt_it_chupacapra_03": {
+   "nome": "Più soffrono...",
+   "tipo": "attacco",
+   "val": 0,
+   "slancio": 3,
+   "chi": "tutti",
+   "testo": "DURANTE IL COMBATTIMENTO: Il valore di questa carta è pari al doppio del valore stampato sulla carta del tuo avversario.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_chupacapra_03.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_437.dat"
+  },
+  "unmatchedt_it_chupacapra_04": {
+   "nome": "Imboscata",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 3,
+   "chi": "tutti",
+   "testo": "DURANTE IL COMBATTIMENTO: Il tuo avversario scarta ] carta casuale. Aggiungi il valore di POTENZIAMENTO di quella carta al valore di",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_chupacapra_04.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_437.dat"
+  },
+  "unmatchedt_it_chupacapra_05": {
+   "nome": "Balzo famelico",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: Il Chupacabra recupera 1 salute. Se hai vinto il combattimento, recupera invece 2.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_chupacapra_05.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_437.dat"
+  },
+  "unmatchedt_it_chupacapra_06": {
+   "nome": "Nutrimento",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: Se il Chupacabra ha salute pari o inferiore a 7, ottieni 1 azione ed esso recupera ] salute.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_chupacapra_06.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_437.dat"
+  },
+  "unmatchedt_it_chupacapra_07": {
+   "nome": "Finta",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "IMMEDIATAMENTE: Annulla tutti gli effetti sulla carta del tuo avversario.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_chupacapra_07.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_437.dat"
+  },
+  "unmatchedt_it_chupacapra_08": {
+   "nome": "Resistenza naturale",
+   "tipo": "difesa",
+   "val": 3,
+   "slancio": 3,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: Se hai perso il combattimento, rimetti questa carta nella tua mano.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_chupacapra_08.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_437.dat"
+  },
+  "unmatchedt_it_chupacapra_09": {
+   "nome": "Bestia ferita",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DURANTE IL COMBATTIMENTO: Se il Chupacabra ha salute pari o inferiore a 7, il valore di questa carta è invece 5.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_chupacapra_09.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_437.dat"
+  },
+  "unmatchedt_it_chupacapra_10": {
+   "nome": "Inquietare",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Scegli 1 avversario con un combattente nella zona del Chupacabra. Quell’avversario scarta 1 carta. Puoi infliggere 2 danni al Chupacabra per fargli invece",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_chupacapra_10.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_437.dat"
+  },
+  "unmatchedt_it_dracula_00": {
+   "nome": "Bisogno di nutrimento",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 3,
+   "chi": "gregario",
+   "testo": "DOPO IL COMBATTIMENTO: Se hai vinto il combattimento, posiziona Dracula in qualsiasi spazio adiacente al combattente avversario.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_dracula_00.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_dracula_01": {
+   "nome": "Frenesia famelica",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: Il valore di questa carta aumenta di +1 per ogni Sorella nella stessa zona del combattente avversario.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_dracula_01.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_dracula_02": {
+   "nome": "Forma bestiale",
+   "tipo": "attacco",
+   "val": 6,
+   "slancio": 4,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: Puoi scartare un qualsiasi numero di carte dalla tua mano. Il valore di questa carta aumenta di +] per ogni carta scartata.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_dracula_02.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_dracula_03": {
+   "nome": "Imboscata",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 3,
+   "chi": "tutti",
+   "testo": "DURANTE IL COMBATTIMENTO: Il tuo avversario scarta ] carta a caso. Aggiungi il suo valore di POTENZIAMENTO al valore di attacco di questa carta. Aa",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_dracula_03.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_dracula_04": {
+   "nome": "In mio potere",
+   "tipo": "difesa",
+   "val": 3,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "IMMEDIATAMENTE: Il tuo avversario riprende in mano la carta giocata. Guarda la sua mano di carte e scegli un attacco o carta versatile da giocare. (Può essere la stessa carta).",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_dracula_04.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_dracula_05": {
+   "nome": "Guardami negli occhi",
+   "tipo": "difesa",
+   "val": 1,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: Aggiungi il valore di POTENZIAMENTO : della carta attacco del tuo avversario al valore di difesa di questa carta. x",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_dracula_05.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_dracula_06": {
+   "nome": "Finta",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "IMMEDIATAMENTE: Cancella tutti gli effetti sulla carta del tuo avversario.",
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla"
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_dracula_06.dat",
+   "scheda_verificata": true,
+   "solo_valori": false,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_compilati": true
+  },
+  "unmatchedt_it_dracula_07": {
+   "nome": "Scatto",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: Muovi il tuo combattente fino a 3 spazi.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_dracula_07.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_dracula_08": {
+   "nome": "Approfittare",
+   "tipo": "versatile",
+   "val": 4,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: Pesca 1 carta.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_dracula_08.dat",
+   "scheda_verificata": true,
+   "solo_valori": false,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_compilati": true
+  },
+  "unmatchedt_it_dracula_09": {
+   "nome": "Seduzione corvina",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "gregario",
+   "testo": "Sposta un qualsiasi combattente fino a 2 spazi. Dopo il movimento, infliggi 1 danno al combattente spostato per ogni Sorella adiacente ad esso.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_dracula_09.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_dracula_10": {
+   "nome": "Stato nebbioso",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Posiziona Dracula in uno spazio qualsiasi. Ottieni ] azione.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_dracula_10.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_dracula_11": {
+   "nome": "Sulla preda",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 4,
+   "chi": "eroe",
+   "testo": "Infliggi 1 danno a tutti i combattenti avversari adiacenti a Dracula. Dracula recupera 1 Salute per ogni danno inflitto.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_dracula_11.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_dracula_12": {
+   "nome": "Battesimo di sangue",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Recupera 2 Salute. Riposiziona una Sorella sconfitta (se c'è) in un qualsiasi spazio della zona di Dracula.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_dracula_12.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_jekill_00": {
+   "nome": "Contraccolpo",
+   "tipo": "attacco",
+   "val": 5,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Posiziona Mr. Hyde in un qualsiasi spazio della sua zona. Trasformati in Dr. Jekyll.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_jekill_00.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_jekill_01": {
+   "nome": "Per sempre hyde",
+   "tipo": "attacco",
+   "val": 5,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: Puoi scartare le carte Dr. Jekyll. Aggiungi 2 al valore di questa carta per ogni carta scartata.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_jekill_01.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_jekill_02": {
+   "nome": "In fretta",
+   "tipo": "difesa",
+   "val": 4,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Muovi Dr. Jekyll fino a 4 spazi.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 4,
+     "a": "io"
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_jekill_02.dat",
+   "scheda_verificata": true,
+   "solo_valori": false,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_compilati": true
+  },
+  "unmatchedt_it_jekill_03": {
+   "nome": "Metodo scientifico",
+   "tipo": "difesa",
+   "val": 2,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Pesca un numero di carte pari ai danni che hai subito.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_jekill_03.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_jekill_04": {
+   "nome": "La pazzia si attenua",
+   "tipo": "versatile",
+   "val": 4,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Trasformati nel Dr. Jekyll.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_jekill_04.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_jekill_05": {
+   "nome": "Medicazione frettolosa",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Se hai vinto il combattimento, recupera 2 punti salute.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_jekill_05.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_jekill_06": {
+   "nome": "Soccombere all'istinto",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Muovi fino a 2 spazi. Trasformati in Mr. Hyde.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_jekill_06.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_jekill_07": {
+   "nome": "Finta",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "IMMEDIATAMENTE: Cancella tutti gli effetti sulla carta del tuo avversario.",
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla"
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_jekill_07.dat",
+   "scheda_verificata": true,
+   "solo_valori": false,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_compilati": true
+  },
+  "unmatchedt_it_jekill_08": {
+   "nome": "Schermaglia",
+   "tipo": "versatile",
+   "val": 4,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: Se hai vinto il combattimento, scegli uno dei combattenti impegnati nel combattimento e spostalo fino a 2 spazi. ul",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_jekill_08.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_jekill_09": {
+   "nome": "Doppia natura",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DURANTE IL COMBATTIMENTO: Se sei Dr. Jekyll e giochi questa carta per difenderti, il suo valore è considerato 6. Se sei Mr. Hyde e giochi questa carta per attaccare, il suo valore è considerato 6... smola",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_jekill_09.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_jekill_10": {
+   "nome": "Malvagita pura",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Posiziona Mr. Hyde in qualsiasi spazio della sua zona. Mr. Hyde infligge 2 danni a tutti i combattenti adiacenti.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_jekill_10.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_jekill_11": {
+   "nome": "Uno strano caso",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Rivela la carta in cima al tuo mazzo. Infliggi a un combattente adiacente un danno pari al suo valore in POTENZIAMENTO. Aggiungi la carta alla tua mano.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_jekill_11.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_jekill_12": {
+   "nome": "Ricerca tranquilla",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Recupera 2 punti salute. Pesca fino a 3 carte. Aggiungine una alla tua mano e metti le altre in fondo al mazzo, nell’ordine che preferisci.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_jekill_12.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_loki_00": {
+   "nome": "Tranello: Esca di Svaðilfari",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 0,
+   "chi": "tutti",
+   "testo": "j Colloca un combattente avversario adiacente a Loki. 5 Loki rivela 1 carta dalla tua mano. = Scarta quella carta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_loki_00.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_469.dat"
+  },
+  "unmatchedt_it_loki_01": {
+   "nome": "Tranello: Salvataggio di Freyja",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 0,
+   "chi": "tutti",
+   "testo": "DURANTE IL COMBATTIMENTO: —} Scambiai valori della tua carta con quelli della carta del tuo avversario. DOPO IL COMBATTIMENTO: Loki recupera 3 salute.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_loki_01.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_469.dat"
+  },
+  "unmatchedt_it_loki_02": {
+   "nome": "Ragnarök",
+   "tipo": "attacco",
+   "val": 0,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Gli effetti di questa carta non possono essere annullati. DURANTE IL COMBATTIMENTO: Aumenta di 3 il valore di questa carta per ogni TRANELLO nella mano del tuo",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_loki_02.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_469.dat"
+  },
+  "unmatchedt_it_loki_03": {
+   "nome": "Subdolo",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: Se il tuo avversario ha più carte di te nella sua mano, il valore di questa carta è invece 6.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_loki_03.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_469.dat"
+  },
+  "unmatchedt_it_loki_04": {
+   "nome": "Tranello: Caduta di Baldr",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 0,
+   "chi": "eroe",
+   "testo": "Pesca 1 carta. DOPO IL COMBATTIMENTO: Infliggi 2 danni al tuo eroe.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_loki_04.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_469.dat"
+  },
+  "unmatchedt_it_loki_05": {
+   "nome": "Lævateinn",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: Rivela 1 carta dalla mano del tuo avversario. Aggiungi il valore di POTENZIAMENTO di quella carta al valore di questa carta. Se riveli un TRANELLO, mettilo nella tua mano. - togixg",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_loki_05.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_469.dat"
+  },
+  "unmatchedt_it_loki_06": {
+   "nome": "Disputa crudele",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Pesca 1 carta. Se il tuo avversario ha giocato un TRANELLO, pesca invece 2 carte.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_loki_06.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_469.dat"
+  },
+  "unmatchedt_it_loki_07": {
+   "nome": "Dio dispettoso",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "IMMEDIATAMENTE: Se il tuo avversario ha giocato un TRANELLO, ignora il valore di quella carta. Altrimenti, annulla tutti gli effetti sulla",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_loki_07.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_469.dat"
+  },
+  "unmatchedt_it_loki_08": {
+   "nome": "In cerca di guai",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "IMMEDIATAMENTE: Se il tuo avversario ha giocato una carta, rimettila nella sua mano, guarda la sua mano e scegli 1 carta da fargli giocare.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_loki_08.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_469.dat"
+  },
+  "unmatchedt_it_loki_09": {
+   "nome": "Mutaforma",
+   "tipo": "attacco",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: Scegli leffetto tra: » Aumenta di 1 il valore di questa carta per ogni carta nella mano del tuo avversario; » Ottieni ] azione, Loki xa",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_loki_09.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_469.dat"
+  },
+  "unmatchedt_it_loki_10": {
+   "nome": "Tranello: Scommessa di Sindri",
+   "tipo": "difesa",
+   "val": 3,
+   "slancio": 0,
+   "chi": "tutti",
+   "testo": "DURANTE IL COMBATTIMENTO: Il tuo avversario può scartare ] carta. Se non lo fa, riduci di 3 il valore della sua carta. DOPO IL COMBATTIMENTO: Loki rimette nella sua mano la carta in cima alla sua pila degli scarti. Lom]",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_loki_10.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_469.dat"
+  },
+  "unmatchedt_it_pandora_00": {
+   "nome": "Bellezza di Afrodite",
+   "tipo": "attacco",
+   "val": 0,
+   "slancio": 3,
+   "chi": "tutti",
+   "testo": "IMMEDIATAMENTE: Annulla tutti gli effetti sulla carta del tuo avversario. DOPO IL COMBATTIMENTO: Pandora recupera 1 salute per ogni",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_pandora_00.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_471.dat"
+  },
+  "unmatchedt_it_pandora_01": {
+   "nome": "Offerta agli dei",
+   "tipo": "difesa",
+   "val": 2,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: Puoi POTENZIARE questa carta. DOPO IL COMBATTIMENTO: Se hai vinto il combattimento, infliggi 2 danni al combattente avversario.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_pandora_01.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_471.dat"
+  },
+  "unmatchedt_it_pandora_02": {
+   "nome": "Senno di poi",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Se hai vinto il combattimento, rimetti in cima al tuo mazzo ] carta dalla tua pila degli scarti.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_pandora_02.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_471.dat"
+  },
+  "unmatchedt_it_pandora_03": {
+   "nome": "Forgiata da Efesto",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Colloca iltuo combattente su un qualsiasi spazio. Ottieni lazione. .",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_pandora_03.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_471.dat"
+  },
+  "unmatchedt_it_pandora_04": {
+   "nome": "Finta",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "IMMEDIATAMENTE: Annulla tutti gli effetti sulla carta del tuo avversario.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_pandora_04.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_471.dat"
+  },
+  "unmatchedt_it_pandora_05": {
+   "nome": "Crudeltà",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "gregario",
+   "testo": "DOPO IL COMBATTIMENTO: Il tuo avversario scarta ] carta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_pandora_05.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_471.dat"
+  },
+  "unmatchedt_it_pandora_06": {
+   "nome": "Guidata dal fato",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 3,
+   "chi": "tutti",
+   "testo": "Scarta 1 carta dalla cima del tuo mazzo. Aggiungi il suo valore di POTENZIAMENTO al valore di questa carta. DOPO IL COMBATTIMENTO: Se hai vinto il combattimento, Pandora",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_pandora_06.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_471.dat"
+  },
+  "unmatchedt_it_pandora_07": {
+   "nome": "Curiosità di Hera",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 4,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: Aumenta di 1 il valore di questa carta per ogni SCIAGURA rivelata. DOPO IL COMBATTIMENTO: Guarda la",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_pandora_07.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_471.dat"
+  },
+  "unmatchedt_it_pandora_08": {
+   "nome": "Inganno di Zeus",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Pesca 1 carta per ogni SCIAGURA rivelata. Muovi un combattente avversario di un massimo di 1 spazio. Ottieni ] azione.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_pandora_08.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_471.dat"
+  },
+  "unmatchedt_it_pandora_09": {
+   "nome": "Rancore",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 2,
+   "chi": "gregario",
+   "testo": "DOPO IL COMBATTIMENTO: Infliggi 1 danno a ogni combattente adiacente al tuo combattente.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_pandora_09.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_471.dat"
+  },
+  "unmatchedt_it_pandora_10": {
+   "nome": "Intervento divino",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Muovi Pandora di un massimo di 5 spazi.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_pandora_10.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_471.dat"
+  },
+  "unmatchedt_it_sherlock_holmes_00": {
+   "nome": "La caccia è aperta",
+   "tipo": "attacco",
+   "val": 5,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Muovi Holmes fino a 3 spazi.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 3,
+     "a": "io"
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_sherlock_holmes_00.dat",
+   "scheda_verificata": true,
+   "solo_valori": false,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_180.dat",
+   "effetti_compilati": true
+  },
+  "unmatchedt_it_sherlock_holmes_01": {
+   "nome": "Rivoltella di servizio",
+   "tipo": "attacco",
+   "val": 5,
+   "slancio": 3,
+   "chi": "gregario",
+   "testo": "",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_sherlock_holmes_01.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_180.dat"
+  },
+  "unmatchedt_it_sherlock_holmes_02": {
+   "nome": "Elementare",
+   "tipo": "difesa",
+   "val": 3,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Gioca questa carta a faccia in su. Prova a predire il valore di attacco della carta dell'avversario. DURANTE IL COMBATTIMENTO: Se hai predetto il valore esatto, cancella tutti gli effetti sulla carta del tuo avversario e ignora il suo valore di attacco.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_sherlock_holmes_02.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_180.dat"
+  },
+  "unmatchedt_it_sherlock_holmes_03": {
+   "nome": "Tecniche deduttive",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: Puoi cambiare il valore stampato della carta del tuo avversario al suo valore di POTENZIAMENTO. (Se la carta non ha nessun valore di POTENZIAMENTO, viene considerato 0).",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_sherlock_holmes_03.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_180.dat"
+  },
+  "unmatchedt_it_sherlock_holmes_04": {
+   "nome": "Scazzottata",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Se Holmes è adiacente al combattente avversario, infliggi 2 danni a quel combattente. SHERLOCK HOLMES xg",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_sherlock_holmes_04.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_180.dat"
+  },
+  "unmatchedt_it_sherlock_holmes_05": {
+   "nome": "Un punto fermo in un'epoca che cambia",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "gregario",
+   "testo": "DOPO IL COMBATTIMENTO: Se il Dr. Watson è adiacente a Holmes, entrambi I recuperano ] salute. SHERLOCK HOLMES x2",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_sherlock_holmes_05.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_180.dat"
+  },
+  "unmatchedt_it_sherlock_holmes_06": {
+   "nome": "Finta",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "IMMEDIATAMENTE: Cancella tutti gli effetti sulla carta del tuo avversario. SHERLOCK HOLMES 3",
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla"
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_sherlock_holmes_06.dat",
+   "scheda_verificata": true,
+   "solo_valori": false,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_180.dat",
+   "effetti_compilati": true
+  },
+  "unmatchedt_it_sherlock_holmes_07": {
+   "nome": "Non si smette mai di imparare",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: Se hai vinto il combattimento, il tuo avversario pesca 1 carta. Se hai perso il combattimento, tu peschi 2 carte.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_sherlock_holmes_07.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_180.dat"
+  },
+  "unmatchedt_it_sherlock_holmes_08": {
+   "nome": "Metodo di studio",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Ariel TAS73 METODO DI STUDIO DOPO IL COMBATTIMENTO: Se hai vinto il combattimento, guarda la mano del tuo avversario.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_sherlock_holmes_08.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_180.dat"
+  },
+  "unmatchedt_it_sherlock_holmes_09": {
+   "nome": "Sospetti confermati",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Scegli un avversario e dichiara un numoro. Il tuo avversario deve scegliere e scartaro dalla propria mano una carta che abbia e valoro di attacco o di difesa. Il suo eroe subisco danni pari al valore di POTENZIAMENTO della carta scartata. Se non ha nessuna carta con quel valore, deve mostrarti la sua intera mano di carte. SHERLOCK HOLMES xt",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_sherlock_holmes_09.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_180.dat"
+  },
+  "unmatchedt_it_sherlock_holmes_10": {
+   "nome": "Eliminare l'impossibile",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Scegli un avversario. Guarda la sua mano e scegli una carta da scartare.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_sherlock_holmes_10.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_180.dat"
+  },
+  "unmatchedt_it_sherlock_holmes_11": {
+   "nome": "Maestro di travestimenti",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Scegli un avversario. Holmes si scambia di posto con il suo eroe. Infliggi 1 danno a quell'eroe.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_sherlock_holmes_11.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_180.dat"
+  },
+  "unmatchedt_it_sherlock_holmes_12": {
+   "nome": "Prestare aiuto",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "gregario",
+   "testo": "Posiziona Dr. Watson in uno spazio adiacente a Holmes. Holmes rocupora 1 salute. Pesca 1 carta. SHERLOCK HOLMES Ta",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_sherlock_holmes_12.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_180.dat"
+  },
+  "unmatchedt_it_sun_wukong_00": {
+   "nome": "Colpi infiniti",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DURANTE IL COMBATTIMENTO: Per ogni altro tuo combattente alleato adiacente al combattente avversario, aumenta il valore di questa carta di +1. DOPO IL COMBATTIMENTO: Guadagna",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_sun_wukong_00.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_sun_wukong_01": {
+   "nome": "Ruyi jingo bang",
+   "tipo": "attacco",
+   "val": 0,
+   "slancio": 3,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: Se il tuo avversario ha giocato una carta difesa, IMBROGLIATO. W 4 IMBROGLIATO",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_sun_wukong_01.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_sun_wukong_02": {
+   "nome": "Risata provocatoria",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "IMMEDIATAMENTE: Il tuo avversario può scartare ] carta dalla sua mano. Se non lo fa, ignora il valore della sua carta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_sun_wukong_02.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_sun_wukong_03": {
+   "nome": "Forma di bue",
+   "tipo": "attacco",
+   "val": 7,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Gli effetti di questa carta non possono essere cancellati. DURANTE IL COMBATTIMENTO: Se il tuo avversario ha giocato una carta, può POTENZIARLA. ivi",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_sun_wukong_03.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_sun_wukong_04": {
+   "nome": "Disorientamento",
+   "tipo": "difesa",
+   "val": 0,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DISORIENTAMENTO — DURANTE IL COMBATTIMENTO: Annulla tutti i danni da combattimento. DOPO IL COMBATTIMENTO: Puoi posizionare il tuo combattente in uno",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_sun_wukong_04.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_sun_wukong_05": {
+   "nome": "Cotta di maglia d'oro",
+   "tipo": "difesa",
+   "val": 4,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DURANTE IL COMBATTIMENTO: Qualsiasi danno da combattimento che dovresti subire viene inflitto invece al combattente avversario.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_sun_wukong_05.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_sun_wukong_06": {
+   "nome": "Forma di tartaruga",
+   "tipo": "difesa",
+   "val": 5,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DURANTE IL COMBATTIMENTO: Il tuo avversario può POTENZIARE il suo attacco.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_sun_wukong_06.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_sun_wukong_07": {
+   "nome": "72 trasformazioni",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: Prendi una carta FORMA DI BUE, FORMA DI TARTARUGA o FORMA DI FENICE dalla tua pila degli scarti e rimettila",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_sun_wukong_07.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_sun_wukong_08": {
+   "nome": "Scimmia astuta",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 3,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: Se Sun Wukong ha giocato questa carta, evoca un Clone nello spazio di Sun Wukong, dopodiché posiziona Sun Wukong in un qualsiasi spazio della sua zona. inn",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_sun_wukong_08.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_sun_wukong_09": {
+   "nome": "Combattente scaltro",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: Infliggi 1 danno a ogni combattente avversario adiacente al tuo combattente.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_sun_wukong_09.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_sun_wukong_10": {
+   "nome": "Occhi ardenti che scrutano",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Guarda la mano di carte del tuo avversario, scegli 1 carta e mettila in fondo al suo mazzo. Pescate entrambi ] carta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_sun_wukong_10.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_sun_wukong_11": {
+   "nome": "Forma di fenice",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Sun Wukong recupera 1 salute per ogni Clone sulla mappa.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_sun_wukong_11.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_uomo_invisibile_00": {
+   "nome": "Attacco a sorpresa",
+   "tipo": "attacco",
+   "val": 5,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "IMMEDIATAMENTE: Cancella tutti gli effetti sulla carta del tuo avversario DOPO IL COMBATTIMENTO: Se l'Uomo Invisibile è in uno spazio con un segnalino nebbia, sposta quel segnalino in un altro spazio. gna",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_uomo_invisibile_00.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_182.dat"
+  },
+  "unmatchedt_it_uomo_invisibile_01": {
+   "nome": "Sgattaiolare",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Sposta 1 segnalino nebbia in uno spazio senza un combattente, poi posiziona l'Uomo Invisibile in quello spazio.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_uomo_invisibile_01.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_182.dat"
+  },
+  "unmatchedt_it_uomo_invisibile_02": {
+   "nome": "Emergere dalla foschia",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: Se l'Uomo Invisibile ha iniziato questo turno in uno spazio con un segnalino nebbia, il valore di questa carta è considerato 5.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_uomo_invisibile_02.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_182.dat"
+  },
+  "unmatchedt_it_uomo_invisibile_03": {
+   "nome": "Nascosto nell'ombra",
+   "tipo": "difesa",
+   "val": 2,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Pesca una carta e scegli un effetto: » Sposta l'Uomo » Sposta ] segnalino Invisibile in uno nebbia fino a 3 spazi spazio con un",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_uomo_invisibile_03.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_182.dat"
+  },
+  "unmatchedt_it_uomo_invisibile_04": {
+   "nome": "Nel nulla",
+   "tipo": "difesa",
+   "val": 4,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Sposta l'Uomo Invisibile fino a 1 spazio. Il tuo avversario sposta poi un segnalino nebbia fino a 3 spazi.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_uomo_invisibile_04.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_182.dat"
+  },
+  "unmatchedt_it_uomo_invisibile_05": {
+   "nome": "Note in codice",
+   "tipo": "difesa",
+   "val": 3,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Pesca 3 carte, poi scegli 2 carte dalla tua mano e mettile in cima al tuo mazzo nell'ordine che preferisci.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_uomo_invisibile_05.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_182.dat"
+  },
+  "unmatchedt_it_uomo_invisibile_06": {
+   "nome": "Prepararsi in segreto",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Pesca 1 carta. Sposta 1 segnalino nebbia fino a 2 spazi, poi il tuo avversario sposta un segnalino nebbia differente fino a 2 spazi.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_uomo_invisibile_06.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_182.dat"
+  },
+  "unmatchedt_it_uomo_invisibile_07": {
+   "nome": "Meditare vendetta",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Se l'Uomo Invisibile è in uno spazio con un segnalino nebbia, tutti i combattenti avversari in spazi con segnalini nebbia subiscono 1 danno. L'UOMO INVISIBILE x2",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_uomo_invisibile_07.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_182.dat"
+  },
+  "unmatchedt_it_uomo_invisibile_08": {
+   "nome": "Confondere",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Il tuo avversario può scartare 1 carta. Se non lo fa, puoi spostare tutti i segnalini nebbia in spazi a tua scelta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_uomo_invisibile_08.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_182.dat"
+  },
+  "unmatchedt_it_uomo_invisibile_09": {
+   "nome": "Impossibile a vedersi",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "IMMEDIATAMENTE: Il valore di attacco o difesa del tuo avversario è O e non può essere modificato da effetti delle carte. (Altri effetti della carta rimangono validi).",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_uomo_invisibile_09.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_182.dat"
+  },
+  "unmatchedt_it_uomo_invisibile_10": {
+   "nome": "Regno di terrore",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Se l'Uomo Invisibile è su uno spazio con un segnalino nebbia, infliggi 2 danni a un combattente avversario a’ tua scelta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_uomo_invisibile_10.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_182.dat"
+  },
+  "unmatchedt_it_uomo_invisibile_11": {
+   "nome": "Svanito",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Recupera 1 Salute. Rimuovi l'Uomo Invisibile dalla mappa. All’inizio del tuo prossimo turno, posiziona l'Uomo Invisibile in uno spazio qualsiasi. (Se hai giocato questa carta come prima azione del turno, il tuo turno termina).",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_uomo_invisibile_11.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_182.dat"
+  },
+  "unmatchedt_it_uomo_invisibile_12": {
+   "nome": "Passi leggeri",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Infliggi 1 danno a un combattente adiacente. Se l'Uomo Invisibile è in uno spazio con un segnalino nebbia, infliggi invece 3 danni. Il tuo avversario sposta poi un segnalino nebbia fino a 2 spazi.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_uomo_invisibile_12.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_182.dat"
+  },
+  "unmatchedt_it_uomo_invisibile_13": {
+   "nome": "Nebbia fitta",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Sposta 1 segnalino nebbia in uno spazio differente. Ottieni 1 azione.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_uomo_invisibile_13.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_182.dat"
+  },
+  "unmatchedt_it_yennenga_00": {
+   "nome": "Pioggia di frecce",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: ©\" RAFFICA 3 RAFFICA",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_yennenga_00.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_yennenga_01": {
+   "nome": "Attacco a sorpresa",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 3,
+   "chi": "tutti",
+   "testo": "IMMEDIATAMENTE: Puoi riposizionare un Arciere sconfitto in un qualsiasi spazio della zona del combattente avversario. Se lo fai, quell'Arciere diventa l'attaccante. Se non lo fai, guadagna ] azione. 0",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_yennenga_01.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_yennenga_02": {
+   "nome": "Muro di scudi",
+   "tipo": "difesa",
+   "val": 3,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "IMMEDIATAMENTE: Il tuo avversario può scartare ] carta. Se non lo fa, rimetti un Arciere sconfitto in un qualsiasi spazio nella zona di Yennenga.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_yennenga_02.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_yennenga_03": {
+   "nome": "A bruciapelo",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Se il combattente avversario è adiacente i a Yennenga, infliggi 2 danni a quel combattente.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_yennenga_03.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_yennenga_04": {
+   "nome": "Fauci della bestia",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: Per ogni zona in cui si trova il combattente avversario, aumenta il valore di questa carta di +1.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_yennenga_04.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_yennenga_05": {
+   "nome": "Carica dello stallone",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "ti DOPO IL COMBATTIMENTO: Sposta Yennenga di un massimo di 5 spazi. Può spostarsi attraverso combattenti avversari. Dopodiché, infliggi 1 danno a ogni combattente avversario attraverso il quale",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_yennenga_05.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_yennenga_06": {
+   "nome": "Bloccare la preda",
+   "tipo": "versatile",
+   "val": 1,
+   "slancio": 2,
+   "chi": "gregario",
+   "testo": "DOPO IL COMBATTIMENTO: Sposta il combattente avversario di un massimo di 4 spazi. Il tuo avversario scarta ] carta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_yennenga_06.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_yennenga_07": {
+   "nome": "Dividi e conquista",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 1,
+   "chi": "gregario",
+   "testo": "DURANTE IL COMBATTIMENTO: Se iltuo combattente non si trova nella. zona di Yennenga, il valore di questa carta è 4.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_yennenga_07.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_yennenga_08": {
+   "nome": "Cambiamento epocale",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DURANTE IL COMBATTIMENTO: Se iltuo combattente ha iniziato questo turno in uno spazio differente, il valore di questa carta è 5.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_yennenga_08.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_yennenga_09": {
+   "nome": "Schermaglia",
+   "tipo": "versatile",
+   "val": 4,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: Se hai vinto il combattimento, scegli uno dei combattenti impegnati nel combattimento e spostalo",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_yennenga_09.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_yennenga_10": {
+   "nome": "Tutt'una con la terra",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Sposta ciascuno dei tuoi combattenti di un massimo di 2 spazi. Ognuno dei tuoi combattenti recupera ] salute. Pesca 1 carta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_yennenga_10.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_yennenga_11": {
+   "nome": "Signora della caccia",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Guadagna 2 azioni.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_yennenga_11.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_144.dat"
+  },
+  "unmatchedt_it_pandora_11": {
+   "nome": "Vesti celestiali",
+   "tipo": "difesa",
+   "val": 0,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: Ignora il valore sulla carta del tuo avversario.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_it_pandora_11.dat",
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "dorso": "dorsi/mazzo_471.dat"
   }
  },
  "combattenti": {
@@ -9250,91 +11441,94 @@
    "pv_verificato": true
   },
   "unmatchedt_blackbeard": {
-   "nome": "Blackbeard",
+   "nome": "Barbanera",
    "motto": "",
    "colore": "#557799",
    "emblema": "scudo",
    "difficolta": 2,
    "mov": 2,
-   "stile": "Combattente importato: completa punti vita, abilità e valori delle carte dall'Editor.",
+   "stile": "Carte italiane dalle scansioni nitide (valori, tipo, slancio e copie letti dalle carte). Le abilità speciali sono scritte sulla scheda ma non sono ancora automatiche.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
     "distanza": 0
    },
    "eroe": {
-    "nome": "Treasury",
-    "pv": 14
+    "nome": "Barbanera",
+    "pv": 13,
+    "distanza": true
    },
    "gregari": [
     {
-     "nome": "Doubloon",
-     "pv": 4,
-     "n": 1
+     "nome": "Lupi di mare",
+     "pv": 1,
+     "n": 2
     }
    ],
-   "abilita": [],
+   "abilita": [
+    {
+     "nome": "Da corsaro a pirata",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "Inizi la partita con 1 doblone sullo Scrigno e gli altri 2 in tuo possesso. All'inizio del tuo turno puoi pagare 1 doblone per ottenere 1 azione. Quando Barbanera subisce danni da combattimento, paga 1 doblone."
+    }
+   ],
    "mazzo": [
     {
-     "c": "unmatchedt_497_00",
+     "c": "unmatchedt_it_barbanera_00",
      "n": 3
     },
     {
-     "c": "unmatchedt_499_00",
+     "c": "unmatchedt_it_barbanera_01",
      "n": 2
     },
     {
-     "c": "unmatchedt_493_00",
+     "c": "unmatchedt_it_barbanera_02",
      "n": 2
     },
     {
-     "c": "unmatchedt_490_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_491_00",
+     "c": "unmatchedt_it_barbanera_03",
      "n": 3
     },
     {
-     "c": "unmatchedt_495_00",
+     "c": "unmatchedt_it_barbanera_04",
      "n": 3
     },
     {
-     "c": "unmatchedt_496_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_498_00",
+     "c": "unmatchedt_it_barbanera_05",
      "n": 2
     },
     {
-     "c": "unmatchedt_494_00",
+     "c": "unmatchedt_it_barbanera_06",
      "n": 3
     },
     {
-     "c": "unmatchedt_492_00",
+     "c": "unmatchedt_it_barbanera_07",
      "n": 3
     },
     {
-     "c": "unmatchedt_488_00",
+     "c": "unmatchedt_it_barbanera_08",
      "n": 2
     },
     {
-     "c": "unmatchedt_489_00",
+     "c": "unmatchedt_it_barbanera_09",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_barbanera_10",
      "n": 2
     },
     {
-     "c": "unmatchedt_487_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_486_00",
-     "n": 1
+     "c": "unmatchedt_it_barbanera_11",
+     "n": 2
     }
    ],
-   "da_completare": true,
+   "da_completare": false,
    "ritratto": "pedine/treasury.dat",
-   "ritratto_gregario": "pedine/doubloon.dat"
+   "ritratto_gregario": "pedine/doubloon.dat",
+   "pv_verificato": true,
+   "scheda_verificata": true,
+   "carte_it": true
   },
   "unmatchedt_chupacabra": {
    "nome": "Chupacabra",
@@ -9342,8 +11536,8 @@
    "colore": "#557799",
    "emblema": "scudo",
    "difficolta": 2,
-   "mov": 2,
-   "stile": "Combattente importato: completa punti vita, abilità e valori delle carte dall'Editor.",
+   "mov": 3,
+   "stile": "Carte italiane dalle scansioni nitide (valori, tipo, slancio e copie letti dalle carte). Le abilità speciali sono scritte sulla scheda ma non sono ancora automatiche.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
@@ -9354,54 +11548,64 @@
     "pv": 14
    },
    "gregari": [],
-   "abilita": [],
-   "mazzo": [
+   "abilita": [
     {
-     "c": "unmatchedt_437_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_436_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_432_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_438_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_435_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_433_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_431_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_429_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_430_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_434_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_440_00",
-     "n": 1
+     "nome": "La fame",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "Dopo che hai attaccato, puoi pescare 1 carta."
     }
    ],
-   "da_completare": true
+   "mazzo": [
+    {
+     "c": "unmatchedt_it_chupacapra_00",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_chupacapra_01",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_chupacapra_02",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_chupacapra_03",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_chupacapra_04",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_chupacapra_05",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_chupacapra_06",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_chupacapra_07",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_chupacapra_08",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_chupacapra_09",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_chupacapra_10",
+     "n": 2
+    }
+   ],
+   "da_completare": false,
+   "pv_verificato": true,
+   "scheda_verificata": true,
+   "carte_it": true
   },
   "unmatchedt_pandora": {
    "nome": "Pandora",
@@ -9410,7 +11614,7 @@
    "emblema": "scudo",
    "difficolta": 2,
    "mov": 2,
-   "stile": "Combattente importato: completa punti vita, abilità e valori delle carte dall'Editor.",
+   "stile": "Carte italiane dalle scansioni nitide (valori, tipo, slancio e copie letti dalle carte). Le abilità speciali sono scritte sulla scheda ma non sono ancora automatiche.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
@@ -9420,96 +11624,75 @@
     "nome": "Pandora",
     "pv": 14
    },
-   "gregari": [],
-   "abilita": [],
-   "mazzo": [
+   "gregari": [
     {
-     "c": "unmatchedt_471_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_472_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_473_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_474_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_475_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_476_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_477_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_448_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_455_00",
+     "nome": "Cacodemoni",
+     "pv": 1,
      "n": 2
-    },
-    {
-     "c": "unmatchedt_453_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_445_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_452_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_449_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_447_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_446_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_454_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_451_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_444_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_450_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_443_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_442_00",
-     "n": 1
     }
    ],
-   "da_completare": true,
-   "pv_verificato": true
+   "abilita": [
+    {
+     "nome": "Vaso di Pandora",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "Inizi senza Cacodemoni sul tabellone. All'inizio del tuo turno, apri il Vaso di Pandora."
+    }
+   ],
+   "mazzo": [
+    {
+     "c": "unmatchedt_it_pandora_00",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_pandora_01",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_pandora_02",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_pandora_03",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_pandora_04",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_pandora_05",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_pandora_06",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_pandora_07",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_pandora_08",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_pandora_09",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_pandora_10",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_pandora_11",
+     "n": 2
+    }
+   ],
+   "da_completare": false,
+   "pv_verificato": true,
+   "scheda_verificata": true,
+   "carte_it": true
   },
   "unmatchedt_loki": {
    "nome": "Loki",
@@ -9518,7 +11701,7 @@
    "emblema": "scudo",
    "difficolta": 2,
    "mov": 2,
-   "stile": "Combattente importato: completa punti vita, abilità e valori delle carte dall'Editor.",
+   "stile": "Carte italiane dalle scansioni nitide (valori, tipo, slancio e copie letti dalle carte). Le abilità speciali sono scritte sulla scheda ma non sono ancora automatiche.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
@@ -9529,59 +11712,64 @@
     "pv": 16
    },
    "gregari": [],
-   "abilita": [],
+   "abilita": [
+    {
+     "nome": "Dispettoso",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "Dopo che hai giocato un TRANELLO, metti quella carta nella mano del tuo avversario invece che nella pila degli scarti. Se un avversario scarta un TRANELLO dalla sua mano, rimetti quella carta nella tua mano o in cima al tuo mazzo. Aumenta di 1 il tuo movimento per ogni TRANELLO nelle mani dei tuoi avversari."
+    }
+   ],
    "mazzo": [
     {
-     "c": "unmatchedt_469_00",
+     "c": "unmatchedt_it_loki_00",
      "n": 2
     },
     {
-     "c": "unmatchedt_468_00",
+     "c": "unmatchedt_it_loki_01",
      "n": 2
     },
     {
-     "c": "unmatchedt_470_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_460_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_467_00",
+     "c": "unmatchedt_it_loki_02",
      "n": 2
     },
     {
-     "c": "unmatchedt_463_00",
+     "c": "unmatchedt_it_loki_03",
      "n": 3
     },
     {
-     "c": "unmatchedt_461_00",
+     "c": "unmatchedt_it_loki_04",
      "n": 3
     },
     {
-     "c": "unmatchedt_465_00",
+     "c": "unmatchedt_it_loki_05",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_loki_06",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_loki_07",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_loki_08",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_loki_09",
      "n": 4
     },
     {
-     "c": "unmatchedt_462_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_466_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_464_00",
+     "c": "unmatchedt_it_loki_10",
      "n": 2
-    },
-    {
-     "c": "unmatchedt_459_00",
-     "n": 1
     }
    ],
-   "da_completare": true,
-   "pv_verificato": true
+   "da_completare": false,
+   "pv_verificato": true,
+   "scheda_verificata": true,
+   "carte_it": true
   },
   "unmatchedt_philippa": {
    "nome": "Philippa",
@@ -12917,7 +15105,7 @@
    "emblema": "scudo",
    "difficolta": 2,
    "mov": 2,
-   "stile": "Combattente importato: completa punti vita, abilità e valori delle carte dall'Editor.",
+   "stile": "Carte italiane dalle scansioni nitide (valori, tipo, slancio e copie letti dalle carte). Le abilità speciali sono scritte sulla scheda ma non sono ancora automatiche.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
@@ -12925,61 +15113,77 @@
    },
    "eroe": {
     "nome": "Sun Wukong",
-    "pv": 14
+    "pv": 17
    },
-   "gregari": [],
-   "abilita": [],
+   "gregari": [
+    {
+     "nome": "Cloni",
+     "pv": 1,
+     "n": 3
+    }
+   ],
+   "abilita": [
+    {
+     "nome": "Evocazione di cloni",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "All'inizio del tuo turno puoi subire 1 danno per evocare un Clone in uno spazio vuoto adiacente a Sun Wukong. A inizio partita non ci sono Cloni sul tabellone."
+    }
+   ],
    "mazzo": [
     {
-     "c": "unmatchedt_144_00",
+     "c": "unmatchedt_it_sun_wukong_00",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_sun_wukong_01",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_sun_wukong_02",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_sun_wukong_03",
      "n": 2
     },
     {
-     "c": "unmatchedt_148_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_143_00",
+     "c": "unmatchedt_it_sun_wukong_04",
      "n": 2
     },
     {
-     "c": "unmatchedt_145_00",
+     "c": "unmatchedt_it_sun_wukong_05",
      "n": 2
     },
     {
-     "c": "unmatchedt_152_00",
+     "c": "unmatchedt_it_sun_wukong_06",
      "n": 2
     },
     {
-     "c": "unmatchedt_150_00",
+     "c": "unmatchedt_it_sun_wukong_07",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_sun_wukong_08",
      "n": 4
     },
     {
-     "c": "unmatchedt_142_00",
+     "c": "unmatchedt_it_sun_wukong_09",
      "n": 3
     },
     {
-     "c": "unmatchedt_153_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_146_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_151_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_149_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_147_00",
+     "c": "unmatchedt_it_sun_wukong_10",
      "n": 2
+    },
+    {
+     "c": "unmatchedt_it_sun_wukong_11",
+     "n": 1
     }
    ],
-   "da_completare": true
+   "da_completare": false,
+   "pv_verificato": true,
+   "scheda_verificata": true,
+   "carte_it": true
   },
   "unmatchedt_bloody_mary": {
    "nome": "Bloody Mary",
@@ -12987,8 +15191,8 @@
    "colore": "#557799",
    "emblema": "scudo",
    "difficolta": 2,
-   "mov": 2,
-   "stile": "Combattente importato: completa punti vita, abilità e valori delle carte dall'Editor.",
+   "mov": 3,
+   "stile": "Carte italiane dalle scansioni nitide (valori, tipo, slancio e copie letti dalle carte). Le abilità speciali sono scritte sulla scheda ma non sono ancora automatiche.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
@@ -12996,65 +15200,75 @@
    },
    "eroe": {
     "nome": "Bloody Mary",
-    "pv": 14
+    "pv": 16
    },
    "gregari": [],
-   "abilita": [],
+   "abilita": [
+    {
+     "nome": "Specchio",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "All'inizio del tuo turno, se hai esattamente 3 carte in mano, guadagna 1 azione."
+    }
+   ],
    "mazzo": [
     {
-     "c": "unmatchedt_144_00",
+     "c": "unmatchedt_it_bloody_mary_00",
      "n": 2
     },
     {
-     "c": "unmatchedt_153_00",
+     "c": "unmatchedt_it_bloody_mary_01",
      "n": 2
     },
     {
-     "c": "unmatchedt_145_00",
+     "c": "unmatchedt_it_bloody_mary_02",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_bloody_mary_03",
      "n": 3
     },
     {
-     "c": "unmatchedt_150_00",
+     "c": "unmatchedt_it_bloody_mary_04",
      "n": 2
     },
     {
-     "c": "unmatchedt_143_00",
+     "c": "unmatchedt_it_bloody_mary_05",
      "n": 3
     },
     {
-     "c": "unmatchedt_146_00",
+     "c": "unmatchedt_it_bloody_mary_06",
      "n": 2
     },
     {
-     "c": "unmatchedt_148_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_149_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_154_00",
+     "c": "unmatchedt_it_bloody_mary_07",
      "n": 3
     },
     {
-     "c": "unmatchedt_151_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_147_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_142_00",
+     "c": "unmatchedt_it_bloody_mary_08",
      "n": 3
     },
     {
-     "c": "unmatchedt_152_00",
+     "c": "unmatchedt_it_bloody_mary_09",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_bloody_mary_10",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_bloody_mary_11",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_bloody_mary_12",
      "n": 2
     }
    ],
-   "da_completare": true
+   "da_completare": false,
+   "pv_verificato": true,
+   "scheda_verificata": true,
+   "carte_it": true
   },
   "unmatchedt_yennenga": {
    "nome": "Yennenga",
@@ -13063,7 +15277,7 @@
    "emblema": "scudo",
    "difficolta": 2,
    "mov": 2,
-   "stile": "Combattente importato: completa punti vita, abilità e valori delle carte dall'Editor.",
+   "stile": "Carte italiane dalle scansioni nitide (valori, tipo, slancio e copie letti dalle carte). Le abilità speciali sono scritte sulla scheda ma non sono ancora automatiche.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
@@ -13071,133 +15285,166 @@
    },
    "eroe": {
     "nome": "Yennenga",
-    "pv": 14
+    "pv": 15,
+    "distanza": true
    },
-   "gregari": [],
-   "abilita": [],
-   "mazzo": [
+   "gregari": [
     {
-     "c": "unmatchedt_146_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_144_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_150_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_142_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_147_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_143_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_148_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_152_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_151_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_145_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_153_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_149_00",
-     "n": 3
+     "nome": "Arcieri",
+     "pv": 2,
+     "n": 2,
+     "distanza": true
     }
    ],
-   "da_completare": true
+   "abilita": [
+    {
+     "nome": "Scudo di frecce",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "Quando Yennenga deve subire danni, puoi assegnare invece un qualsiasi numero di quei danni a uno o più Arcieri nella sua zona (non più danni della sua salute attuale)."
+    }
+   ],
+   "mazzo": [
+    {
+     "c": "unmatchedt_it_yennenga_00",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_yennenga_01",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_yennenga_02",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_yennenga_03",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_yennenga_04",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_yennenga_05",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_yennenga_06",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_yennenga_07",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_yennenga_08",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_yennenga_09",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_yennenga_10",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_yennenga_11",
+     "n": 2
+    }
+   ],
+   "da_completare": false,
+   "pv_verificato": true,
+   "scheda_verificata": true,
+   "carte_it": true
   },
   "unmatchedt_achilles": {
-   "nome": "Achilles",
+   "nome": "Achille",
    "motto": "",
    "colore": "#557799",
    "emblema": "scudo",
    "difficolta": 2,
    "mov": 2,
-   "stile": "Combattente importato: completa punti vita, abilità e valori delle carte dall'Editor.",
+   "stile": "Carte italiane dalle scansioni nitide (valori, tipo, slancio e copie letti dalle carte). Le abilità speciali sono scritte sulla scheda ma non sono ancora automatiche.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
     "distanza": 0
    },
    "eroe": {
-    "nome": "Achilles",
+    "nome": "Achille",
     "pv": 18
    },
-   "gregari": [],
-   "abilita": [],
-   "mazzo": [
+   "gregari": [
     {
-     "c": "unmatchedt_149_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_142_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_152_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_153_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_144_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_145_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_147_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_148_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_151_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_143_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_146_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_150_00",
-     "n": 3
+     "nome": "Patroclo",
+     "pv": 6,
+     "n": 1
     }
    ],
-   "da_completare": true,
-   "pv_verificato": true
+   "abilita": [
+    {
+     "nome": "Patroclo",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "Quando Patroclo viene sconfitto, scarta 2 carte a caso dalla tua mano. Da quando Patroclo è sconfitto: +2 al valore di tutti gli attacchi di Achille; quando Achille vince un combattimento, pesca 1 carta."
+    }
+   ],
+   "mazzo": [
+    {
+     "c": "unmatchedt_it_achille_00",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_achille_01",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_achille_02",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_achille_03",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_achille_04",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_achille_05",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_achille_06",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_achille_07",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_achille_08",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_achille_09",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_achille_10",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_achille_11",
+     "n": 2
+    }
+   ],
+   "da_completare": false,
+   "pv_verificato": true,
+   "scheda_verificata": true,
+   "carte_it": true
   },
   "unmatchedt_beowulf": {
    "nome": "Beowulf",
@@ -13688,80 +15935,89 @@
    "ritratto": "pedine/giles_xander.dat"
   },
   "unmatchedt_dr_jekyll_mr_hyde": {
-   "nome": "Dr. Jekyll & Mr. Hyde",
+   "nome": "Jekyll & Hyde",
    "motto": "",
    "colore": "#557799",
    "emblema": "scudo",
    "difficolta": 2,
    "mov": 2,
-   "stile": "Combattente importato: completa punti vita, abilità e valori delle carte dall'Editor.",
+   "stile": "Carte italiane dalle scansioni nitide (valori, tipo, slancio e copie letti dalle carte). Le abilità speciali sono scritte sulla scheda ma non sono ancora automatiche.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
     "distanza": 0
    },
    "eroe": {
-    "nome": "Dr. Jekyll & Mr. Hyde",
+    "nome": "Jekyll & Hyde",
     "pv": 16
    },
    "gregari": [],
-   "abilita": [],
+   "abilita": [
+    {
+     "nome": "La doppia natura",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "Inizia la partita come Dr. Jekyll. All'inizio del tuo turno puoi trasformarti in Dr. Jekyll o Mr. Hyde. Mentre sei Mr. Hyde: dopo la tua Manovra, subisci 1 danno."
+    }
+   ],
    "mazzo": [
     {
-     "c": "unmatchedt_152_00",
+     "c": "unmatchedt_it_jekill_00",
      "n": 2
     },
     {
-     "c": "unmatchedt_148_00",
+     "c": "unmatchedt_it_jekill_01",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_jekill_02",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_jekill_03",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_jekill_04",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_jekill_05",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_jekill_06",
      "n": 3
     },
     {
-     "c": "unmatchedt_142_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_150_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_154_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_147_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_151_00",
+     "c": "unmatchedt_it_jekill_07",
      "n": 3
     },
     {
-     "c": "unmatchedt_144_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_145_00",
+     "c": "unmatchedt_it_jekill_08",
      "n": 3
     },
     {
-     "c": "unmatchedt_143_00",
+     "c": "unmatchedt_it_jekill_09",
      "n": 2
     },
     {
-     "c": "unmatchedt_153_00",
+     "c": "unmatchedt_it_jekill_10",
      "n": 3
     },
     {
-     "c": "unmatchedt_149_00",
+     "c": "unmatchedt_it_jekill_11",
      "n": 2
     },
     {
-     "c": "unmatchedt_146_00",
+     "c": "unmatchedt_it_jekill_12",
      "n": 2
     }
    ],
-   "da_completare": true,
-   "pv_verificato": true
+   "da_completare": false,
+   "pv_verificato": true,
+   "scheda_verificata": true,
+   "carte_it": true
   },
   "unmatchedt_dracula": {
    "nome": "Dracula",
@@ -13770,7 +16026,7 @@
    "emblema": "scudo",
    "difficolta": 2,
    "mov": 2,
-   "stile": "Combattente importato: completa punti vita, abilità e valori delle carte dall'Editor.",
+   "stile": "Carte italiane dalle scansioni nitide (valori, tipo, slancio e copie letti dalle carte). Le abilità speciali sono scritte sulla scheda ma non sono ancora automatiche.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
@@ -13778,128 +16034,170 @@
    },
    "eroe": {
     "nome": "Dracula",
-    "pv": 14
+    "pv": 13
    },
-   "gregari": [],
-   "abilita": [],
+   "gregari": [
+    {
+     "nome": "Le Sorelle",
+     "pv": 1,
+     "n": 3
+    }
+   ],
+   "abilita": [
+    {
+     "nome": "Sete di sangue",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "All'inizio del tuo turno, puoi infliggere 1 danno a un combattente adiacente a Dracula. Se lo fai, pesca 1 carta."
+    }
+   ],
    "mazzo": [
     {
-     "c": "unmatchedt_153_00",
+     "c": "unmatchedt_it_dracula_00",
      "n": 3
     },
     {
-     "c": "unmatchedt_143_00",
+     "c": "unmatchedt_it_dracula_01",
      "n": 2
     },
     {
-     "c": "unmatchedt_151_00",
+     "c": "unmatchedt_it_dracula_02",
      "n": 2
     },
     {
-     "c": "unmatchedt_152_00",
+     "c": "unmatchedt_it_dracula_03",
      "n": 2
     },
     {
-     "c": "unmatchedt_150_00",
+     "c": "unmatchedt_it_dracula_04",
      "n": 2
     },
     {
-     "c": "unmatchedt_146_00",
+     "c": "unmatchedt_it_dracula_05",
      "n": 2
     },
     {
-     "c": "unmatchedt_145_00",
+     "c": "unmatchedt_it_dracula_06",
      "n": 3
     },
     {
-     "c": "unmatchedt_147_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_149_00",
+     "c": "unmatchedt_it_dracula_07",
      "n": 3
     },
     {
-     "c": "unmatchedt_154_00",
+     "c": "unmatchedt_it_dracula_08",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_dracula_09",
      "n": 3
     },
     {
-     "c": "unmatchedt_148_00",
+     "c": "unmatchedt_it_dracula_10",
      "n": 2
     },
     {
-     "c": "unmatchedt_142_00",
+     "c": "unmatchedt_it_dracula_11",
      "n": 2
     },
     {
-     "c": "unmatchedt_144_00",
+     "c": "unmatchedt_it_dracula_12",
      "n": 2
     }
    ],
-   "da_completare": true
+   "da_completare": false,
+   "pv_verificato": true,
+   "scheda_verificata": true,
+   "carte_it": true
   },
   "unmatchedt_invisible_man": {
-   "nome": "Invisible Man",
+   "nome": "L'Uomo Invisibile",
    "motto": "",
    "colore": "#557799",
    "emblema": "scudo",
    "difficolta": 2,
    "mov": 2,
-   "stile": "Combattente importato: completa punti vita, abilità e valori delle carte dall'Editor.",
+   "stile": "Carte italiane dalle scansioni nitide (valori, tipo, slancio e copie letti dalle carte). Le abilità speciali sono scritte sulla scheda ma non sono ancora automatiche.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
     "distanza": 0
    },
    "eroe": {
-    "nome": "Invisible Man",
-    "pv": 14
+    "nome": "L'Uomo Invisibile",
+    "pv": 15
    },
    "gregari": [],
-   "abilita": [],
+   "abilita": [
+    {
+     "nome": "Nebbia",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "All'inizio della partita, dopo aver posizionato l'Uomo Invisibile, posiziona 3 segnalini nebbia in spazi differenti della sua zona. Quando è in uno spazio con un segnalino nebbia, aggiungi 1 al valore delle sue carte difesa. Può muoversi tra due spazi contenenti segnalini nebbia come se fossero tra loro adiacenti."
+    }
+   ],
    "mazzo": [
     {
-     "c": "unmatchedt_185_00",
+     "c": "unmatchedt_it_uomo_invisibile_00",
      "n": 2
     },
     {
-     "c": "unmatchedt_183_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_181_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_180_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_179_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_178_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_177_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_182_00",
+     "c": "unmatchedt_it_uomo_invisibile_01",
      "n": 3
     },
     {
-     "c": "unmatchedt_176_00",
+     "c": "unmatchedt_it_uomo_invisibile_02",
      "n": 2
     },
     {
-     "c": "unmatchedt_184_00",
+     "c": "unmatchedt_it_uomo_invisibile_03",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_uomo_invisibile_04",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_uomo_invisibile_05",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_uomo_invisibile_06",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_uomo_invisibile_07",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_uomo_invisibile_08",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_uomo_invisibile_09",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_uomo_invisibile_10",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_uomo_invisibile_11",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_uomo_invisibile_12",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_uomo_invisibile_13",
      "n": 2
     }
    ],
-   "da_completare": true
+   "da_completare": false,
+   "pv_verificato": true,
+   "scheda_verificata": true,
+   "carte_it": true
   },
   "unmatchedt_sherlock_holmes": {
    "nome": "Sherlock Holmes",
@@ -13908,7 +16206,7 @@
    "emblema": "scudo",
    "difficolta": 2,
    "mov": 2,
-   "stile": "Combattente importato: completa punti vita, abilità e valori delle carte dall'Editor.",
+   "stile": "Carte italiane dalle scansioni nitide (valori, tipo, slancio e copie letti dalle carte). Le abilità speciali sono scritte sulla scheda ma non sono ancora automatiche.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
@@ -13916,69 +16214,82 @@
    },
    "eroe": {
     "nome": "Sherlock Holmes",
-    "pv": 14
+    "pv": 16
    },
-   "gregari": [],
-   "abilita": [],
-   "mazzo": [
+   "gregari": [
     {
-     "c": "unmatchedt_176_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_179_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_184_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_187_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_183_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_180_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_181_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_182_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_185_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_189_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_186_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_188_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_190_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_191_00",
-     "n": 1
+     "nome": "Dr. Watson",
+     "pv": 8,
+     "n": 1,
+     "distanza": true
     }
    ],
-   "da_completare": true
+   "abilita": [
+    {
+     "nome": "Mente imbattibile",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "Gli effetti su Holmes e Dr. Watson non possono essere cancellati da un avversario. Gli effetti su carte CHIUNQUE possono essere cancellati."
+    }
+   ],
+   "mazzo": [
+    {
+     "c": "unmatchedt_it_sherlock_holmes_00",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_sherlock_holmes_01",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_sherlock_holmes_02",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_sherlock_holmes_03",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_sherlock_holmes_04",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_sherlock_holmes_05",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_sherlock_holmes_06",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_sherlock_holmes_07",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_sherlock_holmes_08",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_sherlock_holmes_09",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_it_sherlock_holmes_10",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_sherlock_holmes_11",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_it_sherlock_holmes_12",
+     "n": 2
+    }
+   ],
+   "da_completare": false,
+   "pv_verificato": true,
+   "scheda_verificata": true,
+   "carte_it": true
   },
   "unmatchedt_raptors": {
    "nome": "Raptors",
