@@ -1,0 +1,2024 @@
+[
+[
+"Claws That Catch",
+"During combat: if the opposing fighter is a hero, this card's value is 5 instead.",
+"Artigli che afferrano",
+"Durante il combattimento: se il combattente avversario è un eroe, il valore di questa carta è 5."
+],
+[
+"Jaws That Bite",
+"After combat: Deal 2 damage to any one fighter adjacent to the Jabberwock.",
+"Fauci che mordono",
+"Dopo il combattimento: infliggi 2 danni a un combattente adiacente al Ciciarampa."
+],
+[
+"Snicker-Snack",
+"After combat: If you won the combat, look at your opponent's hand and choose 1 card for them to discard.",
+"Snicker-snack",
+"Dopo il combattimento: se hai vinto il combattimento, guarda la mano del tuo avversario e scegli 1 carta che deve scartare."
+],
+[
+"O Frabjous Day!",
+"After combat: Change size.",
+"Oh, giorno frabbiosissimo!",
+"Dopo il combattimento: cambia taglia."
+],
+[
+"The Other Side of the Mushroom",
+"After combat: Move Alice up to 3 spaces. Change size.",
+"L'altro lato del fungo",
+"Dopo il combattimento: muovi Alice di un massimo di 3 spazi. Cambia taglia."
+],
+[
+"Looking Glass",
+"After combat: Choose 2 different effects: - draw 2 cards - Alice recovers 3 health - place Alice in any other space",
+"Lo specchio",
+"Dopo il combattimento: scegli 2 effetti diversi: - pesca 2 carte - Alice recupera 3 salute - piazza Alice in un altro spazio qualsiasi."
+],
+[
+"Momentous Shift",
+"During combat: If your fighter started this turn in a different space, this card's value is 5 instead.",
+"Cambiamento improvviso",
+"Durante il combattimento: se il tuo combattente ha iniziato questo turno in uno spazio diverso, il valore di questa carta è 5."
+],
+[
+"Skirmish",
+"After combat: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces.",
+"Schermaglia",
+"Dopo il combattimento: se hai vinto il combattimento, scegli uno dei combattenti impegnati e spostalo di un massimo di 2 spazi."
+],
+[
+"Manxome Foe",
+"During combat: Discard the top card of your deck. Add its BOOST value to this card's value.",
+"Il nemico vorpal",
+"Durante il combattimento: scarta la carta in cima al tuo mazzo. Aggiungi il suo valore di SLANCIO al valore di questa carta."
+],
+[
+"Feint",
+"Immediately: Cancel all effects on your opponent's card.",
+"Finta",
+"Immediatamente: cancella tutti gli effetti sulla carta del tuo avversario."
+],
+[
+"Regroup",
+"After combat: Draw 1 card. If you won the combat, draw 2 cards instead.",
+"Riorganizzarsi",
+"Dopo il combattimento: pesca 1 carta. Se hai vinto il combattimento, pescane 2."
+],
+[
+"Mad as a Hatter",
+"After combat: Move each of your fighters up to 2 spaces. Change size.",
+"Matto come un cappellaio",
+"Dopo il combattimento: muovi ciascuno dei tuoi combattenti di un massimo di 2 spazi. Cambia taglia."
+],
+[
+"I'm Late, I'm Late",
+"After combat: Move Alice up to 5 spaces. Change size.",
+"Sono in ritardo, sono in ritardo",
+"Dopo il combattimento: muovi Alice di un massimo di 5 spazi. Cambia taglia."
+],
+[
+"Eat Me",
+"Move Alice up to 3 spaces. Change size.",
+"Mangiami",
+"Muovi Alice di un massimo di 3 spazi. Cambia taglia."
+],
+[
+"Drink Me",
+"Draw 2 cards. Change size.",
+"Bevimi",
+"Pesca 2 carte. Cambia taglia."
+],
+[
+"Five by Five",
+"After combat: Move Faith up to 5 spaces. She may move through opposing fighters.",
+"Cinque su cinque",
+"Dopo il combattimento: muovi Faith di un massimo di 5 spazi. Può attraversare i combattenti avversari."
+],
+[
+"Disengage",
+"After combat: Choose an empty space in this fighter's zone. Place this fighter in that space.",
+"Disimpegno",
+"Dopo il combattimento: scegli uno spazio vuoto nella zona di questo combattente. Piazza questo combattente in quello spazio."
+],
+[
+"Wisdom of Ages",
+"After combat: Draw 1 card.",
+"Saggezza dei secoli",
+"Dopo il combattimento: pesca 1 carta."
+],
+[
+"Cursed with a Soul",
+"After combat: If you lost the combat, recover 1 health.",
+"Maledetto con un'anima",
+"Dopo il combattimento: se hai perso il combattimento, recupera 1 salute."
+],
+[
+"Angelus, Scourge of Europe",
+"",
+"Angelus, flagello d'Europa",
+""
+],
+[
+"Haunted by the Faces",
+"After combat: If you lost the combat, you may place Angel in any space in his zone.",
+"Tormentato dai volti",
+"Dopo il combattimento: se hai perso il combattimento, puoi piazzare Angel in uno spazio qualsiasi della sua zona."
+],
+[
+"The Rogue Slayer",
+"After combat: Deal 1 damage to each opposing fighter adjacent to Faith.",
+"La Cacciatrice ribelle",
+"Dopo il combattimento: infliggi 1 danno a ogni combattente avversario adiacente a Faith."
+],
+[
+"Brooding",
+"After combat: If you lost the combat, the opposing fighter takes 1 damage.",
+"Rimuginare",
+"Dopo il combattimento: se hai perso il combattimento, il combattente avversario subisce 1 danno."
+],
+[
+"Killer of the Dead",
+"Deal 2 damage to one opposing fighter adjacent to Faith.",
+"Assassina dei morti",
+"Infliggi 2 danni a un combattente avversario adiacente a Faith."
+],
+[
+"Bottom Dealing",
+"During combat: Reveal the bottom card of your deck. Increase the value of this card by the BOOST value of the revealed card, then put the revealed card on the top or the bottom of your deck.",
+"Carte truccate",
+"Durante il combattimento: rivela la carta in fondo al tuo mazzo. Aumenta il valore di questa carta del valore di SLANCIO della carta rivelata, poi rimetti la carta rivelata in cima o in fondo al mazzo."
+],
+[
+"Lagniappe",
+"Immediately: Deal up to 2 damage to Annie to draw that many cards. (This may cause her special ability to apply.)",
+"Lagniappe",
+"Immediatamente: infliggi fino a 2 danni ad Annie per pescare altrettante carte. (Può far scattare la sua abilità speciale.)"
+],
+[
+"Slick Talker",
+"Immediately: Annie and Charlie may swap spaces. If they do, your other fighter is now the defender.",
+"Lingua d'argento",
+"Immediatamente: Annie e Charlie possono scambiarsi di posto. Se lo fanno, il tuo altro combattente diventa il difensore."
+],
+[
+"Mississippi Queen",
+"Immediately: Damage cannot reduce Annie's health below 1 this turn.",
+"Regina del Mississippi",
+"Immediatamente: in questo turno i danni non possono ridurre la salute di Annie sotto 1."
+],
+[
+"The Turn and the River",
+"After combat: Draw 2 cards.",
+"La svolta e il fiume",
+"Dopo il combattimento: pesca 2 carte."
+],
+[
+"Better Together",
+"After combat: If your fighter is adjacent to a friendly fighter, your fighter and each friendly fighter adjacent to them recover 1 health.",
+"Meglio insieme",
+"Dopo il combattimento: se il tuo combattente è adiacente a un combattente alleato, il tuo combattente e ogni combattente alleato adiacente a lui recuperano 1 salute."
+],
+[
+"Long Shot",
+"During combat: If the opposing fighter is not adjacent to your fighter, this card's value is 5 instead.",
+"Tiro lungo",
+"Durante il combattimento: se il combattente avversario non è adiacente al tuo combattente, il valore di questa carta è 5."
+],
+[
+"Quite a Pair",
+"Immediately: You may reveal two cards from your hand with the same name. If you do, cancel all effects on your opponent's card.",
+"Proprio una bella coppia",
+"Immediatamente: puoi rivelare due carte con lo stesso nome dalla tua mano. Se lo fai, cancella tutti gli effetti sulla carta del tuo avversario."
+],
+[
+"Keep Your Hands to Yourself",
+"After combat: Move each fighter in the combat up to 2 spaces.",
+"Giù le mani",
+"Dopo il combattimento: muovi ciascun combattente impegnato nel combattimento di un massimo di 2 spazi."
+],
+[
+"Striking Beauty",
+"After combat: Deal 1 damage to the opposing fighter. If you won the combat, deal 2 damage instead.",
+"Bellezza folgorante",
+"Dopo il combattimento: infliggi 1 danno al combattente avversario. Se hai vinto il combattimento, infliggine 2."
+],
+[
+"A Few More Pearls",
+"Deal 2 damage to each opposing fighter adjacent to Annie.",
+"Ancora qualche perla",
+"Infliggi 2 danni a ogni combattente avversario adiacente ad Annie."
+],
+[
+"Captain's Orders",
+"Place Annie in any space in her zone. Then, place another friendly fighter in any space in Annie's zone. Gain 1 action.",
+"Ordini del capitano",
+"Piazza Annie in uno spazio qualsiasi della sua zona. Poi piazza un altro combattente alleato in uno spazio qualsiasi della zona di Annie. Ottieni 1 azione."
+],
+[
+"Hot for the Battle",
+"After combat: Wiglaf may swap spaces with Beowulf.",
+"Smanioso di battaglia",
+"Dopo il combattimento: Wiglaf può scambiarsi di posto con Beowulf."
+],
+[
+"Epic Poem",
+"Immediately: Gain 1 Rage. During combat: This card's value is +1 for each Rage you have. (You do not spend Rage for this effect.)",
+"Poema epico",
+"Immediatamente: ottieni 1 Furia. Durante il combattimento: il valore di questa carta aumenta di 1 per ogni Furia che hai. (Non spendi Furia per questo effetto.)"
+],
+[
+"The Ancient Heirloom",
+"This card's effects cannot be canceled. During combat: You may spend 2 Rage to make this card's value 5 instead. You may spend 1 Rage to BOOST this card. (You may do both.)",
+"L'antico cimelio",
+"Gli effetti di questa carta non possono essere annullati. Durante il combattimento: puoi spendere 2 Furia per rendere 5 il valore di questa carta. Puoi spendere 1 Furia per fare SLANCIO con questa carta. (Puoi fare entrambe le cose.)"
+],
+[
+"No Contest Expecteth",
+"After combat: If you attacked a sidekick and won the combat, you may spend 3 Rage to defeat that sidekick.",
+"Nessuno sfida l'invincibile",
+"Dopo il combattimento: se hai attaccato un gregario e hai vinto il combattimento, puoi spendere 3 Furia per sconfiggere quel gregario."
+],
+[
+"Fatal Struggle",
+"After combat: If you won the combat, draw 2 cards. If you lost the combat, your opponent draws 2 cards.",
+"Lotta mortale",
+"Dopo il combattimento: se hai vinto il combattimento, pesca 2 carte. Se hai perso il combattimento, il tuo avversario pesca 2 carte."
+],
+[
+"The Equal of Grendel",
+"Immediately: You may spend 2 Rage to deal damage to the opposing fighter equal to the printed value of their card.",
+"All'altezza di Grendel",
+"Immediatamente: puoi spendere 2 Furia per infliggere al combattente avversario danni pari al valore stampato della sua carta."
+],
+[
+"The War-King",
+"During combat: Spend any amount of Rage. This card's value is +2 for each Rage spent.",
+"Il Re guerriero",
+"Durante il combattimento: spendi quanta Furia vuoi. Il valore di questa carta aumenta di 2 per ogni Furia spesa."
+],
+[
+"Remnant of Valor",
+"Wiglaf deals 1 damage to each adjacent fighter. If Beowulf was dealt damage this way, gain 1 action.",
+"Resto di valore",
+"Wiglaf infligge 1 danno a ogni combattente adiacente. Se Beowulf ha subito danno in questo modo, ottieni 1 azione."
+],
+[
+"Vigor and Courage",
+"Choose an opponent. They discard 1 random card. Gain rage equal to its BOOST value.",
+"Vigore e coraggio",
+"Scegli un avversario. Scarta 1 carta a caso. Ottieni Furia pari al suo valore di SLANCIO."
+],
+[
+"Golden Drinking Horn",
+"Spend any amount of Rage. Choose a different effect for each Rage spent: - draw 2 cards - move Beowulf up to 4 spaces - Beowulf recovers 2 health.",
+"Corno potorio dorato",
+"Spendi quanta Furia vuoi. Scegli un effetto diverso per ogni Furia spesa: - pesca 2 carte - muovi Beowulf di un massimo di 4 spazi - Beowulf recupera 2 salute."
+],
+[
+"Larger Than Life",
+"",
+"Più grande della vita",
+""
+],
+[
+"Savagery",
+"After combat: If you won the combat, deal 1 damage to each fighter adjacent to Bigfoot.",
+"Ferocia",
+"Dopo il combattimento: se hai vinto il combattimento, infliggi 1 danno a ogni combattente adiacente a Bigfoot."
+],
+[
+"It's Just Your Imagination",
+"Immediately: Cancel all effects on your opponent's card.",
+"È solo la tua immaginazione",
+"Immediatamente: cancella tutti gli effetti sulla carta del tuo avversario."
+],
+[
+"Hoax",
+"After combat: Move your fighter up to 5 spaces. You may move that fighter through spaces containing opposing fighters.",
+"Bufala",
+"Dopo il combattimento: muovi il tuo combattente di un massimo di 5 spazi. Puoi muoverlo attraverso spazi occupati da combattenti avversari."
+],
+[
+"Jackalope Horns",
+"Move the Jackalope up to 5 spaces. You may move the Jackalope through spaces containing opposing fighters. Then deal 2 damage to any one fighter adjacent to the Jackalope.",
+"Corna di Jackalope",
+"Muovi il Jackalope di un massimo di 5 spazi. Puoi muoverlo attraverso spazi occupati da combattenti avversari. Poi infliggi 2 danni a un combattente adiacente al Jackalope."
+],
+[
+"Crash Through the Trees",
+"Move Bigfoot up to 5 spaces. You may move Bigfoot through spaces containing opposing fighters.",
+"Attraverso gli alberi",
+"Muovi Bigfoot di un massimo di 5 spazi. Puoi muoverlo attraverso spazi occupati da combattenti avversari."
+],
+[
+"Vibranium Shockwave",
+"During combat: You may BOOST this card.",
+"Onda d'urto di vibranio",
+"Durante il combattimento: puoi fare SLANCIO con questa carta."
+],
+[
+"Analyze and Adjust",
+"After combat: Reveal the top card of your opponent's deck and store it in your Vibranium Suit.",
+"Analizza e correggi",
+"Dopo il combattimento: rivela la carta in cima al mazzo del tuo avversario e conservala nella tua Tuta di vibranio."
+],
+[
+"Microweave Mesh",
+"During combat: You may BOOST this card.",
+"Maglia a microtrama",
+"Durante il combattimento: puoi fare SLANCIO con questa carta."
+],
+[
+"Evade",
+"After combat: Draw 1 card.",
+"Schivata",
+"Dopo il combattimento: pesca 1 carta."
+],
+[
+"Nanotriage Processor",
+"After combat: Shuri recovers 1 health. If Black Panther is in the same zone as Shuri, he also recovers 1 health.",
+"Processore di nanotriage",
+"Dopo il combattimento: Shuri recupera 1 salute. Se Black Panther è nella stessa zona di Shuri, recupera 1 salute anche lui."
+],
+[
+"Ancestral Insight",
+"After combat: If you won the combat, reveal the top card of your opponent's deck and store it in your Vibranium Suit.",
+"Intuizione degli antenati",
+"Dopo il combattimento: se hai vinto il combattimento, rivela la carta in cima al mazzo del tuo avversario e conservala nella tua Tuta di vibranio."
+],
+[
+"Anti-Metal Claws",
+"During combat: Add the BOOST value of the opposing fighter's card to this card's value. Then, You may BOOST this card.",
+"Artigli anti-metallo",
+"Durante il combattimento: aggiungi il valore di SLANCIO della carta del combattente avversario al valore di questa carta. Poi puoi fare SLANCIO con questa carta."
+],
+[
+"Wakanda Forever!",
+"During combat: You may BOOST this card up to two times. (Draw a card for Black Panther's special ability each time you BOOST.)",
+"Wakanda per sempre!",
+"Durante il combattimento: puoi fare SLANCIO con questa carta fino a due volte. (Pesca una carta per l'abilità speciale di Black Panther a ogni SLANCIO.)"
+],
+[
+"Cat-Like Reflexes",
+"After combat: If you won the combat, move one of the fighters in the combat up to 3 spaces.",
+"Riflessi felini",
+"Dopo il combattimento: se hai vinto il combattimento, muovi uno dei combattenti impegnati di un massimo di 3 spazi."
+],
+[
+"Tactical Remote Scanning",
+"Choose an opponent. Reveal the top 2 cards of their deck and store them in your Vibranium Suit.",
+"Scansione remota tattica",
+"Scegli un avversario. Rivela le prime 2 carte del suo mazzo e conservale nella tua Tuta di vibranio."
+],
+[
+"Stalking Panther",
+"Move each of your fighters up to 3 spaces. They may move through opposing fighters. Gain 1 action.",
+"Pantera in agguato",
+"Muovi ciascuno dei tuoi combattenti di un massimo di 3 spazi. Possono attraversare i combattenti avversari. Ottieni 1 azione."
+],
+[
+"Widow's Sting",
+"After combat: Move Black Widow up to 3 spaces.",
+"Il pungiglione della Vedova",
+"Dopo il combattimento: muovi Black Widow di un massimo di 3 spazi."
+],
+[
+"Widow's Bite",
+"After combat: If you won the combat, your opponent discards 1 card.",
+"Il morso della Vedova",
+"Dopo il combattimento: se hai vinto il combattimento, il tuo avversario scarta 1 carta."
+],
+[
+"Fake Out",
+"After combat: If you lost the combat, draw 1 card and gain 1 action.",
+"Finta a vuoto",
+"Dopo il combattimento: se hai perso il combattimento, pesca 1 carta e ottieni 1 azione."
+],
+[
+"Life Model Decoy",
+"After combat: If Maria Hill was defeated, place her adjacent to Black Widow. If you do, set Maria Hill's health to 3.",
+"Replica di Life Model",
+"Dopo il combattimento: se Maria Hill è stata sconfitta, piazzala adiacente a Black Widow. Se lo fai, porta la salute di Maria Hill a 3."
+],
+[
+"Double Identity",
+"Immediately: Black Widow and Maria Hill may swap spaces. If they do, your other fighter is now the defender.",
+"Doppia identità",
+"Immediatamente: Black Widow e Maria Hill possono scambiarsi di posto. Se lo fanno, il tuo altro combattente diventa il difensore."
+],
+[
+"Acting Director of S.H.I.E.L.D.",
+"After combat: Move each of your fighters up to 3 spaces. They may move through opposing fighters. Then, shuffle 1 scheme from your discard pile into your deck.",
+"Direttrice facente funzione dello S.H.I.E.L.D.",
+"Dopo il combattimento: muovi ciascuno dei tuoi combattenti di un massimo di 3 spazi. Possono attraversare i combattenti avversari. Poi rimescola nel tuo mazzo 1 stratagemma dai tuoi scarti."
+],
+[
+"Caught in a Web",
+"During combat: Cancel all AFTER COMBAT effects on your opponent's card.",
+"Intrappolato nella ragnatela",
+"Durante il combattimento: cancella tutti gli effetti DOPO IL COMBATTIMENTO sulla carta del tuo avversario."
+],
+[
+"Widow's Kiss",
+"Immediately: The opposing fighter may not leave their space for the rest of the turn.",
+"Il bacio della Vedova",
+"Immediatamente: il combattente avversario non può lasciare il suo spazio per il resto del turno."
+],
+[
+"Widow's Line",
+"After combat: Move the opposing fighter up to 2 spaces.",
+"La linea della Vedova",
+"Dopo il combattimento: muovi il combattente avversario di un massimo di 2 spazi."
+],
+[
+"The Budapest Gambit",
+"Mission: You have 2 or fewer other cards in your hand. Draw 5 cards. Each opponent discards 1 random card. Acquire a new mission.",
+"La mossa di Budapest",
+"Missione: hai 2 o meno altre carte in mano. Pesca 5 carte. Ogni avversario scarta 1 carta a caso. Ottieni una nuova missione."
+],
+[
+"The Firenze Agenda",
+"Mission: Black Widow is adjacent to an opposing hero. Deal 2 damage to each opposing fighter in Black Widow's zone. Acquire a new mission.",
+"L'agenda di Firenze",
+"Missione: Black Widow è adiacente a un eroe avversario. Infliggi 2 danni a ogni combattente avversario nella zona di Black Widow. Ottieni una nuova missione."
+],
+[
+"The Kinshasa Directive",
+"Mission: Black Widow is in your starting space. Choose an opponent. They discard 2 cards. Acquire a new mission.",
+"La direttiva di Kinshasa",
+"Missione: Black Widow è nel tuo spazio di partenza. Scegli un avversario. Scarta 2 carte. Ottieni una nuova missione."
+],
+[
+"The Madripoor Sanction",
+"Mission: Black Widow is in an opponent's starting space. Deal 2 damage to each of that opponent's fighters. Acquire a new mission.",
+"La sanzione di Madripoor",
+"Missione: Black Widow è nello spazio di partenza di un avversario. Infliggi 2 danni a ciascun combattente di quell'avversario. Ottieni una nuova missione."
+],
+[
+"The Moscow Protocol",
+"Mission: An opposing fighter took damage this turn. Draw 1 card and gain 1 action. Acquire a new mission.",
+"Il Protocollo Mosca",
+"Missione: un combattente avversario ha subito danno in questo turno. Pesca 1 carta e ottieni 1 azione. Ottieni una nuova missione."
+],
+[
+"Military Knowledge",
+"After combat: Draw 1 card.",
+"Conoscenza militare",
+"Dopo il combattimento: pesca 1 carta."
+],
+[
+"Mr. Pointy",
+"",
+"Mr. Pointy",
+""
+],
+[
+"Daring Strike",
+"After combat: If you won the combat, draw 2 cards. Otherwise, take 1 damage.",
+"Colpo audace",
+"Dopo il combattimento: se hai vinto il combattimento, pesca 2 carte. Altrimenti subisci 1 danno."
+],
+[
+"Swift Strike",
+"After combat: Move your fighter up to 4 spaces.",
+"Colpo fulmineo",
+"Dopo il combattimento: muovi il tuo combattente di un massimo di 4 spazi."
+],
+[
+"Cartwheel Kick",
+"After combat: You may move Buffy up to 3 spaces. Then, deal 1 damage to each opposing fighter adjacent to her.",
+"Calcio a ruota",
+"Dopo il combattimento: puoi muovere Buffy di un massimo di 3 spazi. Poi infliggi 1 danno a ogni combattente avversario adiacente a lei."
+],
+[
+"Right-hand Man",
+"During combat: if Xander is adjacent to Buffy, the value of this card is 6 instead.",
+"Braccio destro",
+"Durante il combattimento: se Xander è adiacente a Buffy, il valore di questa carta è 6."
+],
+[
+"Rapid Recovery",
+"After combat: Buffy recovers 1 health.",
+"Recupero rapido",
+"Dopo il combattimento: Buffy recupera 1 salute."
+],
+[
+"Slayer's Strength",
+"After combat: You may move all fighters adjacent to Buffy to another space in their zone. Then, deal 1 damage to each fighter you moved.",
+"Forza della Cacciatrice",
+"Dopo il combattimento: puoi spostare tutti i combattenti adiacenti a Buffy in un altro spazio della loro zona. Poi infliggi 1 danno a ciascun combattente che hai spostato."
+],
+[
+"Insight",
+"Choose an opponent and look at their hand. Choose 1 card in their hand for them to discard.",
+"Intuito",
+"Scegli un avversario e guarda la sua mano. Scegli 1 carta della sua mano che deve scartare."
+],
+[
+"Training",
+"Draw 3 cards.",
+"Addestramento",
+"Pesca 3 carte."
+],
+[
+"Lightforce Barrage",
+"This card's effects cannot be canceled. After combat: If you won the combat, your fighter takes damage equal to the amount of damage you dealt.",
+"Raffica di Forza Chiara",
+"Gli effetti di questa carta non possono essere annullati. Dopo il combattimento: se hai vinto il combattimento, il tuo combattente subisce danni pari ai danni che hai inflitto."
+],
+[
+"Darkforce Dimension",
+"After combat: Place the opposing fighter in any space. Your opponent discards 1 card.",
+"Dimensione della Forza Oscura",
+"Dopo il combattimento: piazza il combattente avversario in uno spazio qualsiasi. Il tuo avversario scarta 1 carta."
+],
+[
+"Channel the Dark",
+"After combat: If Cloak played this card, place the opposing fighter adjacent to Dagger and gain 1 action.",
+"Incanala l'oscurità",
+"Dopo il combattimento: se Cloak ha giocato questa carta, piazza il combattente avversario adiacente a Dagger e ottieni 1 azione."
+],
+[
+"Into the Void",
+"During combat: You may BOOST this attack.",
+"Nel vuoto",
+"Durante il combattimento: puoi fare SLANCIO con questo attacco."
+],
+[
+"Commanding Impact",
+"After combat: Draw 1 card.",
+"Impatto imperioso",
+"Dopo il combattimento: pesca 1 carta."
+],
+[
+"Living Shadow",
+"During combat: If Dagger played this card, she swaps spaces with Cloak, Cloak is now the defender, and the value of this card is 4 instead.",
+"Ombra vivente",
+"Durante il combattimento: se Dagger ha giocato questa carta, si scambia di posto con Cloak, Cloak diventa il difensore e il valore di questa carta è 4."
+],
+[
+"Into Darkness",
+"After combat: Choose one of the fighters in the combat and move them up to 3 spaces.",
+"Nell'oscurità",
+"Dopo il combattimento: scegli uno dei combattenti impegnati e spostalo di un massimo di 3 spazi."
+],
+[
+"Perfect Balance",
+"During combat: If Cloak and Dagger are both adjacent to the opposing fighter, the value of this card is 6 instead.",
+"Equilibrio perfetto",
+"Durante il combattimento: se Cloak e Dagger sono entrambi adiacenti al combattente avversario, il valore di questa carta è 6."
+],
+[
+"The Living Light",
+"After combat: If Cloak played this to defend, Dagger recovers 2 health. If Dagger played this to attack, Cloak recovers 2 health.",
+"La luce vivente",
+"Dopo il combattimento: se Cloak ha giocato questa carta per difendere, Dagger recupera 2 salute. Se Dagger l'ha giocata per attaccare, Cloak recupera 2 salute."
+],
+[
+"Traverse the Darkforce",
+"After combat: Move each of your fighters up to 2 spaces.",
+"Attraversare la Forza Oscura",
+"Dopo il combattimento: muovi ciascuno dei tuoi combattenti di un massimo di 2 spazi."
+],
+[
+"Chosen Fate",
+"Deal up to 4 damage to one of your fighters. Your other fighter recovers that amount of health. Draw 2 cards",
+"Destino scelto",
+"Infliggi fino a 4 danni a uno dei tuoi combattenti. Il tuo altro combattente recupera altrettanta salute. Pesca 2 carte."
+],
+[
+"Man Without Fear",
+"During combat: You may BLIND BOOST this attack. (This is in addition to any BLIND BOOST from Daredevil's special ability.)",
+"L'uomo senza paura",
+"Durante il combattimento: puoi fare SLANCIO alla cieca con questo attacco. (In aggiunta a ogni SLANCIO alla cieca dell'abilità speciale di Daredevil.)"
+],
+[
+"Devil of Hell's Kitchen",
+"During combat: If you have no cards in your deck, the value of this card is 8 instead. After combat: Shuffle this card and the top four cards of your discard pile into your deck.",
+"Il diavolo di Hell's Kitchen",
+"Durante il combattimento: se non hai carte nel mazzo, il valore di questa carta è 8. Dopo il combattimento: rimescola nel tuo mazzo questa carta e le prime quattro carte dei tuoi scarti."
+],
+[
+"Son Of A Boxer",
+"After combat: If you lost the combat, deal 2 damage to a fighter adjacent to Daredevil.",
+"Figlio di un pugile",
+"Dopo il combattimento: se hai perso il combattimento, infliggi 2 danni a un combattente adiacente a Daredevil."
+],
+[
+"Take A Knee",
+"After combat: Discard the top card of your deck. Recover health equal to its BOOST value.",
+"Mettersi in ginocchio",
+"Dopo il combattimento: scarta la carta in cima al tuo mazzo. Recupera salute pari al suo valore di SLANCIO."
+],
+[
+"Grappling Hook",
+"After combat: Move Daredevil up to 2 spaces.",
+"Rampino",
+"Dopo il combattimento: muovi Daredevil di un massimo di 2 spazi."
+],
+[
+"Through Adversity",
+"Move Daredevil up to 4 spaces. He may move through opposing fighters. Deal 1 damage to each opposing fighter Daredevil moves through.",
+"Attraverso le avversità",
+"Muovi Daredevil di un massimo di 4 spazi. Può attraversare i combattenti avversari. Infliggi 1 danno a ogni combattente avversario attraversato da Daredevil."
+],
+[
+"Breather",
+"Choose an attack, defense, or versatile card from your discard pile and return it to your hand.",
+"Una pausa",
+"Scegli una carta attacco, difesa o versatile dai tuoi scarti e riprendila in mano."
+],
+[
+"The Winds of Watoomb",
+"After combat: Your opponent places Dr Strange in a starting space. Place the opposing fighter in another starting space. All players shuffle their decks.",
+"I venti di Watoomb",
+"Dopo il combattimento: il tuo avversario piazza Dr Strange in uno spazio di partenza. Piazza il combattente avversario in un altro spazio di partenza. Tutti i giocatori rimescolano il proprio mazzo."
+],
+[
+"Bolts of Balthakk",
+"During combat: You may BLIND BOOST this card. After combat: If you won the combat, gain 1 action.",
+"I fulmini di Balthakk",
+"Durante il combattimento: puoi fare SLANCIO alla cieca con questa carta. Dopo il combattimento: se hai vinto il combattimento, ottieni 1 azione."
+],
+[
+"The Rings of Raggadorr",
+"After combat: If you won the combat, your fighter and each friendly fighter adjacent to them recover health equal to the damage dealt.",
+"Gli anelli di Raggadorr",
+"Dopo il combattimento: se hai vinto il combattimento, il tuo combattente e ogni combattente alleato adiacente a lui recuperano salute pari ai danni inflitti."
+],
+[
+"The Mists of Munnopor",
+"Immediately: Discard your opponent's card. They reveal cards from their deck until they reveal an attack or versatile card they can play. They play that card and randomly put the rest of the revealed cards on the bottom of their deck.",
+"Le nebbie di Munnopor",
+"Immediatamente: scarta la carta del tuo avversario. Rivela carte dal suo mazzo finché non rivela una carta attacco o versatile che può giocare. La gioca e rimette a caso le altre carte rivelate in fondo al suo mazzo."
+],
+[
+"Steadfast Disciple",
+"After combat: If Wong is adjacent to the opposing fighter, deal 1 damage to the opposing fighter and draw 1 card.",
+"Discepolo fedele",
+"Dopo il combattimento: se Wong è adiacente al combattente avversario, infliggi 1 danno al combattente avversario e pesca 1 carta."
+],
+[
+"Cloak of Levitation",
+"During combat: If Dr Strange is adjacent to the opposing fighter, ignore the value of your opponent's card.",
+"Mantello della levitazione",
+"Durante il combattimento: se Dr Strange è adiacente al combattente avversario, ignora il valore della carta del tuo avversario."
+],
+[
+"Seven Suns of Cinnibus",
+"If the value of this card is above 7, ignore its value. During combat: You may BLIND BOOST this card up to two times.",
+"I sette soli di Cinnibus",
+"Se il valore di questa carta supera 7, ignoralo. Durante il combattimento: puoi fare SLANCIO alla cieca con questa carta fino a due volte."
+],
+[
+"Master of Kamar-Taj",
+"During combat: If Dr Strange and Wong are adjacent, this card's value is 4 instead.",
+"Maestro di Kamar-Taj",
+"Durante il combattimento: se Dr Strange e Wong sono adiacenti, il valore di questa carta è 4."
+],
+[
+"Eye of Agamotto",
+"Shuffle your hand into your deck. Draw 5 cards. Gain 1 action.",
+"L'occhio di Agamotto",
+"Rimescola la tua mano nel mazzo. Pesca 5 carte. Ottieni 1 azione."
+],
+[
+"No Really, I'm a Doctor",
+"Reveal a card from your hand and put it on top of your deck. Dr Strange or a friendly fighter adjacent to him recovers health equal to that card's boost value.",
+"No davvero, sono un dottore",
+"Rivela una carta dalla tua mano e mettila in cima al mazzo. Dr Strange o un combattente alleato adiacente a lui recupera salute pari al valore di SLANCIO di quella carta."
+],
+[
+"You Never Had Control, That's the Illusion",
+"During combat: Increase the value of this card by the number of insight tokens on the board. Remove all insight tokens from the board.",
+"Non hai mai avuto il controllo, è un'illusione",
+"Durante il combattimento: aumenta il valore di questa carta del numero di segnalini Intuizione sul tabellone. Rimuovi tutti i segnalini Intuizione dal tabellone."
+],
+[
+"Lock The Doors!",
+"After combat: Deal 2 damage to the opposing fighter. Move your fighter up to 2 spaces.",
+"Chiudete le porte!",
+"Dopo il combattimento: infliggi 2 danni al combattente avversario. Muovi il tuo combattente di un massimo di 2 spazi."
+],
+[
+"The Concept of Attraction",
+"After combat: You may place your fighter on any space with an insight token.",
+"Il concetto di attrazione",
+"Dopo il combattimento: puoi piazzare il tuo combattente su uno spazio qualsiasi con un segnalino Intuizione."
+],
+[
+"Woman Inherits the Earth",
+"Immediately: Draw 1 card. Dr Sattler recovers health equal to the number of insight tokens on the board. Remove all insight tokens from the board.",
+"La donna erediterà la terra",
+"Immediatamente: pesca 1 carta. Dr Sattler recupera salute pari al numero di segnalini Intuizione sul tabellone. Rimuovi tutti i segnalini Intuizione dal tabellone."
+],
+[
+"Violently, If Necessary",
+"After combat: Deal 2 damage to each opposing fighter on or adjacent to a space with an insight token.",
+"Con violenza, se necessario",
+"Dopo il combattimento: infliggi 2 danni a ogni combattente avversario su uno spazio con un segnalino Intuizione o adiacente a esso."
+],
+[
+"Sexism in Survival Situations",
+"During combat: If the opposing fighter is a hero, the value of this card is 4 instead. After combat: You may move Dr Sattler 1 space.",
+"Sessismo nelle situazioni di sopravvivenza",
+"Durante il combattimento: se il combattente avversario è un eroe, il valore di questa carta è 4. Dopo il combattimento: puoi muovere Dr Sattler di 1 spazio."
+],
+[
+"I Think We're Back In Business",
+"During combat: The value of this card is equal to the number of cards in your hand.",
+"Credo che siamo di nuovo in affari",
+"Durante il combattimento: il valore di questa carta è pari al numero di carte nella tua mano."
+],
+[
+"Chaotician",
+"After combat: Place an insight token in any space.",
+"Caoticista",
+"Dopo il combattimento: piazza un segnalino Intuizione in uno spazio qualsiasi."
+],
+[
+"Life Finds a Way",
+"After combat: Your opponent discards the top card of their deck. Dr Malcolm and Dr Sattler recover health equal to that card's BOOST value.",
+"La vita trova sempre una strada",
+"Dopo il combattimento: il tuo avversario scarta la carta in cima al suo mazzo. Dr Malcolm e Dr Sattler recuperano salute pari al valore di SLANCIO di quella carta."
+],
+[
+"Must Go Faster",
+"After combat: If you won the combat, you may place Dr Malcolm and Dr Sattler in any space.",
+"Bisogna andare più veloci",
+"Dopo il combattimento: se hai vinto il combattimento, puoi piazzare Dr Malcolm e Dr Sattler in uno spazio qualsiasi."
+],
+[
+"Hey! Hey! Hey!",
+"After combat: Move your other fighter up to 4 spaces.",
+"Ehi! Ehi! Ehi!",
+"Dopo il combattimento: muovi il tuo altro combattente di un massimo di 4 spazi."
+],
+[
+"The Future Ex-Mrs. Malcolm",
+"Draw 2 cards. Place an insight token in Dr Malcolm's space. Gain 1 action.",
+"La futura ex signora Malcolm",
+"Pesca 2 carte. Piazza un segnalino Intuizione nello spazio di Dr Malcolm. Ottieni 1 azione."
+],
+[
+"Battle of Wits",
+"After combat: Reveal the top card of your deck and your opponent's deck. If your card has a higher BOOST value, deal 3 damage to the opposing fighter.",
+"Battaglia di ingegni",
+"Dopo il combattimento: rivela la carta in cima al tuo mazzo e a quello del tuo avversario. Se la tua carta ha un valore di SLANCIO più alto, infliggi 3 danni al combattente avversario."
+],
+[
+"Energizing Spray",
+"After combat: Gain 1 action.",
+"Spray energizzante",
+"Dopo il combattimento: ottieni 1 azione."
+],
+[
+"Hypnotist",
+"Immediately: If your active gadget is Hypnoray Blaster, cancel all effects on your opponent's card.",
+"Ipnotista",
+"Immediatamente: se il tuo gadget attivo è il Blaster ipnoraggio, cancella tutti gli effetti sulla carta del tuo avversario."
+],
+[
+"Indestructible Cloth",
+"Immediately: This combat, your fighter does not take damage from effects other than combat damage.",
+"Stoffa indistruttibile",
+"Immediatamente: in questo combattimento il tuo combattente non subisce danni da effetti diversi dai danni da combattimento."
+],
+[
+"Utility Belt",
+"After combat: Choose one: -Jill Trent recovers 1 health, -Move Jill Trent 1 space, -Draw 1 card",
+"Cintura multiuso",
+"Dopo il combattimento: scegli uno: - Jill Trent recupera 1 salute - muovi Jill Trent di 1 spazio - pesca 1 carta."
+],
+[
+"Sisters in Arms",
+"This card's effects cannot be canceled. If Daisy and Jill Trent are adjacent and Daisy is attacking, Daisy gains the effect of Jill Trent's gadget.",
+"Sorelle d'armi",
+"Gli effetti di questa carta non possono essere annullati. Se Daisy e Jill Trent sono adiacenti e Daisy sta attaccando, Daisy ottiene l'effetto del gadget di Jill Trent."
+],
+[
+"Ace Fighter",
+"After combat: Draw 1 card.",
+"Asso del combattimento",
+"Dopo il combattimento: pesca 1 carta."
+],
+[
+"Stasis Diffuser",
+"Immediately: The value of your opponent's card is equal to its printed value and cannot be changed.",
+"Diffusore di stasi",
+"Immediatamente: il valore della carta del tuo avversario è pari al suo valore stampato e non può essere modificato."
+],
+[
+"Gyroscopic Jetpack",
+"After combat: Move your fighter up to 2 spaces. They may move through opposing fighters.",
+"Jetpack giroscopico",
+"Dopo il combattimento: muovi il tuo combattente di un massimo di 2 spazi. Può attraversare i combattenti avversari."
+],
+[
+"Laser Pen",
+"After combat: Deal 1 damage to the opposing fighter.",
+"Penna laser",
+"Dopo il combattimento: infliggi 1 danno al combattente avversario."
+],
+[
+"Insightful Deduction",
+"After combat: Reveal the top 3 cards of your opponent's deck. Put one of them on the bottom of the deck and the rest on top in any order.",
+"Deduzione perspicace",
+"Dopo il combattimento: rivela le prime 3 carte del mazzo del tuo avversario. Mettine una in fondo al mazzo e le altre in cima, in qualsiasi ordine."
+],
+[
+"Caught Red- Handed",
+"After combat: Your opponent discards 1 card. If you won the combat, they discard 2 cards instead.",
+"Colto con le mani nel sacco",
+"Dopo il combattimento: il tuo avversario scarta 1 carta. Se hai vinto il combattimento, ne scarta 2."
+],
+[
+"Helpful Assistant",
+"Shuffle up to 3 Jill Trent cards in your discard pile back into your deck. Draw 1 card.",
+"Assistente servizievole",
+"Rimescola nel mazzo fino a 3 carte di Jill Trent dai tuoi scarti. Pesca 1 carta."
+],
+[
+"The Fist",
+"After combat: You may deal 1 damage to your attacking fighter. If you do, return this card to your hand and gain 1 action.",
+"Il Pugno",
+"Dopo il combattimento: puoi infliggere 1 danno al tuo combattente che ha attaccato. Se lo fai, riprendi in mano questa carta e ottieni 1 azione."
+],
+[
+"Mystic Assassin",
+"After combat: Elektra takes 3 damage.RESURRECTED: Elektra takes no damage instead.",
+"Assassina mistica",
+"Dopo il combattimento: Elektra subisce 3 danni. RISORTA: Elektra non subisce danni."
+],
+[
+"Hands of Red",
+"After combat: Return a defeated Hand to a space in Elektra's zone.",
+"Mani rosse",
+"Dopo il combattimento: rimetti una Mano sconfitta in uno spazio della zona di Elektra."
+],
+[
+"Intercept",
+"During combat: RESURRECTED: You may reveal a card named SAI from your hand. If you do, the value of this card is 5 instead.",
+"Intercettare",
+"Durante il combattimento: RISORTA: puoi rivelare dalla tua mano una carta di nome SAI. Se lo fai, il valore di questa carta è 5."
+],
+[
+"Snakeroot Clan",
+"Immediately: Elektra may swap spaces with a Hand. If she does, that Hand is now the defender.",
+"Clan Snakeroot",
+"Immediatamente: Elektra può scambiarsi di posto con una Mano. Se lo fa, quella Mano diventa il difensore."
+],
+[
+"Whirlwind",
+"After combat: RESURRECTED: Deal 1 damage to each adjacent opposing fighter.",
+"Turbine",
+"Dopo il combattimento: RISORTA: infliggi 1 danno a ogni combattente avversario adiacente."
+],
+[
+"Cloaked In Shadow",
+"Immediately: Cancel all effects on your opponent's card. After combat: RESURRECTED: Move Elektra up to 3 spaces.",
+"Avvolta nell'ombra",
+"Immediatamente: cancella tutti gli effetti sulla carta del tuo avversario. Dopo il combattimento: RISORTA: muovi Elektra di un massimo di 3 spazi."
+],
+[
+"Sai",
+"",
+"Sai",
+""
+],
+[
+"Ninjitsu",
+"After combat: Place your fighter in any space.",
+"Ninjutsu",
+"Dopo il combattimento: piazza il tuo combattente in uno spazio qualsiasi."
+],
+[
+"Mesmerize",
+"Choose an opponent and look at their hand. Gain 1 action.RESURRECTED: Choose 1 card for them to discard.",
+"Ipnotizzare",
+"Scegli un avversario e guarda la sua mano. Ottieni 1 azione. RISORTA: scegli 1 carta che deve scartare."
+],
+[
+"Spirit Of Vengeance",
+"After combat: You may spend 1 Hellfire to draw 2 cards.",
+"Spirito di vendetta",
+"Dopo il combattimento: puoi spendere 1 Fuoco infernale per pescare 2 carte."
+],
+[
+"I Brought The Devil With Me",
+"After combat: You may spend 2 Hellfire to gain 1 action.",
+"Ho portato con me il diavolo",
+"Dopo il combattimento: puoi spendere 2 Fuoco infernale per ottenere 1 azione."
+],
+[
+"Blaze of Glory",
+"After combat: Spend any amount of Hellfire, Deal that much damage to each fighter in Ghost Rider's zone (including Ghost Rider).",
+"Vampata di gloria",
+"Dopo il combattimento: spendi quanto Fuoco infernale vuoi. Infliggi altrettanti danni a ogni combattente nella zona di Ghost Rider (Ghost Rider compreso)."
+],
+[
+"Stoke The Flames",
+"After combat: If you lost the combat, gain Hellfire equal to the combat damage you took.",
+"Attizzare le fiamme",
+"Dopo il combattimento: se hai perso il combattimento, ottieni Fuoco infernale pari ai danni da combattimento subiti."
+],
+[
+"Deal With The Devil",
+"During combat: You may spend any amount of Hellfire. Increase the value of this card by that amount.",
+"Patto col diavolo",
+"Durante il combattimento: puoi spendere quanto Fuoco infernale vuoi. Aumenta il valore di questa carta di altrettanto."
+],
+[
+"I Finally Escaped Hell",
+"After combat: You may spend 1 Hellfire to move Ghost Rider up to 2 spaces.",
+"Sono finalmente scappato dall'inferno",
+"Dopo il combattimento: puoi spendere 1 Fuoco infernale per muovere Ghost Rider di un massimo di 2 spazi."
+],
+[
+"Control The Demon",
+"During combat: This card's value is +1 for each Hellfire you have. (You do not spend Hellfire for this effect.)",
+"Controlla il demone",
+"Durante il combattimento: il valore di questa carta aumenta di 1 per ogni Fuoco infernale che hai. (Non spendi Fuoco infernale per questo effetto.)"
+],
+[
+"Penance Stare",
+"During combat: Add the BOOST value of the opposing fighter's card to this card's value. You may spend 2 Hellfire to do it a second time.",
+"Sguardo della penitenza",
+"Durante il combattimento: aggiungi il valore di SLANCIO della carta del combattente avversario al valore di questa carta. Puoi spendere 2 Fuoco infernale per farlo una seconda volta."
+],
+[
+"The Wicked Will Burn",
+"After combat: If Ghost Rider started this turn in a different space, gain 2 Hellfire.",
+"I malvagi bruceranno",
+"Dopo il combattimento: se Ghost Rider ha iniziato questo turno in uno spazio diverso, ottieni 2 Fuoco infernale."
+],
+[
+"Hell Rides With Me",
+"Move Ghost Rider and up to one adjacent fighter up to 4 spaces each. Gain 2 Hellfire. Gain 1 action.",
+"L'inferno cavalca con me",
+"Muovi Ghost Rider e fino a un combattente adiacente di un massimo di 4 spazi ciascuno. Ottieni 2 Fuoco infernale. Ottieni 1 azione."
+],
+[
+"Chains of Hellfire",
+"Set your Hellfire to 5.",
+"Catene di fuoco infernale",
+"Porta il tuo Fuoco infernale a 5."
+],
+[
+"The Big Reveal",
+"During combat: You may BOOST this card twice. After combat: Return one card you boosted with to your hand.",
+"La grande rivelazione",
+"Durante il combattimento: puoi fare SLANCIO con questa carta due volte. Dopo il combattimento: riprendi in mano una carta con cui hai fatto SLANCIO."
+],
+[
+"An Illusion of My Own Design",
+"Immediately: Your opponent may BOOST their card. During combat: You may BOOST this card.",
+"Un'illusione di mia invenzione",
+"Immediatamente: il tuo avversario può fare SLANCIO con la sua carta. Durante il combattimento: puoi fare SLANCIO con questa carta."
+],
+[
+"Sleight of Hand",
+"BOOSTED WITH: Draw 1 card. Immediately: You may return this card to your hand and choose a different card to play. Resolve all effects on that card as normal.",
+"Gioco di prestigio",
+"CON SLANCIO: pesca 1 carta. Immediatamente: puoi riprendere in mano questa carta e scegliere un'altra carta da giocare. Risolvi tutti gli effetti di quella carta normalmente."
+],
+[
+"Flourish",
+"BOOSTED WITH: Draw 1 card. During combat: You may BOOST this card.",
+"Floritura",
+"CON SLANCIO: pesca 1 carta. Durante il combattimento: puoi fare SLANCIO con questa carta."
+],
+[
+"For My Next Trick",
+"After combat: Move one of your fighters up to 1 space. Draw 1 card. Gain 1 action.",
+"Per il prossimo trucco",
+"Dopo il combattimento: muovi uno dei tuoi combattenti di 1 spazio. Pesca 1 carta. Ottieni 1 azione."
+],
+[
+"Grand Escape",
+"During combat: You may BOOST this card. After combat: If you won the combat, place your fighter in any space.",
+"La grande fuga",
+"Durante il combattimento: puoi fare SLANCIO con questa carta. Dopo il combattimento: se hai vinto il combattimento, piazza il tuo combattente in uno spazio qualsiasi."
+],
+[
+"All Part of the Show",
+"This card's effect cannot be canceled. BOOSTED WITH: Houdini recovers 2 health. After combat: If your fighter was defeated, set their health to 4 instead and place them in any space. (This effect happens even if Houdini was defeated.)",
+"Tutto fa parte dello spettacolo",
+"L'effetto di questa carta non può essere annullato. CON SLANCIO: Houdini recupera 2 salute. Dopo il combattimento: se il tuo combattente è stato sconfitto, porta la sua salute a 4 e piazzalo in uno spazio qualsiasi. (Questo effetto avviene anche se Houdini è stato sconfitto.)"
+],
+[
+"Vanishing Act",
+"After combat: Choose one of the fighters in the combat and move them up to 3 spaces. They may move through their opposing fighters.",
+"Numero di sparizione",
+"Dopo il combattimento: scegli uno dei combattenti impegnati e spostalo di un massimo di 3 spazi. Può attraversare i suoi combattenti avversari."
+],
+[
+"And the Beautiful Bess!",
+"If you discard this card as a result of an opponent's effect, draw 1 card. BOOSTED WITH: If it's your turn, gain 1 action.",
+"E la bella Bess!",
+"Se scarti questa carta per un effetto di un avversario, pesca 1 carta. CON SLANCIO: se è il tuo turno, ottieni 1 azione."
+],
+[
+"Smoke and Mirrors",
+"Immediately: Houdini and Bess may swap spaces. If they do, your other fighter is now in the combat.",
+"Fumo e specchi",
+"Immediatamente: Houdini e Bess possono scambiarsi di posto. Se lo fanno, il tuo altro combattente è ora nel combattimento."
+],
+[
+"Misdirection",
+"BOOSTED WITH: Deal 2 damage to any fighter. Immediately: Cancel all effects on your opponent's card.",
+"Depistaggio",
+"CON SLANCIO: infliggi 2 danni a un combattente qualsiasi. Immediatamente: cancella tutti gli effetti sulla carta del tuo avversario."
+],
+[
+"A Magician Never Reveals His Secrets",
+"Draw 2 cards. Gain 1 action. If an effect would let an opponent look at your hand, you may reveal this card and cancel that effect.",
+"Un mago non rivela mai i suoi segreti",
+"Pesca 2 carte. Ottieni 1 azione. Se un effetto permettesse a un avversario di guardare la tua mano, puoi rivelare questa carta e annullare quell'effetto."
+],
+[
+"Set the Stage",
+"Draw 3 cards. Then, put a card in your hand on top of your deck. BOOSTED WITH: Look at an opponent's hand and choose a card for them to discard.",
+"Preparare la scena",
+"Pesca 3 carte. Poi metti una carta della tua mano in cima al mazzo. CON SLANCIO: guarda la mano di un avversario e scegli una carta che deve scartare."
+],
+[
+"Aid the Chosen One",
+"After combat: If you won the combat, draw 2 cards.",
+"Aiuta il Prescelto",
+"Dopo il combattimento: se hai vinto il combattimento, pesca 2 carte."
+],
+[
+"Noble Sacrifice",
+"During combat: You may BOOST this attack. (This is in addition to any boost from King Arthur's special ability.)",
+"Nobile sacrificio",
+"Durante il combattimento: puoi fare SLANCIO con questo attacco. (In aggiunta a ogni SLANCIO dell'abilità speciale di Re Artù.)"
+],
+[
+"Excalibur",
+"",
+"Excalibur",
+""
+],
+[
+"The Aid of Morgana",
+"After combat: Draw 2 cards.",
+"L'aiuto di Morgana",
+"Dopo il combattimento: pesca 2 carte."
+],
+[
+"Bewilderment",
+"During combat: Prevent all damage After combat: You may place your fighter in any space. Notes The Merlin version of this card says \"Merlin\" instead of \"your fighter\".",
+"Smarrimento",
+"Durante il combattimento: previeni tutti i danni. Dopo il combattimento: puoi piazzare il tuo combattente in uno spazio qualsiasi. Nota: la versione di Merlino di questa carta dice «Merlino» invece di «il tuo combattente»."
+],
+[
+"The Holy Grail",
+"After combat: If King Arthur has 4 or less health but is not defeated, set his health to 8.",
+"Il Santo Graal",
+"Dopo il combattimento: se Re Artù ha 4 o meno salute ma non è sconfitto, porta la sua salute a 8."
+],
+[
+"Divine Intervention",
+"After combat: Move King Arthur up to 5 spaces.",
+"Intervento divino",
+"Dopo il combattimento: muovi Re Artù di un massimo di 5 spazi."
+],
+[
+"Prophecy",
+"Look at the top 4 cards of your deck. Add 2 of them to your hand and put the other 2 back on top of your deck, in any order.",
+"Profezia",
+"Guarda le prime 4 carte del tuo mazzo. Aggiungine 2 alla tua mano e rimetti le altre 2 in cima al mazzo, in qualsiasi ordine."
+],
+[
+"Restless Spirits",
+"Choose any space in Merlin's zone. Deal 2 damage to each opposing fighter in that space and in one adjacent space. If at least one fighter is defeated this way, draw 1 card.",
+"Spiriti inquieti",
+"Scegli uno spazio qualsiasi nella zona di Merlino. Infliggi 2 danni a ogni combattente avversario in quello spazio e in uno spazio adiacente. Se almeno un combattente è sconfitto in questo modo, pesca 1 carta."
+],
+[
+"Command the Storms",
+"Move each fighter up to 3 spaces. (This includes opposing fighters.)",
+"Comanda le tempeste",
+"Muovi ogni combattente di un massimo di 3 spazi. (Compresi i combattenti avversari.)"
+],
+[
+"The Lady of the Lake",
+"Search your deck and discard pile for the EXCALIBUR card. Add it to your hand. If you searched your deck, shuffle it.",
+"La Dama del Lago",
+"Cerca nel tuo mazzo e negli scarti la carta EXCALIBUR. Aggiungila alla tua mano. Se hai cercato nel mazzo, rimescolalo."
+],
+[
+"What Large Hands You Have",
+"After combat: You may return this card to your hand. Instead, you may return the top card of your discard pile to your hand.",
+"Che mani grandi che hai",
+"Dopo il combattimento: puoi riprendere in mano questa carta. In alternativa, puoi riprendere in mano la carta in cima ai tuoi scarti."
+],
+[
+"What Big Ears You Have",
+"You may play this card as a defense card.",
+"Che orecchie grandi che hai",
+"Puoi giocare questa carta come carta difesa."
+],
+[
+"Long Have I Sought You",
+"During combat: If the Huntsman is adjacent to the opposing fighter, the value of this card is 6 instead.",
+"Da tempo ti cercavo",
+"Durante il combattimento: se il Cacciatore è adiacente al combattente avversario, il valore di questa carta è 6."
+],
+[
+"What a Terrible Big Mouth You Have",
+"After combat: Deal damage to the opposing fighter equal to the printed value of their card.",
+"Che bocca terribilmente grande che hai",
+"Dopo il combattimento: infliggi al combattente avversario danni pari al valore stampato della sua carta."
+],
+[
+"The Wolf's Skin",
+"After combat: Draw 2 cards.",
+"La pelle del lupo",
+"Dopo il combattimento: pesca 2 carte."
+],
+[
+"What Big Eyes You Have",
+"Immediately: Cancel all effects on your opponent's card. Also ignore the value of your opponent's card.",
+"Che occhi grandi che hai",
+"Immediatamente: cancella tutti gli effetti sulla carta del tuo avversario. Ignora anche il valore della carta del tuo avversario."
+],
+[
+"What's That In My Basket?",
+"( counts as any one symbol.)",
+"Cosa c'è nel mio cestino?",
+"(Conta come un simbolo qualsiasi.)"
+],
+[
+"Stones in the Belly",
+"During combat: Your opponent discards 1 random card. Add its BOOST value to this card's value.",
+"Pietre nella pancia",
+"Durante il combattimento: il tuo avversario scarta 1 carta a caso. Aggiungi il suo valore di SLANCIO al valore di questa carta."
+],
+[
+"Once Upon a Time",
+"After combat: Deal 3 damage to the opposing fighter.",
+"C'era una volta",
+"Dopo il combattimento: infliggi 3 danni al combattente avversario."
+],
+[
+"Never Leave the Path",
+"Place Little Red in any space. Gain 1 action. Deal 2 damage to each opposing fighter in Little Red's zone. Draw 3 cards.",
+"Mai lasciare il sentiero",
+"Piazza Cappuccetto Rosso in uno spazio qualsiasi. Ottieni 1 azione. Infliggi 2 danni a ogni combattente avversario nella zona di Cappuccetto Rosso. Pesca 3 carte."
+],
+[
+"Into the Woods",
+"Move Little Red up to 3 spaces. Gain 1 action. Notes Each copy of INTO THE WOODS has one of the three symbols on it.",
+"Nel bosco",
+"Muovi Cappuccetto Rosso di un massimo di 3 spazi. Ottieni 1 azione. Nota: ogni copia di NEL BOSCO riporta uno dei tre simboli."
+],
+[
+"A Grimm Tale",
+"Little Red Recovers 2 health. Little Red recovers 4 health instead.",
+"Una storia dei Grimm",
+"Cappuccetto Rosso recupera 2 salute. Cappuccetto Rosso recupera invece 4 salute."
+],
+[
+"Sweet Christmas!",
+"",
+"Santo Natale!",
+""
+],
+[
+"Get Paid",
+"After combat: If you won the combat, draw 2 cards.",
+"Fatti pagare",
+"Dopo il combattimento: se hai vinto il combattimento, pesca 2 carte."
+],
+[
+"Hero For Hire",
+"During combat: You may BOOST this attack.",
+"Eroe a pagamento",
+"Durante il combattimento: puoi fare SLANCIO con questo attacco."
+],
+[
+"Still Standing",
+"After combat: If you won the combat, choose 2 cards in your discard pile and shuffle them into your deck.",
+"Ancora in piedi",
+"Dopo il combattimento: se hai vinto il combattimento, scegli 2 carte dai tuoi scarti e rimescolale nel mazzo."
+],
+[
+"Got My Back?",
+"Immediately: Misty Knight may swap spaces with Luke Cage. If she does, Luke Cage is now the defender.",
+"Mi copri le spalle?",
+"Immediatamente: Misty Knight può scambiarsi di posto con Luke Cage. Se lo fa, Luke Cage diventa il difensore."
+],
+[
+"Skin Like Titanium",
+"After combat: If you lost the combat, deal damage to the opposing fighter equal to the amount of combat damage you took.",
+"Pelle come il titanio",
+"Dopo il combattimento: se hai perso il combattimento, infliggi al combattente avversario danni pari ai danni da combattimento che hai subito."
+],
+[
+"Power Man",
+"After combat: Move the opposing fighter up to 3 spaces. You may move them through other opposing fighters. Deal 1 damage to them and each opposing fighter they moved through.",
+"Power Man",
+"Dopo il combattimento: muovi il combattente avversario di un massimo di 3 spazi. Puoi muoverlo attraverso altri combattenti avversari. Infliggi 1 danno a lui e a ogni combattente avversario che ha attraversato."
+],
+[
+"Trash Talk",
+"Immediately: Cancel all effects on your opponent's card. After combat: If you won the combat, end the turn.",
+"Provocazioni",
+"Immediatamente: cancella tutti gli effetti sulla carta del tuo avversario. Dopo il combattimento: se hai vinto il combattimento, termina il turno."
+],
+[
+"Pushback",
+"After combat: Move the opposing fighter up to 3 spaces.",
+"Respinta",
+"Dopo il combattimento: muovi il combattente avversario di un massimo di 3 spazi."
+],
+[
+"Daughter of the Dragon",
+"During combat: If Misty Knight is adjacent to the opposing fighter, the value of this card is 6 instead.",
+"Figlia del Drago",
+"Durante il combattimento: se Misty Knight è adiacente al combattente avversario, il valore di questa carta è 6."
+],
+[
+"Where's My Money?",
+"Place Luke Cage adjacent to the nearest opposing fighter. Gain 1 action.",
+"Dove sono i miei soldi?",
+"Piazza Luke Cage adiacente al combattente avversario più vicino. Ottieni 1 azione."
+],
+[
+"Gaze of Stone",
+"After combat: If you won the combat, deal 8 damage to the opposing fighter.",
+"Sguardo di pietra",
+"Dopo il combattimento: se hai vinto il combattimento, infliggi 8 danni al combattente avversario."
+],
+[
+"Second Shot",
+"During combat: You may BOOST this attack.",
+"Secondo colpo",
+"Durante il combattimento: puoi fare SLANCIO con questo attacco."
+],
+[
+"Hiss and Slither",
+"After combat: Your opponent discards 1 card.",
+"Sibilo e strisciata",
+"Dopo il combattimento: il tuo avversario scarta 1 carta."
+],
+[
+"The Hounds of Mighty Zeus",
+"After combat: Move each Harpy up to 3 spaces.",
+"I segugi del possente Zeus",
+"Dopo il combattimento: muovi ogni Arpia di un massimo di 3 spazi."
+],
+[
+"Clutching Claws",
+"After combat: Your opponent discards 1 card.",
+"Artigli che stringono",
+"Dopo il combattimento: il tuo avversario scarta 1 carta."
+],
+[
+"Dash",
+"After combat: Move your fighter up to 3 spaces.",
+"Scatto",
+"Dopo il combattimento: muovi il tuo combattente di un massimo di 3 spazi."
+],
+[
+"Snipe",
+"After combat: Draw 1 card.",
+"Colpo da cecchino",
+"Dopo il combattimento: pesca 1 carta."
+],
+[
+"A Momentary Glance",
+"Deal 2 damage to any one fighter in Medusa's zone.",
+"Uno sguardo fugace",
+"Infliggi 2 danni a un combattente qualsiasi nella zona di Medusa."
+],
+[
+"Winged Frenzy",
+"Move each of your fighters up to 3 spaces. You may move them through spaces containing opposing fighters. Then, return a defeated Harpy (if any) to any space in Medusa's zone.",
+"Frenesia alata",
+"Muovi ciascuno dei tuoi combattenti di un massimo di 3 spazi. Puoi muoverli attraverso spazi occupati da combattenti avversari. Poi rimetti un'Arpia sconfitta (se c'è) in uno spazio qualsiasi della zona di Medusa."
+],
+[
+"I'm Not Real",
+"After combat: You may change to your next identity.",
+"Non sono reale",
+"Dopo il combattimento: puoi passare alla tua identità successiva."
+],
+[
+"That's Why I Always Win",
+"During combat: You may BOOST this attack.",
+"Ecco perché vinco sempre",
+"Durante il combattimento: puoi fare SLANCIO con questo attacco."
+],
+[
+"We're All In This Together",
+"After combat: If you won the combat, draw 1 card.",
+"Siamo tutti sulla stessa barca",
+"Dopo il combattimento: se hai vinto il combattimento, pesca 1 carta."
+],
+[
+"Good Enough For Us",
+"After combat: You may draw 2 cards. If you do, take 2 damage.",
+"Per noi va benissimo",
+"Dopo il combattimento: puoi pescare 2 carte. Se lo fai, subisci 2 danni."
+],
+[
+"That's The Part",
+"After combat: If you won the combat, you may look at the top 3 cards of your opponent's deck and discard one of them. Place the other 2 back in any order.",
+"Ecco la parte",
+"Dopo il combattimento: se hai vinto il combattimento, puoi guardare le prime 3 carte del mazzo del tuo avversario e scartarne una. Rimetti le altre 2 in qualsiasi ordine."
+],
+[
+"Fist of Khonshu",
+"After combat: If you won the combat, move the opposing fighter up to 4 spaces.",
+"Pugno di Khonshu",
+"Dopo il combattimento: se hai vinto il combattimento, muovi il combattente avversario di un massimo di 4 spazi."
+],
+[
+"Let Your Insanity Guide You",
+"After combat: Discard the top card of your deck. Draw cards equal to that card's BOOST value.",
+"Lascia che la tua follia ti guidi",
+"Dopo il combattimento: scarta la carta in cima al tuo mazzo. Pesca carte pari al suo valore di SLANCIO."
+],
+[
+"Past and Present Intermingle",
+"During combat: Add the BOOST value of the top card of your discard pile to this card's value.",
+"Passato e presente si mescolano",
+"Durante il combattimento: aggiungi il valore di SLANCIO della carta in cima ai tuoi scarti al valore di questa carta."
+],
+[
+"A Totally Sane Thing To Do",
+"After combat: You may deal 2 damage to both fighters in the combat.",
+"Una cosa perfettamente sana",
+"Dopo il combattimento: puoi infliggere 2 danni a entrambi i combattenti impegnati nel combattimento."
+],
+[
+"Madness Will Keep You Alive",
+"Recover 2 health. If you started your turn in a different space, gain 1 action.",
+"La follia ti terrà in vita",
+"Recupera 2 salute. Se hai iniziato il turno in uno spazio diverso, ottieni 1 azione."
+],
+[
+"Travelers of The Night",
+"Move your fighter up to 4 spaces. They may move through opposing fighters. Gain 1 action.",
+"Viaggiatori della notte",
+"Muovi il tuo combattente di un massimo di 4 spazi. Può attraversare i combattenti avversari. Ottieni 1 azione."
+],
+[
+"Big Wind Up",
+"During combat: If Ms Marvel's space shares no zones with the opposing fighter, you may BOOST this card.",
+"Gran carica",
+"Durante il combattimento: se lo spazio di Ms Marvel non condivide nessuna zona con il combattente avversario, puoi fare SLANCIO con questa carta."
+],
+[
+"I'm Not Touching You",
+"After combat: If Ms Marvel's space shares no zones with the opposing fighter, draw 2 cards.",
+"Non ti sto toccando",
+"Dopo il combattimento: se lo spazio di Ms Marvel non condivide nessuna zona con il combattente avversario, pesca 2 carte."
+],
+[
+"Fangirl",
+"During combat: The value of this card is equal to the number of cards in your hand.",
+"Fangirl",
+"Durante il combattimento: il valore di questa carta è pari al numero di carte nella tua mano."
+],
+[
+"Slingshot",
+"After combat: Place Ms Marvel in any space in her zone.",
+"Fionda",
+"Dopo il combattimento: piazza Ms Marvel in uno spazio qualsiasi della sua zona."
+],
+[
+"Easy Peasy",
+"After combat: Draw 1 card. Then, if you have 4 or more cards in your hand, deal 1 damage to an adjacent fighter.",
+"Facile facile",
+"Dopo il combattimento: pesca 1 carta. Poi, se hai 4 o più carte in mano, infliggi 1 danno a un combattente adiacente."
+],
+[
+"Embiggen",
+"During combat: If Ms Marvel is in more zones than the opposing fighter, the value of this card is 6 instead.",
+"Ingrandisciti",
+"Durante il combattimento: se Ms Marvel si trova in più zone del combattente avversario, il valore di questa carta è 6."
+],
+[
+"Shrink! Shrink! Shrink!",
+"After combat: Choose one effect. If Ms Marvel's space shares no zones with the opposing fighter, do both: - your opponent discards 1 card - move the opposing fighter up to 3 spaces",
+"Rimpicciolisci! Rimpicciolisci! Rimpicciolisci!",
+"Dopo il combattimento: scegli un effetto. Se lo spazio di Ms Marvel non condivide nessuna zona con il combattente avversario, applica entrambi: - il tuo avversario scarta 1 carta - muovi il combattente avversario di un massimo di 3 spazi."
+],
+[
+"Friends and Family",
+"Draw 2 cards. Then, you may spend an additional action to draw until you have 7 cards in your hand.",
+"Amici e famiglia",
+"Pesca 2 carte. Poi puoi spendere un'azione in più per pescare fino ad avere 7 carte in mano."
+],
+[
+"Gyro and Fries",
+"Recover 2 health. Then, if you have 4 or more cards in your hand, gain 1 action.",
+"Gyros e patatine",
+"Recupera 2 salute. Poi, se hai 4 o più carte in mano, ottieni 1 azione."
+],
+[
+"7 Hertz",
+"After combat: You may discharge coils: - 1 Coil: Gain 1 action. - 2 Coils: Also, draw 1 card.",
+"7 Hertz",
+"Dopo il combattimento: puoi scaricare le bobine: - 1 bobina: ottieni 1 azione. - 2 bobine: inoltre pesca 1 carta."
+],
+[
+"The Alternating Current",
+"After combat: Choose one: - Charge both coils - Discharge both coils to have Tesla recover 2 health",
+"La corrente alternata",
+"Dopo il combattimento: scegli uno: - carica entrambe le bobine - scarica entrambe le bobine per far recuperare 2 salute a Tesla."
+],
+[
+"Death Ray",
+"During combat: You may discharge coils: - 1 Coil: This card's value is 5. - 2 Coils: Instead, this card's value is 7.",
+"Raggio della morte",
+"Durante il combattimento: puoi scaricare le bobine: - 1 bobina: il valore di questa carta è 5. - 2 bobine: invece, il valore di questa carta è 7."
+],
+[
+"Intense Experimentation",
+"After combat: Draw 1 card. You may discharge coils: - 1 Coil: Instead, draw 2 cards. - 2 Coils: Instead, draw 3 cards and Tesla recovers 1 health.",
+"Sperimentazione intensa",
+"Dopo il combattimento: pesca 1 carta. Puoi scaricare le bobine: - 1 bobina: invece, pesca 2 carte. - 2 bobine: invece, pesca 3 carte e Tesla recupera 1 salute."
+],
+[
+"Kinetic Induction",
+"After combat: Charge one coil. If you won the combat, charge both.",
+"Induzione cinetica",
+"Dopo il combattimento: carica una bobina. Se hai vinto il combattimento, caricale entrambe."
+],
+[
+"Lightning Storm",
+"After combat: You may discharge coils: - 1 Coil: Deal 1 damage to each opposing fighter in your zone. - 2 Coils: Instead, deal 2 damage.",
+"Tempesta di fulmini",
+"Dopo il combattimento: puoi scaricare le bobine: - 1 bobina: infliggi 1 danno a ogni combattente avversario nella tua zona. - 2 bobine: invece, infliggi 2 danni."
+],
+[
+"Polyphase Coils",
+"Immediately: You may discharge coils: - 1 Coil: Cancel all effects on your opponent's card. - 2 Coils: Also, ignore that card's value.",
+"Bobine polifase",
+"Immediatamente: puoi scaricare le bobine: - 1 bobina: cancella tutti gli effetti sulla carta del tuo avversario. - 2 bobine: inoltre, ignora il valore di quella carta."
+],
+[
+"Repulsion Blast",
+"After combat: Move the opposing fighter up to 2 spaces. You may discharge coils: - 1 Coil: Also, move Tesla up to 2 spaces. - 2 Coils: Also, your opponent discards 1 random card.",
+"Onda di repulsione",
+"Dopo il combattimento: muovi il combattente avversario di un massimo di 2 spazi. Puoi scaricare le bobine: - 1 bobina: inoltre, muovi Tesla di un massimo di 2 spazi. - 2 bobine: inoltre, il tuo avversario scarta 1 carta a caso."
+],
+[
+"X-Ray Radiation",
+"During combat: Reveal the top card of your opponent's deck. You may discharge coils: - 1 Coil: Discard that card. - 2 Coils: Also, add its boost value to this card's value.",
+"Radiazioni a raggi X",
+"Durante il combattimento: rivela la carta in cima al mazzo del tuo avversario. Puoi scaricare le bobine: - 1 bobina: scarta quella carta. - 2 bobine: inoltre, aggiungi il suo valore di SLANCIO al valore di questa carta."
+],
+[
+"Fully Charged",
+"Charge both coils. Gain 1 action.",
+"A piena carica",
+"Carica entrambe le bobine. Ottieni 1 azione."
+],
+[
+"Remote Control",
+"Move all opposing fighters up to 2 spaces. Gain 1 action.",
+"Telecomando",
+"Muovi tutti i combattenti avversari di un massimo di 2 spazi. Ottieni 1 azione."
+],
+[
+"Clever Girl",
+"After combat: If one or more of your Raptors is adjacent to the opposing fighter, gain 1 action.",
+"Che furba!",
+"Dopo il combattimento: se uno o più dei tuoi Raptor sono adiacenti al combattente avversario, ottieni 1 azione."
+],
+[
+"Pack Hunters",
+"After combat: If you won the combat, deal 1 damage to the opposing fighter for each of your Raptors adjacent to them.",
+"Cacciatori in branco",
+"Dopo il combattimento: se hai vinto il combattimento, infliggi al combattente avversario 1 danno per ciascuno dei tuoi Raptor adiacenti a lui."
+],
+[
+"They Remember",
+"After combat: Gain 1 action.",
+"Ricordano",
+"Dopo il combattimento: ottieni 1 azione."
+],
+[
+"Eviscerate",
+"",
+"Sventrare",
+""
+],
+[
+"Ambush",
+"During combat: Your opponent discards 1 random card. Add its BOOST value to this card's attack value.",
+"Imboscata",
+"Durante il combattimento: il tuo avversario scarta 1 carta a caso. Aggiungi il suo valore di SLANCIO al valore d'attacco di questa carta."
+],
+[
+"Decoy",
+"Immediately: Choose one of your other undefeated Raptors. You may place her adjacent to the opposing fighter.",
+"Esca",
+"Immediatamente: scegli uno dei tuoi altri Raptor non sconfitti. Puoi piazzarla adiacente al combattente avversario."
+],
+[
+"Eaten Alive",
+"After combat: If you won the combat, deal 1 damage to one adjacent opposing fighter.",
+"Divorato vivo",
+"Dopo il combattimento: se hai vinto il combattimento, infliggi 1 danno a un combattente avversario adiacente."
+],
+[
+"Coordinated Attack Pattern",
+"Choose one of your Raptors. You may place each of your other Raptors in any space in the chosen Raptor's zone.",
+"Schema d'attacco coordinato",
+"Scegli uno dei tuoi Raptor. Puoi piazzare ciascuno degli altri tuoi Raptor in uno spazio qualsiasi della zona del Raptor scelto."
+],
+[
+"Working Things Out",
+"Move each of your Raptors up to 3 spaces. You may move them through spaces containing opposing fighters. Gain 1 action.",
+"Capire come funziona",
+"Muovi ciascuno dei tuoi Raptor di un massimo di 3 spazi. Puoi muoverli attraverso spazi occupati da combattenti avversari. Ottieni 1 azione."
+],
+[
+"A Hunter's Eye",
+"",
+"L'occhio del cacciatore",
+""
+],
+[
+"Disarming Shot",
+"After combat: Draw a number of cards equal to the amount of damage dealt to the opposing fighter.",
+"Colpo che disarma",
+"Dopo il combattimento: pesca carte pari ai danni inflitti al combattente avversario."
+],
+[
+"Piercing Shot",
+"After combat: Draw 2 cards.",
+"Colpo penetrante",
+"Dopo il combattimento: pesca 2 carte."
+],
+[
+"Highway Robbery",
+"Immediately: Cancel all effects on your opponent's card and ignore its defense value.",
+"Rapina in strada",
+"Immediatamente: cancella tutti gli effetti sulla carta del tuo avversario e ignora il suo valore di difesa."
+],
+[
+"Defenders of Sherwood",
+"After combat: Draw 1 card. Return a defeated Outlaw (if any) to any space in Robin Hood's zone.",
+"Difensori di Sherwood",
+"Dopo il combattimento: pesca 1 carta. Rimetti un Fuorilegge sconfitto (se c'è) in uno spazio qualsiasi della zona di Robin Hood."
+],
+[
+"Snark",
+"After combat: If your fighter is adjacent to the opposing fighter, draw 1 card.",
+"Sarcasmo",
+"Dopo il combattimento: se il tuo combattente è adiacente al combattente avversario, pesca 1 carta."
+],
+[
+"Wily Fighting",
+"After combat: Deal 1 damage to each opposing fighter adjacent to your fighter.",
+"Combattere con astuzia",
+"Dopo il combattimento: infliggi 1 danno a ogni combattente avversario adiacente al tuo combattente."
+],
+[
+"Steal From the Rich",
+"Draw 1 card, then choose an opponent. They may choose to discard 1 card. If they do not, draw 1 more card.",
+"Rubare ai ricchi",
+"Pesca 1 carta, poi scegli un avversario. Può scegliere di scartare 1 carta. Se non lo fa, pesca 1 carta in più."
+],
+[
+"The Savage She- Hulk",
+"During combat: You may spend an additional action to make this card's value 9 instead.",
+"La selvaggia She-Hulk",
+"Durante il combattimento: puoi spendere un'azione in più per rendere 9 il valore di questa carta."
+],
+[
+"Sensational",
+"After combat: If you won the combat, you may choose a card in your discard pile and shuffle it into your deck.",
+"Sensazionale",
+"Dopo il combattimento: se hai vinto il combattimento, puoi scegliere una carta dai tuoi scarti e rimescolarla nel mazzo."
+],
+[
+"Omega-Level Threat",
+"After combat: If you dealt 2 or more combat damage, your opponent discards 2 random cards.",
+"Minaccia di livello Omega",
+"Dopo il combattimento: se hai inflitto 2 o più danni da combattimento, il tuo avversario scarta 2 carte a caso."
+],
+[
+"Lady Justice",
+"During combat: Discard the top card of your opponent's deck. Increase the value of this card by twice that card's boost value.",
+"Lady Giustizia",
+"Durante il combattimento: scarta la carta in cima al mazzo del tuo avversario. Aumenta il valore di questa carta del doppio del valore di SLANCIO di quella carta."
+],
+[
+"The Defense Rests",
+"After combat: Draw cards equal to the amount of combat damage you took.",
+"La difesa ha concluso",
+"Dopo il combattimento: pesca carte pari ai danni da combattimento che hai subito."
+],
+[
+"Cease and Desist",
+"Immediately: Cancel all effects on your opponent's card. During combat: If you are attacking, the value of this card is 4 instead.",
+"Diffida",
+"Immediatamente: cancella tutti gli effetti sulla carta del tuo avversario. Durante il combattimento: se stai attaccando, il valore di questa carta è 4."
+],
+[
+"Legalese",
+"After combat: If you won the combat, your opponent chooses whether you both draw a card or both discard a card. If you lost the combat, you make the choice instead (see above).",
+"Legalese",
+"Dopo il combattimento: se hai vinto il combattimento, il tuo avversario sceglie se entrambi pescate una carta o entrambi ne scartate una. Se hai perso il combattimento, scegli tu al suo posto (vedi sopra)."
+],
+[
+"Nerve Cluster Strike",
+"Immediately: If She-Hulk is adjacent to the opposing fighter, the opposing fighter may not leave their space this turn.",
+"Colpo al plesso nervoso",
+"Immediatamente: se She-Hulk è adiacente al combattente avversario, il combattente avversario non può lasciare il suo spazio in questo turno."
+],
+[
+"Green Energy",
+"After combat: If you won the combat, deal 1 damage to each fighter adjacent to She-Hulk.",
+"Energia verde",
+"Dopo il combattimento: se hai vinto il combattimento, infliggi 1 danno a ogni combattente adiacente a She-Hulk."
+],
+[
+"Double Jeopardy",
+"Draw 2 cards and recover 2 health.",
+"Doppio rischio",
+"Pesca 2 carte e recupera 2 salute."
+],
+[
+"Jennifer Walters, Esq.",
+"Place She-Hulk in a starting space. Draw 1 card. Gain 1 action.",
+"Jennifer Walters, avvocato",
+"Piazza She-Hulk in uno spazio di partenza. Pesca 1 carta. Ottieni 1 azione."
+],
+[
+"Leap Toward",
+"Move She-Hulk up to 4 spaces. She may move through opposing fighters. Then, if she is adjacent to an opposing fighter, gain 1 action.",
+"Balzo verso",
+"Muovi She-Hulk di un massimo di 4 spazi. Può attraversare i combattenti avversari. Poi, se è adiacente a un combattente avversario, ottieni 1 azione."
+],
+[
+"Voyage Home",
+"During combat: This card's value is +1 for each other VOYAGE card in your discard pile. After combat: Take all other VOYAGE cards from your discard pile and add them to your hand.",
+"Viaggio di ritorno",
+"Durante il combattimento: il valore di questa carta aumenta di 1 per ogni altra carta VIAGGIO nei tuoi scarti. Dopo il combattimento: prendi tutte le altre carte VIAGGIO dai tuoi scarti e aggiungile alla tua mano."
+],
+[
+"Voyage to the Island That Was a Whale",
+"During combat: This card's value is +1 for each other VOYAGE card in your discard pile. After combat: Sinbad recovers 2 health.",
+"Viaggio all'isola che era una balena",
+"Durante il combattimento: il valore di questa carta aumenta di 1 per ogni altra carta VIAGGIO nei tuoi scarti. Dopo il combattimento: Sinbad recupera 2 salute."
+],
+[
+"Voyage to the Valley of the Giant Snakes",
+"During combat: This card's value is +1 for each other VOYAGE card in your discard pile. After combat: Look at your opponent's hand.",
+"Viaggio alla valle dei serpenti giganti",
+"Durante il combattimento: il valore di questa carta aumenta di 1 per ogni altra carta VIAGGIO nei tuoi scarti. Dopo il combattimento: guarda la mano del tuo avversario."
+],
+[
+"Voyage to the Creature With Eyes Like Coals of Fire",
+"During combat: This card's value is +1 for each other VOYAGE card in your discard pile. After combat: Your opponent discards 1 random card.",
+"Viaggio alla creatura dagli occhi di brace",
+"Durante il combattimento: il valore di questa carta aumenta di 1 per ogni altra carta VIAGGIO nei tuoi scarti. Dopo il combattimento: il tuo avversario scarta 1 carta a caso."
+],
+[
+"Voyage to the Cannibals With the Root of Madness",
+"During combat: This card's value is +1 for each other VOYAGE card in your discard pile. After combat: You may move Sinbad up to 2 spaces.",
+"Viaggio dai cannibali con la radice della follia",
+"Durante il combattimento: il valore di questa carta aumenta di 1 per ogni altra carta VIAGGIO nei tuoi scarti. Dopo il combattimento: puoi muovere Sinbad di un massimo di 2 spazi."
+],
+[
+"Voyage to the City of the Man-Eating Apes",
+"During combat: This card's value is +1 for each other VOYAGE card in your discard pile. After combat: Deal 2 damage to the opposing fighter.",
+"Viaggio alla città delle scimmie mangiauomini",
+"Durante il combattimento: il valore di questa carta aumenta di 1 per ogni altra carta VIAGGIO nei tuoi scarti. Dopo il combattimento: infliggi 2 danni al combattente avversario."
+],
+[
+"Voyage to the City of the King of Serendib",
+"During combat: This card's value is +1 for each other VOYAGE card in your discard pile. After combat: Draw 1 card.",
+"Viaggio alla città del re di Serendib",
+"Durante il combattimento: il valore di questa carta aumenta di 1 per ogni altra carta VIAGGIO nei tuoi scarti. Dopo il combattimento: pesca 1 carta."
+],
+[
+"By Fortune and Fate",
+"After combat: Draw 2 cards.",
+"Per fortuna e per destino",
+"Dopo il combattimento: pesca 2 carte."
+],
+[
+"Toil and Danger",
+"After combat: Move Sinbad up to 3 spaces.",
+"Fatica e pericolo",
+"Dopo il combattimento: muovi Sinbad di un massimo di 3 spazi."
+],
+[
+"Exploit",
+"After combat: Draw 1 card.",
+"Impresa",
+"Dopo il combattimento: pesca 1 carta."
+],
+[
+"Leap Away",
+"After combat: If you won the combat, choose one of the fighters in the combat and move them up to 4 spaces.",
+"Balzo via",
+"Dopo il combattimento: se hai vinto il combattimento, scegli uno dei combattenti impegnati e spostalo di un massimo di 4 spazi."
+],
+[
+"Riches Beyond Compare",
+"Draw 3 cards.",
+"Ricchezze senza pari",
+"Pesca 3 carte."
+],
+[
+"The Rush",
+"During combat: If Spike or the opposing fighter is in a space with a shadow token, the value of this card is 5 instead.",
+"L'assalto",
+"Durante il combattimento: se Spike o il combattente avversario è in uno spazio con un segnalino Ombra, il valore di questa carta è 5."
+],
+[
+"Arrogance",
+"During combat: You may discard your hand (even if your hand is empty). If you do, the value of this card is 6 instead.",
+"Arroganza",
+"Durante il combattimento: puoi scartare la tua mano (anche se è vuota). Se lo fai, il valore di questa carta è 6."
+],
+[
+"Bloody Hell!",
+"After combat: Deal 1 damage to the opposing fighter, then deal an additional 1 damage for each space with a shadow token adjacent to them.",
+"Dannazione!",
+"Dopo il combattimento: infliggi 1 danno al combattente avversario, poi infliggi 1 danno in più per ogni spazio con un segnalino Ombra adiacente a lui."
+],
+[
+"Let's Dance",
+"During combat: If Spike or the opposing fighter is in a space with a shadow token, you may BOOST this card.",
+"Balliamo",
+"Durante il combattimento: se Spike o il combattente avversario è in uno spazio con un segnalino Ombra, puoi fare SLANCIO con questa carta."
+],
+[
+"Empathy",
+"After combat: Draw 1 card. If the opposing fighter is in a space with a shadow token, draw 3 cards instead.",
+"Empatia",
+"Dopo il combattimento: pesca 1 carta. Se il combattente avversario è in uno spazio con un segnalino Ombra, pesca invece 3 carte."
+],
+[
+"Always Surprising",
+"During combat: BLIND BOOST this card. If Drusilla's space has a shadow token, double the BOOST value.",
+"Sempre sorprendente",
+"Durante il combattimento: fai SLANCIO alla cieca con questa carta. Se lo spazio di Drusilla ha un segnalino Ombra, raddoppia il valore di SLANCIO."
+],
+[
+"Seek the Shadows",
+"Draw 2 cards. Place a shadow token in Spike's space and each space adjacent to it.",
+"Cerca le ombre",
+"Pesca 2 carte. Piazza un segnalino Ombra nello spazio di Spike e in ogni spazio adiacente."
+],
+[
+"The Sight",
+"Choose an opponent and look at their hand. Choose a card for them to discard. If any of their fighters are in a space with a shadow token, choose 2 cards for them to discard instead.",
+"La Vista",
+"Scegli un avversario e guarda la sua mano. Scegli una carta che deve scartare. Se uno dei suoi combattenti è in uno spazio con un segnalino Ombra, scegli invece 2 carte che deve scartare."
+],
+[
+"Reckless Lunge",
+"After combat: Deal 3 damage to the opposing fighter. Then, take 3 damage.",
+"Affondo avventato",
+"Dopo il combattimento: infliggi 3 danni al combattente avversario. Poi subisci 3 danni."
+],
+[
+"When Dinosaurs Ruled the Earth",
+"During combat: You may BOOST this card. After combat: If you won the combat, draw 1 card, gain 1 action, and take 2 damage.",
+"Quando i dinosauri dominavano la Terra",
+"Durante il combattimento: puoi fare SLANCIO con questa carta. Dopo il combattimento: se hai vinto il combattimento, pesca 1 carta, ottieni 1 azione e subisci 2 danni."
+],
+[
+"15,000 Pounds of Muscle",
+"During combat: Ignore the value of your opponent's card. After combat: Take 2 damage.",
+"7 tonnellate di muscoli",
+"Durante il combattimento: ignora il valore della carta del tuo avversario. Dopo il combattimento: subisci 2 danni."
+],
+[
+"You're Just Making Her Angry",
+"During combat: You may BOOST this card. After combat: If you won the combat, return this card to your hand.",
+"La stai solo facendo arrabbiare",
+"Durante il combattimento: puoi fare SLANCIO con questa carta. Dopo il combattimento: se hai vinto il combattimento, riprendi in mano questa carta."
+],
+[
+"Thrash",
+"During combat: You may BOOST this card. After combat: If you won the combat, deal 1 damage to each opposing fighter in T-Rex's zone.",
+"Scatenarsi",
+"Durante il combattimento: puoi fare SLANCIO con questa carta. Dopo il combattimento: se hai vinto il combattimento, infliggi 1 danno a ogni combattente avversario nella zona del T-Rex."
+],
+[
+"Terrifying Roar",
+"Immediately: Fighters cannot leave their spaces for the rest of the turn.",
+"Ruggito terrificante",
+"Immediatamente: i combattenti non possono lasciare il proprio spazio per il resto del turno."
+],
+[
+"Closer Than She Appears",
+"Move your fighter up to 1 space. Draw 1 card. Gain 1 action. Notes Versions of this card feature the fighter's name instead of \"your fighter\" in the text.",
+"Più vicina di quanto sembri",
+"Muovi il tuo combattente di 1 spazio. Pesca 1 carta. Ottieni 1 azione. Nota: alcune versioni di questa carta riportano il nome del combattente al posto di «il tuo combattente»."
+],
+[
+"65 Million Years of Gut Instinct",
+"Choose a card in your discard pile other than \"65 Million Years of Gut Instinct\" and return it to your hand.",
+"65 milioni di anni di istinto",
+"Scegli una carta dai tuoi scarti diversa da «65 milioni di anni di istinto» e riprendila in mano."
+],
+[
+"Ripples in the Water",
+"Place T-Rex in any space in her zone. Then, each opponent with a fighter adjacent to T-Rex discards 1 random card.",
+"Increspature nell'acqua",
+"Piazza il T-Rex in uno spazio qualsiasi della sua zona. Poi ogni avversario con un combattente adiacente al T-Rex scarta 1 carta a caso."
+],
+[
+"Your Wish is My Command",
+"After combat: If you won the combat, you may discard 2 cards to gain 1 action.",
+"Il tuo desiderio è un ordine",
+"Dopo il combattimento: se hai vinto il combattimento, puoi scartare 2 carte per ottenere 1 azione."
+],
+[
+"Imprisoned Wrath",
+"After combat: You may discard 2 cards to deal 2 damage to an adjacent opposing fighter.",
+"Ira imprigionata",
+"Dopo il combattimento: puoi scartare 2 carte per infliggere 2 danni a un combattente avversario adiacente."
+],
+[
+"I Am Freed",
+"After combat: Place the Genie in any empty space. Then, deal 1 damage to each adjacent fighter.",
+"Sono libero",
+"Dopo il combattimento: piazza il Genio in uno spazio vuoto qualsiasi. Poi infliggi 1 danno a ogni combattente adiacente."
+],
+[
+"Careful What You Wish For",
+"After combat: If you lost the combat, deal 1 damage to an adjacent opposing fighter.",
+"Attento a cosa desideri",
+"Dopo il combattimento: se hai perso il combattimento, infliggi 1 danno a un combattente avversario adiacente."
+],
+[
+"Prisoner's Torment",
+"After combat: Draw cards equal to the amount of combat damage you took.",
+"Tormento del prigioniero",
+"Dopo il combattimento: pesca carte pari ai danni da combattimento che hai subito."
+],
+[
+"Back In The Lamp",
+"Immediately: The Genie recovers 4 health.",
+"Di nuovo nella lampada",
+"Immediatamente: il Genio recupera 4 salute."
+],
+[
+"Wishing For More Wishes",
+"After combat: Your opponent draws 1 card. Draw 3 cards.",
+"Desiderare più desideri",
+"Dopo il combattimento: il tuo avversario pesca 1 carta. Pesca 3 carte."
+],
+[
+"This is No Parlor Trick",
+"During combat: The value of your opponent's card is equal to its BOOST value.",
+"Non è un trucco da salotto",
+"Durante il combattimento: il valore della carta del tuo avversario è pari al suo valore di SLANCIO."
+],
+[
+"I've Made Sultans Out of Less",
+"After combat: Look at your opponent's hand and choose a card for them to discard.",
+"Di meno ho fatto dei sultani",
+"Dopo il combattimento: guarda la mano del tuo avversario e scegli una carta che deve scartare."
+],
+[
+"I Grant You Death",
+"After combat: You may deal 1 damage to an adjacent fighter.",
+"Ti concedo la morte",
+"Dopo il combattimento: puoi infliggere 1 danno a un combattente adiacente."
+],
+[
+"Three Wishes",
+"Gain 1 action and choose one effect: - draw 5 cards - for the rest of your turn, your cards' values are 4 and cannot be changed - each opponent discards 2 cards",
+"Tre desideri",
+"Ottieni 1 azione e scegli un effetto: - pesca 5 carte - per il resto del tuo turno i valori delle tue carte sono 4 e non possono essere modificati - ogni avversario scarta 2 carte."
+],
+[
+"Flayed Alive",
+"During combat: (DARK) BLIND BOOST this attack.",
+"Scuoiato vivo",
+"Durante il combattimento: (OSCURA) fai SLANCIO alla cieca con questo attacco."
+],
+[
+"When Good Magic Fails",
+"After combat: (DARK) Move Willow to any space in her zone. Discard the top card of your deck.",
+"Quando la buona magia fallisce",
+"Dopo il combattimento: (OSCURA) muovi Willow in uno spazio qualsiasi della sua zona. Scarta la carta in cima al tuo mazzo."
+],
+[
+"Rending Shot",
+"After combat: Move the opposing fighter up to 3 spaces.",
+"Colpo lacerante",
+"Dopo il combattimento: muovi il combattente avversario di un massimo di 3 spazi."
+],
+[
+"Meditation",
+"After combat: (DARK) Become Willow.",
+"Meditazione",
+"Dopo il combattimento: (OSCURA) torna Willow."
+],
+[
+"Black Magic",
+"During combat: (DARK) BLIND BOOST this card.",
+"Magia nera",
+"Durante il combattimento: (OSCURA) fai SLANCIO alla cieca con questa carta."
+],
+[
+"Knowledge of the Craft",
+"After combat: If you won the combat, choose a card in your discard pile and add it to your hand.",
+"Conoscenza dell'arte",
+"Dopo il combattimento: se hai vinto il combattimento, scegli una carta dai tuoi scarti e aggiungila alla tua mano."
+],
+[
+"Revoke",
+"Immediately: Cancel any abilities on your opponent's card. Notes Even though the card text says abilities, the intention is for this card to cancel effects; this card was created before the wording was standardized.",
+"Revoca",
+"Immediatamente: cancella tutte le abilità sulla carta del tuo avversario. Nota: anche se il testo dice «abilità», l'intenzione è che la carta cancelli gli effetti; fu creata prima che la formulazione fosse uniformata."
+],
+[
+"Hacker",
+"After combat: Look at the top card of your deck, then choose to put it on the top of your deck or the bottom of your deck.",
+"Hacker",
+"Dopo il combattimento: guarda la carta in cima al tuo mazzo, poi scegli se rimetterla in cima o in fondo al mazzo."
+],
+[
+"Love and Loss",
+"Draw 2 cards. (DARK) Discard the top 2 cards of your deck. Deal 3 damage to a sidekick in your zone (even if it's your own).",
+"Amore e perdita",
+"Pesca 2 carte. (OSCURA) scarta le prime 2 carte del tuo mazzo. Infliggi 3 danni a un gregario nella tua zona (anche se è tuo)."
+],
+[
+"Resurrect",
+"Choose a friendly fighter who has been defeated. Place that fighter in any space in Willow's zone and set their health to 3.",
+"Resuscita",
+"Scegli un combattente alleato che è stato sconfitto. Piazzalo in uno spazio qualsiasi della zona di Willow e porta la sua salute a 3."
+],
+[
+"Bionic Arm",
+"During combat: If Winter Soldier is adjacent to the opposing fighter, the value of this card is 6 instead. After combat: {RED ROOM} Your opponent moves each of their fighters up to 5 spaces.",
+"Braccio bionico",
+"Durante il combattimento: se Winter Soldier è adiacente al combattente avversario, il valore di questa carta è 6. Dopo il combattimento: {STANZA ROSSA} il tuo avversario muove ciascuno dei suoi combattenti di un massimo di 5 spazi."
+],
+[
+"Marksman",
+"During combat: Add +1 to this card's value for each space between you and the opposing fighter along the shortest path.",
+"Tiratore scelto",
+"Durante il combattimento: aggiungi +1 al valore di questa carta per ogni spazio tra te e il combattente avversario lungo il percorso più breve."
+],
+[
+"Programmed to Kill",
+"After combat: {RED ROOM} If you won the combat, take 2 damage.",
+"Programmato per uccidere",
+"Dopo il combattimento: {STANZA ROSSA} se hai vinto il combattimento, subisci 2 danni."
+],
+[
+"Without Remorse",
+"After combat: {RED ROOM} Your opponent may draw 1 card.",
+"Senza rimorso",
+"Dopo il combattimento: {STANZA ROSSA} il tuo avversario può pescare 1 carta."
+],
+[
+"Complete the Mission",
+"During combat: You may BOOST this card. After combat: Deal damage to the opposing fighter equal to the amount of combat damage you took.",
+"Completa la missione",
+"Durante il combattimento: puoi fare SLANCIO con questa carta. Dopo il combattimento: infliggi al combattente avversario danni pari ai danni da combattimento che hai subito."
+],
+[
+"Reflex Memories",
+"After combat: {RED ROOM} Discard 2 random cards, then draw 2 cards",
+"Ricordi riflessi",
+"Dopo il combattimento: {STANZA ROSSA} scarta 2 carte a caso, poi pesca 2 carte."
+],
+[
+"Reprogram",
+"After combat: Choose 3 cards in your discard pile and shuffle them into your deck.",
+"Riprogramma",
+"Dopo il combattimento: scegli 3 carte dai tuoi scarti e rimescolale nel mazzo."
+],
+[
+"Born in the Barracks",
+"After combat: If you won the combat, Winter Soldier recovers 2 health.",
+"Nato in caserma",
+"Dopo il combattimento: se hai vinto il combattimento, Winter Soldier recupera 2 salute."
+],
+[
+"A Boy Named Bucky",
+"Ignore any {RED ROOM} effects on your cards for the rest of your turn. Gain 1 action.",
+"Un ragazzo di nome Bucky",
+"Ignora tutti gli effetti {STANZA ROSSA} sulle tue carte per il resto del turno. Ottieni 1 azione."
+],
+[
+"Manipulation",
+"Draw until you have 5 cards in your hand. {RED ROOM} Each opponent may draw until they have 5 cards in their hand.",
+"Manipolazione",
+"Pesca fino ad avere 5 carte in mano. {STANZA ROSSA} ogni avversario può pescare fino ad avere 5 carte in mano."
+]
+]
