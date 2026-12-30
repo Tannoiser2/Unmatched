@@ -2,7 +2,7 @@
 
 Generato da `strumenti/copertura.py`. «Carte»: carte del mazzo con un testo, di cui il motore applica gli effetti da solo (le altre contano solo i valori). «Abilità»: automatica, parziale (una parte resta solo testo) o solo testo.
 
-Totali: abilità automatiche 24, parziali 7, solo testo 32. Carte con testo applicato in automatico: 729 su 1844 (copie nei mazzi).
+Totali: abilità automatiche 24, parziali 7, solo testo 32. Carte con testo applicato in automatico: 734 su 1844 (copie nei mazzi).
 
 | Combattente | Set | Carte | Abilità |
 |---|---|---|---|
@@ -28,7 +28,7 @@ Totali: abilità automatiche 24, parziali 7, solo testo 32. Carte con testo appl
 | Corvo, Maestro di Lama | base | 30 su 30 | Slancio: completa |
 | Dama Vesper, Arciera delle Brume | base | 27 su 30 | Occhio di falco: completa |
 | Daredevil | TTS | 9 su 22 | Senso radar: testo |
-| Doctor Strange | TTS | 2 su 30 | Patto oscuro: testo |
+| Doctor Strange | TTS | 4 su 30 | Patto oscuro: testo |
 | Dottor Malachia, l'Alchimista | base | 27 su 30 | Esperimento: completa |
 | Dr. Ellie Sattler | TTS | 12 su 30 | Intuizione: testo |
 | Dr. Jill Trent | TTS | 13 su 30 | Gadgetologia: testo |
@@ -40,7 +40,7 @@ Totali: abilità automatiche 24, parziali 7, solo testo 32. Carte con testo appl
 | Golden Bat | TTS | 26 su 26 | Il primo supereroe: completa |
 | Hamlet | TTS | 0 su 0 | nessuna registrata |
 | Harry Houdini | TTS | 0 su 30 | Grande fuga: testo |
-| Il Genio | TTS | 8 su 30 | Potere infinito: completa |
+| Il Genio | TTS | 11 su 30 | Potere infinito: completa |
 | Il Monaco Senzanome | base | 30 su 30 | Mente quieta: completa |
 | Invasore Marziano | TTS | 0 su 30 | Terrore dall'alto: testo; Ondate d'invasione: testo |
 | Jekyll & Hyde | TTS | 5 su 30 | La doppia natura: parziale |

@@ -101,6 +101,7 @@ def frasi(s, q, tipo, prima, icona=""):
     m = re.fullmatch(r"The opposing fighter takes (\w+) damage", s)
     if m and num(m.group(1)): return mk("danno", n=num(m.group(1)), a="avv")
     if s == "Shuffle your hand into your deck": return mk("mano_nel_mazzo")
+    if s == "Change size": return mk("postura", a="ciclo", fra=["grande", "piccola"])
     LOOK = r"(?:Choose an opponent and l|L)ook at (?:your opponent's|their) hand"
     DISC = r"(?:1|a|one) card (?:in their hand )?for them to discard"
     if re.fullmatch(LOOK, s): return mk("guarda_mano")

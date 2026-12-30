@@ -5138,15 +5138,27 @@
    "slancio": 4,
    "chi": "eroe",
    "testo": "Dopo il combattimento: cambia taglia.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "postura",
+     "a": "ciclo",
+     "fra": [
+      "grande",
+      "piccola"
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_alice_03",
    "testo_en": "After combat: Change size.",
-   "nome_en": "O Frabjous Day!"
+   "nome_en": "O Frabjous Day!",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_alice_04": {
    "nome": "L'altro lato del fungo",
@@ -5155,15 +5167,33 @@
    "slancio": 4,
    "chi": "eroe",
    "testo": "Dopo il combattimento: muovi Alice di un massimo di 3 spazi. Cambia taglia.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 3,
+     "a": "io"
+    },
+    {
+     "quando": "dopo",
+     "op": "postura",
+     "a": "ciclo",
+     "fra": [
+      "grande",
+      "piccola"
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_alice_04",
    "testo_en": "After combat: Move Alice up to 3 spaces. Change size.",
-   "nome_en": "The Other Side of the Mushroom"
+   "nome_en": "The Other Side of the Mushroom",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_alice_05": {
    "nome": "Lo specchio",
@@ -5327,15 +5357,33 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Dopo il combattimento: muovi ciascuno dei tuoi combattenti di un massimo di 2 spazi. Cambia taglia.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "alleati"
+    },
+    {
+     "quando": "dopo",
+     "op": "postura",
+     "a": "ciclo",
+     "fra": [
+      "grande",
+      "piccola"
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_alice_11",
    "testo_en": "After combat: Move each of your fighters up to 2 spaces. Change size.",
-   "nome_en": "Mad as a Hatter"
+   "nome_en": "Mad as a Hatter",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_alice_12": {
    "nome": "Sono in ritardo, sono in ritardo",
@@ -5344,15 +5392,33 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Dopo il combattimento: muovi Alice di un massimo di 5 spazi. Cambia taglia.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 5,
+     "a": "io"
+    },
+    {
+     "quando": "dopo",
+     "op": "postura",
+     "a": "ciclo",
+     "fra": [
+      "grande",
+      "piccola"
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_alice_12",
    "testo_en": "After combat: Move Alice up to 5 spaces. Change size.",
-   "nome_en": "I'm Late, I'm Late"
+   "nome_en": "I'm Late, I'm Late",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_alice_13": {
    "nome": "Mangiami",
@@ -5361,15 +5427,33 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Muovi Alice di un massimo di 3 spazi. Cambia taglia.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "muovi",
+     "n": 3,
+     "a": "io"
+    },
+    {
+     "quando": "gioco",
+     "op": "postura",
+     "a": "ciclo",
+     "fra": [
+      "grande",
+      "piccola"
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_alice_13",
    "testo_en": "Move Alice up to 3 spaces. Change size.",
-   "nome_en": "Eat Me"
+   "nome_en": "Eat Me",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_alice_14": {
    "nome": "Bevimi",
@@ -5378,15 +5462,32 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Pesca 2 carte. Cambia taglia.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 2
+    },
+    {
+     "quando": "gioco",
+     "op": "postura",
+     "a": "ciclo",
+     "fra": [
+      "grande",
+      "piccola"
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_alice_14",
    "testo_en": "Draw 2 cards. Change size.",
-   "nome_en": "Drink Me"
+   "nome_en": "Drink Me",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_angel_00": {
    "nome": "Cinque su cinque",

@@ -224,5 +224,11 @@ func _init() -> void:
 	m._avanza(s)
 	controlla("confronto: danno solo se il mio BOOST è maggiore", (int(m._eroe(s, 1)["pv"]) == d0 - 3) == (mio_b > suo_b))
 
+	# Alice: «Cambia taglia» alterna grande e piccola
+	s = partita(T + "alice", T + "golden_bat", 7)
+	controlla("Alice comincia grande", str(s["giocatori"][0]["postura"]) == "grande")
+	m._op(s, {"op": "postura", "a": "ciclo", "fra": ["grande", "piccola"]}, {"g": 0, "p": 0})
+	controlla("cambia taglia: piccola", str(s["giocatori"][0]["postura"]) == "piccola")
+
 	print("== prove delle abilità: %d fatte, %d fallite ==" % [fatte, fallite])
 	quit(1 if fallite > 0 else 0)
