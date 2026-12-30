@@ -29,6 +29,8 @@ var anteprima: Control
 var scena_carte: Control      # carte del combattimento in mezzo al tavolo
 var _carte_comb := []
 var _fine_mostrata := false
+var registro: Array = []       # ogni mossa applicata, per il log della partita
+var _ripresa := false          # partita ripresa da un salvataggio: il log è incompleto
 var filtro_tutorial: Callable  # (opzione) -> bool: quali scelte sono permesse nel tutorial
 var dopo_mossa: Callable       # chiamata dopo ogni mossa (tutorial, rete)
 var rete = null
@@ -42,6 +44,7 @@ func avvia(config: Dictionary, stato: Dictionary = {}, extra: Dictionary = {}) -
 	cfg = config
 	opzioni_extra = extra
 	s = stato if not stato.is_empty() else m.nuova_partita(cfg)
+	_ripresa = not stato.is_empty()
 	visto_nd = int(s["nd"])
 	_costruisci()
 	mappa.imposta(m, s)
@@ -331,10 +334,18 @@ func mossa_remota(g: int, seq: int, indice: int) -> bool:
 func _applica(i: int) -> bool:
 	if occupato or i < 0 or i >= m.opzioni(s).size():
 		return false
-	ultima = m.opzioni(s)[i].duplicate()
+	var opz_ora = m.opzioni(s)
+	ultima = opz_ora[i].duplicate()
 	ultima["_g"] = int(s["attesa"]["g"])
+	var voce = {"seq": int(s["seq"]), "turno": int(s["turno"]["n"]), "g": int(s["attesa"]["g"]), "tipo": str(s["attesa"]["tipo"]),
+		"i": i, "n": opz_ora.size(), "scelta": opz_ora[i].duplicate(true), "pv": [], "mano": []}
+	for pe in s["pedine"]:
+		voce["pv"].append(int(pe["pv"]))
+	for gg in s["giocatori"]:
+		voce["mano"].append(gg["mano"].size())
 	if not m.applica(s, i):
 		return false
+	registro.append(voce)
 	_aggiorna()
 	return true
 
@@ -640,10 +651,36 @@ func salva_automatico() -> void:
 		Gioco.salva_partita(str(opzioni_extra["salva"]), {"cfg": cfg, "stato": s, "titolo": _titolo_partita(), "stanza": str(opzioni_extra.get("stanza", ""))})
 
 
+## Il log della partita: configurazione, ogni mossa con le alternative e l'esito. Con lo stesso seme si può rigiocare identica.
+func log_partita() -> Dictionary:
+	var danni = []
+	for d in s["stat"]["danni"]:
+		danni.append(int(d))
+	return {"gioco": "Unmatched", "formato": 1, "quando": Time.get_datetime_string_from_system(true, true),
+		"completo": not _ripresa, "cfg": cfg.duplicate(true), "mosse": registro,
+		"esito": {"vincitore": int(s["vincitore"]), "fine": str(s["fine"]), "turni": int(s["turno"]["n"]), "danni": danni}}
+
+
+func _scarica_log() -> String:
+	var nome = "unmatched_log_%s" % Time.get_datetime_string_from_system(true, false).replace(":", "-").replace("T", "_")
+	var testo = JSON.stringify(log_partita())
+	Contenuti.scrivi_json("user://log/%s.json" % nome, log_partita())
+	if OS.has_feature("web"):
+		JavaScriptBridge.download_buffer(testo.to_utf8_buffer(), "%s.json" % nome, "application/json")
+		return "Log scaricato: %s.json" % nome
+	return "Log salvato in %s" % ProjectSettings.globalize_path("user://log/%s.json" % nome)
+
+
 func _mostra_fine() -> void:
 	if _fine_mostrata:
 		return
 	_fine_mostrata = true
+	# per le prove: `-- logfile=/percorso.json` salva subito il log a fine partita
+	for a in OS.get_cmdline_user_args():
+		if str(a).begins_with("logfile="):
+			var f = FileAccess.open(str(a).substr(8), FileAccess.WRITE)
+			if f:
+				f.store_string(JSON.stringify(log_partita()))
 	_carte_comb = []
 	scena_carte.queue_redraw()
 	_pulsanti([])
@@ -689,7 +726,15 @@ func _mostra_fine() -> void:
 			t2.uscita.connect(func(): uscita.emit())
 			t2.avvia(c2, {}, opzioni_extra)
 			visible = false))
+	var esito_log = Gioco.etichetta("", 18, Gioco.PERGAMENA_SCURA, 460)
+	esito_log.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	var hb2 = HBoxContainer.new()
+	hb2.alignment = BoxContainer.ALIGNMENT_CENTER
+	hb2.add_theme_constant_override("separation", 16)
+	hb2.add_child(Gioco.pulsante("Scarica il log della partita", func(): esito_log.text = _scarica_log(), 20))
 	hb.add_child(Gioco.pulsante("Torna al menu", func(): uscita.emit()))
+	v.add_child(hb2)
+	v.add_child(esito_log)
 
 
 # ───────────────────────── plancia di un giocatore ─────────────────────────

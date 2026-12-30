@@ -4,10 +4,12 @@ extends Control
 
 signal vai(nome, dati)
 
-const TIPI := ["Umano", "IA Principiante", "IA Intermedia", "IA Esperta", "IA Maestra"]
+const TIPI := ["Umano", "IA Principiante", "IA Intermedia", "IA Esperta", "IA Maestra", "Nessuno"]
+const NESSUNO := 5
 
 var modo := "rapida"
-var posti: Array = []          # {tipo: 0..4, comb: id, nome}
+var posti: Array = []          # {tipo: 0 umano, 1..4 IA, 5 nessuno; comb: id, nome}
+var avviso: Label
 var attivo := 0
 var squadre := false
 var mappa_id := ""
@@ -47,13 +49,21 @@ func _ready() -> void:
 	t.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	testa.add_child(t)
 	testa.add_child(Gioco.pulsante("Comincia il duello", _comincia, 22))
-	var corpo = HBoxContainer.new()
+	var corpo = BoxContainer.new()
 	corpo.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	corpo.add_theme_constant_override("separation", 14)
 	v.add_child(corpo)
 	var sin_ = PanelContainer.new()
 	sin_.custom_minimum_size.x = 430
 	corpo.add_child(sin_)
+	# su schermi verticali (iPad, telefono) i due pannelli vanno uno sopra l'altro
+	var disponi = func():
+		var vert = size.x < size.y
+		corpo.vertical = vert
+		sin_.custom_minimum_size.x = 0 if vert else 430
+		sin_.size_flags_vertical = Control.SIZE_SHRINK_BEGIN if vert else Control.SIZE_FILL
+	resized.connect(disponi)
+	disponi.call_deferred()
 	var vs = VBoxContainer.new()
 	vs.add_theme_constant_override("separation", 8)
 	sin_.add_child(vs)
@@ -74,6 +84,11 @@ func _ready() -> void:
 				posti.pop_back()
 				attivo = min(attivo, posti.size() - 1)
 				_rifai(), 18))
+		hb.add_child(Gioco.pulsante("Solo IA", func():
+			for q in posti:
+				if int(q["tipo"]) == 0:
+					q["tipo"] = 2
+			_rifai(), 18))
 		var bs = Gioco.pulsante("Squadre: no", func(): pass, 18)
 		bs.pressed.connect(func():
 			squadre = not squadre
@@ -84,6 +99,11 @@ func _ready() -> void:
 					posti.append({"tipo": 2, "comb": ids2[posti.size() % ids2.size()], "nome": ""})
 			_rifai())
 		vs.add_child(bs)
+	var hc = HBoxContainer.new()
+	hc.add_theme_constant_override("separation", 8)
+	vs.add_child(hc)
+	hc.add_child(Gioco.pulsante("Combattente precedente", func(): _cambia_comb(-1), 17))
+	hc.add_child(Gioco.pulsante("Combattente successivo", func(): _cambia_comb(1), 17))
 	var spazio = Control.new()
 	spazio.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	vs.add_child(spazio)
@@ -98,6 +118,7 @@ func _ready() -> void:
 	vs.add_child(riga_mappa)
 	var des = PanelContainer.new()
 	des.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	des.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	corpo.add_child(des)
 	var vd = VBoxContainer.new()
 	vd.add_theme_constant_override("separation", 6)
@@ -110,10 +131,20 @@ func _ready() -> void:
 	scheda = Control.new()
 	scheda.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	scheda.clip_contents = true
+	scheda.custom_minimum_size.y = 420
 	scheda.draw.connect(_disegna_scheda)
 	vd.add_child(scheda)
 	_rifai()
 	_cambia_mappa(0)
+
+
+## Scorre i combattenti, in ordine alfabetico, per il posto selezionato.
+func _cambia_comb(d: int) -> void:
+	var ids = Gioco.cat["combattenti"].keys()
+	ids.sort_custom(func(a, b): return str(Gioco.cat["combattenti"][a]["nome"]).naturalnocasecmp_to(str(Gioco.cat["combattenti"][b]["nome"])) < 0)
+	var i = ids.find(posti[attivo]["comb"])
+	posti[attivo]["comb"] = ids[(i + d + ids.size()) % ids.size()]
+	_rifai()
 
 
 func _cambia_mappa(d: int) -> void:
@@ -129,9 +160,12 @@ func _rifai() -> void:
 		c.queue_free()
 	for i in posti.size():
 		var p = posti[i]
+		var blocco = VBoxContainer.new()
+		blocco.add_theme_constant_override("separation", 4)
+		col_posti.add_child(blocco)
 		var riga = HBoxContainer.new()
 		riga.add_theme_constant_override("separation", 8)
-		col_posti.add_child(riga)
+		blocco.add_child(riga)
 		var def = Gioco.cat["combattenti"][p["comb"]]
 		var sq = (i % 2) if squadre else i
 		var b = Button.new()
@@ -156,8 +190,26 @@ func _rifai() -> void:
 			for k in TIPI.size():
 				ob.add_item(TIPI[k], k)
 			ob.select(int(p["tipo"]))
-			ob.item_selected.connect(func(k): p["tipo"] = k)
+			ob.item_selected.connect(func(k):
+				p["tipo"] = k
+				_rifai())
 			riga.add_child(ob)
+		if not remoto_fisso and int(p["tipo"]) != NESSUNO:
+			var nome = LineEdit.new()
+			nome.custom_minimum_size = Vector2(300, 38)
+			nome.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+			nome.add_theme_font_size_override("font_size", 18)
+			nome.placeholder_text = "Nome del posto %d (se vuoto: %s)" % [i + 1, str(def["eroe"]["nome"])]
+			nome.text = str(p.get("nome", ""))
+			nome.max_length = 24
+			nome.text_changed.connect(func(t): p["nome"] = t)
+			blocco.add_child(nome)
+	var attivi = posti.filter(func(q): return int(q["tipo"]) != NESSUNO).size()
+	var umani = posti.filter(func(q): return int(q["tipo"]) == 0).size()
+	avviso = Gioco.a_capo(Gioco.etichetta("", 18, Color("#e8a070")), 400)
+	avviso.text = "Servono almeno due combattenti in gioco." if attivi < 2 else ("Solo IA: tu guardi il duello." if umani == 0 else "")
+	if attivi < 2 or umani == 0:
+		col_posti.add_child(avviso)
 	griglia.queue_redraw()
 	scheda.queue_redraw()
 
@@ -286,23 +338,29 @@ static func _copertura_carte(def: Dictionary) -> String:
 func configurazione() -> Dictionary:
 	var cfg = {"mappa": mappa_id, "seme": randi(), "giocatori": []}
 	var conta = {}
+	var k_att = -1
 	for i in posti.size():
 		var p = posti[i]
+		if int(p["tipo"]) == NESSUNO:
+			continue
+		k_att += 1
 		var def = Gioco.cat["combattenti"][p["comb"]]
 		var corto = str(def["eroe"]["nome"])
 		conta[corto] = int(conta.get(corto, 0)) + 1
 		var nome = str(p.get("nome", ""))
 		var tipo = int(p["tipo"])
 		if nome == "":
-			nome = (str(Gioco.imp["nome"]) if posti.filter(func(q): return int(q["tipo"]) == 0).size() == 1 else "Giocatore %d" % (i + 1)) if tipo == 0 else corto
+			nome = (str(Gioco.imp["nome"]) if posti.filter(func(q): return int(q["tipo"]) == 0).size() == 1 else "Giocatore %d" % (k_att + 1)) if tipo == 0 else corto
 		if int(conta[corto]) > 1 and tipo != 0:
 			nome += " %d" % int(conta[corto])
 		cfg["giocatori"].append({"combattente": p["comb"], "nome": nome, "tipo": str(p.get("tipo_posto", "umano" if tipo == 0 else "bot")),
-			"bot": tipo - 1, "squadra": (i % 2) if squadre else i})
+			"bot": tipo - 1, "squadra": (k_att % 2) if squadre else k_att})
 	return cfg
 
 
 func _comincia() -> void:
+	if posti.filter(func(q): return int(q["tipo"]) != NESSUNO).size() < 2:
+		return
 	if su_conferma.is_valid():
 		su_conferma.call(configurazione())
 		return
