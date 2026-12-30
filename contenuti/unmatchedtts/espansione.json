@@ -16956,9 +16956,23 @@
    "abilita": [
     {
      "nome": "Elastica",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "All'inizio del tuo turno puoi muovere Ms. Marvel di 1 spazio. Può attaccare bersagli a 2 spazi di distanza, ignorando le zone."
+     "quando": "inizio_turno",
+     "fai": [
+      {
+       "op": "facoltativo",
+       "msg": "Muovere Ms. Marvel di 1 spazio?",
+       "fai": [
+        {
+         "op": "muovi",
+         "n": 1,
+         "a": "io"
+        }
+       ]
+      }
+     ],
+     "testo": "All'inizio del tuo turno puoi muovere Ms. Marvel di 1 spazio. Può attaccare bersagli a 2 spazi di distanza, ignorando le zone.",
+     "auto": "completa",
+     "portata": 2
     }
    ],
    "mazzo": [
@@ -18675,7 +18689,9 @@
      "nome": "Passo da Cacciatrice",
      "quando": "passiva",
      "fai": [],
-     "testo": "Buffy può muoversi attraverso gli spazi con combattenti avversari, anche quando è mossa da effetti."
+     "testo": "Buffy può muoversi attraverso gli spazi con combattenti avversari, anche quando è mossa da effetti.",
+     "auto": "completa",
+     "attraversa": true
     }
    ],
    "mazzo": [
@@ -18759,9 +18775,41 @@
    "abilita": [
     {
      "nome": "La doppia natura",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Inizia la partita come Dr. Jekyll. All'inizio del tuo turno puoi trasformarti in Dr. Jekyll o Mr. Hyde. Mentre sei Mr. Hyde: dopo la tua Manovra, subisci 1 danno."
+     "quando": "inizio_turno",
+     "fai": [
+      {
+       "op": "facoltativo",
+       "msg": "Trasformarsi (Jekyll / Hyde)?",
+       "fai": [
+        {
+         "op": "postura",
+         "a": "ciclo",
+         "fra": [
+          "jekyll",
+          "hyde"
+         ]
+        }
+       ]
+      }
+     ],
+     "testo": "Inizia la partita come Dr. Jekyll. All'inizio del tuo turno puoi trasformarti in Dr. Jekyll o Mr. Hyde. Mentre sei Mr. Hyde: dopo la tua Manovra, subisci 1 danno.",
+     "auto": "parziale",
+     "extra": [
+      {
+       "quando": "dopo_manovra",
+       "se": {
+        "io_tipo": "eroe",
+        "postura": "hyde"
+       },
+       "fai": [
+        {
+         "op": "danno",
+         "n": 1,
+         "a": "io"
+        }
+       ]
+      }
+     ]
     }
    ],
    "mazzo": [
@@ -18821,7 +18869,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_it": true
+   "carte_it": true,
+   "postura_iniziale": "jekyll"
   },
   "unmatchedt_dracula": {
    "nome": "Dracula",
@@ -19823,9 +19872,34 @@
    "abilita": [
     {
      "nome": "Grande e piccola",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Quando piazzi Alice, scegli se comincia la partita GRANDE o PICCOLA. Se è GRANDE, +2 al valore delle sue carte attacco. Se è PICCOLA, +1 al valore delle sue carte difesa."
+     "quando": "attacca",
+     "fai": [
+      {
+       "op": "valore",
+       "n": 2
+      }
+     ],
+     "testo": "Quando piazzi Alice, scegli se comincia la partita GRANDE o PICCOLA. Se è GRANDE, +2 al valore delle sue carte attacco. Se è PICCOLA, +1 al valore delle sue carte difesa.",
+     "auto": "parziale",
+     "se": {
+      "io_tipo": "eroe",
+      "postura": "grande"
+     },
+     "extra": [
+      {
+       "quando": "difende",
+       "se": {
+        "io_tipo": "eroe",
+        "postura": "piccola"
+       },
+       "fai": [
+        {
+         "op": "valore",
+         "n": 1
+        }
+       ]
+      }
+     ]
     }
    ],
    "mazzo": [
@@ -19893,7 +19967,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "postura_iniziale": "grande"
   },
   "unmatchedt_martian_invader": {
    "nome": "Invasore Marziano",
@@ -20104,6 +20179,7 @@
       }
      ],
      "testo": "Comincia la partita con la postura Vola come una farfalla. Dopo che attacchi, se hai vinto il combattimento, cambia postura. VOLA COME UNA FARFALLA: puoi attaccare da 2 spazi di distanza. PUNGI COME UN'APE: +2 ai tuoi attacchi.",
+     "auto": "completa",
      "se": {
       "io_tipo": "eroe",
       "postura": "ape"
@@ -20127,8 +20203,7 @@
         }
        ]
       }
-     ],
-     "auto": "completa"
+     ]
     }
    ],
    "mazzo": [
@@ -20312,6 +20387,7 @@
       }
      ],
      "testo": "All'inizio del tuo turno Moon Knight si muove fino a 2 spazi. Khonshu aggiunge +2 al valore dei suoi attacchi e non subisce danni se non da combattimento; Mr. Knight aggiunge +1 a tutte le sue difese. Alla fine del tuo turno passi alla identità successiva: Moon Knight, Khonshu, Mr. Knight.",
+     "auto": "parziale",
      "extra": [
       {
        "quando": "attacca",
@@ -20353,8 +20429,7 @@
         }
        ]
       }
-     ],
-     "auto": "parziale"
+     ]
     }
    ],
    "mazzo": [

@@ -292,6 +292,11 @@ func raggiungibili(s: Dictionary, pid: int, passi: int, per_g: int = -1) -> Arra
 	var visti = {p["nodo"]: 0}
 	var coda = [p["nodo"]]
 	var out = []
+	var attraversa = false  # alcuni eroi (Buffy) passano attraverso i nemici
+	if p["tipo"] == "eroe" and int(p["g"]) >= 0:
+		for ab in def_comb(s, int(p["g"])).get("abilita", []):
+			if bool(ab.get("attraversa", false)):
+				attraversa = true
 	while not coda.is_empty():
 		var n = coda.pop_front()
 		if int(visti[n]) >= passi:
@@ -300,7 +305,7 @@ func raggiungibili(s: Dictionary, pid: int, passi: int, per_g: int = -1) -> Arra
 			if visti.has(v):
 				continue
 			var o = occupante(s, v)
-			if o >= 0 and o != pid and nemici(s, int(p["g"]), int(s["pedine"][o]["g"])) and per_g < 0:
+			if o >= 0 and o != pid and nemici(s, int(p["g"]), int(s["pedine"][o]["g"])) and per_g < 0 and not attraversa:
 				continue
 			if o >= 0 and per_g >= 0:
 				continue

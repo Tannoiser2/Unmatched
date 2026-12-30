@@ -134,5 +134,44 @@ func _init() -> void:
 	m._op(s, {"op": "postura", "a": "ciclo", "fra": ["farfalla", "ape"]}, {"g": 0, "p": 0})
 	controlla("e torna a farfalla", str(s["giocatori"][0]["postura"]) == "farfalla")
 
+	# Ms. Marvel: attacca da 2 spazi, sempre
+	s = partita(T + "ms_marvel", T + "spider_man", 4)
+	var mm = m._eroe(s, 0)
+	var nm = m._eroe(s, 1)
+	var c2 = []
+	for n1 in m.mappa(s)["nodi"]:
+		for n2 in m.mappa(s)["nodi"]:
+			if m.distanza(s, n1, n2) == 2 and c2.is_empty():
+				c2 = [n1, n2]
+	if not c2.is_empty():
+		for p in s["pedine"]:
+			if str(p["nodo"]) in c2:
+				p["nodo"] = "x_" + str(p["id"])
+		mm["nodo"] = c2[0]
+		nm["nodo"] = c2[1]
+		controlla("Ms. Marvel attacca da 2 spazi", m.puo_attaccare(s, mm, nm))
+	# Buffy: passa attraverso i nemici, un altro eroe no
+	for chi in ["buffy", "spider_man"]:
+		s = partita(T + chi, T + "golden_bat", 4)
+		var e0 = m._eroe(s, 0)
+		var e1 = m._eroe(s, 1)
+		var terna = []
+		for n1 in m.mappa(s)["nodi"]:
+			for n2 in m.vicini(s, n1):
+				for n3 in m.vicini(s, n2):
+					if n3 != n1 and terna.is_empty() and n3 not in m.vicini(s, n1):
+						terna = [n1, n2, n3]
+		if not terna.is_empty():
+			for p in s["pedine"]:
+				if str(p["nodo"]) in terna:
+					p["nodo"] = "x_" + str(p["id"])
+			e0["nodo"] = terna[0]
+			e1["nodo"] = terna[1]
+			var arr = m.raggiungibili(s, int(e0["id"]), 2)
+			if chi == "buffy":
+				controlla("Buffy passa attraverso il nemico", terna[2] in arr)
+			else:
+				controlla("un altro eroe non passa attraverso il nemico", not (terna[2] in arr))
+
 	print("== prove delle abilità: %d fatte, %d fallite ==" % [fatte, fallite])
 	quit(1 if fallite > 0 else 0)

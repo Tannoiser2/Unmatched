@@ -46,6 +46,14 @@ A = {
                   {"quando": "difende", "se": {**EROE, "postura": "mr_knight"}, "fai": [{"op": "valore", "n": 1}]},
                   {"quando": "fine_turno", "fai": [{"op": "postura", "a": "ciclo", "fra": ["moon_knight", "khonshu", "mr_knight"]}]}]})},
     "black_panther": {"Tuta di vibranio": ("parziale", {"quando": "scatto", "fai": [{"op": "pesca", "n": 1}]})},
+    "ms_marvel": {"Elastica": ("completa", {"quando": "inizio_turno", "portata": 2,
+        "fai": [fac("Muovere Ms. Marvel di 1 spazio?", [{"op": "muovi", "n": 1, "a": "io"}])]})},
+    "buffy": {"Passo da Cacciatrice": ("completa", {"quando": "passiva", "attraversa": True, "fai": []})},
+    "dr_jekyll_mr_hyde": {"La doppia natura": ("parziale", {"quando": "inizio_turno",
+        "fai": [fac("Trasformarsi (Jekyll / Hyde)?", [{"op": "postura", "a": "ciclo", "fra": ["jekyll", "hyde"]}])],
+        "extra": [{"quando": "dopo_manovra", "se": {**EROE, "postura": "hyde"}, "fai": [{"op": "danno", "n": 1, "a": "io"}]}]})},
+    "alice": {"Grande e piccola": ("parziale", {"quando": "attacca", "se": {**EROE, "postura": "grande"}, "fai": [{"op": "valore", "n": 2}],
+        "extra": [{"quando": "difende", "se": {**EROE, "postura": "piccola"}, "fai": [{"op": "valore", "n": 1}]}]})},
     "winter_soldier": {"Lavaggio del cervello": ("completa", {"quando": "passiva", "immune_annulla": True, "fai": []})},
 }
 # Achille ha due effetti diversi in due momenti: si spezzano in due abilità tecniche
@@ -54,7 +62,7 @@ ACHILLE = [
     {"quando": "combattimento_vinto", "se": {**EROE, "gregari_max": 0}, "fai": [{"op": "pesca", "n": 1}]},
 ]
 RISERVA = {"sun_wukong": "Cloni"}
-POSTURA_INIZIALE = {"muhammad_ali": "farfalla", "moon_knight": "moon_knight"}
+POSTURA_INIZIALE = {"muhammad_ali": "farfalla", "moon_knight": "moon_knight", "dr_jekyll_mr_hyde": "jekyll", "alice": "grande"}
 
 d = json.load(open(PATH, encoding="utf-8"))
 fatte = {"completa": [], "parziale": []}
@@ -66,7 +74,7 @@ for k, c in d["combattenti"].items():
         if ab["nome"] not in A[key]:
             continue
         auto, campi = A[key][ab["nome"]]
-        for x in ("se", "riduci_danno", "immune_annulla", "extra", "portata", "postura"):
+        for x in ("se", "riduci_danno", "immune_annulla", "extra", "portata", "postura", "attraversa"):
             ab.pop(x, None)
         ab.update(campi)
         ab["auto"] = auto

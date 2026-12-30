@@ -2,12 +2,12 @@
 
 Generato da `strumenti/copertura.py`. «Carte»: carte del mazzo con un testo, di cui il motore applica gli effetti da solo (le altre contano solo i valori). «Abilità»: automatica, parziale (una parte resta solo testo) o solo testo.
 
-Totali: abilità automatiche 22, parziali 5, solo testo 36. Carte con testo applicato in automatico: 677 su 1844 (copie nei mazzi).
+Totali: abilità automatiche 24, parziali 7, solo testo 32. Carte con testo applicato in automatico: 677 su 1844 (copie nei mazzi).
 
 | Combattente | Set | Carte | Abilità |
 |---|---|---|---|
 | Achille | TTS | 3 su 30 | Patroclo: parziale |
-| Alice | TTS | 12 su 30 | Grande e piccola: testo |
+| Alice | TTS | 12 su 30 | Grande e piccola: parziale |
 | Angel | TTS | 20 su 27 | Redenzione: completa |
 | Annie Christmas | TTS | 7 su 30 | Collana di perle: completa |
 | Barbanera | TTS | 0 su 30 | Da corsaro a pirata: testo |
@@ -18,7 +18,7 @@ Totali: abilità automatiche 22, parziali 5, solo testo 36. Carte con testo appl
 | Bloody Mary | TTS | 5 su 30 | Specchio: completa |
 | Bruce Lee | TTS | 30 su 30 | nessuna registrata |
 | Brunilde la Fabbra | base | 24 su 30 | Forgiata nel fuoco: completa |
-| Buffy | TTS | 20 su 33 | Passo da Cacciatrice: testo |
+| Buffy | TTS | 20 su 33 | Passo da Cacciatrice: completa |
 | Bullseye | TTS | 30 su 30 | nessuna registrata |
 | Capitana Riva Tempesta | base | 22 su 30 | Ciurma: completa |
 | Cappuccetto Rosso | TTS | 5 su 30 | Cestino: testo |
@@ -43,7 +43,7 @@ Totali: abilità automatiche 22, parziali 5, solo testo 36. Carte con testo appl
 | Il Genio | TTS | 6 su 30 | Potere infinito: completa |
 | Il Monaco Senzanome | base | 30 su 30 | Mente quieta: completa |
 | Invasore Marziano | TTS | 0 su 30 | Terrore dall'alto: testo; Ondate d'invasione: testo |
-| Jekyll & Hyde | TTS | 5 su 30 | La doppia natura: testo |
+| Jekyll & Hyde | TTS | 5 su 30 | La doppia natura: parziale |
 | L'Uomo Invisibile | TTS | 0 su 30 | Nebbia: testo |
 | Leonardo | TTS | 0 su 0 | nessuna registrata |
 | Loki | TTS | 0 su 30 | Dispettoso: testo |
@@ -51,7 +51,7 @@ Totali: abilità automatiche 22, parziali 5, solo testo 36. Carte con testo appl
 | Medusa | TTS | 21 su 30 | Sguardo: completa |
 | Moon Knight | TTS | 11 su 30 | Identità: parziale |
 | Mothman | TTS | 5 su 27 | L'araldo della sciagura: testo |
-| Ms. Marvel | TTS | 9 su 30 | Elastica: testo |
+| Ms. Marvel | TTS | 9 su 30 | Elastica: completa |
 | Muhammad Ali | TTS | 6 su 31 | Un bellissimo montante: completa |
 | Nikola Tesla | TTS | 0 su 30 | Sovraccarico elettrico: testo |
 | Oda Nobunaga | TTS | 5 su 31 | Maestro stratega: completa |
