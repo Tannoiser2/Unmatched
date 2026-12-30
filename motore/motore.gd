@@ -1142,6 +1142,13 @@ func _op(s: Dictionary, op: Dictionary, ctx: Dictionary) -> void:
 				"fondo":
 					if cc != "":
 						s["pila"].append({"t": "facolt", "ops": [{"op": "cima_in_fondo"}], "ctx": ctx, "msg": "Prima carta del mazzo avversario: %s. La metti in fondo?" % def_carta(s, cc)["nome"]})
+		"mano_nel_mazzo":
+			var gm = s["giocatori"][g]
+			for c in gm["mano"]:
+				gm["mazzo"].append(c)
+			gm["mano"] = []
+			_mescola(s, gm["mazzo"])
+			_nota(s, "%s rimescola la mano nel mazzo." % gm["nome"])
 		"cima_in_fondo":
 			var av3 = _g_avv(s, ctx)
 			if av3 >= 0 and not s["giocatori"][av3]["mazzo"].is_empty():

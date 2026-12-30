@@ -96,6 +96,11 @@ def frasi(s, q, tipo, prima, icona=""):
             pend()[-1].update(effetto="danno", n=num(m.group(1))); return []
         if s == "You may put it on the bottom of their deck" and pend() and pend()[-1].get("fonte") == "mazzo_avv_rivela":
             pend()[-1]["effetto"] = "fondo"; return []
+    m = re.fullmatch(r"Your opponent draws (\w+) cards?", s)
+    if m and num(m.group(1)): return mk("pesca", n=num(m.group(1)), chi="avv")
+    m = re.fullmatch(r"The opposing fighter takes (\w+) damage", s)
+    if m and num(m.group(1)): return mk("danno", n=num(m.group(1)), a="avv")
+    if s == "Shuffle your hand into your deck": return mk("mano_nel_mazzo")
     LOOK = r"(?:Choose an opponent and l|L)ook at (?:your opponent's|their) hand"
     DISC = r"(?:1|a|one) card (?:in their hand )?for them to discard"
     if re.fullmatch(LOOK, s): return mk("guarda_mano")

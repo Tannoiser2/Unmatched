@@ -7845,15 +7845,32 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Rimescola la tua mano nel mazzo. Pesca 5 carte. Ottieni 1 azione.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "mano_nel_mazzo"
+    },
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 5
+    },
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_strange_09",
    "testo_en": "Shuffle your hand into your deck. Draw 5 cards. Gain 1 action.",
-   "nome_en": "Eye of Agamotto"
+   "nome_en": "Eye of Agamotto",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_dr_strange_10": {
    "nome": "No davvero, sono un dottore",
@@ -12491,15 +12508,29 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Dopo il combattimento: il tuo avversario pesca 1 carta. Pesca 3 carte.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1,
+     "chi": "avv"
+    },
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 3
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_the_genie_06",
    "testo_en": "After combat: Your opponent draws 1 card. Draw 3 cards.",
-   "nome_en": "Wishing For More Wishes"
+   "nome_en": "Wishing For More Wishes",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_the_genie_07": {
    "nome": "Non è un trucco da salotto",
