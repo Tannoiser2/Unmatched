@@ -18,7 +18,7 @@ var m: Motore
 var conta := 0
 ## Pesi della valutazione (si possono cambiare per le prove di taratura: vedi strumenti/simula.gd, p_nome=valore)
 var P := {"mano": 0.45, "mazzo": 0.03, "att": 0.5, "esp_eroe": 0.45, "esp_gr": 0.12, "vic": 0.12,
-	"eroe_pv": 12.0, "eroe_base": 4.0, "gr_pv": 2.0, "gr_base": 0.6, "morto": 14.0}
+	"eroe_pv": 12.0, "dif_p": 35.0, "dif_resta": 25.0, "bv": 1.2, "strat": 1.6, "mano_poca": 1.5, "elimina": 2.0, "eroe_base": 4.0, "gr_pv": 2.0, "gr_base": 0.6, "morto": 14.0}
 
 
 func _init(motore: Motore) -> void:
@@ -189,9 +189,9 @@ func _rapida(d: Dictionary) -> int:
 	match str(d["attesa"]["tipo"]):
 		"azione":
 			var best = 0
-			var bv = 1.2 + float(_dado(d, 10)) * 0.1
+			var bv = float(P["bv"]) + float(_dado(d, 10)) * 0.1
 			if d["giocatori"][g]["mano"].size() <= 2:
-				bv += 1.5
+				bv += float(P["mano_poca"])
 			for i in opz.size():
 				var o = opz[i]
 				var v = -1.0
@@ -200,10 +200,10 @@ func _rapida(d: Dictionary) -> int:
 					var b = d["pedine"][int(o["b"])]
 					v = float(c.get("val", 0)) * 0.6 + (1.5 if b["tipo"] == "eroe" else 0.4)
 					if int(b["pv"]) <= int(c.get("val", 0)):
-						v += 2.0 if b["tipo"] == "eroe" else 0.8
+						v += float(P["elimina"]) if b["tipo"] == "eroe" else 0.8
 					v += float(_dado(d, 10)) * 0.12
 				elif o["t"] == "strat":
-					v = 1.6 + float(_dado(d, 10)) * 0.15
+					v = float(P["strat"]) + float(_dado(d, 10)) * 0.15
 				elif o["t"] == "abilita":
 					v = 1.4 if d["giocatori"][g]["mano"].size() >= 4 else 0.2
 				if v > bv:
@@ -213,7 +213,7 @@ func _rapida(d: Dictionary) -> int:
 		"difesa":
 			var cb = d["comb"]
 			var dif = d["pedine"][int(cb["dif"])]
-			var urgente = dif["tipo"] == "eroe" or _dado(d, 100) < 35
+			var urgente = dif["tipo"] == "eroe" or _dado(d, 100) < int(P["dif_p"])
 			if not urgente:
 				return 0
 			var best = 0
@@ -224,7 +224,7 @@ func _rapida(d: Dictionary) -> int:
 				if v > bv:
 					bv = v
 					best = i
-			if int(dif["pv"]) > 8 and _dado(d, 100) < 25:
+			if int(dif["pv"]) > 8 and _dado(d, 100) < int(P["dif_resta"]):
 				return 0
 			return best
 		"potenzia":
