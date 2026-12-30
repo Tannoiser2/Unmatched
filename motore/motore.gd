@@ -941,6 +941,8 @@ func _op(s: Dictionary, op: Dictionary, ctx: Dictionary) -> void:
 	match str(op.get("op", "")):
 		"pesca":
 			if chi >= 0:
+				if op.has("fino_a"):
+					n = maxi(0, int(op["fino_a"]) - s["giocatori"][chi]["mano"].size())
 				_pesca(s, chi, n, true)
 		"scarta":
 			if chi < 0:
@@ -1177,6 +1179,12 @@ func _candidati(s: Dictionary, sel: String, ctx: Dictionary) -> Array:
 			return _bersagli(s, "nemici_adiacenti", ctx)
 		"scelta_alleato":
 			return _bersagli(s, "alleati", ctx)
+		"scelta_qualsiasi":
+			var tutti = []
+			for q in s["pedine"]:
+				if viva(q):
+					tutti.append(int(q["id"]))
+			return tutti
 		"scelta_combattenti":
 			var out = []
 			for k in ["p", "avv"]:

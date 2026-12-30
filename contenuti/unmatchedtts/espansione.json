@@ -6714,15 +6714,34 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Dopo il combattimento: se hai perso il combattimento, pesca 1 carta e ottieni 1 azione.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1,
+     "se": {
+      "vinto": false
+     }
+    },
+    {
+     "quando": "dopo",
+     "op": "azione",
+     "n": 1,
+     "se": {
+      "vinto": false
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_black_widow_02",
    "testo_en": "After combat: If you lost the combat, draw 1 card and gain 1 action.",
-   "nome_en": "Fake Out"
+   "nome_en": "Fake Out",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_black_widow_03": {
    "nome": "Replica di Life Model",
