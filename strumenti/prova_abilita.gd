@@ -205,5 +205,24 @@ func _init() -> void:
 	m.applica(s, 0)
 	controlla("la carta scelta viene scartata", s["giocatori"][1]["mano"].size() == mano_b0 - 1)
 
+	# Valore BOOST: scarta la prima carta del mazzo e guarisce / confronto dei mazzi
+	s = partita(T + "spider_man", T + "golden_bat", 6)
+	s["attesa"] = {}
+	var mz = s["giocatori"][0]["mazzo"]
+	var cima = mz.back()
+	var bo = int(m.def_carta(s, cima).get("slancio", 0))
+	var eroe0 = m._eroe(s, 0)
+	eroe0["pv"] = int(eroe0["pvmax"]) - 5
+	var pv_prima = int(eroe0["pv"])
+	m._op(s, {"op": "da_boost", "fonte": "mazzo_mio_scarta", "effetto": "cura"}, {"g": 0, "p": int(eroe0["id"]), "avv": int(m._eroe(s, 1)["id"])})
+	controlla("scarta la cima del mazzo", not mz.has(cima) and s["giocatori"][0]["scarti"].has(cima))
+	controlla("cura pari al valore BOOST", int(eroe0["pv"]) == min(int(eroe0["pvmax"]), pv_prima + bo))
+	var d0 = int(m._eroe(s, 1)["pv"])
+	var mio_b = int(m.def_carta(s, s["giocatori"][0]["mazzo"].back()).get("slancio", 0))
+	var suo_b = int(m.def_carta(s, s["giocatori"][1]["mazzo"].back()).get("slancio", 0))
+	m._op(s, {"op": "da_boost", "fonte": "confronto", "effetto": "danno", "n": 3}, {"g": 0, "p": int(eroe0["id"]), "avv": int(m._eroe(s, 1)["id"])})
+	m._avanza(s)
+	controlla("confronto: danno solo se il mio BOOST è maggiore", (int(m._eroe(s, 1)["pv"]) == d0 - 3) == (mio_b > suo_b))
+
 	print("== prove delle abilità: %d fatte, %d fallite ==" % [fatte, fallite])
 	quit(1 if fallite > 0 else 0)

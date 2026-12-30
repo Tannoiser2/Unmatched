@@ -17,6 +17,7 @@ ICONE = {"FARFALLA": "farfalla", "APE": "ape"}
 def frasi(s, q, tipo, prima, icona=""):
     """Una frase -> lista di fx, oppure None se non riconosciuta. 'prima' = fx già prodotti dallo stesso blocco."""
     s = re.sub(r"\s+", " ", s.strip().rstrip(".")).replace("\u2019", "'")
+    s = re.sub(r"^Then, ([A-Za-z])", lambda m: m.group(1).upper(), s)
     se = {"postura": icona} if icona else {}
     for pre, val in (("If you won the combat, ", True), ("If you lost the combat, ", False)):
         if s.startswith(pre):
@@ -66,6 +67,35 @@ def frasi(s, q, tipo, prima, icona=""):
     if m and num(m.group(1)):
         e = mk("facoltativo", msg="Muovere fino a %d spazi?" % num(m.group(1)), fai=[{"op": "muovi", "n": num(m.group(1)), "a": "io"}])
         return e
+    # ── valore BOOST di una carta pescata, scartata o rivelata ──
+    if q == "durante" or q == "dopo":
+        pend = lambda: [e for e in prima if e["op"] == "da_boost" and not e.get("effetto")]
+        if s == "Discard the top card of your deck": return mk("da_boost", fonte="mazzo_mio_scarta", effetto="")
+        if s == "Reveal the top card of your deck": return mk("da_boost", fonte="mazzo_mio_rivela", effetto="")
+        if s == "Your opponent discards the top card of their deck": return mk("da_boost", fonte="mazzo_avv_scarta", effetto="")
+        if s == "Reveal the top card of your opponent's deck": return mk("da_boost", fonte="mazzo_avv_rivela", effetto="")
+        if s == "Reveal the top card of your deck and your opponent's deck": return mk("da_boost", fonte="confronto", effetto="")
+        if re.fullmatch(r"Add the BOOST value of the opposing fighter's card to this card's (?:attack )?value", s):
+            return mk("da_boost", fonte="carta_avv", effetto="valore")
+        m = re.fullmatch(r"Add its BOOST value to this card's (?:attack )?value", s)
+        if m:
+            sc = [e for e in prima if e["op"] == "scarta" and e.get("chi") == "avv" and e.get("modo") == "caso"]
+            if pend():
+                pend()[-1]["effetto"] = "valore"; return []
+            if sc:
+                e = sc[-1]; e.clear(); e.update({"quando": q, "op": "da_boost", "fonte": "mano_avv_caso", "effetto": "valore"}); return []
+            return None
+        if s == "Increase the value of this card by twice that card's BOOST value" and pend():
+            pend()[-1].update(effetto="valore", mult=2); return []
+        if re.fullmatch(r"(?:" + NOME + r"(?: and " + NOME + r")? recovers?|[Rr]ecover) health equal to (?:its|that card's) BOOST value", s) and pend():
+            pend()[-1]["effetto"] = "cura"; return []
+        if re.fullmatch(r"[Dd]raw cards equal to that card's BOOST value", s) and pend():
+            pend()[-1]["effetto"] = "pesca"; return []
+        m = re.fullmatch(r"If your card has a higher BOOST value, deal (\w+) damage to the opposing fighter", s)
+        if m and num(m.group(1)) and pend() and pend()[-1].get("fonte") == "confronto":
+            pend()[-1].update(effetto="danno", n=num(m.group(1))); return []
+        if s == "You may put it on the bottom of their deck" and pend() and pend()[-1].get("fonte") == "mazzo_avv_rivela":
+            pend()[-1]["effetto"] = "fondo"; return []
     LOOK = r"(?:Choose an opponent and l|L)ook at (?:your opponent's|their) hand"
     DISC = r"(?:1|a|one) card (?:in their hand )?for them to discard"
     if re.fullmatch(LOOK, s): return mk("guarda_mano")
@@ -127,6 +157,7 @@ def compila(c):
             if r is None: return None
             blocco += r
         fx += blocco
+    if any(e["op"] == "da_boost" and not e.get("effetto") for e in fx): return None
     return fx
 
 if __name__ == "__main__":

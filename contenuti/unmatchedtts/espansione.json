@@ -5246,15 +5246,24 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Durante il combattimento: scarta la carta in cima al tuo mazzo. Aggiungi il suo valore di SLANCIO al valore di questa carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "da_boost",
+     "fonte": "mazzo_mio_scarta",
+     "effetto": "valore"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_alice_08",
    "testo_en": "During combat: Discard the top card of your deck. Add its BOOST value to this card's value.",
-   "nome_en": "Manxome Foe"
+   "nome_en": "Manxome Foe",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_alice_09": {
    "nome": "Finta",
@@ -6494,15 +6503,28 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Durante il combattimento: aggiungi il valore di SLANCIO della carta del combattente avversario al valore di questa carta. Poi puoi fare SLANCIO con questa carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "da_boost",
+     "fonte": "carta_avv",
+     "effetto": "valore"
+    },
+    {
+     "quando": "durante",
+     "op": "potenzia_attacco"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_black_panther_06",
    "testo_en": "During combat: Add the BOOST value of the opposing fighter's card to this card's value. Then, You may BOOST this card.",
-   "nome_en": "Anti-Metal Claws"
+   "nome_en": "Anti-Metal Claws",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_black_panther_07": {
    "nome": "Wakanda per sempre!",
@@ -7579,15 +7601,24 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Dopo il combattimento: scarta la carta in cima al tuo mazzo. Recupera salute pari al suo valore di SLANCIO.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "da_boost",
+     "fonte": "mazzo_mio_scarta",
+     "effetto": "cura"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_daredevil_04",
    "testo_en": "After combat: Discard the top card of your deck. Recover health equal to its BOOST value.",
-   "nome_en": "Take A Knee"
+   "nome_en": "Take A Knee",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_daredevil_05": {
    "nome": "Rampino",
@@ -8009,15 +8040,24 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Dopo il combattimento: il tuo avversario scarta la carta in cima al suo mazzo. Dr Malcolm e Dr Sattler recuperano salute pari al valore di SLANCIO di quella carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "da_boost",
+     "fonte": "mazzo_avv_scarta",
+     "effetto": "cura"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_sattler_08",
    "testo_en": "After combat: Your opponent discards the top card of their deck. Dr Malcolm and Dr Sattler recover health equal to that card's BOOST value.",
-   "nome_en": "Life Finds a Way"
+   "nome_en": "Life Finds a Way",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_dr_sattler_09": {
    "nome": "Bisogna andare più veloci",
@@ -8132,15 +8172,25 @@
    "slancio": 4,
    "chi": "eroe",
    "testo": "Dopo il combattimento: rivela la carta in cima al tuo mazzo e a quello del tuo avversario. Se la tua carta ha un valore di SLANCIO più alto, infliggi 3 danni al combattente avversario.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "da_boost",
+     "fonte": "confronto",
+     "effetto": "danno",
+     "n": 3
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_jill_trent_00",
    "testo_en": "After combat: Reveal the top card of your deck and your opponent's deck. If your card has a higher BOOST value, deal 3 damage to the opposing fighter.",
-   "nome_en": "Battle of Wits"
+   "nome_en": "Battle of Wits",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_dr_jill_trent_01": {
    "nome": "Spray energizzante",
@@ -9462,15 +9512,24 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Durante il combattimento: il tuo avversario scarta 1 carta a caso. Aggiungi il suo valore di SLANCIO al valore di questa carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "da_boost",
+     "fonte": "mano_avv_caso",
+     "effetto": "valore"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_little_red_07",
    "testo_en": "During combat: Your opponent discards 1 random card. Add its BOOST value to this card's value.",
-   "nome_en": "Stones in the Belly"
+   "nome_en": "Stones in the Belly",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_little_red_08": {
    "nome": "C'era una volta",
@@ -10190,15 +10249,24 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Dopo il combattimento: scarta la carta in cima al tuo mazzo. Pesca carte pari al suo valore di SLANCIO.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "da_boost",
+     "fonte": "mazzo_mio_scarta",
+     "effetto": "pesca"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_moon_knight_06",
    "testo_en": "After combat: Discard the top card of your deck. Draw cards equal to that card's BOOST value.",
-   "nome_en": "Let Your Insanity Guide You"
+   "nome_en": "Let Your Insanity Guide You",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_moon_knight_07": {
    "nome": "Passato e presente si mescolano",
@@ -10815,15 +10883,24 @@
    "slancio": 3,
    "chi": "tutti",
    "testo": "Durante il combattimento: il tuo avversario scarta 1 carta a caso. Aggiungi il suo valore di SLANCIO al valore d'attacco di questa carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "da_boost",
+     "fonte": "mano_avv_caso",
+     "effetto": "valore"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_raptors_05",
    "testo_en": "During combat: Your opponent discards 1 random card. Add its BOOST value to this card's attack value.",
-   "nome_en": "Ambush"
+   "nome_en": "Ambush",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_raptors_06": {
    "nome": "Esca",
@@ -10998,15 +11075,24 @@
    "slancio": 3,
    "chi": "tutti",
    "testo": "Durante il combattimento: il tuo avversario scarta 1 carta a caso. Aggiungi il suo valore di SLANCIO al valore d'attacco di questa carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "da_boost",
+     "fonte": "mano_avv_caso",
+     "effetto": "valore"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_robin_hood_04",
    "testo_en": "During combat: Your opponent discards 1 random card. Add its BOOST value to this card's attack value.",
-   "nome_en": "Ambush"
+   "nome_en": "Ambush",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_robin_hood_05": {
    "nome": "Difensori di Sherwood",
@@ -14472,15 +14558,28 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Immediatamente: annulla tutti gli effetti sulla carta dell'avversario. Dopo il combattimento: rivela la prima carta del mazzo dell'avversario. Puoi metterla in fondo al suo mazzo.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla"
+    },
+    {
+     "quando": "dopo",
+     "op": "da_boost",
+     "fonte": "mazzo_avv_rivela",
+     "effetto": "fondo"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_wyatt_earp_06",
    "testo_en": "Immediately: Cancel all effects on your opponent's card. After combat: Reveal the top card of your opponent's deck. You may put it on the bottom of their deck.",
-   "nome_en": "Better Swear Me In"
+   "nome_en": "Better Swear Me In",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_wyatt_earp_07": {
    "nome": "Sono il tuo uomo",
@@ -14530,15 +14629,25 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Durante il combattimento: rivela la prima carta del tuo mazzo. Aumenta il valore di questa carta del doppio del valore SLANCIO di quella carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "da_boost",
+     "fonte": "mazzo_mio_rivela",
+     "effetto": "valore",
+     "mult": 2
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_wyatt_earp_09",
    "testo_en": "During combat: Reveal the top card of your deck. Increase the value of this card by twice that card's BOOST value.",
-   "nome_en": "Bring 'Em to Justice"
+   "nome_en": "Bring 'Em to Justice",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_wyatt_earp_10": {
    "nome": "Morirai per primo",
@@ -14672,15 +14781,29 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Dopo il combattimento: pesca 1 carta. Poi muovi ognuno dei tuoi combattenti fino a 2 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1
+    },
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "alleati"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_oda_nobunaga_05",
    "testo_en": "After combat: Draw 1 card. Then, move each of your fighters up to 2 spaces.",
-   "nome_en": "Battle Maneuvers"
+   "nome_en": "Battle Maneuvers",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_oda_nobunaga_06": {
    "nome": "Cambiamento improvviso",

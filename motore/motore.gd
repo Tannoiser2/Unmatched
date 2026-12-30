@@ -1088,6 +1088,65 @@ func _op(s: Dictionary, op: Dictionary, ctx: Dictionary) -> void:
 				_nota(s, "%s riprende una carta a caso dagli scarti." % gg2["nome"])
 			else:
 				s["pila"].append({"t": "scegli_scarto", "g": g, "dove": str(op.get("dove", "mano")), "filtro": str(op.get("filtro", ""))})
+		"da_boost":
+			var av2 = _g_avv(s, ctx)
+			var mio = s["giocatori"][g]
+			var cc = ""
+			var fonte = str(op.get("fonte", ""))
+			match fonte:
+				"mazzo_mio_scarta", "mazzo_mio_rivela":
+					if not mio["mazzo"].is_empty():
+						cc = mio["mazzo"].back()
+				"mazzo_avv_scarta", "mazzo_avv_rivela", "confronto":
+					if av2 >= 0 and not s["giocatori"][av2]["mazzo"].is_empty():
+						cc = s["giocatori"][av2]["mazzo"].back()
+				"mano_avv_caso":
+					if av2 >= 0 and not s["giocatori"][av2]["mano"].is_empty():
+						cc = s["giocatori"][av2]["mano"][_caso(s, s["giocatori"][av2]["mano"].size())]
+				"carta_avv":
+					if not s["comb"].is_empty():
+						cc = str(s["comb"].get("cd", "")) if ctx.get("lato", "") == "a" else str(s["comb"].get("ca", ""))
+			var bo = 0
+			if cc != "" and cc != "?":
+				bo = int(def_carta(s, cc).get("slancio", 0))
+			if fonte == "mazzo_mio_scarta" and cc != "":
+				mio["mazzo"].erase(cc)
+				_scarta(s, g, cc)
+				_nota(s, "%s scarta la prima carta del mazzo: %s." % [mio["nome"], def_carta(s, cc)["nome"]])
+			elif fonte == "mazzo_avv_scarta" and cc != "":
+				s["giocatori"][av2]["mazzo"].erase(cc)
+				_scarta(s, av2, cc)
+				_nota(s, "%s scarta la prima carta del mazzo: %s." % [s["giocatori"][av2]["nome"], def_carta(s, cc)["nome"]])
+			elif fonte == "mano_avv_caso" and cc != "":
+				s["giocatori"][av2]["mano"].erase(cc)
+				_scarta(s, av2, cc)
+				_nota(s, "%s scarta a caso %s." % [s["giocatori"][av2]["nome"], def_carta(s, cc)["nome"]])
+			elif fonte == "mazzo_mio_rivela" and cc != "":
+				_nota(s, "%s rivela %s dal mazzo." % [mio["nome"], def_carta(s, cc)["nome"]])
+			var tot = bo * int(op.get("mult", 1))
+			match str(op.get("effetto", "")):
+				"valore":
+					_op(s, {"op": "valore", "n": tot}, ctx)
+				"cura":
+					_op(s, {"op": "cura", "n": tot, "a": "io"}, ctx)
+				"pesca":
+					_op(s, {"op": "pesca", "n": tot}, ctx)
+				"danno":
+					var bo2 = 0
+					var mia = mio["mazzo"].back() if not mio["mazzo"].is_empty() else ""
+					if mia != "":
+						bo2 = int(def_carta(s, mia).get("slancio", 0))
+					_nota(s, "Confronto dei BOOST: %d contro %d." % [bo2, bo])
+					if bo2 > bo:
+						_op(s, {"op": "danno", "n": int(op.get("n", 1)), "a": "avv"}, ctx)
+				"fondo":
+					if cc != "":
+						s["pila"].append({"t": "facolt", "ops": [{"op": "cima_in_fondo"}], "ctx": ctx, "msg": "Prima carta del mazzo avversario: %s. La metti in fondo?" % def_carta(s, cc)["nome"]})
+		"cima_in_fondo":
+			var av3 = _g_avv(s, ctx)
+			if av3 >= 0 and not s["giocatori"][av3]["mazzo"].is_empty():
+				s["giocatori"][av3]["mazzo"].push_front(s["giocatori"][av3]["mazzo"].pop_back())
+				_nota(s, "La carta va in fondo al mazzo di %s." % s["giocatori"][av3]["nome"])
 		"guarda_mano":
 			var av = _g_avv(s, ctx)
 			if av >= 0 and not s["giocatori"][av]["mano"].is_empty():
