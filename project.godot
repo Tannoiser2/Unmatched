@@ -1,8 +1,10 @@
-; Arena dei Duellanti: progetto Godot 4.7
+; Unmatched: progetto Godot 4.7
 config_version=5
 
 [application]
-config/name="Arena dei Duellanti"
+config/name="Unmatched"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="Arena dei Duellanti"
 config/description="Duelli tattici asimmetrici a carte e miniature: motore parametrico, IA, online, TV e telefoni."
 run/main_scene="res://ui/principale.tscn"
 config/features=PackedStringArray("4.7", "GL Compatibility")

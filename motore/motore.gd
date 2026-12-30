@@ -1,6 +1,6 @@
 class_name Motore
 extends RefCounted
-## Motore di gioco parametrico dell'Arena dei Duellanti.
+## Motore di gioco parametrico di Unmatched.
 ## Non conosce nessun combattente: legge tutto dal catalogo (carte, combattenti, mappe).
 ## Lo stato della partita è un Dictionary fatto solo di numeri interi, stringhe, Array e
 ## Dictionary con chiavi stringa: si salva e si spedisce in rete così com'è.

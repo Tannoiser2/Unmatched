@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <meta name="theme-color" content="#141018">
-<title>Arena dei Duellanti: la tua plancia</title>
+<title>Unmatched: la tua plancia</title>
 <style>
   html, body { margin: 0; height: 100%; background: #141018; color: #efe2c4; font-family: Georgia, 'Times New Roman', serif; overflow: hidden; -webkit-user-select: none; user-select: none; touch-action: manipulation; }
   #pagina { position: absolute; left: 0; top: 0; right: 0; bottom: 0; display: flex; flex-direction: column; }
@@ -44,7 +44,7 @@
   /* ── 1. codice della stanza e nome ── */
   function chiediCodice(avviso) {
     fase = 'codice'; vuota();
-    pagina.appendChild(el('h1', 'Arena dei Duellanti'));
+    pagina.appendChild(el('h1', 'Unmatched'));
     pagina.appendChild(el('p', avviso || 'Scrivi il tuo nome e il codice di quattro lettere che vedi sullo schermo del tavolo.', 'centro'));
     var n = el('input'); n.placeholder = 'Il tuo nome'; n.maxLength = 16; n.value = nome; pagina.appendChild(n);
     var c = el('input'); c.placeholder = 'Codice stanza'; c.maxLength = 4; c.value = stanza; c.style.textTransform = 'uppercase'; pagina.appendChild(c);

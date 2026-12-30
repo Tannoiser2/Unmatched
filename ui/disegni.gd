@@ -121,3 +121,55 @@ static func icona(c: CanvasItem, nome: String, centro: Vector2, r: float, colore
 			_p(c, centro, r, [[-0.45, 0.4], [-0.7, 0.75], [-0.6, 0.6]], colore)
 		"scudo":
 			_p(c, centro, r, [[-0.55, -0.6], [0.55, -0.6], [0.55, 0.1], [0, 0.75], [-0.55, 0.1]], colore)
+
+
+## Punti ruotati attorno all'origine (per le lame incrociate dell'emblema).
+static func _ruota(punti: Array, ang: float) -> Array:
+	var out = []
+	var cs = cos(ang)
+	var sn = sin(ang)
+	for p in punti:
+		out.append([p[0] * cs - p[1] * sn, p[0] * sn + p[1] * cs])
+	return out
+
+
+## Emblema del gioco: anello dorato e due spade incrociate. `t` va da 0 a 1 (le spade arrivano e si incrociano).
+static func emblema_gioco(c: CanvasItem, centro: Vector2, r: float, t: float = 1.0) -> void:
+	var oro = Color("#d9b35c")
+	var oro_s = Color("#8a6a2a")
+	c.draw_circle(centro + Vector2(0, r * 0.05), r * 1.04, Color(0, 0, 0, 0.5))
+	c.draw_circle(centro, r, oro_s)
+	c.draw_circle(centro, r * 0.94, Color("#1d1722"))
+	c.draw_arc(centro, r * 0.94, 0, TAU, 64, oro, max(2.0, r * 0.045))
+	c.draw_arc(centro, r * 0.8, 0, TAU, 64, Color(oro, 0.45), max(1.0, r * 0.015))
+	# losanghe sull'anello
+	for i in 4:
+		var a = i * PI / 2
+		var q = centro + Vector2(cos(a), sin(a)) * r * 0.94
+		_p(c, q, r * 0.1, _ruota([[0, -1], [0.7, 0], [0, 1], [-0.7, 0]], a), oro)
+	var e = clamp(t, 0.0, 1.0)
+	e = 1.0 - pow(1.0 - e, 3.0)
+	for lato in [-1, 1]:
+		var ang = lato * (0.62 + (1.0 - e) * 0.9)
+		var spada = [
+			[-0.045, 0.62], [0.045, 0.62], [0.05, -0.55], [0.0, -0.78], [-0.05, -0.55]]
+		var elsa = [[-0.26, 0.5], [0.26, 0.5], [0.26, 0.58], [-0.26, 0.58]]
+		var impugn = [[-0.045, 0.58], [0.045, 0.58], [0.045, 0.8], [-0.045, 0.8]]
+		var pomo = [[0, 0.78], [0.075, 0.85], [0, 0.92], [-0.075, 0.85]]
+		var alone = Color(1, 1, 1, 0.0)
+		_p(c, centro, r * 0.92, _ruota(spada, ang), Color("#e9eef2"))
+		_p(c, centro, r * 0.92, _ruota([[0.0, -0.78], [0.05, -0.55], [0.0, 0.62], [0.0, 0.62]], ang), Color("#9aa7b2"))
+		_p(c, centro, r * 0.92, _ruota(elsa, ang), oro)
+		_p(c, centro, r * 0.92, _ruota(impugn, ang), Color("#7a3524"))
+		_p(c, centro, r * 0.92, _ruota(pomo, ang), oro)
+	# castone al centro dove le lame si incrociano
+	c.draw_circle(centro + Vector2(0, -r * 0.02), r * 0.075, oro)
+	c.draw_circle(centro + Vector2(0, -r * 0.02), r * 0.04, Color("#b3372f"))
+
+
+## Filetto dorato con losanga al centro.
+static func filetto(c: CanvasItem, centro: Vector2, larghezza: float, colore: Color = Color("#d9b35c")) -> void:
+	var m = larghezza / 2.0
+	c.draw_line(centro + Vector2(-m, 0), centro + Vector2(-14, 0), colore, 2.0)
+	c.draw_line(centro + Vector2(14, 0), centro + Vector2(m, 0), colore, 2.0)
+	c.draw_colored_polygon(PackedVector2Array([centro + Vector2(0, -7), centro + Vector2(10, 0), centro + Vector2(0, 7), centro + Vector2(-10, 0)]), colore)

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arena dei Duellanti: tavolo per TV</title>
+<title>Unmatched: tavolo per TV</title>
 <style>
   html, body { margin: 0; height: 100%; background: #141018; overflow: hidden; }
   canvas { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
@@ -71,7 +71,7 @@
     var W = c.width, H = c.height, i;
     x.fillStyle = '#141018'; x.fillRect(0, 0, W, H);
     if (fase !== 'gioco' || !stato || !cat) {
-      titolo('ARENA DEI DUELLANTI', H * 0.14, H * 0.08);
+      titolo('UNMATCHED', H * 0.14, H * 0.08);
       if (fase === 'codice') return A.testoCentrato(x, 'Scrivi il codice della stanza', W / 2, H * 0.45, H * 0.045, '#efe2c4', 'normal');
       if (fase === 'sala' && cfg) {
         var lato = Math.min(H * 0.5, W * 0.3), base = location.href.replace(/tv\/[^/]*$/, '');

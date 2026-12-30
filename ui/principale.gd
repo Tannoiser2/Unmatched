@@ -21,8 +21,10 @@ func _ready() -> void:
 			arg["stanza"] = str(q).split("stanza=")[1].split("&")[0]
 	if arg.has("schermata"):
 		_prova(arg)
-	else:
+	elif OS.has_feature("web") and arg.has("stanza"):
 		vai("menu")
+	else:
+		vai("splash")
 
 
 ## Su schermi verticali (telefoni) la base di disegno diventa stretta, così testi e carte restano leggibili.
@@ -40,6 +42,8 @@ func vai(nome: String, dati: Dictionary = {}) -> void:
 		attuale = null
 	var n: Control
 	match nome:
+		"splash":
+			n = Splash.new()
 		"menu":
 			n = Menu.new()
 		"selezione":

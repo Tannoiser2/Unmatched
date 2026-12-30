@@ -267,7 +267,7 @@ mappe["giardino"] = arena("giardino", "Il Giardino degli Specchi", "Un viale ad 
      "fontana": {"nome": "La fontana", "colore": "#b08a2e"}},
     nodi, 0, ["a0", "a5", "a3", "a8"], extra=extra, tema="giardino")
 
-esp = {"id": "base", "nome": "Arena dei Duellanti: i primi sei", "autore": "Ludoteca digitale", "versione": 1,
+esp = {"id": "base", "nome": "Unmatched: i primi sei", "autore": "Ludoteca digitale", "versione": 1,
        "descrizione": "Sei combattenti originali e tre arene: tutto ciò che serve per giocare.",
        "carte": carte, "combattenti": combattenti, "mappe": mappe}
 dove = os.path.join(os.path.dirname(__file__), "..", "contenuti", "base", "espansione.json")

@@ -36,7 +36,7 @@ Aggiornato il 27 dicembre 2026.
 
 ## Interpretazione seguita
 
-- Il gioco è **originale**: nome («Arena dei Duellanti»), regolamento, sei combattenti, 51 carte,
+- Il gioco è **originale**: nome («Unmatched»), regolamento, sei combattenti, 51 carte,
   tre arene, grafica e suoni sono fatti per questo progetto. Il motore è indipendente dai contenuti.
 - I contenuti del modulo TTS si importano **solo in locale** e non entrano nel repository.
   Alla domanda su dove tenere le immagini importate non è arrivata una scelta, quindi vale l'opzione

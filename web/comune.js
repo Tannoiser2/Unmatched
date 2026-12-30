@@ -1,4 +1,4 @@
-/* Arena dei Duellanti: parti comuni alle pagine leggere (telefono e TV).
+/* Unmatched: parti comuni alle pagine leggere (telefono e TV).
    JavaScript semplice e senza librerie, perché deve girare anche nei browser dei televisori. */
 var Arena = (function () {
   var par = {};
