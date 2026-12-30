@@ -8,7 +8,7 @@ signal stato_cambiato(stato)
 
 const SEZIONE_REGOLE := {"azione": "turno", "mov": "manovra", "potenzia": "manovra", "difesa": "combattimento", "scarta": "mano",
 	"schiera": "preparazione", "sposta_fx": "effetti", "bersaglio": "effetti", "facolt": "effetti",
-	"potenzia_att": "combattimento", "scegli_scarto": "effetti", "guarda": "effetti", "scegli_fx": "effetti", "lancia": "effetti"}
+	"potenzia_att": "combattimento", "scegli_scarto": "effetti", "guarda": "effetti", "scegli_fx": "effetti", "lancia": "effetti", "spendi_quanti": "effetti"}
 
 var m: Motore
 var s: Dictionary
@@ -467,6 +467,8 @@ func _nome_opzione(o: Dictionary) -> String:
 			return "Non potenziare"
 		"effetto":
 			return str(o["nome"])
+		"quanti":
+			return "Spendo %d" % int(o["n"])
 		"scarto", "vedi", "vedi_scarta", "lancia_carta":
 			return m.def_carta(s, o["s"])["nome"]
 	return str(o["t"]).capitalize()
@@ -817,6 +819,16 @@ class Plancia:
 					totale += 1
 			_barra(Vector2(x, y), larg, "%s in riserva" % nome_r, int(riserva[nome_r]), totale, 17)
 			y += 40
+		# postura e risorse
+		var parti = []
+		if str(gg.get("postura", "")) != "":
+			parti.append("Postura: " + str(gg["postura"]).replace("_", " "))
+		for kr in gg.get("ris", {}):
+			parti.append("%s %d" % [str(kr).replace("_", " ").capitalize(), int(gg["ris"][kr])])
+		if not parti.is_empty() and y < r.end.y - 40:
+			y += 4
+			draw_string(Gioco.font_testo, Vector2(x, y + 18), "  ·  ".join(parti), HORIZONTAL_ALIGNMENT_LEFT, larg, 18, Gioco.ORO)
+			y += 26
 		# abilità speciale
 		var ab = def.get("abilita", [])
 		if not ab.is_empty() and y < r.end.y - 70:

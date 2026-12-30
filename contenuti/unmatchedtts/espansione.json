@@ -6027,15 +6027,31 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Immediatamente: ottieni 1 Furia. Durante il combattimento: il valore di questa carta aumenta di 1 per ogni Furia che hai. (Non spendi Furia per questo effetto.)",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "ris_guadagna",
+     "risorsa": "furia",
+     "n": 1,
+     "max": 3
+    },
+    {
+     "quando": "durante",
+     "op": "valore",
+     "n": 1,
+     "per": "risorsa",
+     "risorsa": "furia"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_beowulf_01",
    "testo_en": "Immediately: Gain 1 Rage. During combat: This card's value is +1 for each Rage you have. (You do not spend Rage for this effect.)",
-   "nome_en": "Epic Poem"
+   "nome_en": "Epic Poem",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_beowulf_02": {
    "nome": "L'antico cimelio",
@@ -6044,15 +6060,60 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Gli effetti di questa carta non possono essere annullati. Durante il combattimento: puoi spendere 2 Furia per rendere 5 il valore di questa carta. Puoi spendere 1 Furia per fare SLANCIO con questa carta. (Puoi fare entrambe le cose.)",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "scegli_fx",
+     "chiave": "b2a",
+     "msg": "Spendere 2 Furia: il valore della carta diventa 5?",
+     "opzionale": true,
+     "opzioni": [
+      {
+       "nome": "Spendi 2 Furia: valore 5",
+       "costo": {
+        "risorsa": "furia",
+        "n": 2
+       },
+       "fai": [
+        {
+         "op": "imposta",
+         "n": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quando": "durante",
+     "op": "scegli_fx",
+     "chiave": "b2b",
+     "msg": "Spendere 1 Furia per potenziare la carta?",
+     "opzionale": true,
+     "opzioni": [
+      {
+       "nome": "Spendi 1 Furia: potenzia",
+       "costo": {
+        "risorsa": "furia",
+        "n": 1
+       },
+       "fai": [
+        {
+         "op": "potenzia_attacco"
+        }
+       ]
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_beowulf_02",
    "testo_en": "This card's effects cannot be canceled. During combat: You may spend 2 Rage to make this card's value 5 instead. You may spend 1 Rage to BOOST this card. (You may do both.)",
-   "nome_en": "The Ancient Heirloom"
+   "nome_en": "The Ancient Heirloom",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_beowulf_03": {
    "nome": "Nessuno sfida l'invincibile",
@@ -6095,15 +6156,41 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Immediatamente: puoi spendere 2 Furia per infliggere al combattente avversario danni pari al valore stampato della sua carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "scegli_fx",
+     "chiave": "b5",
+     "msg": "Spendere 2 Furia per infliggere danni pari al valore stampato della carta avversaria?",
+     "opzionale": true,
+     "opzioni": [
+      {
+       "nome": "Spendi 2 Furia",
+       "costo": {
+        "risorsa": "furia",
+        "n": 2
+       },
+       "fai": [
+        {
+         "op": "danno",
+         "n": 1,
+         "per": "val_avv",
+         "a": "avv"
+        }
+       ]
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_beowulf_05",
    "testo_en": "Immediately: You may spend 2 Rage to deal damage to the opposing fighter equal to the printed value of their card.",
-   "nome_en": "The Equal of Grendel"
+   "nome_en": "The Equal of Grendel",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_beowulf_06": {
    "nome": "Il Re guerriero",
@@ -6112,15 +6199,28 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Durante il combattimento: spendi quanta Furia vuoi. Il valore di questa carta aumenta di 2 per ogni Furia spesa.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "spendi_quanti",
+     "risorsa": "furia",
+     "fai": [
+      {
+       "op": "valore",
+       "n": 2
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_beowulf_06",
    "testo_en": "During combat: Spend any amount of Rage. This card's value is +2 for each Rage spent.",
-   "nome_en": "The War-King"
+   "nome_en": "The War-King",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_beowulf_07": {
    "nome": "Finta",
@@ -6198,15 +6298,23 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Scegli un avversario. Scarta 1 carta a caso. Ottieni Furia pari al suo valore di SLANCIO.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "ris_guadagna_boost",
+     "risorsa": "furia",
+     "max": 3
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_beowulf_10",
    "testo_en": "Choose an opponent. They discard 1 random card. Gain rage equal to its BOOST value.",
-   "nome_en": "Vigor and Courage"
+   "nome_en": "Vigor and Courage",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_beowulf_11": {
    "nome": "Corno potorio dorato",
@@ -8723,15 +8831,39 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Dopo il combattimento: puoi spendere 1 Fuoco infernale per pescare 2 carte.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "scegli_fx",
+     "chiave": "g0",
+     "msg": "Spendere 1 Fuoco infernale per pescare 2 carte?",
+     "opzionale": true,
+     "opzioni": [
+      {
+       "nome": "Spendi 1 Fuoco: pesca 2",
+       "costo": {
+        "risorsa": "fuoco",
+        "n": 1
+       },
+       "fai": [
+        {
+         "op": "pesca",
+         "n": 2
+        }
+       ]
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_ghost_rider_00",
    "testo_en": "After combat: You may spend 1 Hellfire to draw 2 cards.",
-   "nome_en": "Spirit Of Vengeance"
+   "nome_en": "Spirit Of Vengeance",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_ghost_rider_01": {
    "nome": "Ho portato con me il diavolo",
@@ -8740,15 +8872,39 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Dopo il combattimento: puoi spendere 2 Fuoco infernale per ottenere 1 azione.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "scegli_fx",
+     "chiave": "g1",
+     "msg": "Spendere 2 Fuoco infernale per ottenere 1 azione?",
+     "opzionale": true,
+     "opzioni": [
+      {
+       "nome": "Spendi 2 Fuoco: 1 azione",
+       "costo": {
+        "risorsa": "fuoco",
+        "n": 2
+       },
+       "fai": [
+        {
+         "op": "azione",
+         "n": 1
+        }
+       ]
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_ghost_rider_01",
    "testo_en": "After combat: You may spend 2 Hellfire to gain 1 action.",
-   "nome_en": "I Brought The Devil With Me"
+   "nome_en": "I Brought The Devil With Me",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_ghost_rider_02": {
    "nome": "Vampata di gloria",
@@ -8774,15 +8930,27 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Dopo il combattimento: se hai perso il combattimento, ottieni Fuoco infernale pari ai danni da combattimento subiti.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "ris_guadagna",
+     "risorsa": "fuoco",
+     "n": 1,
+     "per": "danno",
+     "se": {
+      "vinto": false
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_ghost_rider_03",
    "testo_en": "After combat: If you lost the combat, gain Hellfire equal to the combat damage you took.",
-   "nome_en": "Stoke The Flames"
+   "nome_en": "Stoke The Flames",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_ghost_rider_04": {
    "nome": "Patto col diavolo",
@@ -8791,15 +8959,28 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Durante il combattimento: puoi spendere quanto Fuoco infernale vuoi. Aumenta il valore di questa carta di altrettanto.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "spendi_quanti",
+     "risorsa": "fuoco",
+     "fai": [
+      {
+       "op": "valore",
+       "n": 1
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_ghost_rider_04",
    "testo_en": "During combat: You may spend any amount of Hellfire. Increase the value of this card by that amount.",
-   "nome_en": "Deal With The Devil"
+   "nome_en": "Deal With The Devil",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_ghost_rider_05": {
    "nome": "Sono finalmente scappato dall'inferno",
@@ -8808,15 +8989,40 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Dopo il combattimento: puoi spendere 1 Fuoco infernale per muovere Ghost Rider di un massimo di 2 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "scegli_fx",
+     "chiave": "g5",
+     "msg": "Spendere 1 Fuoco infernale per muoverti di 2 spazi?",
+     "opzionale": true,
+     "opzioni": [
+      {
+       "nome": "Spendi 1 Fuoco: muovi 2",
+       "costo": {
+        "risorsa": "fuoco",
+        "n": 1
+       },
+       "fai": [
+        {
+         "op": "muovi",
+         "n": 2,
+         "a": "io"
+        }
+       ]
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_ghost_rider_05",
    "testo_en": "After combat: You may spend 1 Hellfire to move Ghost Rider up to 2 spaces.",
-   "nome_en": "I Finally Escaped Hell"
+   "nome_en": "I Finally Escaped Hell",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_ghost_rider_06": {
    "nome": "Finta",
@@ -8848,15 +9054,24 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Durante il combattimento: il valore di questa carta aumenta di 1 per ogni Fuoco infernale che hai. (Non spendi Fuoco infernale per questo effetto.)",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "valore",
+     "n": 1,
+     "per": "risorsa",
+     "risorsa": "fuoco"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_ghost_rider_07",
    "testo_en": "During combat: This card's value is +1 for each Hellfire you have. (You do not spend Hellfire for this effect.)",
-   "nome_en": "Control The Demon"
+   "nome_en": "Control The Demon",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_ghost_rider_08": {
    "nome": "Sguardo della penitenza",
@@ -8865,15 +9080,46 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Durante il combattimento: aggiungi il valore di SLANCIO della carta del combattente avversario al valore di questa carta. Puoi spendere 2 Fuoco infernale per farlo una seconda volta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "da_boost",
+     "fonte": "carta_avv",
+     "effetto": "valore"
+    },
+    {
+     "quando": "durante",
+     "op": "scegli_fx",
+     "chiave": "g8",
+     "msg": "Spendere 2 Fuoco infernale per ripetere l'effetto?",
+     "opzionale": true,
+     "opzioni": [
+      {
+       "nome": "Spendi 2 Fuoco: ancora una volta",
+       "costo": {
+        "risorsa": "fuoco",
+        "n": 2
+       },
+       "fai": [
+        {
+         "op": "da_boost",
+         "fonte": "carta_avv",
+         "effetto": "valore"
+        }
+       ]
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_ghost_rider_08",
    "testo_en": "During combat: Add the BOOST value of the opposing fighter's card to this card's value. You may spend 2 Hellfire to do it a second time.",
-   "nome_en": "Penance Stare"
+   "nome_en": "Penance Stare",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_ghost_rider_09": {
    "nome": "I malvagi bruceranno",
@@ -8882,15 +9128,26 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Dopo il combattimento: se Ghost Rider ha iniziato questo turno in uno spazio diverso, ottieni 2 Fuoco infernale.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "ris_guadagna",
+     "risorsa": "fuoco",
+     "n": 2,
+     "se": {
+      "mosso_turno": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_ghost_rider_09",
    "testo_en": "After combat: If Ghost Rider started this turn in a different space, gain 2 Hellfire.",
-   "nome_en": "The Wicked Will Burn"
+   "nome_en": "The Wicked Will Burn",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_ghost_rider_10": {
    "nome": "L'inferno cavalca con me",
@@ -8916,15 +9173,23 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Porta il tuo Fuoco infernale a 5.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "ris_imposta",
+     "risorsa": "fuoco",
+     "n": 5
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_ghost_rider_11",
    "testo_en": "Set your Hellfire to 5.",
-   "nome_en": "Chains of Hellfire"
+   "nome_en": "Chains of Hellfire",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_harry_houdini_00": {
    "nome": "La grande rivelazione",
@@ -10713,15 +10978,56 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Dopo il combattimento: puoi scaricare le bobine: - 1 bobina: ottieni 1 azione. - 2 bobine: inoltre pesca 1 carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "scegli_fx",
+     "chiave": "t0",
+     "msg": "Scaricare le bobine?",
+     "opzionale": true,
+     "opzioni": [
+      {
+       "nome": "1 bobina: 1 azione",
+       "costo": {
+        "risorsa": "bobine",
+        "n": 1
+       },
+       "fai": [
+        {
+         "op": "azione",
+         "n": 1
+        }
+       ]
+      },
+      {
+       "nome": "2 bobine: 1 azione e pesca 1",
+       "costo": {
+        "risorsa": "bobine",
+        "n": 2
+       },
+       "fai": [
+        {
+         "op": "azione",
+         "n": 1
+        },
+        {
+         "op": "pesca",
+         "n": 1
+        }
+       ]
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_nikola_tesla_00",
    "testo_en": "After combat: You may discharge coils: - 1 Coil: Gain 1 action. - 2 Coils: Also, draw 1 card.",
-   "nome_en": "7 Hertz"
+   "nome_en": "7 Hertz",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_nikola_tesla_01": {
    "nome": "La corrente alternata",
@@ -10730,15 +11036,50 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Dopo il combattimento: scegli uno: - carica entrambe le bobine - scarica entrambe le bobine per far recuperare 2 salute a Tesla.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "scegli_fx",
+     "chiave": "t1",
+     "msg": "Scegli un effetto.",
+     "opzionale": false,
+     "opzioni": [
+      {
+       "nome": "Carica entrambe le bobine",
+       "fai": [
+        {
+         "op": "ris_imposta",
+         "risorsa": "bobine",
+         "n": 2
+        }
+       ]
+      },
+      {
+       "nome": "Scarica entrambe: Tesla recupera 2",
+       "costo": {
+        "risorsa": "bobine",
+        "n": 2
+       },
+       "fai": [
+        {
+         "op": "cura",
+         "n": 2,
+         "a": "io"
+        }
+       ]
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_nikola_tesla_01",
    "testo_en": "After combat: Choose one: - Charge both coils - Discharge both coils to have Tesla recover 2 health",
-   "nome_en": "The Alternating Current"
+   "nome_en": "The Alternating Current",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_nikola_tesla_02": {
    "nome": "Raggio della morte",
@@ -10747,15 +11088,52 @@
    "slancio": 4,
    "chi": "eroe",
    "testo": "Durante il combattimento: puoi scaricare le bobine: - 1 bobina: il valore di questa carta è 5. - 2 bobine: invece, il valore di questa carta è 7.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "scegli_fx",
+     "chiave": "t2",
+     "msg": "Scaricare le bobine?",
+     "opzionale": true,
+     "opzioni": [
+      {
+       "nome": "1 bobina: valore 5",
+       "costo": {
+        "risorsa": "bobine",
+        "n": 1
+       },
+       "fai": [
+        {
+         "op": "imposta",
+         "n": 5
+        }
+       ]
+      },
+      {
+       "nome": "2 bobine: valore 7",
+       "costo": {
+        "risorsa": "bobine",
+        "n": 2
+       },
+       "fai": [
+        {
+         "op": "imposta",
+         "n": 7
+        }
+       ]
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_nikola_tesla_02",
    "testo_en": "During combat: You may discharge coils: - 1 Coil: This card's value is 5. - 2 Coils: Instead, this card's value is 7.",
-   "nome_en": "Death Ray"
+   "nome_en": "Death Ray",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_nikola_tesla_03": {
    "nome": "Sperimentazione intensa",
@@ -10764,15 +11142,62 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Dopo il combattimento: pesca 1 carta. Puoi scaricare le bobine: - 1 bobina: invece, pesca 2 carte. - 2 bobine: invece, pesca 3 carte e Tesla recupera 1 salute.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1
+    },
+    {
+     "quando": "dopo",
+     "op": "scegli_fx",
+     "chiave": "t3",
+     "msg": "Scaricare le bobine per pescare di più?",
+     "opzionale": true,
+     "opzioni": [
+      {
+       "nome": "1 bobina: pesca 1 in più",
+       "costo": {
+        "risorsa": "bobine",
+        "n": 1
+       },
+       "fai": [
+        {
+         "op": "pesca",
+         "n": 1
+        }
+       ]
+      },
+      {
+       "nome": "2 bobine: pesca 2 in più e recupera 1",
+       "costo": {
+        "risorsa": "bobine",
+        "n": 2
+       },
+       "fai": [
+        {
+         "op": "pesca",
+         "n": 2
+        },
+        {
+         "op": "cura",
+         "n": 1,
+         "a": "io"
+        }
+       ]
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_nikola_tesla_03",
    "testo_en": "After combat: Draw 1 card. You may discharge coils: - 1 Coil: Instead, draw 2 cards. - 2 Coils: Instead, draw 3 cards and Tesla recovers 1 health.",
-   "nome_en": "Intense Experimentation"
+   "nome_en": "Intense Experimentation",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_nikola_tesla_04": {
    "nome": "Induzione cinetica",
@@ -10781,15 +11206,33 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Dopo il combattimento: carica una bobina. Se hai vinto il combattimento, caricale entrambe.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "ris_guadagna",
+     "risorsa": "bobine",
+     "n": 1,
+     "max": 2
+    },
+    {
+     "quando": "dopo",
+     "op": "ris_imposta",
+     "risorsa": "bobine",
+     "n": 2,
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_nikola_tesla_04",
    "testo_en": "After combat: Charge one coil. If you won the combat, charge both.",
-   "nome_en": "Kinetic Induction"
+   "nome_en": "Kinetic Induction",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_nikola_tesla_05": {
    "nome": "Tempesta di fulmini",
@@ -10798,15 +11241,54 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Dopo il combattimento: puoi scaricare le bobine: - 1 bobina: infliggi 1 danno a ogni combattente avversario nella tua zona. - 2 bobine: invece, infliggi 2 danni.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "scegli_fx",
+     "chiave": "t5",
+     "msg": "Scaricare le bobine?",
+     "opzionale": true,
+     "opzioni": [
+      {
+       "nome": "1 bobina: 1 danno ai nemici nella zona",
+       "costo": {
+        "risorsa": "bobine",
+        "n": 1
+       },
+       "fai": [
+        {
+         "op": "danno",
+         "n": 1,
+         "a": "nemici_zona"
+        }
+       ]
+      },
+      {
+       "nome": "2 bobine: 2 danni ai nemici nella zona",
+       "costo": {
+        "risorsa": "bobine",
+        "n": 2
+       },
+       "fai": [
+        {
+         "op": "danno",
+         "n": 2,
+         "a": "nemici_zona"
+        }
+       ]
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_nikola_tesla_05",
    "testo_en": "After combat: You may discharge coils: - 1 Coil: Deal 1 damage to each opposing fighter in your zone. - 2 Coils: Instead, deal 2 damage.",
-   "nome_en": "Lightning Storm"
+   "nome_en": "Lightning Storm",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_nikola_tesla_06": {
    "nome": "Bobine polifase",
@@ -10815,15 +11297,38 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Immediatamente: puoi scaricare le bobine: - 1 bobina: cancella tutti gli effetti sulla carta del tuo avversario. - 2 bobine: inoltre, ignora il valore di quella carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "scegli_fx",
+     "chiave": "t6",
+     "msg": "Scaricare 1 bobina per annullare gli effetti della carta avversaria?",
+     "opzionale": true,
+     "opzioni": [
+      {
+       "nome": "1 bobina: annulla gli effetti",
+       "costo": {
+        "risorsa": "bobine",
+        "n": 1
+       },
+       "fai": [
+        {
+         "op": "annulla"
+        }
+       ]
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_nikola_tesla_06",
    "testo_en": "Immediately: You may discharge coils: - 1 Coil: Cancel all effects on your opponent's card. - 2 Coils: Also, ignore that card's value.",
-   "nome_en": "Polyphase Coils"
+   "nome_en": "Polyphase Coils",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_nikola_tesla_07": {
    "nome": "Onda di repulsione",
@@ -10832,15 +11337,66 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Dopo il combattimento: muovi il combattente avversario di un massimo di 2 spazi. Puoi scaricare le bobine: - 1 bobina: inoltre, muovi Tesla di un massimo di 2 spazi. - 2 bobine: inoltre, il tuo avversario scarta 1 carta a caso.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "avv"
+    },
+    {
+     "quando": "dopo",
+     "op": "scegli_fx",
+     "chiave": "t7",
+     "msg": "Scaricare le bobine?",
+     "opzionale": true,
+     "opzioni": [
+      {
+       "nome": "1 bobina: muovi Tesla di 2",
+       "costo": {
+        "risorsa": "bobine",
+        "n": 1
+       },
+       "fai": [
+        {
+         "op": "muovi",
+         "n": 2,
+         "a": "io"
+        }
+       ]
+      },
+      {
+       "nome": "2 bobine: muovi Tesla di 2 e l'avversario scarta a caso",
+       "costo": {
+        "risorsa": "bobine",
+        "n": 2
+       },
+       "fai": [
+        {
+         "op": "muovi",
+         "n": 2,
+         "a": "io"
+        },
+        {
+         "op": "scarta",
+         "n": 1,
+         "chi": "avv",
+         "modo": "caso"
+        }
+       ]
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_nikola_tesla_07",
    "testo_en": "After combat: Move the opposing fighter up to 2 spaces. You may discharge coils: - 1 Coil: Also, move Tesla up to 2 spaces. - 2 Coils: Also, your opponent discards 1 random card.",
-   "nome_en": "Repulsion Blast"
+   "nome_en": "Repulsion Blast",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_nikola_tesla_08": {
    "nome": "Radiazioni a raggi X",
@@ -10866,15 +11422,28 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Carica entrambe le bobine. Ottieni 1 azione.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "ris_imposta",
+     "risorsa": "bobine",
+     "n": 2
+    },
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_nikola_tesla_09",
    "testo_en": "Charge both coils. Gain 1 action.",
-   "nome_en": "Fully Charged"
+   "nome_en": "Fully Charged",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_nikola_tesla_10": {
    "nome": "Telecomando",
@@ -16413,9 +16982,39 @@
    "abilita": [
     {
      "nome": "Sovraccarico elettrico",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Comincia con 1 bobina carica; alla fine del tuo turno carica 1 bobina. All'inizio del tuo turno, se entrambe le bobine sono cariche, infliggi 1 danno a ogni combattente avversario adiacente a Tesla e spostalo di 1 spazio."
+     "quando": "fine_turno",
+     "fai": [
+      {
+       "op": "ris_guadagna",
+       "risorsa": "bobine",
+       "n": 1,
+       "max": 2
+      }
+     ],
+     "testo": "Comincia con 1 bobina carica; alla fine del tuo turno carica 1 bobina. All'inizio del tuo turno, se entrambe le bobine sono cariche, infliggi 1 danno a ogni combattente avversario adiacente a Tesla e spostalo di 1 spazio.",
+     "ris_inizio": {
+      "bobine": 1
+     },
+     "extra": [
+      {
+       "quando": "inizio_turno",
+       "se": {
+        "ris_min": {
+         "risorsa": "bobine",
+         "n": 2
+        },
+        "nemico_adiacente": true
+       },
+       "fai": [
+        {
+         "op": "danno",
+         "n": 1,
+         "a": "nemici_adiacenti"
+        }
+       ]
+      }
+     ],
+     "auto": "parziale"
     }
    ],
    "mazzo": [
@@ -18118,7 +18717,11 @@
      "nome": "Fuoco infernale",
      "quando": "passiva",
      "fai": [],
-     "testo": "Ghost Rider comincia con 5 Fuoco infernale. Quando fai manovra puoi spenderne 1: il movimento di Ghost Rider diventa 4, può attraversare combattenti avversari e infligge 1 danno a ciascuno di quelli attraversati."
+     "testo": "Ghost Rider comincia con 5 Fuoco infernale. Quando fai manovra puoi spenderne 1: il movimento di Ghost Rider diventa 4, può attraversare combattenti avversari e infligge 1 danno a ciascuno di quelli attraversati.",
+     "ris_inizio": {
+      "fuoco": 5
+     },
+     "auto": "parziale"
     }
    ],
    "mazzo": [
@@ -18705,7 +19308,16 @@
      "nome": "Furia",
      "quando": "passiva",
      "fai": [],
-     "testo": "Beowulf comincia con 1 Furia. Quando subisce danno guadagna 1 Furia, fino a un massimo di 3."
+     "testo": "Beowulf comincia con 1 Furia. Quando subisce danno guadagna 1 Furia, fino a un massimo di 3.",
+     "ris_inizio": {
+      "furia": 1
+     },
+     "ris_su_danno": {
+      "risorsa": "furia",
+      "n": 1,
+      "max": 3
+     },
+     "auto": "parziale"
     }
    ],
    "mazzo": [

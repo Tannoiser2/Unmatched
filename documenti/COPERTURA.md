@@ -2,7 +2,7 @@
 
 Generato da `strumenti/copertura.py`. «Carte»: carte del mazzo con un testo, di cui il motore applica gli effetti da solo (le altre contano solo i valori). «Abilità»: automatica, parziale (una parte resta solo testo) o solo testo.
 
-Totali: abilità automatiche 28, parziali 8, solo testo 27. Carte con testo applicato in automatico: 745 su 1844 (copie nei mazzi).
+Totali: abilità automatiche 28, parziali 11, solo testo 24. Carte con testo applicato in automatico: 807 su 1844 (copie nei mazzi).
 
 | Combattente | Set | Carte | Abilità |
 |---|---|---|---|
@@ -11,7 +11,7 @@ Totali: abilità automatiche 28, parziali 8, solo testo 27. Carte con testo appl
 | Angel | TTS | 20 su 27 | Redenzione: completa |
 | Annie Christmas | TTS | 7 su 30 | Collana di perle: completa |
 | Barbanera | TTS | 0 su 30 | Da corsaro a pirata: testo |
-| Beowulf | TTS | 6 su 30 | Furia: testo |
+| Beowulf | TTS | 19 su 30 | Furia: parziale |
 | Bigfoot | TTS | 19 su 27 | Solitario: completa |
 | Black Panther | TTS | 15 su 30 | Tuta di vibranio: parziale |
 | Black Widow | TTS | 13 su 31 | Missione pronta: testo |
@@ -36,7 +36,7 @@ Totali: abilità automatiche 28, parziali 8, solo testo 27. Carte con testo appl
 | Elektra | TTS | 0 su 18 | Resurrezione: testo |
 | Eredin | TTS | 6 su 30 | Re della Caccia Selvaggia: parziale |
 | Geralt di Rivia | TTS | 9 su 27 | Sempre preparato: testo |
-| Ghost Rider | TTS | 2 su 30 | Fuoco infernale: testo |
+| Ghost Rider | TTS | 26 su 30 | Fuoco infernale: parziale |
 | Golden Bat | TTS | 26 su 26 | Il primo supereroe: completa |
 | Hamlet | TTS | 0 su 0 | nessuna registrata |
 | Harry Houdini | TTS | 0 su 30 | Grande fuga: testo |
@@ -53,7 +53,7 @@ Totali: abilità automatiche 28, parziali 8, solo testo 27. Carte con testo appl
 | Mothman | TTS | 5 su 27 | L'araldo della sciagura: testo |
 | Ms. Marvel | TTS | 9 su 30 | Elastica: completa |
 | Muhammad Ali | TTS | 9 su 31 | Un bellissimo montante: completa |
-| Nikola Tesla | TTS | 0 su 30 | Sovraccarico elettrico: testo |
+| Nikola Tesla | TTS | 25 su 30 | Sovraccarico elettrico: parziale |
 | Oda Nobunaga | TTS | 9 su 31 | Maestro stratega: completa |
 | Pandora | TTS | 0 su 30 | Vaso di Pandora: testo |
 | Philippa | TTS | 0 su 0 | nessuna registrata |

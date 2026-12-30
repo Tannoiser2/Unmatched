@@ -57,6 +57,11 @@ A = {
     "dr_strange": {"Patto oscuro": ("completa", {"quando": "dopo_combattimento",
         "fai": [fac("Subire 1 danno: la carta giocata va in fondo al mazzo e pesca 1 carta?",
                     [{"op": "danno", "n": 1, "a": "io"}, {"op": "carta_in_fondo"}, {"op": "pesca", "n": 1}])]})},
+    "beowulf": {"Furia": ("parziale", {"quando": "passiva", "ris_inizio": {"furia": 1}, "ris_su_danno": {"risorsa": "furia", "n": 1, "max": 3}, "fai": []})},
+    "ghost_rider": {"Fuoco infernale": ("parziale", {"quando": "passiva", "ris_inizio": {"fuoco": 5}, "fai": []})},
+    "nikola_tesla": {"Sovraccarico elettrico": ("parziale", {"quando": "fine_turno", "ris_inizio": {"bobine": 1},
+        "fai": [{"op": "ris_guadagna", "risorsa": "bobine", "n": 1, "max": 2}],
+        "extra": [{"quando": "inizio_turno", "se": {"ris_min": {"risorsa": "bobine", "n": 2}, "nemico_adiacente": True}, "fai": [{"op": "danno", "n": 1, "a": "nemici_adiacenti"}]}]})},
     "raptors": {"Branco": ("completa", {"quando": "attacca", "fai": [{"op": "valore", "n": 1, "per": "alleati_adiacenti"}]})},
     "sherlock_holmes": {"Mente imbattibile": ("parziale", {"quando": "passiva", "immune_annulla": True, "fai": []})},
     "wyatt_earp": {"Resa dei conti": ("completa", {"quando": "dopo_attacco", "se": {"vinto": True},
@@ -85,7 +90,7 @@ for k, c in d["combattenti"].items():
         if ab["nome"] not in A[key]:
             continue
         auto, campi = A[key][ab["nome"]]
-        for x in ("se", "riduci_danno", "immune_annulla", "extra", "portata", "postura", "attraversa"):
+        for x in ("se", "riduci_danno", "immune_annulla", "extra", "portata", "postura", "attraversa", "ris_inizio", "ris_su_danno"):
             ab.pop(x, None)
         ab.update(campi)
         ab["auto"] = auto

@@ -44,8 +44,11 @@ func nuova_partita(cfg: Dictionary) -> Dictionary:
 		var g = {
 			"nome": str(cg.get("nome", cd["nome"])), "squadra": int(cg.get("squadra", i)), "comb": cg["combattente"],
 			"mazzo": [], "mano": [], "scarti": [], "fuori": false, "bot": int(cg.get("bot", -1)), "ia_b": bool(cg.get("ia_b", false)), "abil_usata": false,
-			"postura": str(cd.get("postura_iniziale", "")),
+			"postura": str(cd.get("postura_iniziale", "")), "ris": {},
 		}
+		for ab0 in cd.get("abilita", []):
+			for kr in ab0.get("ris_inizio", {}):
+				g["ris"][kr] = int(ab0["ris_inizio"][kr])
 		for voce in cd["mazzo"]:
 			for _k in int(voce["n"]):
 				var id = "c%d" % nc
@@ -514,12 +517,25 @@ func _passo(s: Dictionary) -> void:
 			var usati = s["turno"].get("usati", {}).get(str(f["chiave"]), [])
 			var opz = []
 			for k in f["opzioni"].size():
-				if not (k in usati):
-					opz.append({"t": "effetto", "i": k, "nome": str(f["opzioni"][k]["nome"])})
+				var ok2 = f["opzioni"][k]
+				if k in usati:
+					continue
+				if ok2.has("costo") and _ris(s, int(f["g"]), str(ok2["costo"]["risorsa"])) < int(ok2["costo"]["n"]):
+					continue
+				opz.append({"t": "effetto", "i": k, "nome": str(ok2["nome"])})
 			if opz.is_empty():
 				s["pila"].pop_back()
 				return
-			_chiedi(s, int(f["g"]), "scegli_fx", opz, "Scegli un effetto.")
+			if bool(f.get("opzionale", false)):
+				opz.append({"t": "no"})
+			_chiedi(s, int(f["g"]), "scegli_fx", opz, str(f.get("msg", "Scegli un effetto.")))
+		"spendi_quanti":
+			var gq = int(f["g"])
+			var opz = []
+			for k in range(1, _ris(s, gq, str(f["risorsa"])) + 1):
+				opz.append({"t": "quanti", "n": k})
+			opz.append({"t": "no"})
+			_chiedi(s, gq, "spendi_quanti", opz, "Quanto %s vuoi spendere?" % str(f["risorsa"]))
 		"lancia":
 			var opz = []
 			var viste = {}
@@ -687,7 +703,21 @@ func _decidi(s: Dictionary, f: Dictionary, o: Dictionary) -> void:
 			us[str(f["chiave"])] = lst
 			s["turno"]["usati"] = us
 			_nota(s, "%s sceglie: %s." % [s["giocatori"][int(f["g"])]["nome"], str(o["nome"])])
-			_spingi_fx(s, f["opzioni"][int(o["i"])]["fai"], f["ctx"])
+			var scelta_fx = f["opzioni"][int(o["i"])]
+			if scelta_fx.has("costo"):
+				_ris_aggiungi(s, int(f["g"]), str(scelta_fx["costo"]["risorsa"]), -int(scelta_fx["costo"]["n"]))
+			_spingi_fx(s, scelta_fx["fai"], f["ctx"])
+		"quanti":
+			s["pila"].pop_back()
+			var gq2 = int(f["g"])
+			var kq = int(o["n"])
+			_ris_aggiungi(s, gq2, str(f["risorsa"]), -kq)
+			var ops_q = []
+			for e in f["fai"]:
+				var e2 = e.duplicate(true)
+				e2["n"] = int(e2.get("n", 1)) * kq
+				ops_q.append(e2)
+			_spingi_fx(s, ops_q, f["ctx"])
 		"lancia_carta":
 			s["pila"].pop_back()
 			var gl = int(f["g"])
@@ -955,6 +985,8 @@ func _cond(s: Dictionary, c: Dictionary, ctx: Dictionary) -> bool:
 				if not cb.is_empty():
 					cav = str(cb["cd"]) if ctx.get("lato", "") == "a" else str(cb["ca"])
 				ok = cav != "" and int(def_carta(s, cav).get("val", 0)) >= int(v)
+			"ris_min":
+				ok = _ris(s, int(ctx["g"]), str(v["risorsa"])) >= int(v["n"])
 			"avv_vivo":
 				ok = not a.is_empty() and viva(a) == bool(v)
 			"postura":
@@ -993,6 +1025,13 @@ func _quanto(s: Dictionary, op: Dictionary, ctx: Dictionary) -> int:
 			n *= int((int(e["pvmax"]) - int(e["pv"])) / max(1, int(op.get("ogni", 4))))
 		"carte_mano":
 			n *= s["giocatori"][int(ctx["g"])]["mano"].size() / max(1, int(op.get("ogni", 2)))
+		"risorsa":
+			n *= _ris(s, int(ctx["g"]), str(op.get("risorsa", "")))
+		"val_avv":
+			var cvv = ""
+			if not s["comb"].is_empty():
+				cvv = str(s["comb"]["cd"]) if ctx.get("lato", "") == "a" else str(s["comb"]["ca"])
+			n *= int(def_carta(s, cvv).get("val", 0)) if cvv != "" and cvv != "?" else 0
 		"gruppo_scarti":
 			var qt = 0
 			for c in s["giocatori"][int(ctx["g"])]["scarti"]:
@@ -1139,8 +1178,25 @@ func _op(s: Dictionary, op: Dictionary, ctx: Dictionary) -> void:
 				_nota(s, "%s riprende una carta a caso dagli scarti." % gg2["nome"])
 			else:
 				s["pila"].append({"t": "scegli_scarto", "g": g, "dove": str(op.get("dove", "mano")), "filtro": str(op.get("filtro", ""))})
+		"ris_guadagna":
+			_ris_aggiungi(s, g, str(op.get("risorsa", "")), int(op.get("n", 1)), int(op.get("max", 99)))
+		"ris_imposta":
+			s["giocatori"][g]["ris"][str(op.get("risorsa", ""))] = int(op.get("n", 0))
+		"ris_guadagna_boost":
+			# guadagna risorse pari al valore BOOST di una carta avversaria scartata a caso
+			var avb = _g_avv(s, ctx)
+			if avb >= 0 and not s["giocatori"][avb]["mano"].is_empty():
+				var mb = s["giocatori"][avb]["mano"]
+				var cb2 = mb[_caso(s, mb.size())]
+				mb.erase(cb2)
+				_scarta(s, avb, cb2)
+				_ris_aggiungi(s, g, str(op.get("risorsa", "")), int(def_carta(s, cb2).get("slancio", 0)), int(op.get("max", 99)))
+		"spendi_quanti":
+			if _ris(s, g, str(op.get("risorsa", ""))) > 0:
+				s["pila"].append({"t": "spendi_quanti", "g": g, "risorsa": str(op.get("risorsa", "")), "fai": op.get("fai", []), "ctx": ctx})
 		"scegli_fx":
-			s["pila"].append({"t": "scegli_fx", "g": g, "chiave": str(op.get("chiave", "")), "opzioni": op.get("opzioni", []), "ctx": ctx})
+			s["pila"].append({"t": "scegli_fx", "g": g, "chiave": str(op.get("chiave", "")), "opzioni": op.get("opzioni", []), "ctx": ctx,
+				"opzionale": bool(op.get("opzionale", false)), "msg": str(op.get("msg", "Scegli un effetto."))})
 		"lancia":
 			s["pila"].append({"t": "lancia", "g": g, "ctx": ctx})
 		"da_boost":
@@ -1620,6 +1676,11 @@ func _danno(s: Dictionary, pid: int, n: int, da_g: int) -> void:
 	if da_g >= 0:
 		s["stat"]["danni"][da_g] = int(s["stat"]["danni"][da_g]) + n
 	_nota(s, "%s subisce %d." % [p["nome"], n], {"k": "danno", "p": pid, "n": n})
+	if p["tipo"] == "eroe":
+		for abr in def_comb(s, int(p["g"])).get("abilita", []):
+			if abr.has("ris_su_danno"):
+				var rd = abr["ris_su_danno"]
+				_ris_aggiungi(s, int(p["g"]), str(rd["risorsa"]), int(rd.get("n", 1)), int(rd.get("max", 99)))
 	if int(p["pv"]) <= 0:
 		_nota(s, "%s è sconfitto." % p["nome"], {"k": "ko", "p": pid})
 		p["nodo"] = ""
@@ -1627,6 +1688,18 @@ func _danno(s: Dictionary, pid: int, n: int, da_g: int) -> void:
 			p["riserva"] = true
 			p["pv"] = int(p["pvmax"])
 		_verifica_fine(s)
+
+
+func _ris(s: Dictionary, g: int, nome: String) -> int:
+	return int(s["giocatori"][g]["ris"].get(nome, 0))
+
+
+func _ris_aggiungi(s: Dictionary, g: int, nome: String, n: int, massimo: int = 99) -> void:
+	var gg = s["giocatori"][g]
+	var nuovo = clampi(int(gg["ris"].get(nome, 0)) + n, 0, massimo)
+	if nuovo != int(gg["ris"].get(nome, 0)):
+		gg["ris"][nome] = nuovo
+		_nota(s, "%s: %s %d." % [gg["nome"], nome, nuovo])
 
 
 func _pesca(s: Dictionary, g: int, n: int, fatica: bool) -> void:

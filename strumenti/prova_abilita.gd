@@ -292,5 +292,31 @@ func _init() -> void:
 			break
 	controlla("Patto oscuro: si attiva e il mazzo resta coerente", trovato)
 
+	# Risorse: Furia di Beowulf, Fuoco infernale di Ghost Rider, bobine di Tesla
+	s = partita(T + "beowulf", T + "golden_bat", 12)
+	controlla("Beowulf comincia con 1 Furia", int(s["giocatori"][0]["ris"].get("furia", 0)) == 1)
+	var bw = m._eroe(s, 0)
+	m._danno(s, int(bw["id"]), 1, 1)
+	controlla("subendo danno guadagna Furia", int(s["giocatori"][0]["ris"]["furia"]) == 2)
+	for _k in 4:
+		m._danno(s, int(bw["id"]), 1, 1)
+	controlla("la Furia non supera 3", int(s["giocatori"][0]["ris"]["furia"]) == 3)
+	s["attesa"] = {}
+	m._op(s, {"op": "spendi_quanti", "risorsa": "furia", "fai": [{"op": "pesca", "n": 1}]}, {"g": 0, "p": int(bw["id"])})
+	m._avanza(s)
+	controlla("spendi quanti: si può scegliere 1..3", str(s["attesa"].get("tipo", "")) == "spendi_quanti" and s["attesa"]["opz"].size() == 4)
+	var mano_b = s["giocatori"][0]["mano"].size()
+	m.applica(s, 1)
+	controlla("spendendo 2 Furia si pescano 2 carte", int(s["giocatori"][0]["ris"]["furia"]) == 1 and s["giocatori"][0]["mano"].size() == mano_b + 2)
+	s["attesa"] = {}
+	m._op(s, {"op": "scegli_fx", "chiave": "p", "opzionale": true, "opzioni": [
+		{"nome": "x", "costo": {"risorsa": "furia", "n": 5}, "fai": []}, {"nome": "y", "costo": {"risorsa": "furia", "n": 1}, "fai": [{"op": "pesca", "n": 1}]}]}, {"g": 0, "p": int(bw["id"])})
+	m._avanza(s)
+	controlla("le opzioni troppo care non si offrono", s["attesa"]["opz"].size() == 2)
+	s = partita(T + "ghost_rider", T + "golden_bat", 13)
+	controlla("Ghost Rider comincia con 5 Fuoco", int(s["giocatori"][0]["ris"].get("fuoco", 0)) == 5)
+	s = partita(T + "nikola_tesla", T + "golden_bat", 14)
+	controlla("Tesla comincia con 1 bobina", int(s["giocatori"][0]["ris"].get("bobine", 0)) == 1)
+
 	print("== prove delle abilità: %d fatte, %d fallite ==" % [fatte, fallite])
 	quit(1 if fallite > 0 else 0)
