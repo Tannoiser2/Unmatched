@@ -23,6 +23,7 @@ var _tocchi := {}
 var _premuto := false
 var _trascinato := 0.0
 var _pizzico_dist := 0.0
+var _pizzico_centro := Vector2.ZERO
 var _tempo := 0.0
 var interattiva := true
 
@@ -105,6 +106,7 @@ func _gui_input(ev: InputEvent) -> void:
 			_tocchi.erase(ev.index)
 		# cambiando il numero di dita si riparte da capo: niente salti quando si staccano
 		_pizzico_dist = 0.0
+		_pizzico_centro = Vector2.ZERO
 		_trascinato = 99.0 if _tocchi.size() >= 1 and not ev.pressed else _trascinato
 		return
 	if ev is InputEventScreenDrag:
@@ -114,9 +116,13 @@ func _gui_input(ev: InputEvent) -> void:
 			var a: Vector2 = _tocchi[k[0]]
 			var b: Vector2 = _tocchi[k[1]]
 			var d = a.distance_to(b)
+			var c = (a + b) / 2.0
 			if _pizzico_dist > 0.0 and d > 0.0:
-				_zoom_su((a + b) / 2.0, d / _pizzico_dist)
+				# due dita: zoom sul punto medio e spostamento insieme alle dita
+				spostamento += c - _pizzico_centro
+				_zoom_su(c, d / _pizzico_dist)
 			_pizzico_dist = d
+			_pizzico_centro = c
 			_trascinato = 99.0
 		return
 	if ev is InputEventMouseButton:
