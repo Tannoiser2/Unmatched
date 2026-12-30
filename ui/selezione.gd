@@ -232,8 +232,12 @@ static func disegna_scheda(c: Control, def: Dictionary) -> void:
 	c.draw_string(ft, Vector2(24, y + 22), "Stile di gioco", HORIZONTAL_ALIGNMENT_LEFT, w - 48, 22, Gioco.ORO)
 	c.draw_multiline_string(Gioco.font_testo, Vector2(24, y + 50), str(def.get("stile", "")), HORIZONTAL_ALIGNMENT_LEFT, w - 48, 21, 3, Gioco.PERGAMENA)
 	y += 50 + 26 * ceil(Gioco.font_testo.get_string_size(str(def.get("stile", "")), HORIZONTAL_ALIGNMENT_LEFT, -1, 21).x / (w - 48)) + 6
+	var cop = _copertura_carte(def)
+	if cop != "":
+		c.draw_string(Gioco.font_testo, Vector2(24, y + 22), cop, HORIZONTAL_ALIGNMENT_LEFT, w - 48, 20, Gioco.PERGAMENA_SCURA)
+		y += 32
 	for ab in def.get("abilita", []):
-		c.draw_string(ft, Vector2(24, y + 22), "Abilità: %s" % ab["nome"], HORIZONTAL_ALIGNMENT_LEFT, w - 48, 22, Gioco.ORO)
+		c.draw_string(ft, Vector2(24, y + 22), "Abilità: %s  (%s)" % [ab["nome"], _stato_abilita(ab)], HORIZONTAL_ALIGNMENT_LEFT, w - 48, 22, Gioco.ORO)
 		c.draw_multiline_string(Gioco.font_testo, Vector2(24, y + 50), str(ab["testo"]), HORIZONTAL_ALIGNMENT_LEFT, w - 48, 21, 3, Gioco.PERGAMENA)
 		y += 50 + 26 * ceil(Gioco.font_testo.get_string_size(str(ab["testo"]), HORIZONTAL_ALIGNMENT_LEFT, -1, 21).x / (w - 48)) + 6
 	# le carte più caratteristiche del mazzo
@@ -249,6 +253,34 @@ static func disegna_scheda(c: Control, def: Dictionary) -> void:
 				break
 			Carta.disegna(c, Rect2(xx, y + 8, lc, alt), Gioco.cat["carte"].get(voce["c"], {}))
 			xx += lc + 12
+
+
+## Quanto di un'abilità il motore esegue da solo.
+static func _stato_abilita(ab: Dictionary) -> String:
+	var a = str(ab.get("auto", ""))
+	if a == "completa":
+		return "automatica"
+	if a == "parziale":
+		return "in parte automatica"
+	if str(ab.get("quando", "")) != "passiva" and not ab.get("fai", []).is_empty():
+		return "automatica"
+	return "solo testo: la applichi tu"
+
+
+## Quante carte del mazzo hanno effetti eseguiti dal motore, fra quelle che hanno un testo.
+static func _copertura_carte(def: Dictionary) -> String:
+	var con_testo = 0
+	var auto = 0
+	for voce in def.get("mazzo", []):
+		var cd = Gioco.cat["carte"].get(voce["c"], {})
+		if str(cd.get("testo", "")).strip_edges() == "":
+			continue
+		con_testo += int(voce.get("n", 1))
+		if not cd.get("fx", []).is_empty():
+			auto += int(voce.get("n", 1))
+	if con_testo == 0:
+		return ""
+	return "Carte con testo applicato in automatico: %d su %d. Le altre contano solo i valori." % [auto, con_testo]
 
 
 func configurazione() -> Dictionary:

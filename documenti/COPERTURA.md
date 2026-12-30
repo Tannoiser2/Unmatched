@@ -1,0 +1,77 @@
+# Copertura delle regole per combattente
+
+Generato da `strumenti/copertura.py`. «Carte»: carte del mazzo con un testo, di cui il motore applica gli effetti da solo (le altre contano solo i valori). «Abilità»: automatica, parziale (una parte resta solo testo) o solo testo.
+
+Totali: abilità automatiche 22, parziali 5, solo testo 36. Carte con testo applicato in automatico: 677 su 1844 (copie nei mazzi).
+
+| Combattente | Set | Carte | Abilità |
+|---|---|---|---|
+| Achille | TTS | 3 su 30 | Patroclo: parziale |
+| Alice | TTS | 12 su 30 | Grande e piccola: testo |
+| Angel | TTS | 20 su 27 | Redenzione: completa |
+| Annie Christmas | TTS | 7 su 30 | Collana di perle: completa |
+| Barbanera | TTS | 0 su 30 | Da corsaro a pirata: testo |
+| Beowulf | TTS | 6 su 30 | Furia: testo |
+| Bigfoot | TTS | 19 su 27 | Solitario: completa |
+| Black Panther | TTS | 13 su 30 | Tuta di vibranio: parziale |
+| Black Widow | TTS | 11 su 31 | Missione pronta: testo |
+| Bloody Mary | TTS | 5 su 30 | Specchio: completa |
+| Bruce Lee | TTS | 30 su 30 | nessuna registrata |
+| Brunilde la Fabbra | base | 24 su 30 | Forgiata nel fuoco: completa |
+| Buffy | TTS | 20 su 33 | Passo da Cacciatrice: testo |
+| Bullseye | TTS | 30 su 30 | nessuna registrata |
+| Capitana Riva Tempesta | base | 22 su 30 | Ciurma: completa |
+| Cappuccetto Rosso | TTS | 5 su 30 | Cestino: testo |
+| Chupacabra | TTS | 0 su 30 | La fame: completa |
+| Ciri | TTS | 6 su 30 | Potere incontenibile: testo |
+| Cloak & Dagger | TTS | 14 su 30 | Umbra: testo; Rifrazione: testo |
+| Corvo, Maestro di Lama | base | 30 su 30 | Slancio: completa |
+| Dama Vesper, Arciera delle Brume | base | 27 su 30 | Occhio di falco: completa |
+| Daredevil | TTS | 6 su 22 | Senso radar: testo |
+| Doctor Strange | TTS | 2 su 30 | Patto oscuro: testo |
+| Dottor Malachia, l'Alchimista | base | 27 su 30 | Esperimento: completa |
+| Dr. Ellie Sattler | TTS | 10 su 30 | Intuizione: testo |
+| Dr. Jill Trent | TTS | 10 su 30 | Gadgetologia: testo |
+| Dracula | TTS | 5 su 30 | Sete di sangue: completa |
+| Elektra | TTS | 0 su 18 | Resurrezione: testo |
+| Eredin | TTS | 6 su 30 | Re della Caccia Selvaggia: parziale |
+| Geralt di Rivia | TTS | 6 su 27 | Sempre preparato: testo |
+| Ghost Rider | TTS | 2 su 30 | Fuoco infernale: testo |
+| Golden Bat | TTS | 26 su 26 | Il primo supereroe: completa |
+| Hamlet | TTS | 0 su 0 | nessuna registrata |
+| Harry Houdini | TTS | 0 su 30 | Grande fuga: testo |
+| Il Genio | TTS | 6 su 30 | Potere infinito: completa |
+| Il Monaco Senzanome | base | 30 su 30 | Mente quieta: completa |
+| Invasore Marziano | TTS | 0 su 30 | Terrore dall'alto: testo; Ondate d'invasione: testo |
+| Jekyll & Hyde | TTS | 5 su 30 | La doppia natura: testo |
+| L'Uomo Invisibile | TTS | 0 su 30 | Nebbia: testo |
+| Leonardo | TTS | 0 su 0 | nessuna registrata |
+| Loki | TTS | 0 su 30 | Dispettoso: testo |
+| Luke Cage | TTS | 13 su 28 | Pelle impenetrabile: completa |
+| Medusa | TTS | 21 su 30 | Sguardo: completa |
+| Moon Knight | TTS | 11 su 30 | Identità: parziale |
+| Mothman | TTS | 5 su 27 | L'araldo della sciagura: testo |
+| Ms. Marvel | TTS | 9 su 30 | Elastica: testo |
+| Muhammad Ali | TTS | 6 su 31 | Un bellissimo montante: completa |
+| Nikola Tesla | TTS | 0 su 30 | Sovraccarico elettrico: testo |
+| Oda Nobunaga | TTS | 5 su 31 | Maestro stratega: completa |
+| Pandora | TTS | 0 su 30 | Vaso di Pandora: testo |
+| Philippa | TTS | 0 su 0 | nessuna registrata |
+| Raptor | TTS | 9 su 28 | Branco: testo |
+| Re Artù | TTS | 18 su 29 | Scatto del re: testo |
+| Robin Hood | TTS | 11 su 27 | Tiro e fuga: completa |
+| She-Hulk | TTS | 2 su 30 | Lancia qualcosa: testo |
+| Sherlock Holmes | TTS | 5 su 28 | Mente imbattibile: testo |
+| Sinbad | TTS | 23 su 30 | Viaggi: testo |
+| Spider-Man | TTS | 30 su 30 | Senso di ragno: testo |
+| Spike | TTS | 10 su 30 | Ombre: testo |
+| Squirrel Girl | TTS | 27 su 27 | Go Nuts!: completa |
+| Sun Wukong | TTS | 0 su 30 | Evocazione di cloni: completa |
+| T. Rex | TTS | 6 su 30 | Combattente grande: parziale |
+| The Wayward Sisters | TTS | 0 su 0 | nessuna registrata |
+| Tomoe Gozen | TTS | 0 su 0 | nessuna registrata |
+| William Shakespeare | TTS | 0 su 0 | nessuna registrata |
+| Willow | TTS | 10 su 30 | Dark Willow: testo |
+| Winter Soldier | TTS | 7 su 30 | Lavaggio del cervello: completa |
+| Wyatt Earp | TTS | 4 su 27 | Resa dei conti: testo |
+| Yennenga | TTS | 0 su 30 | Scudo di frecce: testo |
