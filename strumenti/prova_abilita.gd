@@ -109,5 +109,30 @@ func _init() -> void:
 			var persi = pv0 - int(luke["pv"])
 			controlla("Luke Cage: l'abilità interviene nel combattimento", diario_ha(s, "riduce il danno") or persi == 0)
 
+	# Muhammad Ali: farfalla = attacca da 2 spazi, ape = no; la postura cambia
+	s = partita(T + "muhammad_ali", T + "spider_man", 4)
+	controlla("Ali comincia in postura farfalla", str(s["giocatori"][0]["postura"]) == "farfalla")
+	var ali = m._eroe(s, 0)
+	var nem = m._eroe(s, 1)
+	var coppia = []
+	for n1 in m.mappa(s)["nodi"]:
+		for n2 in m.mappa(s)["nodi"]:
+			if m.distanza(s, n1, n2) == 2 and coppia.is_empty():
+				coppia = [n1, n2]
+	if not coppia.is_empty():
+		for p in s["pedine"]:
+			if str(p["nodo"]) in coppia:
+				p["nodo"] = "x_" + str(p["id"])
+		ali["nodo"] = coppia[0]
+		nem["nodo"] = coppia[1]
+		controlla("farfalla: attacca da 2 spazi", m.puo_attaccare(s, ali, nem))
+		s["giocatori"][0]["postura"] = "ape"
+		controlla("ape: non attacca da 2 spazi", not m.puo_attaccare(s, ali, nem))
+	s["giocatori"][0]["postura"] = "farfalla"
+	m._op(s, {"op": "postura", "a": "ciclo", "fra": ["farfalla", "ape"]}, {"g": 0, "p": 0})
+	controlla("la postura passa a ape", str(s["giocatori"][0]["postura"]) == "ape")
+	m._op(s, {"op": "postura", "a": "ciclo", "fra": ["farfalla", "ape"]}, {"g": 0, "p": 0})
+	controlla("e torna a farfalla", str(s["giocatori"][0]["postura"]) == "farfalla")
+
 	print("== prove delle abilità: %d fatte, %d fallite ==" % [fatte, fallite])
 	quit(1 if fallite > 0 else 0)

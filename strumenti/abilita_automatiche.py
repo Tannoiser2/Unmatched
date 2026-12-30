@@ -38,6 +38,14 @@ A = {
     "eredin": {"Re della Caccia Selvaggia": ("parziale", {"quando": ["attacca", "difende"], "se": {"gregari_max": 0}, "fai": [{"op": "valore", "n": 1}]})},
     "oda_nobunaga": {"Maestro stratega": ("completa", {"quando": ["attacca", "difende"], "se": {"eroe_stessa_zona": True}, "fai": [{"op": "valore", "n": 1}]})},
     "achilles": {"Patroclo": ("parziale", {"quando": ["attacca", "combattimento_vinto"], "se": {"gregari_max": 0}, "fai": []})},
+    "muhammad_ali": {"Un bellissimo montante": ("completa", {"quando": "attacca", "se": {**EROE, "postura": "ape"}, "fai": [{"op": "valore", "n": 2}],
+        "portata": 2, "postura": "farfalla",
+        "extra": [{"quando": "dopo_attacco", "se": {"vinto": True}, "fai": [{"op": "postura", "a": "ciclo", "fra": ["farfalla", "ape"]}]}]})},
+    "moon_knight": {"Identità": ("parziale", {"quando": "inizio_turno", "fai": [{"op": "muovi", "n": 2, "a": "io"}],
+        "extra": [{"quando": "attacca", "se": {**EROE, "postura": "khonshu"}, "fai": [{"op": "valore", "n": 2}]},
+                  {"quando": "difende", "se": {**EROE, "postura": "mr_knight"}, "fai": [{"op": "valore", "n": 1}]},
+                  {"quando": "fine_turno", "fai": [{"op": "postura", "a": "ciclo", "fra": ["moon_knight", "khonshu", "mr_knight"]}]}]})},
+    "black_panther": {"Tuta di vibranio": ("parziale", {"quando": "scatto", "fai": [{"op": "pesca", "n": 1}]})},
     "winter_soldier": {"Lavaggio del cervello": ("completa", {"quando": "passiva", "immune_annulla": True, "fai": []})},
 }
 # Achille ha due effetti diversi in due momenti: si spezzano in due abilità tecniche
@@ -46,6 +54,7 @@ ACHILLE = [
     {"quando": "combattimento_vinto", "se": {**EROE, "gregari_max": 0}, "fai": [{"op": "pesca", "n": 1}]},
 ]
 RISERVA = {"sun_wukong": "Cloni"}
+POSTURA_INIZIALE = {"muhammad_ali": "farfalla", "moon_knight": "moon_knight"}
 
 d = json.load(open(PATH, encoding="utf-8"))
 fatte = {"completa": [], "parziale": []}
@@ -57,7 +66,7 @@ for k, c in d["combattenti"].items():
         if ab["nome"] not in A[key]:
             continue
         auto, campi = A[key][ab["nome"]]
-        for x in ("se", "riduci_danno", "immune_annulla"):
+        for x in ("se", "riduci_danno", "immune_annulla", "extra", "portata", "postura"):
             ab.pop(x, None)
         ab.update(campi)
         ab["auto"] = auto
@@ -67,6 +76,8 @@ for k, c in d["combattenti"].items():
             ab["fai"] = ACHILLE[0]["fai"]
             ab["extra"] = [ACHILLE[1]]
         fatte[auto].append(key)
+    if key in POSTURA_INIZIALE:
+        c["postura_iniziale"] = POSTURA_INIZIALE[key]
     if key in RISERVA:
         for g in c["gregari"]:
             if g["nome"] == RISERVA[key]:

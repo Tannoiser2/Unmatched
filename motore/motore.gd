@@ -44,6 +44,7 @@ func nuova_partita(cfg: Dictionary) -> Dictionary:
 		var g = {
 			"nome": str(cg.get("nome", cd["nome"])), "squadra": int(cg.get("squadra", i)), "comb": cg["combattente"],
 			"mazzo": [], "mano": [], "scarti": [], "fuori": false, "bot": int(cg.get("bot", -1)), "abil_usata": false,
+			"postura": str(cd.get("postura_iniziale", "")),
 		}
 		for voce in cd["mazzo"]:
 			for _k in int(voce["n"]):
@@ -256,7 +257,15 @@ func puo_attaccare(s: Dictionary, a: Dictionary, b: Dictionary) -> bool:
 		return false
 	if adiacenti(s, a["nodo"], b["nodo"]):
 		return true
-	return bool(a["dist"]) and stessa_zona(s, a["nodo"], b["nodo"])
+	if bool(a["dist"]) and stessa_zona(s, a["nodo"], b["nodo"]):
+		return true
+	if a["tipo"] == "eroe":
+		var gg = int(a["g"])
+		for ab in def_comb(s, gg).get("abilita", []):
+			if ab.has("portata") and (str(ab.get("postura", "")) == "" or str(ab["postura"]) == str(s["giocatori"][gg].get("postura", ""))):
+				if distanza(s, str(a["nodo"]), str(b["nodo"])) <= int(ab["portata"]):
+					return true
+	return false
 
 
 ## Distanza in passi fra due nodi (99 se non collegati).
@@ -536,6 +545,7 @@ func _decidi(s: Dictionary, f: Dictionary, o: Dictionary) -> void:
 				if fr["t"] == "mov":
 					fr["bonus"] = int(d.get("slancio", 0))
 			_nota(s, "%s scarta %s: +%d al movimento." % [s["giocatori"][g]["nome"], d["nome"], int(d.get("slancio", 0))])
+			_innesca(s, g, "scatto", {})
 		"no":
 			s["pila"].pop_back()
 		"sposta":
@@ -605,6 +615,7 @@ func _decidi(s: Dictionary, f: Dictionary, o: Dictionary) -> void:
 				if not s["comb"].is_empty():
 					s["comb"]["va"] = int(s["comb"]["va"]) + int(d.get("slancio", 0))
 				_nota(s, "%s potenzia l'attacco con %s: +%d." % [s["giocatori"][g]["nome"], d["nome"], int(d.get("slancio", 0))])
+				_innesca(s, g, "scatto", {})
 			elif bool(f.get("pesca_se_no", false)):
 				_pesca(s, g, 1, true)
 		"scarto":
@@ -863,6 +874,8 @@ func _cond(s: Dictionary, c: Dictionary, ctx: Dictionary) -> bool:
 				ok = cav != "" and int(def_carta(s, cav).get("val", 0)) >= int(v)
 			"avv_vivo":
 				ok = not a.is_empty() and viva(a) == bool(v)
+			"postura":
+				ok = str(s["giocatori"][int(ctx["g"])].get("postura", "")) == str(v)
 			"nemico_adiacente":
 				ok = (not _bersagli(s, "nemici_adiacenti", ctx).is_empty()) == bool(v)
 			"nemico_zona":
@@ -1038,6 +1051,15 @@ func _op(s: Dictionary, op: Dictionary, ctx: Dictionary) -> void:
 			_nota(s, "%s e %s si scambiano di posto." % [p1["nome"], p2["nome"]], {"k": "mov", "p": int(p1["id"]), "n": p1["nodo"]})
 		"guarda_mazzo":
 			_nota(s, "%s guarda le prime carte del mazzo avversario." % s["giocatori"][g]["nome"])
+		"postura":
+			var gp = s["giocatori"][g]
+			var fra = op.get("fra", [])
+			if str(op.get("a", "")) == "ciclo" and fra.size() > 1:
+				var ip = fra.find(str(gp.get("postura", "")))
+				gp["postura"] = str(fra[(ip + 1) % fra.size()])
+			else:
+				gp["postura"] = str(op.get("nome", ""))
+			_nota(s, "%s cambia postura: %s." % [gp["nome"], gp["postura"]])
 		"rimescola":
 			var gg = s["giocatori"][g]
 			gg["mazzo"].append_array(gg["scarti"])

@@ -12,16 +12,19 @@ def num(w):
     return int(w) if w.isdigit() else NUM.get(w)
 NOME = r"(?:[A-Z][\w\.']*(?: [A-Z][\w\.']*)*)"
 
-def frasi(s, q, tipo, prima):
+ICONE = {"FARFALLA": "farfalla", "APE": "ape"}
+
+def frasi(s, q, tipo, prima, icona=""):
     """Una frase -> lista di fx, oppure None se non riconosciuta. 'prima' = fx già prodotti dallo stesso blocco."""
     s = re.sub(r"\s+", " ", s.strip().rstrip(".")).replace("\u2019", "'")
-    se = {}
+    se = {"postura": icona} if icona else {}
     for pre, val in (("If you won the combat, ", True), ("If you lost the combat, ", False)):
         if s.startswith(pre):
-            s = s[len(pre):]; se = {"vinto": val}
+            s = s[len(pre):]; se = dict(se, vinto=val)
     def mk(op, **k):
         e = {"quando": q, "op": op}; e.update(k)
-        if se: e["se"] = dict(se)
+        interno = e.get("se", {})
+        if se or interno: e["se"] = dict(interno, **se)
         return [e]
     m = re.fullmatch(r"Gain (\w+) actions?", s)
     if m and num(m.group(1)): return mk("azione", n=num(m.group(1)))
@@ -88,10 +91,18 @@ def traduci(t):
 
 def compila(c):
     fx = []
+    icona = ""
     for q, testo in traduci(c["testo_en"]):
         blocco = []
         for f in [x for x in re.split(r"(?<=[.!?])\s+", testo.strip()) if x.strip()]:
-            r = frasi(f, q, c.get("tipo", ""), blocco)
+            while True:
+                mi = re.match(r"\[([A-Z]+)\]\s*(.*)", f)
+                if not mi: break
+                if mi.group(1) not in ICONE: return None
+                icona = ICONE[mi.group(1)]
+                f = mi.group(2)
+            if not f.strip(): continue
+            r = frasi(f, q, c.get("tipo", ""), blocco, icona)
             if r is None: return None
             blocco += r
         fx += blocco

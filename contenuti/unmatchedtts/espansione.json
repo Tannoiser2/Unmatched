@@ -13948,15 +13948,37 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Dopo il combattimento: pesca 1 carta. Guadagna 1 azione. [FARFALLA] Muovi il tuo combattente fino a 2 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1
+    },
+    {
+     "quando": "dopo",
+     "op": "azione",
+     "n": 1
+    },
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "io",
+     "se": {
+      "postura": "farfalla"
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_muhammad_ali_03",
    "testo_en": "After combat: Draw 1 card. Gain 1 action. [FARFALLA] Move your fighter up to 2 spaces.",
-   "nome_en": "Jab"
+   "nome_en": "Jab",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_muhammad_ali_04": {
    "nome": "Cambio decisivo",
@@ -14067,15 +14089,28 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "[FARFALLA] Dopo il combattimento: se hai perso il combattimento, Ali recupera 3 salute.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "cura",
+     "n": 3,
+     "a": "io",
+     "se": {
+      "postura": "farfalla",
+      "vinto": false
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_muhammad_ali_10",
    "testo_en": "[FARFALLA] After combat: If you lost the combat, Ali recovers 3 health.",
-   "nome_en": "Rope-a-Dope"
+   "nome_en": "Rope-a-Dope",
+   "effetti_compilati": true,
+   "effetti_da_inglese": true
   },
   "unmatchedt_en_muhammad_ali_11": {
    "nome": "La linguaccia di Louisville",
@@ -15161,10 +15196,10 @@
       }
      ],
      "testo": "Finché tutti i tuoi Cavalieri Rossi sono sconfitti, Eredin è INFURIATO. Se Eredin è INFURIATO, +1 al valore delle tue carte combattimento e il suo movimento è 3.",
+     "auto": "parziale",
      "se": {
       "gregari_max": 0
-     },
-     "auto": "parziale"
+     }
     }
    ],
    "mazzo": [
@@ -15682,10 +15717,10 @@
       }
      ],
      "testo": "Gli altri combattenti amici nella zona di Oda Nobunaga aggiungono +1 al valore delle loro carte combattimento giocate. (Oda Nobunaga non ne beneficia.)",
+     "auto": "completa",
      "se": {
       "eroe_stessa_zona": true
-     },
-     "auto": "completa"
+     }
     }
    ],
    "mazzo": [
@@ -16019,11 +16054,11 @@
       }
      ],
      "testo": "Se in questo turno non hai fatto l'azione Manovra, gli attacchi di Golden Bat hanno +2.",
+     "auto": "completa",
      "se": {
       "io_tipo": "eroe",
       "senza_manovra": true
-     },
-     "auto": "completa"
+     }
     }
    ],
    "mazzo": [
@@ -16117,11 +16152,11 @@
       }
      ],
      "testo": "+2 al valore degli attacchi di Annie se ha meno punti vita del difensore.",
+     "auto": "completa",
      "se": {
       "io_tipo": "eroe",
       "pv_meno_avv": true
-     },
-     "auto": "completa"
+     }
     }
    ],
    "mazzo": [
@@ -16454,8 +16489,8 @@
      "quando": "passiva",
      "fai": [],
      "testo": "Gli effetti delle carte del Soldato d'Inverno non possono essere annullati.",
-     "immune_annulla": true,
-     "auto": "completa"
+     "auto": "completa",
+     "immune_annulla": true
     }
    ],
    "mazzo": [
@@ -16541,9 +16576,15 @@
    "abilita": [
     {
      "nome": "Tuta di vibranio",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Ogni volta che fai SCATTO (BOOST), pesca 1 carta. Le carte conservate nella tuta di vibranio si possono usare solo per lo SCATTO."
+     "quando": "scatto",
+     "fai": [
+      {
+       "op": "pesca",
+       "n": 1
+      }
+     ],
+     "testo": "Ogni volta che fai SCATTO (BOOST), pesca 1 carta. Le carte conservate nella tuta di vibranio si possono usare solo per lo SCATTO.",
+     "auto": "parziale"
     }
    ],
    "mazzo": [
@@ -16745,10 +16786,10 @@
        "dove": "adiacente"
       }
      ],
+     "auto": "completa",
      "se": {
       "riserva_min": 1
-     },
-     "auto": "completa"
+     }
     }
    ],
    "mazzo": [
@@ -17012,10 +17053,10 @@
       }
      ],
      "testo": "All'inizio del tuo turno puoi scartare 1 carta per guadagnare 1 azione.",
+     "auto": "completa",
      "se": {
       "mano_min": 1
-     },
-     "auto": "completa"
+     }
     }
    ],
    "mazzo": [
@@ -17678,8 +17719,8 @@
      "quando": "passiva",
      "fai": [],
      "testo": "Luke Cage subisce 2 danni in meno dagli attacchi in combattimento.",
-     "riduci_danno": 2,
-     "auto": "completa"
+     "auto": "completa",
+     "riduci_danno": 2
     }
    ],
    "mazzo": [
@@ -17790,10 +17831,10 @@
       }
      ],
      "testo": "All'inizio del tuo turno puoi subire 1 danno per evocare un Clone in uno spazio vuoto adiacente a Sun Wukong. A inizio partita non ci sono Cloni sul tabellone.",
+     "auto": "completa",
      "se": {
       "riserva_min": 1
-     },
-     "auto": "completa"
+     }
     }
    ],
    "mazzo": [
@@ -17880,11 +17921,11 @@
       }
      ],
      "testo": "All'inizio del tuo turno, se hai esattamente 3 carte in mano, guadagna 1 azione.",
+     "auto": "completa",
      "se": {
       "mano_min": 3,
       "mano_max": 3
-     },
-     "auto": "completa"
+     }
     }
    ],
    "mazzo": [
@@ -18070,11 +18111,11 @@
       }
      ],
      "testo": "Quando Patroclo viene sconfitto, scarta 2 carte a caso dalla tua mano. Da quando Patroclo è sconfitto: +2 al valore di tutti gli attacchi di Achille; quando Achille vince un combattimento, pesca 1 carta.",
+     "auto": "parziale",
      "se": {
       "io_tipo": "eroe",
       "gregari_max": 0
      },
-     "auto": "parziale",
      "extra": [
       {
        "quando": "combattimento_vinto",
@@ -18543,10 +18584,10 @@
       }
      ],
      "testo": "Dopo che Angel o Faith attaccano, se hai perso il combattimento pesca 1 carta.",
+     "auto": "completa",
      "se": {
       "combattimento_perso": true
-     },
-     "auto": "completa"
+     }
     }
    ],
    "mazzo": [
@@ -18828,10 +18869,10 @@
       }
      ],
      "testo": "All'inizio del tuo turno, puoi infliggere 1 danno a un combattente adiacente a Dracula. Se lo fai, pesca 1 carta.",
+     "auto": "completa",
      "se": {
       "nemico_adiacente": true
-     },
-     "auto": "completa"
+     }
     }
    ],
    "mazzo": [
@@ -19198,10 +19239,10 @@
       }
      ],
      "testo": "Alla fine del tuo turno, se nella zona di Bigfoot non ci sono combattenti avversari, puoi pescare 1 carta.",
+     "auto": "completa",
      "se": {
       "nemico_zona": false
-     },
-     "auto": "completa"
+     }
     }
    ],
    "mazzo": [
@@ -19594,10 +19635,10 @@
       }
      ],
      "testo": "All'inizio del tuo turno puoi infliggere 1 danno a un combattente avversario nella zona di Medusa.",
+     "auto": "completa",
      "se": {
       "nemico_zona": true
-     },
-     "auto": "completa"
+     }
     }
    ],
    "mazzo": [
@@ -20055,9 +20096,39 @@
    "abilita": [
     {
      "nome": "Un bellissimo montante",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Comincia la partita con la postura Vola come una farfalla. Dopo che attacchi, se hai vinto il combattimento, cambia postura. VOLA COME UNA FARFALLA: puoi attaccare da 2 spazi di distanza. PUNGI COME UN'APE: +2 ai tuoi attacchi."
+     "quando": "attacca",
+     "fai": [
+      {
+       "op": "valore",
+       "n": 2
+      }
+     ],
+     "testo": "Comincia la partita con la postura Vola come una farfalla. Dopo che attacchi, se hai vinto il combattimento, cambia postura. VOLA COME UNA FARFALLA: puoi attaccare da 2 spazi di distanza. PUNGI COME UN'APE: +2 ai tuoi attacchi.",
+     "se": {
+      "io_tipo": "eroe",
+      "postura": "ape"
+     },
+     "portata": 2,
+     "postura": "farfalla",
+     "extra": [
+      {
+       "quando": "dopo_attacco",
+       "se": {
+        "vinto": true
+       },
+       "fai": [
+        {
+         "op": "postura",
+         "a": "ciclo",
+         "fra": [
+          "farfalla",
+          "ape"
+         ]
+        }
+       ]
+      }
+     ],
+     "auto": "completa"
     }
    ],
    "mazzo": [
@@ -20118,7 +20189,8 @@
    "ritratto": "pedine/custom_token.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "postura_iniziale": "farfalla"
   },
   "unmatchedt_wyatt_earp": {
    "nome": "Wyatt Earp",
@@ -20231,9 +20303,58 @@
    "abilita": [
     {
      "nome": "Identità",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "All'inizio del tuo turno Moon Knight si muove fino a 2 spazi. Khonshu aggiunge +2 al valore dei suoi attacchi e non subisce danni se non da combattimento; Mr. Knight aggiunge +1 a tutte le sue difese. Alla fine del tuo turno passi alla identità successiva: Moon Knight, Khonshu, Mr. Knight."
+     "quando": "inizio_turno",
+     "fai": [
+      {
+       "op": "muovi",
+       "n": 2,
+       "a": "io"
+      }
+     ],
+     "testo": "All'inizio del tuo turno Moon Knight si muove fino a 2 spazi. Khonshu aggiunge +2 al valore dei suoi attacchi e non subisce danni se non da combattimento; Mr. Knight aggiunge +1 a tutte le sue difese. Alla fine del tuo turno passi alla identità successiva: Moon Knight, Khonshu, Mr. Knight.",
+     "extra": [
+      {
+       "quando": "attacca",
+       "se": {
+        "io_tipo": "eroe",
+        "postura": "khonshu"
+       },
+       "fai": [
+        {
+         "op": "valore",
+         "n": 2
+        }
+       ]
+      },
+      {
+       "quando": "difende",
+       "se": {
+        "io_tipo": "eroe",
+        "postura": "mr_knight"
+       },
+       "fai": [
+        {
+         "op": "valore",
+         "n": 1
+        }
+       ]
+      },
+      {
+       "quando": "fine_turno",
+       "fai": [
+        {
+         "op": "postura",
+         "a": "ciclo",
+         "fra": [
+          "moon_knight",
+          "khonshu",
+          "mr_knight"
+         ]
+        }
+       ]
+      }
+     ],
+     "auto": "parziale"
     }
    ],
    "mazzo": [
@@ -20289,7 +20410,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "postura_iniziale": "moon_knight"
   }
  },
  "mappe": {
