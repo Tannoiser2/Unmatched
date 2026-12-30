@@ -2020,5 +2020,545 @@
 "Draw until you have 5 cards in your hand. {RED ROOM} Each opponent may draw until they have 5 cards in their hand.",
 "Manipolazione",
 "Pesca fino ad avere 5 carte in mano. {STANZA ROSSA} ogni avversario può pescare fino ad avere 5 carte in mano."
+],
+[
+"A Marshal and an Outlaw",
+"After combat: If you played this card to defend, draw 1 card. If you played this card to attack, your opponent discards 1 card.",
+"Un maresciallo e un fuorilegge",
+"Dopo il combattimento: se hai giocato questa carta per difendere, pesca 1 carta. Se l'hai giocata per attaccare, l'avversario scarta 1 carta."
+],
+[
+"Ali Shuffle",
+"[FARFALLA] During combat: You may BOOST this card. After combat: If you won the combat, shuffle a non-scheme card from your discard pile into your deck.",
+"Ali Shuffle",
+"[FARFALLA] Durante il combattimento: puoi fare SLANCIO con questa carta. Dopo il combattimento: se hai vinto il combattimento, rimescola nel mazzo una carta non stratagemma dei tuoi scarti."
+],
+[
+"Annoying Tune",
+"After combat: Move the opposing fighter up to 4 spaces.",
+"Melodia irritante",
+"Dopo il combattimento: muovi il combattente avversario fino a 4 spazi."
+],
+[
+"Answer the Bell",
+"Move Ali up to 3 spaces. Ali recovers 2 health. Gain 1 action.",
+"Al suono del gong",
+"Muovi Ali fino a 3 spazi. Ali recupera 2 salute. Guadagna 1 azione."
+],
+[
+"Backhand",
+"After combat: Your opponent puts 1 random card from their hand on top of their deck. If Eredin is ENRAGED, they discard it instead.",
+"Manrovescio",
+"Dopo il combattimento: l'avversario mette 1 carta a caso dalla sua mano in cima al suo mazzo. Se Eredin è INFURIATO, la scarta invece."
+],
+[
+"Bane of the Aen Elle",
+"After combat: Move Ihuarraquax up to 4 spaces. He may move through opposing fighters. Then, deal 1 damage to an opposing fighter he moved through.",
+"Flagello degli Aen Elle",
+"Dopo il combattimento: muovi Ihuarraquax fino a 4 spazi. Può attraversare i combattenti avversari. Poi infliggi 1 danno a un combattente avversario che ha attraversato."
+],
+[
+"Battle Maneuvers",
+"After combat: Draw 1 card. Then, move each of your fighters up to 2 spaces.",
+"Manovre di battaglia",
+"Dopo il combattimento: pesca 1 carta. Poi muovi ognuno dei tuoi combattenti fino a 2 spazi."
+],
+[
+"Better Swear Me In",
+"Immediately: Cancel all effects on your opponent's card. After combat: Reveal the top card of your opponent's deck. You may put it on the bottom of their deck.",
+"Meglio nominarmi vice",
+"Immediatamente: annulla tutti gli effetti sulla carta dell'avversario. Dopo il combattimento: rivela la prima carta del mazzo dell'avversario. Puoi metterla in fondo al suo mazzo."
+],
+[
+"Bird...Creature...Something!",
+"After combat: Choose 2 different effects: place Mothman in any space; place a doom token in a space in Mothman's zone; draw 1 card.",
+"Uccello... creatura... qualcosa!",
+"Dopo il combattimento: scegli 2 effetti diversi: piazza Mothman in qualsiasi spazio; piazza un segnalino sciagura in uno spazio della zona di Mothman; pesca 1 carta."
+],
+[
+"Blink",
+"After combat: Move Ciri up to 3 spaces. She may move through opposing fighters.",
+"Battito di ciglia",
+"Dopo il combattimento: muovi Ciri fino a 3 spazi. Può attraversare i combattenti avversari."
+],
+[
+"Bring 'Em to Justice",
+"During combat: Reveal the top card of your deck. Increase the value of this card by twice that card's BOOST value.",
+"Portateli davanti alla giustizia",
+"Durante il combattimento: rivela la prima carta del tuo mazzo. Aumenta il valore di questa carta del doppio del valore SLANCIO di quella carta."
+],
+[
+"Brutal Strike",
+"This card's effects cannot be canceled. During combat: If your opponent's card has an IMMEDIATELY effect, ignore their card's value.",
+"Colpo brutale",
+"Gli effetti di questa carta non possono essere annullati. Durante il combattimento: se la carta dell'avversario ha un effetto IMMEDIATAMENTE, ignora il valore della sua carta."
+],
+[
+"Champion of the World",
+"After combat: Move a fighter in the combat up to 2 spaces. [FARFALLA] Draw 1 card.",
+"Campione del mondo",
+"Dopo il combattimento: muovi un combattente coinvolto nel combattimento fino a 2 spazi. [FARFALLA] Pesca 1 carta."
+],
+[
+"Channel the Source",
+"During combat: You may discard any number of [Chaos] cards from your hand. Add +2 to this card's value for each [Chaos] card you discarded.",
+"Incanalare la Fonte",
+"Durante il combattimento: puoi scartare un numero qualsiasi di carte [Chaos] dalla tua mano. Aggiungi +2 al valore di questa carta per ogni carta [Chaos] scartata."
+],
+[
+"Child of the Elder Blood",
+"[4] Deal 1 damage to each other fighter in Ciri's zone. [9] Deal 3 damage to each other fighter in Ciri's zone.",
+"Figlia del Sangue Antico",
+"[4] Infliggi 1 danno a ogni altro combattente nella zona di Ciri. [9] Infliggi 3 danni a ogni altro combattente nella zona di Ciri."
+],
+[
+"Cloaking Device",
+"After combat: Draw 2 cards. [BLU] Then, you may place the Martian Invader in any space.",
+"Dispositivo di occultamento",
+"Dopo il combattimento: pesca 2 carte. [BLU] Poi puoi piazzare l'Invasore Marziano in qualsiasi spazio."
+],
+[
+"Close and Clinch",
+"Immediately: Place Ali adjacent to the opposing fighter. Neither fighter can leave their space this turn.",
+"Corpo a corpo",
+"Immediatamente: piazza Ali adiacente al combattente avversario. Nessuno dei due può lasciare il proprio spazio in questo turno."
+],
+[
+"Close for the Kill",
+"Draw 2 cards. Move each of your fighters up to 3 spaces. They may move through opposing fighters.",
+"Sul colpo di grazia",
+"Pesca 2 carte. Muovi ognuno dei tuoi combattenti fino a 3 spazi. Possono attraversare i combattenti avversari."
+],
+[
+"Damn, You're Ugly",
+"",
+"Accidenti, sei brutto",
+""
+],
+[
+"Demon King of the Sixth Heaven",
+"Deal 2 damage to each opposing flanked fighter.",
+"Re Demone del Sesto Cielo",
+"Infliggi 2 danni a ogni combattente avversario accerchiato."
+],
+[
+"Disaster Strikes",
+"During combat: If there is a doom token in the opposing fighter's space, this card's value is 5 instead.",
+"Il disastro colpisce",
+"Durante il combattimento: se nello spazio del combattente avversario c'è un segnalino sciagura, il valore di questa carta è 5."
+],
+[
+"Disciplined Duelist",
+"After combat: If the printed value of your opponent's card is... 2: you may draw 1 card; 3: deal 1 damage to the opposing fighter; 4: your opponent discards 1 card.",
+"Duellante disciplinato",
+"Dopo il combattimento: se il valore stampato della carta dell'avversario è... 2: puoi pescare 1 carta; 3: infliggi 1 danno al combattente avversario; 4: l'avversario scarta 1 carta."
+],
+[
+"Fan the Hammer",
+"After combat: If the opposing fighter was defeated, return this card to your hand.",
+"Pioggia di piombo",
+"Dopo il combattimento: se il combattente avversario è stato sconfitto, riprendi in mano questa carta."
+],
+[
+"Fancy Footwork",
+"Immediately: Move Ali up to 1 space. During combat: If Ali shares no zones with the opposing fighter, ignore the value of the opponent's card.",
+"Gioco di gambe",
+"Immediatamente: muovi Ali fino a 1 spazio. Durante il combattimento: se Ali non condivide nessuna zona con il combattente avversario, ignora il valore della carta dell'avversario."
+],
+[
+"Fire and Flames",
+"During combat: If the opposing fighter is flanked, this card's value is 5 instead.",
+"Fuoco e fiamme",
+"Durante il combattimento: se il combattente avversario è accerchiato, il valore di questa carta è 5."
+],
+[
+"Foul Purpose",
+"If Eredin is ENRAGED, you may play this card face-up to target a fighter in any space. After combat: You may defeat a Red Rider to return this card to your hand.",
+"Scopo infame",
+"Se Eredin è INFURIATO, puoi giocare questa carta scoperta per colpire un combattente in qualsiasi spazio. Dopo il combattimento: puoi sconfiggere un Cavaliere Rosso per riprendere in mano questa carta."
+],
+[
+"Freeze Ray",
+"[BLU] Immediately: Cancel all effects on your opponent's card. [GIALLO] During combat: If there are 3 or more Aliens adjacent to the opposing fighter, this card's value is 5 instead.",
+"Raggio congelante",
+"[BLU] Immediatamente: annulla tutti gli effetti sulla carta dell'avversario. [GIALLO] Durante il combattimento: se ci sono 3 o più Alieni adiacenti al combattente avversario, il valore di questa carta è 5."
+],
+[
+"Gear: Armor of the Forgotten Wolf",
+"During combat: Add +1 to this card's value for each fighter adjacent to Geralt. After combat: End the turn.",
+"Equipaggiamento: Armatura del Lupo Dimenticato",
+"Durante il combattimento: aggiungi +1 al valore di questa carta per ogni combattente adiacente a Geralt. Dopo il combattimento: termina il turno."
+],
+[
+"Gear: Blizzard",
+"Draw 1 card. Move Geralt up to 3 spaces. Ongoing: Opponents can't gain actions. Discard this card at the end of your turn if you didn't attack.",
+"Equipaggiamento: Blizzard",
+"Pesca 1 carta. Muovi Geralt fino a 3 spazi. IN CORSO: gli avversari non possono guadagnare azioni. Scarta questa carta alla fine del tuo turno se non hai attaccato."
+],
+[
+"Gear: Sword of Steel",
+"After combat: Gain 1 action. If the opposing fighter has 8 or more health, gain 2 actions instead.",
+"Equipaggiamento: Spada d'Acciaio",
+"Dopo il combattimento: guadagna 1 azione. Se il combattente avversario ha 8 o più salute, guadagna invece 2 azioni."
+],
+[
+"Graviton Beam",
+"[ARANCIO] During combat: This attack deals twice as much combat damage.",
+"Raggio gravitonico",
+"[ARANCIO] Durante il combattimento: questo attacco infligge il doppio del danno da combattimento."
+],
+[
+"Gunfight at the O.K. Corral",
+"After combat: Deal 1 damage to any fighter. Your opponent deals 1 damage to any fighter. Deal 1 damage to any fighter. Your opponent deals 1 damage to any fighter.",
+"Sparatoria all'O.K. Corral",
+"Dopo il combattimento: infliggi 1 danno a un combattente qualsiasi. L'avversario infligge 1 danno a un combattente qualsiasi. Infliggi 1 danno a un combattente qualsiasi. L'avversario infligge 1 danno a un combattente qualsiasi."
+],
+[
+"Hard to Be Humble",
+"[FARFALLA] During combat: Look at your opponent's hand. After combat: Move Ali up to 2 spaces.",
+"Difficile essere umili",
+"[FARFALLA] Durante il combattimento: guarda la mano dell'avversario. Dopo il combattimento: muovi Ali fino a 2 spazi."
+],
+[
+"Heat Blast",
+"Choose one effect: deal 2 damage to an opposing fighter in the Martian Invader's zone; deal 1 damage to each opposing fighter in the Martian Invader's zone.",
+"Esplosione di calore",
+"Scegli un effetto: infliggi 2 danni a un combattente avversario nella zona dell'Invasore Marziano; infliggi 1 danno a ogni combattente avversario nella zona dell'Invasore Marziano."
+],
+[
+"I Have Two Guns, One for Each of You",
+"After combat: If your opponent played a card, deal damage equal to that card's printed value to a different opposing fighter in Doc Holliday's zone.",
+"Ho due pistole, una per ciascuno di voi",
+"Dopo il combattimento: se l'avversario ha giocato una carta, infliggi danni pari al valore stampato di quella carta a un altro combattente avversario nella zona di Doc Holliday."
+],
+[
+"I'm Your Huckleberry",
+"After combat: If you won the combat, deal 1 damage to an opposing fighter in your fighter's zone.",
+"Sono il tuo uomo",
+"Dopo il combattimento: se hai vinto il combattimento, infliggi 1 danno a un combattente avversario nella zona del tuo combattente."
+],
+[
+"Icy Guile",
+"Immediately: If Eredin is ENRAGED, cancel all effects on your opponent's card. During combat: You may defeat a Red Rider to ignore the value of your opponent's card.",
+"Astuzia gelida",
+"Immediatamente: se Eredin è INFURIATO, annulla tutti gli effetti sulla carta dell'avversario. Durante il combattimento: puoi sconfiggere un Cavaliere Rosso per ignorare il valore della carta dell'avversario."
+],
+[
+"Igni",
+"After combat: Deal 2 damage to the opposing fighter and 1 damage to each other fighter adjacent to Geralt.",
+"Igni",
+"Dopo il combattimento: infliggi 2 danni al combattente avversario e 1 danno a ogni altro combattente adiacente a Geralt."
+],
+[
+"Implacable",
+"If Eredin is ENRAGED, you may play this card as an attack. During combat: You may BOOST this card.",
+"Implacabile",
+"Se Eredin è INFURIATO, puoi giocare questa carta come attacco. Durante il combattimento: puoi fare SLANCIO con questa carta."
+],
+[
+"In Vino Veritas",
+"Draw until you have 4 cards in your hand. Gain 1 free action to attack.",
+"In vino veritas",
+"Pesca finché non hai 4 carte in mano. Guadagna 1 azione gratuita per attaccare."
+],
+[
+"It Emerged from the Swamp",
+"Place a doom token in any space. Then, place the Loveland Frog in a space with a doom token. Gain 1 action.",
+"È emerso dalla palude",
+"Piazza un segnalino sciagura in qualsiasi spazio. Poi piazza la Rana di Loveland in uno spazio con un segnalino sciagura. Guadagna 1 azione."
+],
+[
+"Jab",
+"After combat: Draw 1 card. Gain 1 action. [FARFALLA] Move your fighter up to 2 spaces.",
+"Jab",
+"Dopo il combattimento: pesca 1 carta. Guadagna 1 azione. [FARFALLA] Muovi il tuo combattente fino a 2 spazi."
+],
+[
+"Lightning and Thunder",
+"Immediately: If the opposing fighter is flanked, cancel all effects on your opponent's card. After combat: Move your fighter up to 2 spaces.",
+"Fulmini e tuoni",
+"Immediatamente: se il combattente avversario è accerchiato, annulla tutti gli effetti sulla carta dell'avversario. Dopo il combattimento: muovi il tuo combattente fino a 2 spazi."
+],
+[
+"Lights in the Sky",
+"After combat: Move the Martian Invader up to 5 spaces. You may move it through opposing fighters. [ARANCIO] Then, deal 1 damage to each opposing fighter it moved through.",
+"Luci nel cielo",
+"Dopo il combattimento: muovi l'Invasore Marziano fino a 5 spazi. Può attraversare i combattenti avversari. [ARANCIO] Poi infliggi 1 danno a ogni combattente avversario attraversato."
+],
+[
+"Lion Cub of Cintra",
+"During combat: [1] This card's value is 4 instead. [5] This card's value is 7 instead.",
+"Il Leoncello di Cintra",
+"Durante il combattimento: [1] il valore di questa carta è 4. [5] il valore di questa carta è 7."
+],
+[
+"Louisville Lip",
+"Ali recovers 1 health. Draw 2 cards. If you won a combat this turn, each opponent discards 1 random card.",
+"La linguaccia di Louisville",
+"Ali recupera 1 salute. Pesca 2 carte. Se in questo turno hai vinto un combattimento, ogni avversario scarta 1 carta a caso."
+],
+[
+"Loveland Frog Strikes...",
+"After combat: Play AGAIN!, an attack card with value 2.",
+"La Rana di Loveland colpisce...",
+"Dopo il combattimento: gioca RIECCOLA!, una carta attacco di valore 2."
+],
+[
+"Markings in the Fields",
+"Choose one of your Aliens. Summon 2 Aliens in that Alien's space. Draw 1 card.",
+"Segni nei campi",
+"Scegli uno dei tuoi Alieni. Evoca 2 Alieni nello spazio di quell'Alieno. Pesca 1 carta."
+],
+[
+"Martian Vanguard",
+"[GIALLO] During combat: Add +1 to this card's value for each Alien adjacent to the opposing fighter. After combat: Draw 1 card.",
+"Avanguardia marziana",
+"[GIALLO] Durante il combattimento: aggiungi +1 al valore di questa carta per ogni Alieno adiacente al combattente avversario. Dopo il combattimento: pesca 1 carta."
+],
+[
+"Might of the Aen Elle",
+"Draw 1 card. Gain 1 action. Ongoing: Eredin does not take damage except combat damage or from exhaustion. Discard this card at the end of your turn if you didn't attack.",
+"Potenza degli Aen Elle",
+"Pesca 1 carta. Guadagna 1 azione. IN CORSO: Eredin non subisce danni se non da combattimento o da sfinimento. Scarta questa carta alla fine del tuo turno se non hai attaccato."
+],
+[
+"Momentous Shift",
+"During combat: If your fighter started this turn in a different space, this card's value becomes 5.",
+"Cambio decisivo",
+"Durante il combattimento: se il tuo combattente ha iniziato questo turno in uno spazio diverso, il valore di questa carta diventa 5."
+],
+[
+"Nullification Beam",
+"[ARANCIO] During combat: You may change the value of the opponent's card to its BOOST value. [VERDE] After combat: If you won the combat, look at your opponent's hand.",
+"Raggio di annullamento",
+"[ARANCIO] Durante il combattimento: puoi cambiare il valore della carta dell'avversario nel suo valore SLANCIO. [VERDE] Dopo il combattimento: se hai vinto il combattimento, guarda la mano dell'avversario."
+],
+[
+"Parry",
+"Immediately: Cancel all effects on your opponent's card.",
+"Parata",
+"Immediatamente: annulla tutti gli effetti sulla carta dell'avversario."
+],
+[
+"Patience and Strategy",
+"After combat: If the opposing fighter is flanked, your fighter recovers 2 health.",
+"Pazienza e strategia",
+"Dopo il combattimento: se il combattente avversario è accerchiato, il tuo combattente recupera 2 salute."
+],
+[
+"Plot Twist",
+"After combat: Look at your opponent's hand and choose 1 card for them to discard. Draw 1 card.",
+"Colpo di scena",
+"Dopo il combattimento: guarda la mano dell'avversario e scegli 1 carta che deve scartare. Pesca 1 carta."
+],
+[
+"Portal Defense",
+"Immediately: Eredin swaps spaces with an adjacent friendly fighter. That fighter is now the defender. After combat: If Eredin is ENRAGED, draw 2 cards.",
+"Difesa del portale",
+"Immediatamente: Eredin scambia di posto con un combattente amico adiacente. Quel combattente diventa il difensore. Dopo il combattimento: se Eredin è INFURIATO, pesca 2 carte."
+],
+[
+"Portent of Doom",
+"Return 1 versatile card from your discard pile to your hand. Gain 1 action.",
+"Presagio di sciagura",
+"Riprendi in mano 1 carta versatile dai tuoi scarti. Guadagna 1 azione."
+],
+[
+"Pragmatism",
+"Immediately: Cancel all effects on your opponent's card.",
+"Pragmatismo",
+"Immediatamente: annulla tutti gli effetti sulla carta dell'avversario."
+],
+[
+"Pushed to the Brink",
+"After combat: [2] Deal 1 damage to the opposing fighter. [7] Deal 2 damage to an opposing fighter within 3 spaces of Ciri.",
+"Spinta al limite",
+"Dopo il combattimento: [2] infliggi 1 danno al combattente avversario. [7] infliggi 2 danni a un combattente avversario entro 3 spazi da Ciri."
+],
+[
+"Regenerative Forcefield",
+"[BLU] After combat: The Martian Invader recovers 2 health.",
+"Campo di forza rigenerante",
+"[BLU] Dopo il combattimento: l'Invasore Marziano recupera 2 salute."
+],
+[
+"Reinforce",
+"Choose two different effects: each friendly fighter recovers 1 health; draw 2 cards; gain 1 action.",
+"Rinforzi",
+"Scegli due effetti diversi: ogni combattente amico recupera 1 salute; pesca 2 carte; guadagna 1 azione."
+],
+[
+"Rend",
+"During combat: You may BOOST this card.",
+"Lacerare",
+"Durante il combattimento: puoi fare SLANCIO con questa carta."
+],
+[
+"Riposte",
+"After combat: Choose one: deal 1 damage to an adjacent fighter; Geralt swaps spaces with an adjacent fighter.",
+"Contrattacco",
+"Dopo il combattimento: scegli uno: infliggi 1 danno a un combattente adiacente; Geralt scambia di posto con un combattente adiacente."
+],
+[
+"Rope-a-Dope",
+"[FARFALLA] After combat: If you lost the combat, Ali recovers 3 health.",
+"Rope-a-dope",
+"[FARFALLA] Dopo il combattimento: se hai perso il combattimento, Ali recupera 3 salute."
+],
+[
+"Searching Strike",
+"After combat: If you won the combat, you may search your deck for a [Chaos] card, reveal it, and add it to your hand.",
+"Colpo mirato",
+"Dopo il combattimento: se hai vinto il combattimento, puoi cercare nel tuo mazzo una carta [Chaos], rivelarla e aggiungerla alla tua mano."
+],
+[
+"Second Shot",
+"During combat: You may BOOST this card.",
+"Secondo colpo",
+"Durante il combattimento: puoi fare SLANCIO con questa carta."
+],
+[
+"Skirmish",
+"After combat: If you won the combat, move one of the fighters in the combat up to 2 spaces.",
+"Schermaglia",
+"Dopo il combattimento: se hai vinto il combattimento, muovi uno dei combattenti coinvolti fino a 2 spazi."
+],
+[
+"Spring the Trap",
+"Immediately: Your fighter may swap spaces with an adjacent friendly fighter. If they do, the other fighter is now the defender. After combat: Deal 1 damage to the opposing fighter.",
+"Far scattare la trappola",
+"Immediatamente: il tuo combattente può scambiare di posto con un combattente amico adiacente. Se lo fa, l'altro combattente diventa il difensore. Dopo il combattimento: infliggi 1 danno al combattente avversario."
+],
+[
+"Stick and Move",
+"[FARFALLA] During combat: The value of your opponent's card becomes its printed value and cannot change. After combat: Deal 1 damage to an adjacent fighter.",
+"Colpisci e muoviti",
+"[FARFALLA] Durante il combattimento: il valore della carta dell'avversario diventa il suo valore stampato e non può cambiare. Dopo il combattimento: infliggi 1 danno a un combattente adiacente."
+],
+[
+"Stronger Than the Skill",
+"After combat: Look at your opponent's hand. If you won the combat, shuffle one of their cards into their deck.",
+"Più forte della tecnica",
+"Dopo il combattimento: guarda la mano dell'avversario. Se hai vinto il combattimento, rimescola una sua carta nel suo mazzo."
+],
+[
+"Student of War",
+"After combat: Draw a number of cards equal to the amount of combat damage dealt to the opposing fighter.",
+"Allievo della guerra",
+"Dopo il combattimento: pesca un numero di carte pari ai danni da combattimento inflitti al combattente avversario."
+],
+[
+"Sun and Moon",
+"During combat: If the opposing fighter is flanked, ignore the value of your opponent's card.",
+"Sole e Luna",
+"Durante il combattimento: se il combattente avversario è accerchiato, ignora il valore della carta dell'avversario."
+],
+[
+"Telepathic Advantage",
+"[VERDE] During combat: Add the BOOST value of your opponent's card to this card's value. After combat: Move each Alien up to 2 spaces.",
+"Vantaggio telepatico",
+"[VERDE] Durante il combattimento: aggiungi il valore SLANCIO della carta dell'avversario al valore di questa carta. Dopo il combattimento: muovi ogni Alieno fino a 2 spazi."
+],
+[
+"The Greatest",
+"After combat: If you dealt 6 or more combat damage this turn, gain 2 actions.",
+"Il più grande",
+"Dopo il combattimento: se in questo turno hai inflitto 6 o più danni da combattimento, guadagna 2 azioni."
+],
+[
+"The Lady of Space and Time",
+"After combat: [3] Return a card from your discard pile to the top of your deck. [8] Return a card from your discard pile to your hand. Draw 1 card.",
+"La Signora dello Spazio e del Tempo",
+"Dopo il combattimento: [3] rimetti una carta dei tuoi scarti in cima al mazzo. [8] riprendi in mano una carta dai tuoi scarti. Pesca 1 carta."
+],
+[
+"They're Coming for You",
+"[GIALLO] After combat: Summon 2 Aliens in a space in the Martian Invader's zone.",
+"Stanno venendo a prenderti",
+"[GIALLO] Dopo il combattimento: evoca 2 Alieni in uno spazio della zona dell'Invasore Marziano."
+],
+[
+"Those Eyes!",
+"After combat: Your opponent discards 1 card. If there is a doom token in your fighter's space, your opponent discards 1 random card instead.",
+"Quegli occhi!",
+"Dopo il combattimento: l'avversario scarta 1 carta. Se nello spazio del tuo combattente c'è un segnalino sciagura, l'avversario scarta invece 1 carta a caso."
+],
+[
+"Tongue Lash",
+"After combat: You may place the opposing fighter in a space with a doom token.",
+"Frustata di lingua",
+"Dopo il combattimento: puoi piazzare il combattente avversario in uno spazio con un segnalino sciagura."
+],
+[
+"Unicorn Ally",
+"Ciri recovers 2 health. Ongoing: After each combat your fighter is in, draw 1 card. Discard this card at the end of your turn if you have 5 or more cards in your hand.",
+"Alleato unicorno",
+"Ciri recupera 2 salute. IN CORSO: dopo ogni combattimento in cui è coinvolto il tuo combattente, pesca 1 carta. Scarta questa carta alla fine del tuo turno se hai 5 o più carte in mano."
+],
+[
+"Unimaginable Terror",
+"After combat: Deal 1 damage to an adjacent opposing fighter. If there is a doom token in your fighter's space, deal 1 damage to each adjacent opposing fighter instead.",
+"Terrore inimmaginabile",
+"Dopo il combattimento: infliggi 1 danno a un combattente avversario adiacente. Se nello spazio del tuo combattente c'è un segnalino sciagura, infliggi invece 1 danno a ogni combattente avversario adiacente."
+],
+[
+"Unspeakable Experimentation",
+"During combat: Your opponent discards 1 random card. [VERDE] Add that card's BOOST value to this card's value.",
+"Esperimenti indicibili",
+"Durante il combattimento: l'avversario scarta 1 carta a caso. [VERDE] Aggiungi il valore SLANCIO di quella carta al valore di questa carta."
+],
+[
+"Unyielding Hordes",
+"Immediately: Return a defeated Red Rider to any space. During combat: Add +1 to this card's value for each other friendly fighter adjacent to the opposing fighter.",
+"Orde inarrestabili",
+"Immediatamente: rimetti un Cavaliere Rosso sconfitto in qualsiasi spazio. Durante il combattimento: aggiungi +1 al valore di questa carta per ogni altro combattente amico adiacente al combattente avversario."
+],
+[
+"Visage of Impending Doom",
+"Immediately: If the printed value of your opponent's card is 4 or higher, ignore its value. After combat: Place a doom token in a space in Mothman's zone.",
+"Volto della sciagura imminente",
+"Immediatamente: se il valore stampato della carta dell'avversario è 4 o più, ignora il suo valore. Dopo il combattimento: piazza un segnalino sciagura in uno spazio della zona di Mothman."
+],
+[
+"Wild Hunt",
+"After combat: Deal 1 damage to each opposing fighter that is adjacent to at least one of your fighters. If Eredin is ENRAGED, deal 2 damage instead.",
+"Caccia Selvaggia",
+"Dopo il combattimento: infliggi 1 danno a ogni combattente avversario adiacente ad almeno uno dei tuoi combattenti. Se Eredin è INFURIATO, infliggi invece 2 danni."
+],
+[
+"Witcher Senses",
+"Search your deck or discard pile for a GEAR card and add it to your hand. If you took it from your deck, shuffle this card back into your deck.",
+"Sensi da witcher",
+"Cerca nel tuo mazzo o negli scarti una carta EQUIPAGGIAMENTO e aggiungila alla tua mano. Se l'hai presa dal mazzo, rimescola questa carta nel mazzo."
+],
+[
+"You Die First",
+"Move an opposing fighter up to 1 space. Gain 1 free action to attack that fighter.",
+"Morirai per primo",
+"Muovi un combattente avversario fino a 1 spazio. Guadagna 1 azione gratuita per attaccare quel combattente."
+],
+[
+"You Just Gonna Stand There and Bleed?",
+"",
+"Te ne starai lì a sanguinare?",
+""
+],
+[
+"You're a Daisy If You Do",
+"After combat: Draw 2 cards.",
+"Sei un fiore se lo fai",
+"Dopo il combattimento: pesca 2 carte."
+],
+[
+"Yrden",
+"Immediately: The opposing fighter cannot leave their space this turn. After combat: Move Geralt up to 2 spaces.",
+"Yrden",
+"Immediatamente: il combattente avversario non può lasciare il proprio spazio in questo turno. Dopo il combattimento: muovi Geralt fino a 2 spazi."
+],
+[
+"Zireael",
+"During combat: [3] This card's value is 4 instead. [5] This card's value is 4 instead, and your opponent discards 1 random card.",
+"Zireael",
+"Durante il combattimento: [3] il valore di questa carta è 4. [5] il valore di questa carta è 4 e l'avversario scarta 1 carta a caso."
 ]
 ]

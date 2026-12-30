@@ -1205,399 +1205,6 @@
    "dorso": "dorsi/mazzo_235.dat",
    "solo_valori": true
   },
-  "unmatchedt_599_00": {
-   "nome": "Carta 599-1",
-   "tipo": "stratagemma",
-   "val": 0,
-   "slancio": 4,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_599_00.dat",
-   "dorso": "dorsi/mazzo_599.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_600_00": {
-   "nome": "Carta 600-1",
-   "tipo": "stratagemma",
-   "val": 0,
-   "slancio": 4,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_600_00.dat",
-   "dorso": "dorsi/mazzo_599.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_601_00": {
-   "nome": "Carta 601-1",
-   "tipo": "stratagemma",
-   "val": 0,
-   "slancio": 4,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_601_00.dat",
-   "dorso": "dorsi/mazzo_599.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_602_00": {
-   "nome": "Carta 602-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_602_00.dat",
-   "dorso": "dorsi/mazzo_599.dat"
-  },
-  "unmatchedt_603_00": {
-   "nome": "Carta 603-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_603_00.dat",
-   "dorso": "dorsi/mazzo_599.dat"
-  },
-  "unmatchedt_604_00": {
-   "nome": "Carta 604-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_604_00.dat",
-   "dorso": "dorsi/mazzo_599.dat"
-  },
-  "unmatchedt_605_00": {
-   "nome": "Carta 605-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_605_00.dat",
-   "dorso": "dorsi/mazzo_599.dat"
-  },
-  "unmatchedt_606_00": {
-   "nome": "Carta 606-1",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_606_00.dat",
-   "dorso": "dorsi/mazzo_599.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_607_00": {
-   "nome": "Carta 607-1",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_607_00.dat",
-   "dorso": "dorsi/mazzo_599.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_608_00": {
-   "nome": "Carta 608-1",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_608_00.dat",
-   "dorso": "dorsi/mazzo_599.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_609_00": {
-   "nome": "Carta 609-1",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_609_00.dat",
-   "dorso": "dorsi/mazzo_599.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_610_00": {
-   "nome": "Carta 610-1",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_610_00.dat",
-   "dorso": "dorsi/mazzo_599.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_611_00": {
-   "nome": "Carta 611-1",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_611_00.dat",
-   "dorso": "dorsi/mazzo_599.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_612_00": {
-   "nome": "Carta 612-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_612_00.dat",
-   "dorso": "dorsi/mazzo_599.dat"
-  },
-  "unmatchedt_613_00": {
-   "nome": "Carta 613-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_613_00.dat",
-   "dorso": "dorsi/mazzo_599.dat"
-  },
-  "unmatchedt_614_00": {
-   "nome": "Carta 614-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_614_00.dat",
-   "dorso": "dorsi/mazzo_599.dat"
-  },
-  "unmatchedt_615_00": {
-   "nome": "Carta 615-1",
-   "tipo": "difesa",
-   "val": 4,
-   "slancio": 1,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_615_00.dat",
-   "dorso": "dorsi/mazzo_599.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_616_00": {
-   "nome": "Carta 616-1",
-   "tipo": "difesa",
-   "val": 4,
-   "slancio": 1,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_616_00.dat",
-   "dorso": "dorsi/mazzo_599.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_617_00": {
-   "nome": "Carta 617-1",
-   "tipo": "difesa",
-   "val": 4,
-   "slancio": 1,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_617_00.dat",
-   "dorso": "dorsi/mazzo_599.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_618_00": {
-   "nome": "Carta 618-1",
-   "tipo": "attacco",
-   "val": 1,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_618_00.dat",
-   "dorso": "dorsi/mazzo_599.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_619_00": {
-   "nome": "Carta 619-1",
-   "tipo": "attacco",
-   "val": 1,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_619_00.dat",
-   "dorso": "dorsi/mazzo_599.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_620_00": {
-   "nome": "Carta 620-1",
-   "tipo": "attacco",
-   "val": 1,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_620_00.dat",
-   "dorso": "dorsi/mazzo_599.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_621_00": {
-   "nome": "Carta 621-1",
-   "tipo": "attacco",
-   "val": 2,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_621_00.dat",
-   "dorso": "dorsi/mazzo_599.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_622_00": {
-   "nome": "Carta 622-1",
-   "tipo": "attacco",
-   "val": 2,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_622_00.dat",
-   "dorso": "dorsi/mazzo_599.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_623_00": {
-   "nome": "Carta 623-1",
-   "tipo": "attacco",
-   "val": 2,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_623_00.dat",
-   "dorso": "dorsi/mazzo_599.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_624_00": {
-   "nome": "Carta 624-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_624_00.dat",
-   "dorso": "dorsi/mazzo_599.dat"
-  },
-  "unmatchedt_625_00": {
-   "nome": "Carta 625-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_625_00.dat",
-   "dorso": "dorsi/mazzo_599.dat"
-  },
-  "unmatchedt_627_00": {
-   "nome": "Carta 627-1",
-   "tipo": "attacco",
-   "val": 4,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_627_00.dat",
-   "dorso": "dorsi/mazzo_599.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_626_00": {
-   "nome": "Carta 626-1",
-   "tipo": "attacco",
-   "val": 4,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_626_00.dat",
-   "dorso": "dorsi/mazzo_599.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_628_00": {
-   "nome": "Carta 628-1",
-   "tipo": "attacco",
-   "val": 4,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_628_00.dat",
-   "dorso": "dorsi/mazzo_599.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_277_00": {
-   "nome": "Carta 277-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_277_00.dat",
-   "dorso": "dorsi/mazzo_277.dat"
-  },
   "unmatchedt_837_00": {
    "nome": "Carta 837-1",
    "tipo": "attacco",
@@ -1839,403 +1446,6 @@
    "immagine": "carte/unmatchedt_232_00.dat",
    "dorso": "dorsi/mazzo_235.dat"
   },
-  "unmatchedt_556_00": {
-   "nome": "Carta 556-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_556_00.dat",
-   "dorso": "dorsi/mazzo_556.dat"
-  },
-  "unmatchedt_557_00": {
-   "nome": "Carta 557-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_557_00.dat",
-   "dorso": "dorsi/mazzo_556.dat"
-  },
-  "unmatchedt_558_00": {
-   "nome": "Carta 558-1",
-   "tipo": "stratagemma",
-   "val": 0,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_558_00.dat",
-   "dorso": "dorsi/mazzo_556.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_559_00": {
-   "nome": "Carta 559-1",
-   "tipo": "stratagemma",
-   "val": 0,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_559_00.dat",
-   "dorso": "dorsi/mazzo_556.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_560_00": {
-   "nome": "Carta 560-1",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 1,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_560_00.dat",
-   "dorso": "dorsi/mazzo_556.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_561_00": {
-   "nome": "Carta 561-1",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 1,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_561_00.dat",
-   "dorso": "dorsi/mazzo_556.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_562_00": {
-   "nome": "Carta 562-1",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 1,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_562_00.dat",
-   "dorso": "dorsi/mazzo_556.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_563_00": {
-   "nome": "Carta 563-1",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_563_00.dat",
-   "dorso": "dorsi/mazzo_556.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_564_00": {
-   "nome": "Carta 564-1",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_564_00.dat",
-   "dorso": "dorsi/mazzo_556.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_565_00": {
-   "nome": "Carta 565-1",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_565_00.dat",
-   "dorso": "dorsi/mazzo_556.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_566_00": {
-   "nome": "Carta 566-1",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_566_00.dat",
-   "dorso": "dorsi/mazzo_556.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_567_00": {
-   "nome": "Carta 567-1",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_567_00.dat",
-   "dorso": "dorsi/mazzo_556.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_568_00": {
-   "nome": "Carta 568-1",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_568_00.dat",
-   "dorso": "dorsi/mazzo_556.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_569_00": {
-   "nome": "Carta 569-1",
-   "tipo": "difesa",
-   "val": 2,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_569_00.dat",
-   "dorso": "dorsi/mazzo_556.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_570_00": {
-   "nome": "Carta 570-1",
-   "tipo": "difesa",
-   "val": 2,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_570_00.dat",
-   "dorso": "dorsi/mazzo_556.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_571_00": {
-   "nome": "Carta 571-1",
-   "tipo": "difesa",
-   "val": 4,
-   "slancio": 1,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_571_00.dat",
-   "dorso": "dorsi/mazzo_556.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_572_00": {
-   "nome": "Carta 572-1",
-   "tipo": "difesa",
-   "val": 4,
-   "slancio": 1,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_572_00.dat",
-   "dorso": "dorsi/mazzo_556.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_573_00": {
-   "nome": "Carta 573-1",
-   "tipo": "difesa",
-   "val": 4,
-   "slancio": 1,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_573_00.dat",
-   "dorso": "dorsi/mazzo_556.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_574_00": {
-   "nome": "Carta 574-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_574_00.dat",
-   "dorso": "dorsi/mazzo_556.dat"
-  },
-  "unmatchedt_575_00": {
-   "nome": "Carta 575-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_575_00.dat",
-   "dorso": "dorsi/mazzo_556.dat"
-  },
-  "unmatchedt_576_00": {
-   "nome": "Carta 576-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_576_00.dat",
-   "dorso": "dorsi/mazzo_556.dat"
-  },
-  "unmatchedt_577_00": {
-   "nome": "Carta 577-1",
-   "tipo": "attacco",
-   "val": 4,
-   "slancio": 4,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_577_00.dat",
-   "dorso": "dorsi/mazzo_556.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_578_00": {
-   "nome": "Carta 578-1",
-   "tipo": "attacco",
-   "val": 4,
-   "slancio": 4,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_578_00.dat",
-   "dorso": "dorsi/mazzo_556.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_579_00": {
-   "nome": "Carta 579-1",
-   "tipo": "attacco",
-   "val": 4,
-   "slancio": 4,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_579_00.dat",
-   "dorso": "dorsi/mazzo_556.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_580_00": {
-   "nome": "Carta 580-1",
-   "tipo": "attacco",
-   "val": 2,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_580_00.dat",
-   "dorso": "dorsi/mazzo_556.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_581_00": {
-   "nome": "Carta 581-1",
-   "tipo": "attacco",
-   "val": 2,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_581_00.dat",
-   "dorso": "dorsi/mazzo_556.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_582_00": {
-   "nome": "Carta 582-1",
-   "tipo": "attacco",
-   "val": 2,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_582_00.dat",
-   "dorso": "dorsi/mazzo_556.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_583_00": {
-   "nome": "Carta 583-1",
-   "tipo": "attacco",
-   "val": 2,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_583_00.dat",
-   "dorso": "dorsi/mazzo_556.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_584_00": {
-   "nome": "Carta 584-1",
-   "tipo": "attacco",
-   "val": 2,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_584_00.dat",
-   "dorso": "dorsi/mazzo_556.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_585_00": {
-   "nome": "Carta 585-1",
-   "tipo": "attacco",
-   "val": 2,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_585_00.dat",
-   "dorso": "dorsi/mazzo_556.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_289_00": {
-   "nome": "Carta 289-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_289_00.dat",
-   "dorso": "dorsi/mazzo_235.dat"
-  },
   "unmatchedt_439_00": {
    "nome": "Carta 439-1",
    "tipo": "attacco",
@@ -2309,478 +1519,6 @@
    "fx": [],
    "da_completare": true,
    "immagine": "carte/unmatchedt_260_00.dat",
-   "dorso": "dorsi/mazzo_235.dat"
-  },
-  "unmatchedt_671_00": {
-   "nome": "Carta 671-1",
-   "tipo": "stratagemma",
-   "val": 0,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_671_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_672_00": {
-   "nome": "Carta 672-1",
-   "tipo": "stratagemma",
-   "val": 0,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_672_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_673_00": {
-   "nome": "Carta 673-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_673_00.dat",
-   "dorso": "dorsi/mazzo_671.dat"
-  },
-  "unmatchedt_674_00": {
-   "nome": "Carta 674-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_674_00.dat",
-   "dorso": "dorsi/mazzo_671.dat"
-  },
-  "unmatchedt_675_00": {
-   "nome": "Carta 675-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_675_00.dat",
-   "dorso": "dorsi/mazzo_671.dat"
-  },
-  "unmatchedt_676_00": {
-   "nome": "Carta 676-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_676_00.dat",
-   "dorso": "dorsi/mazzo_671.dat"
-  },
-  "unmatchedt_677_00": {
-   "nome": "Carta 677-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_677_00.dat",
-   "dorso": "dorsi/mazzo_671.dat"
-  },
-  "unmatchedt_678_00": {
-   "nome": "Carta 678-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_678_00.dat",
-   "dorso": "dorsi/mazzo_671.dat"
-  },
-  "unmatchedt_679_00": {
-   "nome": "Carta 679-1",
-   "tipo": "attacco",
-   "val": 4,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_679_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_680_00": {
-   "nome": "Carta 680-1",
-   "tipo": "attacco",
-   "val": 4,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_680_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_681_00": {
-   "nome": "Carta 681-1",
-   "tipo": "attacco",
-   "val": 4,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_681_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_682_00": {
-   "nome": "Carta 682-1",
-   "tipo": "attacco",
-   "val": 4,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_682_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_647_00": {
-   "nome": "Carta 647-1",
-   "tipo": "stratagemma",
-   "val": 0,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_647_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_648_00": {
-   "nome": "Carta 648-1",
-   "tipo": "stratagemma",
-   "val": 0,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_648_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_649_00": {
-   "nome": "Carta 649-1",
-   "tipo": "difesa",
-   "val": 2,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_649_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_650_00": {
-   "nome": "Carta 650-1",
-   "tipo": "difesa",
-   "val": 2,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_650_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_651_00": {
-   "nome": "Carta 651-1",
-   "tipo": "difesa",
-   "val": 2,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_651_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_652_00": {
-   "nome": "Carta 652-1",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_652_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_653_00": {
-   "nome": "Carta 653-1",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_653_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_654_00": {
-   "nome": "Carta 654-1",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_654_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_655_00": {
-   "nome": "Carta 655-1",
-   "tipo": "difesa",
-   "val": 2,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_655_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_656_00": {
-   "nome": "Carta 656-1",
-   "tipo": "difesa",
-   "val": 2,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_656_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_657_00": {
-   "nome": "Carta 657-1",
-   "tipo": "difesa",
-   "val": 2,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_657_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_658_00": {
-   "nome": "Carta 658-1",
-   "tipo": "difesa",
-   "val": 2,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_658_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_659_00": {
-   "nome": "Carta 659-1",
-   "tipo": "difesa",
-   "val": 2,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_659_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_660_00": {
-   "nome": "Carta 660-1",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_660_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_661_00": {
-   "nome": "Carta 661-1",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_661_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_662_00": {
-   "nome": "Carta 662-1",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_662_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_663_00": {
-   "nome": "Carta 663-1",
-   "tipo": "difesa",
-   "val": 4,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_663_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_664_00": {
-   "nome": "Carta 664-1",
-   "tipo": "difesa",
-   "val": 4,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_664_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_665_00": {
-   "nome": "Carta 665-1",
-   "tipo": "difesa",
-   "val": 4,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_665_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_666_00": {
-   "nome": "Carta 666-1",
-   "tipo": "difesa",
-   "val": 5,
-   "slancio": 4,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_666_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_667_00": {
-   "nome": "Carta 667-1",
-   "tipo": "difesa",
-   "val": 5,
-   "slancio": 4,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_667_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_668_00": {
-   "nome": "Carta 668-1",
-   "tipo": "difesa",
-   "val": 5,
-   "slancio": 4,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_668_00.dat",
-   "dorso": "dorsi/mazzo_671.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_669_00": {
-   "nome": "Carta 669-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_669_00.dat",
-   "dorso": "dorsi/mazzo_671.dat"
-  },
-  "unmatchedt_670_00": {
-   "nome": "Carta 670-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_670_00.dat",
-   "dorso": "dorsi/mazzo_671.dat"
-  },
-  "unmatchedt_261_00": {
-   "nome": "Carta 261-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_261_00.dat",
    "dorso": "dorsi/mazzo_235.dat"
   },
   "unmatchedt_419_00": {
@@ -3036,160 +1774,6 @@
    "fx": [],
    "da_completare": true,
    "immagine": "carte/unmatchedt_193_00.dat",
-   "dorso": "dorsi/mazzo_486.dat"
-  },
-  "unmatchedt_393_00": {
-   "nome": "Carta 393-1",
-   "tipo": "stratagemma",
-   "val": 0,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_393_00.dat",
-   "dorso": "dorsi/mazzo_393.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_399_00": {
-   "nome": "Carta 399-1",
-   "tipo": "stratagemma",
-   "val": 0,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_399_00.dat",
-   "dorso": "dorsi/mazzo_393.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_400_00": {
-   "nome": "Carta 400-1",
-   "tipo": "difesa",
-   "val": 2,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_400_00.dat",
-   "dorso": "dorsi/mazzo_393.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_398_00": {
-   "nome": "Carta 398-1",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 1,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_398_00.dat",
-   "dorso": "dorsi/mazzo_393.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_397_00": {
-   "nome": "Carta 397-1",
-   "tipo": "difesa",
-   "val": 1,
-   "slancio": 1,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_397_00.dat",
-   "dorso": "dorsi/mazzo_393.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_392_00": {
-   "nome": "Carta 392-1",
-   "tipo": "difesa",
-   "val": 2,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_392_00.dat",
-   "dorso": "dorsi/mazzo_393.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_396_00": {
-   "nome": "Carta 396-1",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_396_00.dat",
-   "dorso": "dorsi/mazzo_393.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_394_00": {
-   "nome": "Carta 394-1",
-   "tipo": "attacco",
-   "val": 3,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_394_00.dat",
-   "dorso": "dorsi/mazzo_393.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_402_00": {
-   "nome": "Carta 402-1",
-   "tipo": "attacco",
-   "val": 2,
-   "slancio": 1,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_402_00.dat",
-   "dorso": "dorsi/mazzo_393.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_395_00": {
-   "nome": "Carta 395-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_395_00.dat",
-   "dorso": "dorsi/mazzo_393.dat"
-  },
-  "unmatchedt_401_00": {
-   "nome": "Carta 401-1",
-   "tipo": "attacco",
-   "val": 5,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_401_00.dat",
-   "dorso": "dorsi/mazzo_393.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_411_00": {
-   "nome": "Carta 411-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_411_00.dat",
    "dorso": "dorsi/mazzo_486.dat"
   },
   "unmatchedt_382_00": {
@@ -4865,18 +3449,6 @@
    "immagine": "carte/unmatchedt_176_00.dat",
    "dorso": "dorsi/mazzo_180.dat"
   },
-  "unmatchedt_5_00": {
-   "nome": "Carta 5-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_5_00.dat",
-   "dorso": "dorsi/mazzo_5.dat"
-  },
   "unmatchedt_908_00": {
    "nome": "Muldoon's Traps",
    "tipo": "attacco",
@@ -5347,345 +3919,6 @@
    "foglio_verificato": true,
    "scheda_verificata": true
   },
-  "unmatchedt_9_00": {
-   "nome": "Martian Invader",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "Move: 2\n\nSpecial abilities:\nTERROR FROM ABOVE\nWhen the Martian Invader deals at least 2 damage to a fighter, launch an invasion wave.\nAliens are small fighters.\nDo not start with any aliens on the board.",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_9_00.dat",
-   "dorso": "dorsi/mazzo_9.dat"
-  },
-  "unmatchedt_11_00": {
-   "nome": "Carta 11-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_11_00.dat",
-   "dorso": "dorsi/mazzo_11.dat"
-  },
-  "unmatchedt_167_00": {
-   "nome": "Graviton Beam",
-   "tipo": "attacco",
-   "val": 5,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "INVADER\nattack 5\nBoost 3\nDURING COMBAT: [D] This attack deals twice as much combat damage.\nx2",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_167_00.dat",
-   "dorso": "dorsi/mazzo_167.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_167_01": {
-   "nome": "They're Coming For You",
-   "tipo": "attacco",
-   "val": 5,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "INVADER\nattack 5\nBoost 2\nAFTER COMBAT: [A] Summon 2 Aliens in a space in the Martian Invader's zone.\nx3",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_167_01.dat",
-   "dorso": "dorsi/mazzo_167.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_167_02": {
-   "nome": "Cloaking Device",
-   "tipo": "difesa",
-   "val": 2,
-   "slancio": 1,
-   "chi": "tutti",
-   "testo": "INVADER\nversatile 2\nBoost 1\nAFTER COMBAT: Draw 2 cards.\n[C] You may place the Martian Invader in any space.\nx3",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_167_02.dat",
-   "dorso": "dorsi/mazzo_167.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_167_03": {
-   "nome": "Regenerative Forcefield",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 1,
-   "chi": "tutti",
-   "testo": "INVADER\ndefence 3\nBoost 1\nAFTER COMBAT: [C] The Martian Invader recovers 2 health.\n\nx2",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_167_03.dat",
-   "dorso": "dorsi/mazzo_167.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_167_04": {
-   "nome": "Freeze Ray",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "INVADER\nversatile 2\nBoost 1\nIMMEDIATELY: [C] Cancel all effects on your opponent's card.\nDURING COMBAT: [A] If there are 3 or more Aliens adjacent to the opposing fighter, this card's value is 5 instead.\nx3",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_167_04.dat",
-   "dorso": "dorsi/mazzo_167.dat"
-  },
-  "unmatchedt_167_05": {
-   "nome": "Lights in the Sky",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "INVADER\nversatile 4\nBoost 1\nAFTER COMBAT: Move the Martian Invader up to 5 spaces. You may move it through opposing fighters.\n[D] Then, deal 1 damage to each opposing fighter it moved through.\n\nx3",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_167_05.dat",
-   "dorso": "dorsi/mazzo_167.dat"
-  },
-  "unmatchedt_167_06": {
-   "nome": "Heat Blast",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "INVADER\nscheme\nBoost 3\nChoose one effect:\n- deal 2 damage to an opposing fighter in the Martian Invader's zone\n- deal 1 damage to each opposing fighter in the Martian Invader's zone\nx2",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_167_06.dat",
-   "dorso": "dorsi/mazzo_167.dat"
-  },
-  "unmatchedt_167_07": {
-   "nome": "Unspeakable Experimentation",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "ALIEN\nattack 2\nBoost 3\nDURING COMBAT: Your opponent discards 1 random card.\n[B] Add that card's BOOST value to this card's value.\nx3",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_167_07.dat",
-   "dorso": "dorsi/mazzo_167.dat"
-  },
-  "unmatchedt_167_08": {
-   "nome": "Telepathic Advantage",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "ALIEN\nversatile 3\nBoost 1\nDURING COMBAT: [B] Add the BOOST value of your opponent's card to this card's value.\nAFTER COMBAT: Move each Alien up to 2 spaces.\nx2",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_167_08.dat",
-   "dorso": "dorsi/mazzo_167.dat"
-  },
-  "unmatchedt_167_09": {
-   "nome": "Markings in the Fields",
-   "tipo": "stratagemma",
-   "val": 0,
-   "slancio": 4,
-   "chi": "tutti",
-   "testo": "ALIEN\nscheme\nBoost 4\nChoose one of your Aliens.\nSummon 2 Aliens in that Alien's space.\nDraw 1 card.\nx2",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_167_09.dat",
-   "dorso": "dorsi/mazzo_167.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_167_10": {
-   "nome": "Martian Vanguard",
-   "tipo": "attacco",
-   "val": 1,
-   "slancio": 1,
-   "chi": "tutti",
-   "testo": "ANY\nattack 1\nBoost 1\nDURING COMBAT: [A] Add +1 to this card's value for each Alien adjacent to the opposing fighter.\nAFTER COMBAT: Draw 1 card.\nx2",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_167_10.dat",
-   "dorso": "dorsi/mazzo_167.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_167_11": {
-   "nome": "Nullification Beam",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "ANY\nversatile 3\nBoost 2\nDURING COMBAT: [D] You may change the value of the opponent's card to its BOOST value. \nAFTER COMBAT: [B] If you won the combat, look at your opponent's hand.\nx3",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_167_11.dat",
-   "dorso": "dorsi/mazzo_167.dat"
-  },
-  "unmatchedt_10_00": {
-   "nome": "Carta 10-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_10_00.dat",
-   "dorso": "dorsi/mazzo_10.dat"
-  },
-  "unmatchedt_8_00": {
-   "nome": "Mothman",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "Move: 2\n\nSpecial abilities:\nTHE HARBINGER OF DOOM\nStart the game with 2 doom tokens on each special ability on the CATASTROPHES card.\nWhen you place a doom token on the board, you may draw 1 card.\nMothman gains additional special abilities as doom tokens are placed.",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_8_00.dat",
-   "dorso": "dorsi/mazzo_9.dat"
-  },
-  "unmatchedt_5_01": {
-   "nome": "Visage of Impending Doom",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "MOTHMAN\nversatile 2\nBoost 1\nIMMEDIATELY: If the printed value of the opponent’s card is 4 or higher, ignore its value.\nAFTER COMBAT: Place a Doom token in a space in Mothman's zone.\nx3",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_5_01.dat",
-   "dorso": "dorsi/mazzo_5.dat"
-  },
-  "unmatchedt_5_02": {
-   "nome": "Disaster Strikes",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 1,
-   "chi": "tutti",
-   "testo": "MOTHMAN\nversatile 3\nBoost 1\nDURING COMBAT: If there is a doom token in the opposing fighter's space, this cards's value is 5 instead.\nx2",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_5_02.dat",
-   "dorso": "dorsi/mazzo_5.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_5_03": {
-   "nome": "Bird...Creature...Something!",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "MOTHMAN\nversatile 1\nBoost 1\nAFTER COMBAT: Choose 2 different effects:\n- place Mothman in any space\n- place a doom token in a space in Mothman's zone\n- draw 1 card\nx3",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_5_03.dat",
-   "dorso": "dorsi/mazzo_5.dat"
-  },
-  "unmatchedt_5_04": {
-   "nome": "Portent of Doom",
-   "tipo": "stratagemma",
-   "val": 0,
-   "slancio": 1,
-   "chi": "tutti",
-   "testo": "MOTHMAN\nscheme\nBoost 1\nReturn 1 versatile card from your discard pile to your hand.\nGain 1 action.\nx2",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_5_04.dat",
-   "dorso": "dorsi/mazzo_5.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_5_05": {
-   "nome": "Loveland Frog Strikes...",
-   "tipo": "attacco",
-   "val": 2,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "LOVELAND FROG\nattack 2\nBoost 3\nAFTER COMBAT: AGAIN! [2 ATK]\n\nx2",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_5_05.dat",
-   "dorso": "dorsi/mazzo_5.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_5_06": {
-   "nome": "It Emerged from the The Swamp",
-   "tipo": "stratagemma",
-   "val": 0,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "LOVELAND FROG\nscheme\nBoost 3\nPlace a Doom token in any space. Then, place the Loveland Frog in a space with a doom token. Gain 1 action.\nx2",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_5_06.dat",
-   "dorso": "dorsi/mazzo_5.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_5_07": {
-   "nome": "Tongue Lash",
-   "tipo": "difesa",
-   "val": 3,
-   "slancio": 3,
-   "chi": "tutti",
-   "testo": "LOVELAND FROG\nversatile 3\nBoost 3\nAFTER COMBAT: You may place the opposing fighter in a space with a doom token.\nx3",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_5_07.dat",
-   "dorso": "dorsi/mazzo_5.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_5_08": {
-   "nome": "Unimaginable Terror",
-   "tipo": "attacco",
-   "val": 2,
-   "slancio": 1,
-   "chi": "tutti",
-   "testo": "ANY\nattack 2\nBoost 1\nAFTER COMBAT: Deal 1 damage to an adjacent opposing fighter. If there is a doom token in your fighter's space, deal 1 damage to each adjacent opposing fighter instead.\nx3",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_5_08.dat",
-   "dorso": "dorsi/mazzo_5.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_5_09": {
-   "nome": "Those Eyes! Those Eyes!",
-   "tipo": "difesa",
-   "val": 4,
-   "slancio": 2,
-   "chi": "tutti",
-   "testo": "ANY\ndefence 4\nBoost 2\nAFTER COMBAT: Your opponent discards 1 card. If there is a doom token in your fighter's space, your opponent discards 1 random card instead.\nx2",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_5_09.dat",
-   "dorso": "dorsi/mazzo_5.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_5_10": {
-   "nome": "Hoax",
-   "tipo": "difesa",
-   "val": 4,
-   "slancio": 1,
-   "chi": "tutti",
-   "testo": "ANY\nversatile 4\nBoost 1\nAFTER COMBAT: Move your fighter up to 5 spaces. You may move that fighter through spaces containing opposing fighters.\nx2",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_5_10.dat",
-   "dorso": "dorsi/mazzo_5.dat",
-   "solo_valori": true
-  },
-  "unmatchedt_5_11": {
-   "nome": "Feint",
-   "tipo": "difesa",
-   "val": 2,
-   "slancio": 1,
-   "chi": "tutti",
-   "testo": "ANY\nversatile 2\nBoost 1\nIMMEDIATELY: Cancel all effects on your opponent's card.\nx3",
-   "fx": [],
-   "da_completare": false,
-   "immagine": "carte/unmatchedt_5_11.dat",
-   "dorso": "dorsi/mazzo_5.dat",
-   "solo_valori": true
-  },
   "unmatchedt_176_01": {
    "nome": "Carta 176-2",
    "tipo": "attacco",
@@ -6056,18 +4289,6 @@
    "immagine": "carte/unmatchedt_176_29.dat",
    "dorso": "dorsi/mazzo_176.dat",
    "solo_valori": true
-  },
-  "unmatchedt_4_00": {
-   "nome": "Carta 4-1",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_4_00.dat",
-   "dorso": "dorsi/mazzo_4.dat"
   },
   "unmatchedt_3_67": {
    "nome": "Carta 3-68",
@@ -6451,18 +4672,6 @@
    "immagine": "carte/unmatchedt_187_29.dat",
    "dorso": "dorsi/mazzo_187.dat",
    "solo_valori": true
-  },
-  "unmatchedt_4_01": {
-   "nome": "Carta 4-2",
-   "tipo": "attacco",
-   "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
-   "da_completare": true,
-   "immagine": "carte/unmatchedt_4_01.dat",
-   "dorso": "dorsi/mazzo_4.dat"
   },
   "unmatchedt_4_04": {
    "nome": "Carta 4-5",
@@ -16057,6 +14266,1612 @@
    "id": "unmatchedt_en_winter_soldier_11",
    "testo_en": "Draw until you have 5 cards in your hand. {RED ROOM} Each opponent may draw until they have 5 cards in their hand.",
    "nome_en": "Manipulation"
+  },
+  "unmatchedt_en_eredin_00": {
+   "nome": "Sul colpo di grazia",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 4,
+   "chi": "tutti",
+   "testo": "Pesca 2 carte. Muovi ognuno dei tuoi combattenti fino a 3 spazi. Possono attraversare i combattenti avversari.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_eredin_00",
+   "testo_en": "Draw 2 cards. Move each of your fighters up to 3 spaces. They may move through opposing fighters.",
+   "nome_en": "Close for the Kill"
+  },
+  "unmatchedt_en_eredin_01": {
+   "nome": "Potenza degli Aen Elle",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Pesca 1 carta. Guadagna 1 azione. IN CORSO: Eredin non subisce danni se non da combattimento o da sfinimento. Scarta questa carta alla fine del tuo turno se non hai attaccato.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_eredin_01",
+   "testo_en": "Draw 1 card. Gain 1 action. Ongoing: Eredin does not take damage except combat damage or from exhaustion. Discard this card at the end of your turn if you didn't attack.",
+   "nome_en": "Might of the Aen Elle"
+  },
+  "unmatchedt_en_eredin_02": {
+   "nome": "Difesa del portale",
+   "tipo": "difesa",
+   "val": 0,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Immediatamente: Eredin scambia di posto con un combattente amico adiacente. Quel combattente diventa il difensore. Dopo il combattimento: se Eredin è INFURIATO, pesca 2 carte.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_eredin_02",
+   "testo_en": "Immediately: Eredin swaps spaces with an adjacent friendly fighter. That fighter is now the defender. After combat: If Eredin is ENRAGED, draw 2 cards.",
+   "nome_en": "Portal Defense"
+  },
+  "unmatchedt_en_eredin_03": {
+   "nome": "Implacabile",
+   "tipo": "difesa",
+   "val": 3,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Se Eredin è INFURIATO, puoi giocare questa carta come attacco. Durante il combattimento: puoi fare SLANCIO con questa carta.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_eredin_03",
+   "testo_en": "If Eredin is ENRAGED, you may play this card as an attack. During combat: You may BOOST this card.",
+   "nome_en": "Implacable"
+  },
+  "unmatchedt_en_eredin_04": {
+   "nome": "Caccia Selvaggia",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: infliggi 1 danno a ogni combattente avversario adiacente ad almeno uno dei tuoi combattenti. Se Eredin è INFURIATO, infliggi invece 2 danni.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_eredin_04",
+   "testo_en": "After combat: Deal 1 damage to each opposing fighter that is adjacent to at least one of your fighters. If Eredin is ENRAGED, deal 2 damage instead.",
+   "nome_en": "Wild Hunt"
+  },
+  "unmatchedt_en_eredin_05": {
+   "nome": "Astuzia gelida",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Immediatamente: se Eredin è INFURIATO, annulla tutti gli effetti sulla carta dell'avversario. Durante il combattimento: puoi sconfiggere un Cavaliere Rosso per ignorare il valore della carta dell'avversario.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_eredin_05",
+   "testo_en": "Immediately: If Eredin is ENRAGED, cancel all effects on your opponent's card. During combat: You may defeat a Red Rider to ignore the value of your opponent's card.",
+   "nome_en": "Icy Guile"
+  },
+  "unmatchedt_en_eredin_06": {
+   "nome": "Schermaglia",
+   "tipo": "versatile",
+   "val": 4,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: se hai vinto il combattimento, muovi uno dei combattenti coinvolti fino a 2 spazi.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_eredin_06",
+   "testo_en": "After combat: If you won the combat, move one of the fighters in the combat up to 2 spaces.",
+   "nome_en": "Skirmish"
+  },
+  "unmatchedt_en_eredin_07": {
+   "nome": "Orde inarrestabili",
+   "tipo": "attacco",
+   "val": 1,
+   "slancio": 2,
+   "chi": "gregario",
+   "testo": "Immediatamente: rimetti un Cavaliere Rosso sconfitto in qualsiasi spazio. Durante il combattimento: aggiungi +1 al valore di questa carta per ogni altro combattente amico adiacente al combattente avversario.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_eredin_07",
+   "testo_en": "Immediately: Return a defeated Red Rider to any space. During combat: Add +1 to this card's value for each other friendly fighter adjacent to the opposing fighter.",
+   "nome_en": "Unyielding Hordes"
+  },
+  "unmatchedt_en_eredin_08": {
+   "nome": "Colpo brutale",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Gli effetti di questa carta non possono essere annullati. Durante il combattimento: se la carta dell'avversario ha un effetto IMMEDIATAMENTE, ignora il valore della sua carta.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_eredin_08",
+   "testo_en": "This card's effects cannot be canceled. During combat: If your opponent's card has an IMMEDIATELY effect, ignore their card's value.",
+   "nome_en": "Brutal Strike"
+  },
+  "unmatchedt_en_eredin_09": {
+   "nome": "Scopo infame",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Se Eredin è INFURIATO, puoi giocare questa carta scoperta per colpire un combattente in qualsiasi spazio. Dopo il combattimento: puoi sconfiggere un Cavaliere Rosso per riprendere in mano questa carta.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_eredin_09",
+   "testo_en": "If Eredin is ENRAGED, you may play this card face-up to target a fighter in any space. After combat: You may defeat a Red Rider to return this card to your hand.",
+   "nome_en": "Foul Purpose"
+  },
+  "unmatchedt_en_eredin_10": {
+   "nome": "Manrovescio",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Dopo il combattimento: l'avversario mette 1 carta a caso dalla sua mano in cima al suo mazzo. Se Eredin è INFURIATO, la scarta invece.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_eredin_10",
+   "testo_en": "After combat: Your opponent puts 1 random card from their hand on top of their deck. If Eredin is ENRAGED, they discard it instead.",
+   "nome_en": "Backhand"
+  },
+  "unmatchedt_en_ciri_00": {
+   "nome": "Alleato unicorno",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Ciri recupera 2 salute. IN CORSO: dopo ogni combattimento in cui è coinvolto il tuo combattente, pesca 1 carta. Scarta questa carta alla fine del tuo turno se hai 5 o più carte in mano.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_ciri_00",
+   "testo_en": "Ciri recovers 2 health. Ongoing: After each combat your fighter is in, draw 1 card. Discard this card at the end of your turn if you have 5 or more cards in your hand.",
+   "nome_en": "Unicorn Ally"
+  },
+  "unmatchedt_en_ciri_01": {
+   "nome": "Figlia del Sangue Antico",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "[4] Infliggi 1 danno a ogni altro combattente nella zona di Ciri. [9] Infliggi 3 danni a ogni altro combattente nella zona di Ciri.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_ciri_01",
+   "testo_en": "[4] Deal 1 damage to each other fighter in Ciri's zone. [9] Deal 3 damage to each other fighter in Ciri's zone.",
+   "nome_en": "Child of the Elder Blood"
+  },
+  "unmatchedt_en_ciri_02": {
+   "nome": "Parata",
+   "tipo": "difesa",
+   "val": 3,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Immediatamente: annulla tutti gli effetti sulla carta dell'avversario.",
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla"
+    }
+   ],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": false,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_ciri_02",
+   "effetti_compilati": true,
+   "testo_en": "Immediately: Cancel all effects on your opponent's card.",
+   "nome_en": "Parry"
+  },
+  "unmatchedt_en_ciri_03": {
+   "nome": "Colpo mirato",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 3,
+   "chi": "gregario",
+   "testo": "Dopo il combattimento: se hai vinto il combattimento, puoi cercare nel tuo mazzo una carta [Chaos], rivelarla e aggiungerla alla tua mano.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_ciri_03",
+   "testo_en": "After combat: If you won the combat, you may search your deck for a [Chaos] card, reveal it, and add it to your hand.",
+   "nome_en": "Searching Strike"
+  },
+  "unmatchedt_en_ciri_04": {
+   "nome": "Spinta al limite",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Dopo il combattimento: [2] infliggi 1 danno al combattente avversario. [7] infliggi 2 danni a un combattente avversario entro 3 spazi da Ciri.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_ciri_04",
+   "testo_en": "After combat: [2] Deal 1 damage to the opposing fighter. [7] Deal 2 damage to an opposing fighter within 3 spaces of Ciri.",
+   "nome_en": "Pushed to the Brink"
+  },
+  "unmatchedt_en_ciri_05": {
+   "nome": "La Signora dello Spazio e del Tempo",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Dopo il combattimento: [3] rimetti una carta dei tuoi scarti in cima al mazzo. [8] riprendi in mano una carta dai tuoi scarti. Pesca 1 carta.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_ciri_05",
+   "testo_en": "After combat: [3] Return a card from your discard pile to the top of your deck. [8] Return a card from your discard pile to your hand. Draw 1 card.",
+   "nome_en": "The Lady of Space and Time"
+  },
+  "unmatchedt_en_ciri_06": {
+   "nome": "Battito di ciglia",
+   "tipo": "versatile",
+   "val": 4,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Dopo il combattimento: muovi Ciri fino a 3 spazi. Può attraversare i combattenti avversari.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_ciri_06",
+   "testo_en": "After combat: Move Ciri up to 3 spaces. She may move through opposing fighters.",
+   "nome_en": "Blink"
+  },
+  "unmatchedt_en_ciri_07": {
+   "nome": "Zireael",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Durante il combattimento: [3] il valore di questa carta è 4. [5] il valore di questa carta è 4 e l'avversario scarta 1 carta a caso.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_ciri_07",
+   "testo_en": "During combat: [3] This card's value is 4 instead. [5] This card's value is 4 instead, and your opponent discards 1 random card.",
+   "nome_en": "Zireael"
+  },
+  "unmatchedt_en_ciri_08": {
+   "nome": "Flagello degli Aen Elle",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 4,
+   "chi": "gregario",
+   "testo": "Dopo il combattimento: muovi Ihuarraquax fino a 4 spazi. Può attraversare i combattenti avversari. Poi infliggi 1 danno a un combattente avversario che ha attraversato.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_ciri_08",
+   "testo_en": "After combat: Move Ihuarraquax up to 4 spaces. He may move through opposing fighters. Then, deal 1 damage to an opposing fighter he moved through.",
+   "nome_en": "Bane of the Aen Elle"
+  },
+  "unmatchedt_en_ciri_09": {
+   "nome": "Incanalare la Fonte",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Durante il combattimento: puoi scartare un numero qualsiasi di carte [Chaos] dalla tua mano. Aggiungi +2 al valore di questa carta per ogni carta [Chaos] scartata.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_ciri_09",
+   "testo_en": "During combat: You may discard any number of [Chaos] cards from your hand. Add +2 to this card's value for each [Chaos] card you discarded.",
+   "nome_en": "Channel the Source"
+  },
+  "unmatchedt_en_ciri_10": {
+   "nome": "Il Leoncello di Cintra",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Durante il combattimento: [1] il valore di questa carta è 4. [5] il valore di questa carta è 7.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_ciri_10",
+   "testo_en": "During combat: [1] This card's value is 4 instead. [5] This card's value is 7 instead.",
+   "nome_en": "Lion Cub of Cintra"
+  },
+  "unmatchedt_en_geralt_of_rivia_00": {
+   "nome": "Equipaggiamento: Blizzard",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Pesca 1 carta. Muovi Geralt fino a 3 spazi. IN CORSO: gli avversari non possono guadagnare azioni. Scarta questa carta alla fine del tuo turno se non hai attaccato.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_geralt_of_rivia_00",
+   "testo_en": "Draw 1 card. Move Geralt up to 3 spaces. Ongoing: Opponents can't gain actions. Discard this card at the end of your turn if you didn't attack.",
+   "nome_en": "Gear: Blizzard"
+  },
+  "unmatchedt_en_geralt_of_rivia_01": {
+   "nome": "Equipaggiamento: Armatura del Lupo Dimenticato",
+   "tipo": "difesa",
+   "val": 2,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Durante il combattimento: aggiungi +1 al valore di questa carta per ogni combattente adiacente a Geralt. Dopo il combattimento: termina il turno.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_geralt_of_rivia_01",
+   "testo_en": "During combat: Add +1 to this card's value for each fighter adjacent to Geralt. After combat: End the turn.",
+   "nome_en": "Gear: Armor of the Forgotten Wolf"
+  },
+  "unmatchedt_en_geralt_of_rivia_02": {
+   "nome": "Equipaggiamento: Spada d'Acciaio",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Dopo il combattimento: guadagna 1 azione. Se il combattente avversario ha 8 o più salute, guadagna invece 2 azioni.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_geralt_of_rivia_02",
+   "testo_en": "After combat: Gain 1 action. If the opposing fighter has 8 or more health, gain 2 actions instead.",
+   "nome_en": "Gear: Sword of Steel"
+  },
+  "unmatchedt_en_geralt_of_rivia_03": {
+   "nome": "Sensi da witcher",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Cerca nel tuo mazzo o negli scarti una carta EQUIPAGGIAMENTO e aggiungila alla tua mano. Se l'hai presa dal mazzo, rimescola questa carta nel mazzo.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_geralt_of_rivia_03",
+   "testo_en": "Search your deck or discard pile for a GEAR card and add it to your hand. If you took it from your deck, shuffle this card back into your deck.",
+   "nome_en": "Witcher Senses"
+  },
+  "unmatchedt_en_geralt_of_rivia_04": {
+   "nome": "Colpo di scena",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "gregario",
+   "testo": "Dopo il combattimento: guarda la mano dell'avversario e scegli 1 carta che deve scartare. Pesca 1 carta.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_geralt_of_rivia_04",
+   "testo_en": "After combat: Look at your opponent's hand and choose 1 card for them to discard. Draw 1 card.",
+   "nome_en": "Plot Twist"
+  },
+  "unmatchedt_en_geralt_of_rivia_05": {
+   "nome": "Melodia irritante",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 3,
+   "chi": "gregario",
+   "testo": "Dopo il combattimento: muovi il combattente avversario fino a 4 spazi.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_geralt_of_rivia_05",
+   "testo_en": "After combat: Move the opposing fighter up to 4 spaces.",
+   "nome_en": "Annoying Tune"
+  },
+  "unmatchedt_en_geralt_of_rivia_06": {
+   "nome": "Yrden",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Immediatamente: il combattente avversario non può lasciare il proprio spazio in questo turno. Dopo il combattimento: muovi Geralt fino a 2 spazi.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_geralt_of_rivia_06",
+   "testo_en": "Immediately: The opposing fighter cannot leave their space this turn. After combat: Move Geralt up to 2 spaces.",
+   "nome_en": "Yrden"
+  },
+  "unmatchedt_en_geralt_of_rivia_07": {
+   "nome": "Contrattacco",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Dopo il combattimento: scegli uno: infliggi 1 danno a un combattente adiacente; Geralt scambia di posto con un combattente adiacente.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_geralt_of_rivia_07",
+   "testo_en": "After combat: Choose one: deal 1 damage to an adjacent fighter; Geralt swaps spaces with an adjacent fighter.",
+   "nome_en": "Riposte"
+  },
+  "unmatchedt_en_geralt_of_rivia_08": {
+   "nome": "Lacerare",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Durante il combattimento: puoi fare SLANCIO con questa carta.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_geralt_of_rivia_08",
+   "testo_en": "During combat: You may BOOST this card.",
+   "nome_en": "Rend"
+  },
+  "unmatchedt_en_geralt_of_rivia_09": {
+   "nome": "Duellante disciplinato",
+   "tipo": "versatile",
+   "val": 4,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Dopo il combattimento: se il valore stampato della carta dell'avversario è... 2: puoi pescare 1 carta; 3: infliggi 1 danno al combattente avversario; 4: l'avversario scarta 1 carta.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_geralt_of_rivia_09",
+   "testo_en": "After combat: If the printed value of your opponent's card is... 2: you may draw 1 card; 3: deal 1 damage to the opposing fighter; 4: your opponent discards 1 card.",
+   "nome_en": "Disciplined Duelist"
+  },
+  "unmatchedt_en_geralt_of_rivia_10": {
+   "nome": "Accidenti, sei brutto",
+   "tipo": "versatile",
+   "val": 5,
+   "slancio": 4,
+   "chi": "eroe",
+   "testo": "",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": false,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_geralt_of_rivia_10",
+   "testo_en": "",
+   "nome_en": "Damn, You're Ugly"
+  },
+  "unmatchedt_en_geralt_of_rivia_11": {
+   "nome": "Igni",
+   "tipo": "attacco",
+   "val": 0,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Dopo il combattimento: infliggi 2 danni al combattente avversario e 1 danno a ogni altro combattente adiacente a Geralt.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_geralt_of_rivia_11",
+   "testo_en": "After combat: Deal 2 damage to the opposing fighter and 1 damage to each other fighter adjacent to Geralt.",
+   "nome_en": "Igni"
+  },
+  "unmatchedt_en_martian_invader_00": {
+   "nome": "Raggio gravitonico",
+   "tipo": "attacco",
+   "val": 5,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "[ARANCIO] Durante il combattimento: questo attacco infligge il doppio del danno da combattimento.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_martian_invader_00",
+   "testo_en": "[ARANCIO] During combat: This attack deals twice as much combat damage.",
+   "nome_en": "Graviton Beam"
+  },
+  "unmatchedt_en_martian_invader_01": {
+   "nome": "Stanno venendo a prenderti",
+   "tipo": "attacco",
+   "val": 5,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "[GIALLO] Dopo il combattimento: evoca 2 Alieni in uno spazio della zona dell'Invasore Marziano.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_martian_invader_01",
+   "testo_en": "[GIALLO] After combat: Summon 2 Aliens in a space in the Martian Invader's zone.",
+   "nome_en": "They're Coming for You"
+  },
+  "unmatchedt_en_martian_invader_02": {
+   "nome": "Dispositivo di occultamento",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Dopo il combattimento: pesca 2 carte. [BLU] Poi puoi piazzare l'Invasore Marziano in qualsiasi spazio.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_martian_invader_02",
+   "testo_en": "After combat: Draw 2 cards. [BLU] Then, you may place the Martian Invader in any space.",
+   "nome_en": "Cloaking Device"
+  },
+  "unmatchedt_en_martian_invader_03": {
+   "nome": "Campo di forza rigenerante",
+   "tipo": "difesa",
+   "val": 3,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "[BLU] Dopo il combattimento: l'Invasore Marziano recupera 2 salute.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_martian_invader_03",
+   "testo_en": "[BLU] After combat: The Martian Invader recovers 2 health.",
+   "nome_en": "Regenerative Forcefield"
+  },
+  "unmatchedt_en_martian_invader_04": {
+   "nome": "Raggio congelante",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "[BLU] Immediatamente: annulla tutti gli effetti sulla carta dell'avversario. [GIALLO] Durante il combattimento: se ci sono 3 o più Alieni adiacenti al combattente avversario, il valore di questa carta è 5.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_martian_invader_04",
+   "testo_en": "[BLU] Immediately: Cancel all effects on your opponent's card. [GIALLO] During combat: If there are 3 or more Aliens adjacent to the opposing fighter, this card's value is 5 instead.",
+   "nome_en": "Freeze Ray"
+  },
+  "unmatchedt_en_martian_invader_05": {
+   "nome": "Luci nel cielo",
+   "tipo": "versatile",
+   "val": 4,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Dopo il combattimento: muovi l'Invasore Marziano fino a 5 spazi. Può attraversare i combattenti avversari. [ARANCIO] Poi infliggi 1 danno a ogni combattente avversario attraversato.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_martian_invader_05",
+   "testo_en": "After combat: Move the Martian Invader up to 5 spaces. You may move it through opposing fighters. [ARANCIO] Then, deal 1 damage to each opposing fighter it moved through.",
+   "nome_en": "Lights in the Sky"
+  },
+  "unmatchedt_en_martian_invader_06": {
+   "nome": "Esplosione di calore",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Scegli un effetto: infliggi 2 danni a un combattente avversario nella zona dell'Invasore Marziano; infliggi 1 danno a ogni combattente avversario nella zona dell'Invasore Marziano.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_martian_invader_06",
+   "testo_en": "Choose one effect: deal 2 damage to an opposing fighter in the Martian Invader's zone; deal 1 damage to each opposing fighter in the Martian Invader's zone.",
+   "nome_en": "Heat Blast"
+  },
+  "unmatchedt_en_martian_invader_07": {
+   "nome": "Esperimenti indicibili",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 3,
+   "chi": "gregario",
+   "testo": "Durante il combattimento: l'avversario scarta 1 carta a caso. [VERDE] Aggiungi il valore SLANCIO di quella carta al valore di questa carta.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_martian_invader_07",
+   "testo_en": "During combat: Your opponent discards 1 random card. [VERDE] Add that card's BOOST value to this card's value.",
+   "nome_en": "Unspeakable Experimentation"
+  },
+  "unmatchedt_en_martian_invader_08": {
+   "nome": "Vantaggio telepatico",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "gregario",
+   "testo": "[VERDE] Durante il combattimento: aggiungi il valore SLANCIO della carta dell'avversario al valore di questa carta. Dopo il combattimento: muovi ogni Alieno fino a 2 spazi.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_martian_invader_08",
+   "testo_en": "[VERDE] During combat: Add the BOOST value of your opponent's card to this card's value. After combat: Move each Alien up to 2 spaces.",
+   "nome_en": "Telepathic Advantage"
+  },
+  "unmatchedt_en_martian_invader_09": {
+   "nome": "Segni nei campi",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 4,
+   "chi": "gregario",
+   "testo": "Scegli uno dei tuoi Alieni. Evoca 2 Alieni nello spazio di quell'Alieno. Pesca 1 carta.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_martian_invader_09",
+   "testo_en": "Choose one of your Aliens. Summon 2 Aliens in that Alien's space. Draw 1 card.",
+   "nome_en": "Markings in the Fields"
+  },
+  "unmatchedt_en_martian_invader_10": {
+   "nome": "Avanguardia marziana",
+   "tipo": "attacco",
+   "val": 1,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "[GIALLO] Durante il combattimento: aggiungi +1 al valore di questa carta per ogni Alieno adiacente al combattente avversario. Dopo il combattimento: pesca 1 carta.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_martian_invader_10",
+   "testo_en": "[GIALLO] During combat: Add +1 to this card's value for each Alien adjacent to the opposing fighter. After combat: Draw 1 card.",
+   "nome_en": "Martian Vanguard"
+  },
+  "unmatchedt_en_martian_invader_11": {
+   "nome": "Raggio di annullamento",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "[ARANCIO] Durante il combattimento: puoi cambiare il valore della carta dell'avversario nel suo valore SLANCIO. [VERDE] Dopo il combattimento: se hai vinto il combattimento, guarda la mano dell'avversario.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_martian_invader_11",
+   "testo_en": "[ARANCIO] During combat: You may change the value of the opponent's card to its BOOST value. [VERDE] After combat: If you won the combat, look at your opponent's hand.",
+   "nome_en": "Nullification Beam"
+  },
+  "unmatchedt_en_mothman_00": {
+   "nome": "Volto della sciagura imminente",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Immediatamente: se il valore stampato della carta dell'avversario è 4 o più, ignora il suo valore. Dopo il combattimento: piazza un segnalino sciagura in uno spazio della zona di Mothman.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_mothman_00",
+   "testo_en": "Immediately: If the printed value of your opponent's card is 4 or higher, ignore its value. After combat: Place a doom token in a space in Mothman's zone.",
+   "nome_en": "Visage of Impending Doom"
+  },
+  "unmatchedt_en_mothman_01": {
+   "nome": "Il disastro colpisce",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Durante il combattimento: se nello spazio del combattente avversario c'è un segnalino sciagura, il valore di questa carta è 5.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_mothman_01",
+   "testo_en": "During combat: If there is a doom token in the opposing fighter's space, this card's value is 5 instead.",
+   "nome_en": "Disaster Strikes"
+  },
+  "unmatchedt_en_mothman_02": {
+   "nome": "Uccello... creatura... qualcosa!",
+   "tipo": "versatile",
+   "val": 1,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Dopo il combattimento: scegli 2 effetti diversi: piazza Mothman in qualsiasi spazio; piazza un segnalino sciagura in uno spazio della zona di Mothman; pesca 1 carta.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_mothman_02",
+   "testo_en": "After combat: Choose 2 different effects: place Mothman in any space; place a doom token in a space in Mothman's zone; draw 1 card.",
+   "nome_en": "Bird...Creature...Something!"
+  },
+  "unmatchedt_en_mothman_03": {
+   "nome": "Presagio di sciagura",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Riprendi in mano 1 carta versatile dai tuoi scarti. Guadagna 1 azione.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_mothman_03",
+   "testo_en": "Return 1 versatile card from your discard pile to your hand. Gain 1 action.",
+   "nome_en": "Portent of Doom"
+  },
+  "unmatchedt_en_mothman_04": {
+   "nome": "La Rana di Loveland colpisce...",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 3,
+   "chi": "gregario",
+   "testo": "Dopo il combattimento: gioca RIECCOLA!, una carta attacco di valore 2.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_mothman_04",
+   "testo_en": "After combat: Play AGAIN!, an attack card with value 2.",
+   "nome_en": "Loveland Frog Strikes..."
+  },
+  "unmatchedt_en_mothman_05": {
+   "nome": "È emerso dalla palude",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 3,
+   "chi": "gregario",
+   "testo": "Piazza un segnalino sciagura in qualsiasi spazio. Poi piazza la Rana di Loveland in uno spazio con un segnalino sciagura. Guadagna 1 azione.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_mothman_05",
+   "testo_en": "Place a doom token in any space. Then, place the Loveland Frog in a space with a doom token. Gain 1 action.",
+   "nome_en": "It Emerged from the Swamp"
+  },
+  "unmatchedt_en_mothman_06": {
+   "nome": "Frustata di lingua",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 3,
+   "chi": "gregario",
+   "testo": "Dopo il combattimento: puoi piazzare il combattente avversario in uno spazio con un segnalino sciagura.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_mothman_06",
+   "testo_en": "After combat: You may place the opposing fighter in a space with a doom token.",
+   "nome_en": "Tongue Lash"
+  },
+  "unmatchedt_en_mothman_07": {
+   "nome": "Terrore inimmaginabile",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: infliggi 1 danno a un combattente avversario adiacente. Se nello spazio del tuo combattente c'è un segnalino sciagura, infliggi invece 1 danno a ogni combattente avversario adiacente.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_mothman_07",
+   "testo_en": "After combat: Deal 1 damage to an adjacent opposing fighter. If there is a doom token in your fighter's space, deal 1 damage to each adjacent opposing fighter instead.",
+   "nome_en": "Unimaginable Terror"
+  },
+  "unmatchedt_en_mothman_08": {
+   "nome": "Quegli occhi!",
+   "tipo": "difesa",
+   "val": 4,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: l'avversario scarta 1 carta. Se nello spazio del tuo combattente c'è un segnalino sciagura, l'avversario scarta invece 1 carta a caso.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_mothman_08",
+   "testo_en": "After combat: Your opponent discards 1 card. If there is a doom token in your fighter's space, your opponent discards 1 random card instead.",
+   "nome_en": "Those Eyes!"
+  },
+  "unmatchedt_en_mothman_09": {
+   "nome": "Bufala",
+   "tipo": "versatile",
+   "val": 4,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: muovi il tuo combattente di un massimo di 5 spazi. Puoi muoverlo attraverso spazi occupati da combattenti avversari.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_mothman_09",
+   "testo_en": "After combat: Move your fighter up to 5 spaces. You may move that fighter through spaces containing opposing fighters.",
+   "nome_en": "Hoax"
+  },
+  "unmatchedt_en_mothman_10": {
+   "nome": "Finta",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Immediatamente: cancella tutti gli effetti sulla carta del tuo avversario.",
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla"
+    }
+   ],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": false,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_mothman_10",
+   "effetti_compilati": true,
+   "testo_en": "Immediately: Cancel all effects on your opponent's card.",
+   "nome_en": "Feint"
+  },
+  "unmatchedt_en_muhammad_ali_00": {
+   "nome": "Il più grande",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Dopo il combattimento: se in questo turno hai inflitto 6 o più danni da combattimento, guadagna 2 azioni.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_muhammad_ali_00",
+   "testo_en": "After combat: If you dealt 6 or more combat damage this turn, gain 2 actions.",
+   "nome_en": "The Greatest"
+  },
+  "unmatchedt_en_muhammad_ali_01": {
+   "nome": "Più forte della tecnica",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Dopo il combattimento: guarda la mano dell'avversario. Se hai vinto il combattimento, rimescola una sua carta nel suo mazzo.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_muhammad_ali_01",
+   "testo_en": "After combat: Look at your opponent's hand. If you won the combat, shuffle one of their cards into their deck.",
+   "nome_en": "Stronger Than the Skill"
+  },
+  "unmatchedt_en_muhammad_ali_02": {
+   "nome": "Ali Shuffle",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "[FARFALLA] Durante il combattimento: puoi fare SLANCIO con questa carta. Dopo il combattimento: se hai vinto il combattimento, rimescola nel mazzo una carta non stratagemma dei tuoi scarti.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_muhammad_ali_02",
+   "testo_en": "[FARFALLA] During combat: You may BOOST this card. After combat: If you won the combat, shuffle a non-scheme card from your discard pile into your deck.",
+   "nome_en": "Ali Shuffle"
+  },
+  "unmatchedt_en_muhammad_ali_03": {
+   "nome": "Jab",
+   "tipo": "attacco",
+   "val": 1,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Dopo il combattimento: pesca 1 carta. Guadagna 1 azione. [FARFALLA] Muovi il tuo combattente fino a 2 spazi.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_muhammad_ali_03",
+   "testo_en": "After combat: Draw 1 card. Gain 1 action. [FARFALLA] Move your fighter up to 2 spaces.",
+   "nome_en": "Jab"
+  },
+  "unmatchedt_en_muhammad_ali_04": {
+   "nome": "Cambio decisivo",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Durante il combattimento: se il tuo combattente ha iniziato questo turno in uno spazio diverso, il valore di questa carta diventa 5.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_muhammad_ali_04",
+   "testo_en": "During combat: If your fighter started this turn in a different space, this card's value becomes 5.",
+   "nome_en": "Momentous Shift"
+  },
+  "unmatchedt_en_muhammad_ali_05": {
+   "nome": "Colpisci e muoviti",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "[FARFALLA] Durante il combattimento: il valore della carta dell'avversario diventa il suo valore stampato e non può cambiare. Dopo il combattimento: infliggi 1 danno a un combattente adiacente.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_muhammad_ali_05",
+   "testo_en": "[FARFALLA] During combat: The value of your opponent's card becomes its printed value and cannot change. After combat: Deal 1 damage to an adjacent fighter.",
+   "nome_en": "Stick and Move"
+  },
+  "unmatchedt_en_muhammad_ali_06": {
+   "nome": "Gioco di gambe",
+   "tipo": "versatile",
+   "val": 1,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Immediatamente: muovi Ali fino a 1 spazio. Durante il combattimento: se Ali non condivide nessuna zona con il combattente avversario, ignora il valore della carta dell'avversario.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_muhammad_ali_06",
+   "testo_en": "Immediately: Move Ali up to 1 space. During combat: If Ali shares no zones with the opposing fighter, ignore the value of the opponent's card.",
+   "nome_en": "Fancy Footwork"
+  },
+  "unmatchedt_en_muhammad_ali_07": {
+   "nome": "Corpo a corpo",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Immediatamente: piazza Ali adiacente al combattente avversario. Nessuno dei due può lasciare il proprio spazio in questo turno.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_muhammad_ali_07",
+   "testo_en": "Immediately: Place Ali adjacent to the opposing fighter. Neither fighter can leave their space this turn.",
+   "nome_en": "Close and Clinch"
+  },
+  "unmatchedt_en_muhammad_ali_08": {
+   "nome": "Campione del mondo",
+   "tipo": "versatile",
+   "val": 4,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Dopo il combattimento: muovi un combattente coinvolto nel combattimento fino a 2 spazi. [FARFALLA] Pesca 1 carta.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_muhammad_ali_08",
+   "testo_en": "After combat: Move a fighter in the combat up to 2 spaces. [FARFALLA] Draw 1 card.",
+   "nome_en": "Champion of the World"
+  },
+  "unmatchedt_en_muhammad_ali_09": {
+   "nome": "Difficile essere umili",
+   "tipo": "difesa",
+   "val": 2,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "[FARFALLA] Durante il combattimento: guarda la mano dell'avversario. Dopo il combattimento: muovi Ali fino a 2 spazi.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_muhammad_ali_09",
+   "testo_en": "[FARFALLA] During combat: Look at your opponent's hand. After combat: Move Ali up to 2 spaces.",
+   "nome_en": "Hard to Be Humble"
+  },
+  "unmatchedt_en_muhammad_ali_10": {
+   "nome": "Rope-a-dope",
+   "tipo": "difesa",
+   "val": 2,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "[FARFALLA] Dopo il combattimento: se hai perso il combattimento, Ali recupera 3 salute.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_muhammad_ali_10",
+   "testo_en": "[FARFALLA] After combat: If you lost the combat, Ali recovers 3 health.",
+   "nome_en": "Rope-a-Dope"
+  },
+  "unmatchedt_en_muhammad_ali_11": {
+   "nome": "La linguaccia di Louisville",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Ali recupera 1 salute. Pesca 2 carte. Se in questo turno hai vinto un combattimento, ogni avversario scarta 1 carta a caso.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_muhammad_ali_11",
+   "testo_en": "Ali recovers 1 health. Draw 2 cards. If you won a combat this turn, each opponent discards 1 random card.",
+   "nome_en": "Louisville Lip"
+  },
+  "unmatchedt_en_muhammad_ali_12": {
+   "nome": "Al suono del gong",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Muovi Ali fino a 3 spazi. Ali recupera 2 salute. Guadagna 1 azione.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_muhammad_ali_12",
+   "testo_en": "Move Ali up to 3 spaces. Ali recovers 2 health. Gain 1 action.",
+   "nome_en": "Answer the Bell"
+  },
+  "unmatchedt_en_wyatt_earp_00": {
+   "nome": "Te ne starai lì a sanguinare?",
+   "tipo": "attacco",
+   "val": 5,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": false,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_wyatt_earp_00",
+   "testo_en": "",
+   "nome_en": "You Just Gonna Stand There and Bleed?"
+  },
+  "unmatchedt_en_wyatt_earp_01": {
+   "nome": "Pioggia di piombo",
+   "tipo": "attacco",
+   "val": 1,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Dopo il combattimento: se il combattente avversario è stato sconfitto, riprendi in mano questa carta.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_wyatt_earp_01",
+   "testo_en": "After combat: If the opposing fighter was defeated, return this card to your hand.",
+   "nome_en": "Fan the Hammer"
+  },
+  "unmatchedt_en_wyatt_earp_02": {
+   "nome": "Secondo colpo",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Durante il combattimento: puoi fare SLANCIO con questa carta.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_wyatt_earp_02",
+   "testo_en": "During combat: You may BOOST this card.",
+   "nome_en": "Second Shot"
+  },
+  "unmatchedt_en_wyatt_earp_03": {
+   "nome": "Ho due pistole, una per ciascuno di voi",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 1,
+   "chi": "gregario",
+   "testo": "Dopo il combattimento: se l'avversario ha giocato una carta, infliggi danni pari al valore stampato di quella carta a un altro combattente avversario nella zona di Doc Holliday.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_wyatt_earp_03",
+   "testo_en": "After combat: If your opponent played a card, deal damage equal to that card's printed value to a different opposing fighter in Doc Holliday's zone.",
+   "nome_en": "I Have Two Guns, One for Each of You"
+  },
+  "unmatchedt_en_wyatt_earp_04": {
+   "nome": "Un maresciallo e un fuorilegge",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Dopo il combattimento: se hai giocato questa carta per difendere, pesca 1 carta. Se l'hai giocata per attaccare, l'avversario scarta 1 carta.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_wyatt_earp_04",
+   "testo_en": "After combat: If you played this card to defend, draw 1 card. If you played this card to attack, your opponent discards 1 card.",
+   "nome_en": "A Marshal and an Outlaw"
+  },
+  "unmatchedt_en_wyatt_earp_05": {
+   "nome": "Sparatoria all'O.K. Corral",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Dopo il combattimento: infliggi 1 danno a un combattente qualsiasi. L'avversario infligge 1 danno a un combattente qualsiasi. Infliggi 1 danno a un combattente qualsiasi. L'avversario infligge 1 danno a un combattente qualsiasi.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_wyatt_earp_05",
+   "testo_en": "After combat: Deal 1 damage to any fighter. Your opponent deals 1 damage to any fighter. Deal 1 damage to any fighter. Your opponent deals 1 damage to any fighter.",
+   "nome_en": "Gunfight at the O.K. Corral"
+  },
+  "unmatchedt_en_wyatt_earp_06": {
+   "nome": "Meglio nominarmi vice",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Immediatamente: annulla tutti gli effetti sulla carta dell'avversario. Dopo il combattimento: rivela la prima carta del mazzo dell'avversario. Puoi metterla in fondo al suo mazzo.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_wyatt_earp_06",
+   "testo_en": "Immediately: Cancel all effects on your opponent's card. After combat: Reveal the top card of your opponent's deck. You may put it on the bottom of their deck.",
+   "nome_en": "Better Swear Me In"
+  },
+  "unmatchedt_en_wyatt_earp_07": {
+   "nome": "Sono il tuo uomo",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: se hai vinto il combattimento, infliggi 1 danno a un combattente avversario nella zona del tuo combattente.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_wyatt_earp_07",
+   "testo_en": "After combat: If you won the combat, deal 1 damage to an opposing fighter in your fighter's zone.",
+   "nome_en": "I'm Your Huckleberry"
+  },
+  "unmatchedt_en_wyatt_earp_08": {
+   "nome": "Sei un fiore se lo fai",
+   "tipo": "versatile",
+   "val": 4,
+   "slancio": 3,
+   "chi": "gregario",
+   "testo": "Dopo il combattimento: pesca 2 carte.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 2
+    }
+   ],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": false,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_wyatt_earp_08",
+   "effetti_compilati": true,
+   "testo_en": "After combat: Draw 2 cards.",
+   "nome_en": "You're a Daisy If You Do"
+  },
+  "unmatchedt_en_wyatt_earp_09": {
+   "nome": "Portateli davanti alla giustizia",
+   "tipo": "difesa",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Durante il combattimento: rivela la prima carta del tuo mazzo. Aumenta il valore di questa carta del doppio del valore SLANCIO di quella carta.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_wyatt_earp_09",
+   "testo_en": "During combat: Reveal the top card of your deck. Increase the value of this card by twice that card's BOOST value.",
+   "nome_en": "Bring 'Em to Justice"
+  },
+  "unmatchedt_en_wyatt_earp_10": {
+   "nome": "Morirai per primo",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Muovi un combattente avversario fino a 1 spazio. Guadagna 1 azione gratuita per attaccare quel combattente.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_wyatt_earp_10",
+   "testo_en": "Move an opposing fighter up to 1 space. Gain 1 free action to attack that fighter.",
+   "nome_en": "You Die First"
+  },
+  "unmatchedt_en_wyatt_earp_11": {
+   "nome": "In vino veritas",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 3,
+   "chi": "gregario",
+   "testo": "Pesca finché non hai 4 carte in mano. Guadagna 1 azione gratuita per attaccare.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_wyatt_earp_11",
+   "testo_en": "Draw until you have 4 cards in your hand. Gain 1 free action to attack.",
+   "nome_en": "In Vino Veritas"
+  },
+  "unmatchedt_en_oda_nobunaga_00": {
+   "nome": "Re Demone del Sesto Cielo",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Infliggi 2 danni a ogni combattente avversario accerchiato.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_oda_nobunaga_00",
+   "testo_en": "Deal 2 damage to each opposing flanked fighter.",
+   "nome_en": "Demon King of the Sixth Heaven"
+  },
+  "unmatchedt_en_oda_nobunaga_01": {
+   "nome": "Rinforzi",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Scegli due effetti diversi: ogni combattente amico recupera 1 salute; pesca 2 carte; guadagna 1 azione.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_oda_nobunaga_01",
+   "testo_en": "Choose two different effects: each friendly fighter recovers 1 health; draw 2 cards; gain 1 action.",
+   "nome_en": "Reinforce"
+  },
+  "unmatchedt_en_oda_nobunaga_02": {
+   "nome": "Far scattare la trappola",
+   "tipo": "difesa",
+   "val": 2,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Immediatamente: il tuo combattente può scambiare di posto con un combattente amico adiacente. Se lo fa, l'altro combattente diventa il difensore. Dopo il combattimento: infliggi 1 danno al combattente avversario.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_oda_nobunaga_02",
+   "testo_en": "Immediately: Your fighter may swap spaces with an adjacent friendly fighter. If they do, the other fighter is now the defender. After combat: Deal 1 damage to the opposing fighter.",
+   "nome_en": "Spring the Trap"
+  },
+  "unmatchedt_en_oda_nobunaga_03": {
+   "nome": "Pragmatismo",
+   "tipo": "difesa",
+   "val": 3,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Immediatamente: annulla tutti gli effetti sulla carta dell'avversario.",
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla"
+    }
+   ],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": false,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_oda_nobunaga_03",
+   "effetti_compilati": true,
+   "testo_en": "Immediately: Cancel all effects on your opponent's card.",
+   "nome_en": "Pragmatism"
+  },
+  "unmatchedt_en_oda_nobunaga_04": {
+   "nome": "Pazienza e strategia",
+   "tipo": "versatile",
+   "val": 1,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: se il combattente avversario è accerchiato, il tuo combattente recupera 2 salute.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_oda_nobunaga_04",
+   "testo_en": "After combat: If the opposing fighter is flanked, your fighter recovers 2 health.",
+   "nome_en": "Patience and Strategy"
+  },
+  "unmatchedt_en_oda_nobunaga_05": {
+   "nome": "Manovre di battaglia",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Dopo il combattimento: pesca 1 carta. Poi muovi ognuno dei tuoi combattenti fino a 2 spazi.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_oda_nobunaga_05",
+   "testo_en": "After combat: Draw 1 card. Then, move each of your fighters up to 2 spaces.",
+   "nome_en": "Battle Maneuvers"
+  },
+  "unmatchedt_en_oda_nobunaga_06": {
+   "nome": "Cambiamento improvviso",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Durante il combattimento: se il tuo combattente ha iniziato questo turno in uno spazio diverso, il valore di questa carta è 5.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_oda_nobunaga_06",
+   "testo_en": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead.",
+   "nome_en": "Momentous Shift"
+  },
+  "unmatchedt_en_oda_nobunaga_07": {
+   "nome": "Fuoco e fiamme",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 3,
+   "chi": "tutti",
+   "testo": "Durante il combattimento: se il combattente avversario è accerchiato, il valore di questa carta è 5.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_oda_nobunaga_07",
+   "testo_en": "During combat: If the opposing fighter is flanked, this card's value is 5 instead.",
+   "nome_en": "Fire and Flames"
+  },
+  "unmatchedt_en_oda_nobunaga_08": {
+   "nome": "Sole e Luna",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 1,
+   "chi": "gregario",
+   "testo": "Durante il combattimento: se il combattente avversario è accerchiato, ignora il valore della carta dell'avversario.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_oda_nobunaga_08",
+   "testo_en": "During combat: If the opposing fighter is flanked, ignore the value of your opponent's card.",
+   "nome_en": "Sun and Moon"
+  },
+  "unmatchedt_en_oda_nobunaga_09": {
+   "nome": "Fulmini e tuoni",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 1,
+   "chi": "gregario",
+   "testo": "Immediatamente: se il combattente avversario è accerchiato, annulla tutti gli effetti sulla carta dell'avversario. Dopo il combattimento: muovi il tuo combattente fino a 2 spazi.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_oda_nobunaga_09",
+   "testo_en": "Immediately: If the opposing fighter is flanked, cancel all effects on your opponent's card. After combat: Move your fighter up to 2 spaces.",
+   "nome_en": "Lightning and Thunder"
+  },
+  "unmatchedt_en_oda_nobunaga_10": {
+   "nome": "Allievo della guerra",
+   "tipo": "attacco",
+   "val": 5,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Dopo il combattimento: pesca un numero di carte pari ai danni da combattimento inflitti al combattente avversario.",
+   "fx": [],
+   "da_completare": false,
+   "scheda_verificata": true,
+   "solo_valori": true,
+   "lingua": "it",
+   "esp": "unmatchedtts",
+   "id": "unmatchedt_en_oda_nobunaga_10",
+   "testo_en": "After combat: Draw a number of cards equal to the amount of combat damage dealt to the opposing fighter.",
+   "nome_en": "Student of War"
   }
  },
  "combattenti": {
@@ -16751,7 +16566,7 @@
    "emblema": "scudo",
    "difficolta": 2,
    "mov": 2,
-   "stile": "Combattente importato: completa punti vita, abilità e valori delle carte dall'Editor.",
+   "stile": "Mazzo ricostruito dall'elenco di riferimento, con testi tradotti in italiano e senza immagine. Le abilità speciali sono scritte sulla scheda ma non sono ancora automatiche.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
@@ -16761,135 +16576,71 @@
     "nome": "Eredin",
     "pv": 14
    },
-   "gregari": [],
-   "abilita": [],
-   "mazzo": [
+   "gregari": [
     {
-     "c": "unmatchedt_599_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_600_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_601_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_602_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_603_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_604_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_605_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_606_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_607_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_608_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_609_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_610_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_611_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_612_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_613_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_614_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_615_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_616_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_617_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_618_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_619_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_620_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_621_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_622_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_623_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_624_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_625_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_627_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_626_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_628_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_277_00",
-     "n": 1
+     "nome": "I Cavalieri Rossi",
+     "pv": 1,
+     "n": 4
     }
    ],
-   "da_completare": true
+   "abilita": [
+    {
+     "nome": "Re della Caccia Selvaggia",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "Finché tutti i tuoi Cavalieri Rossi sono sconfitti, Eredin è INFURIATO. Se Eredin è INFURIATO, +1 al valore delle tue carte combattimento e il suo movimento è 3."
+    }
+   ],
+   "mazzo": [
+    {
+     "c": "unmatchedt_en_eredin_00",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_eredin_01",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_eredin_02",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_eredin_03",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_eredin_04",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_eredin_05",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_eredin_06",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_eredin_07",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_eredin_08",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_eredin_09",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_eredin_10",
+     "n": 3
+    }
+   ],
+   "da_completare": false,
+   "pv_verificato": true,
+   "scheda_verificata": true,
+   "carte_riferimento": true
   },
   "unmatchedt_yennefer_triss": {
    "nome": "Yennefer & Triss",
@@ -17050,7 +16801,7 @@
    "emblema": "scudo",
    "difficolta": 2,
    "mov": 2,
-   "stile": "Combattente importato: completa punti vita, abilità e valori delle carte dall'Editor.",
+   "stile": "Mazzo ricostruito dall'elenco di riferimento, con testi tradotti in italiano e senza immagine. Le abilità speciali sono scritte sulla scheda ma non sono ancora automatiche.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
@@ -17060,136 +16811,71 @@
     "nome": "Ciri",
     "pv": 15
    },
-   "gregari": [],
-   "abilita": [],
-   "mazzo": [
+   "gregari": [
     {
-     "c": "unmatchedt_556_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_557_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_558_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_559_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_560_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_561_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_562_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_563_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_564_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_565_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_566_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_567_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_568_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_569_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_570_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_571_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_572_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_573_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_574_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_575_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_576_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_577_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_578_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_579_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_580_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_581_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_582_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_583_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_584_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_585_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_289_00",
+     "nome": "Ihuarraquax",
+     "pv": 7,
      "n": 1
     }
    ],
-   "da_completare": true,
-   "pv_verificato": true
+   "abilita": [
+    {
+     "nome": "Potere incontenibile",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "Segnalino [7]: gli effetti sulle carte di Ciri non possono essere annullati. (Gli effetti con un numero tra parentesi si attivano quando hai in mano o negli scarti almeno quel numero di carte Chaos.)"
+    }
+   ],
+   "mazzo": [
+    {
+     "c": "unmatchedt_en_ciri_00",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_ciri_01",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_ciri_02",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_ciri_03",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_ciri_04",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_ciri_05",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_ciri_06",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_ciri_07",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_ciri_08",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_ciri_09",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_ciri_10",
+     "n": 3
+    }
+   ],
+   "da_completare": false,
+   "pv_verificato": true,
+   "scheda_verificata": true,
+   "carte_riferimento": true
   },
   "unmatchedt_ancient_leshen": {
    "nome": "Ancient Leshen",
@@ -17340,176 +17026,92 @@
    "pv_verificato": true
   },
   "unmatchedt_geralt_of_rivia": {
-   "nome": "Geralt of Rivia",
+   "nome": "Geralt di Rivia",
    "motto": "",
    "colore": "#557799",
    "emblema": "scudo",
    "difficolta": 2,
    "mov": 2,
-   "stile": "Combattente importato: completa punti vita, abilità e valori delle carte dall'Editor.",
+   "stile": "Mazzo ricostruito dall'elenco di riferimento, con testi tradotti in italiano e senza immagine. Le abilità speciali sono scritte sulla scheda ma non sono ancora automatiche.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
     "distanza": 0
    },
    "eroe": {
-    "nome": "Geralt of Rivia",
+    "nome": "Geralt di Rivia",
     "pv": 16
    },
-   "gregari": [],
-   "abilita": [],
-   "mazzo": [
+   "gregari": [
     {
-     "c": "unmatchedt_671_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_672_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_673_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_674_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_675_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_676_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_677_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_678_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_679_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_680_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_681_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_682_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_647_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_648_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_649_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_650_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_651_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_652_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_653_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_654_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_655_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_656_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_657_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_658_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_659_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_660_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_661_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_662_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_663_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_664_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_665_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_666_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_667_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_668_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_669_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_670_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_261_00",
-     "n": 1
+     "nome": "Dandelion",
+     "pv": 5,
+     "n": 1,
+     "distanza": true
     }
    ],
-   "da_completare": true,
-   "pv_verificato": true
+   "abilita": [
+    {
+     "nome": "Sempre preparato",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "A inizio partita scegli l'equipaggiamento: una POZIONE, un'ARMATURA e una SPADA, e mescola 2 copie di ciascuna nel mazzo. In questa versione il mazzo comprende Blizzard, Armatura del Lupo Dimenticato e Spada d'Acciaio."
+    }
+   ],
+   "mazzo": [
+    {
+     "c": "unmatchedt_en_geralt_of_rivia_00",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_geralt_of_rivia_01",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_geralt_of_rivia_02",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_geralt_of_rivia_03",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_geralt_of_rivia_04",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_geralt_of_rivia_05",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_geralt_of_rivia_06",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_geralt_of_rivia_07",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_geralt_of_rivia_08",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_geralt_of_rivia_09",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_geralt_of_rivia_10",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_geralt_of_rivia_11",
+     "n": 2
+    }
+   ],
+   "da_completare": false,
+   "pv_verificato": true,
+   "scheda_verificata": true,
+   "carte_riferimento": true
   },
   "unmatchedt_the_wayward_sisters": {
    "nome": "The Wayward Sisters",
@@ -17874,78 +17476,83 @@
    "emblema": "scudo",
    "difficolta": 2,
    "mov": 2,
-   "stile": "Combattente importato: completa punti vita, abilità e valori delle carte dall'Editor.",
+   "stile": "Mazzo ricostruito dall'elenco di riferimento, con testi tradotti in italiano e senza immagine. Le abilità speciali sono scritte sulla scheda ma non sono ancora automatiche.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
     "distanza": 0
    },
    "eroe": {
-    "nome": "Honor Guard",
+    "nome": "Oda Nobunaga",
     "pv": 13
    },
    "gregari": [
     {
-     "nome": "Honor Guard",
-     "pv": 4,
-     "n": 1
+     "nome": "Guardia d'Onore",
+     "pv": 6,
+     "n": 2
     }
    ],
-   "abilita": [],
+   "abilita": [
+    {
+     "nome": "Maestro stratega",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "Gli altri combattenti amici nella zona di Oda Nobunaga aggiungono +1 al valore delle loro carte combattimento giocate. (Oda Nobunaga non ne beneficia.)"
+    }
+   ],
    "mazzo": [
     {
-     "c": "unmatchedt_393_00",
+     "c": "unmatchedt_en_oda_nobunaga_00",
      "n": 2
     },
     {
-     "c": "unmatchedt_399_00",
+     "c": "unmatchedt_en_oda_nobunaga_01",
      "n": 3
     },
     {
-     "c": "unmatchedt_400_00",
+     "c": "unmatchedt_en_oda_nobunaga_02",
      "n": 3
     },
     {
-     "c": "unmatchedt_398_00",
+     "c": "unmatchedt_en_oda_nobunaga_03",
      "n": 3
     },
     {
-     "c": "unmatchedt_397_00",
+     "c": "unmatchedt_en_oda_nobunaga_04",
      "n": 3
     },
     {
-     "c": "unmatchedt_392_00",
+     "c": "unmatchedt_en_oda_nobunaga_05",
      "n": 4
     },
     {
-     "c": "unmatchedt_396_00",
+     "c": "unmatchedt_en_oda_nobunaga_06",
      "n": 2
     },
     {
-     "c": "unmatchedt_394_00",
+     "c": "unmatchedt_en_oda_nobunaga_07",
      "n": 3
     },
     {
-     "c": "unmatchedt_402_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_395_00",
+     "c": "unmatchedt_en_oda_nobunaga_08",
      "n": 3
     },
     {
-     "c": "unmatchedt_401_00",
-     "n": 2
+     "c": "unmatchedt_en_oda_nobunaga_09",
+     "n": 3
     },
     {
-     "c": "unmatchedt_411_00",
-     "n": 1
+     "c": "unmatchedt_en_oda_nobunaga_10",
+     "n": 2
     }
    ],
-   "da_completare": true,
+   "da_completare": false,
    "ritratto": "pedine/honor_guard.dat",
    "ritratto_gregario": "pedine/honor_guard.dat",
-   "pv_verificato": true
+   "pv_verificato": true,
+   "scheda_verificata": true,
+   "carte_riferimento": true
   },
   "unmatchedt_tomoe_gozen": {
    "nome": "Tomoe Gozen",
@@ -21960,173 +21567,184 @@
    "carte_riferimento": true
   },
   "unmatchedt_martian_invader": {
-   "nome": "MARTIAN INVADER",
+   "nome": "Invasore Marziano",
    "motto": "",
    "colore": "#557799",
    "emblema": "scudo",
    "difficolta": 2,
    "mov": 2,
-   "stile": "Combattente importato: completa punti vita, abilità e valori delle carte dall'Editor.",
+   "stile": "Mazzo ricostruito dall'elenco di riferimento, con testi tradotti in italiano e senza immagine. Le abilità speciali sono scritte sulla scheda ma non sono ancora automatiche.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
     "distanza": 0
    },
    "eroe": {
-    "nome": "Blue Invasion Token",
+    "nome": "Invasore Marziano",
+    "pv": 16,
+    "distanza": true
+   },
+   "gregari": [
+    {
+     "nome": "Alieni",
+     "pv": 1,
+     "n": 8
+    }
+   ],
+   "abilita": [
+    {
+     "nome": "Terrore dall'alto",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "Quando l'Invasore Marziano infligge almeno 2 danni a un combattente, lancia un'ondata d'invasione. Gli Alieni sono combattenti piccoli. Non cominci con Alieni sul tabellone."
+    },
+    {
+     "nome": "Ondate d'invasione",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "Cominci con tutti e 4 i segnalini invasione inattivi (coperti). Quando lanci un'ondata, evoca 2 Alieni in uno spazio della zona dell'Invasore, poi scegli un segnalino coperto e attivalo (giralo). Finché un segnalino è attivo, risolvi gli effetti sulle tue carte con l'icona corrispondente; se è inattivo, ignorali. I segnalini attivati restano attivi per tutta la partita. Icone: [GIALLO] convocazione, [VERDE] atomo, [BLU] quadrato, [ARANCIO] clessidra."
+    }
+   ],
+   "mazzo": [
+    {
+     "c": "unmatchedt_en_martian_invader_00",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_martian_invader_01",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_martian_invader_02",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_martian_invader_03",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_martian_invader_04",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_martian_invader_05",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_martian_invader_06",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_martian_invader_07",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_martian_invader_08",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_martian_invader_09",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_martian_invader_10",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_martian_invader_11",
+     "n": 3
+    }
+   ],
+   "da_completare": false,
+   "ritratto": "pedine/blue_invasion_token.dat",
+   "ritratto_gregario": "pedine/yellow_invasion_token.dat",
+   "pv_verificato": true,
+   "scheda_verificata": true,
+   "carte_riferimento": true
+  },
+  "unmatchedt_mothman": {
+   "nome": "Mothman",
+   "motto": "",
+   "colore": "#557799",
+   "emblema": "scudo",
+   "difficolta": 2,
+   "mov": 2,
+   "stile": "Mazzo ricostruito dall'elenco di riferimento, con testi tradotti in italiano e senza immagine. Le abilità speciali sono scritte sulla scheda ma non sono ancora automatiche.",
+   "ia": {
+    "aggressivita": 1.0,
+    "prudenza": 1.0,
+    "distanza": 0
+   },
+   "eroe": {
+    "nome": "Mothman",
     "pv": 16
    },
    "gregari": [
     {
-     "nome": "Yellow Invasion Token",
-     "pv": 4,
-     "n": 4
+     "nome": "La Rana di Loveland",
+     "pv": 6,
+     "n": 1
     }
    ],
-   "abilita": [],
+   "abilita": [
+    {
+     "nome": "L'araldo della sciagura",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "Cominci con 2 segnalini sciagura su ogni abilità speciale della carta CATASTROFI. Quando piazzi un segnalino sciagura sul tabellone puoi pescare 1 carta. Mothman ottiene abilità aggiuntive man mano che i segnalini sono piazzati: 1-2 a inizio turno puoi muovere Mothman di 1 spazio; 3-4 può attaccare fino a 2 spazi di distanza; 5-6 +2 al valore delle sue carte attacco; 7-8 quando attacca puoi piazzare un segnalino sciagura in uno spazio della sua zona."
+    }
+   ],
    "mazzo": [
     {
-     "c": "unmatchedt_9_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_11_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_167_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_167_01",
+     "c": "unmatchedt_en_mothman_00",
      "n": 3
     },
     {
-     "c": "unmatchedt_167_02",
+     "c": "unmatchedt_en_mothman_01",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_mothman_02",
      "n": 3
     },
     {
-     "c": "unmatchedt_167_03",
+     "c": "unmatchedt_en_mothman_03",
      "n": 2
     },
     {
-     "c": "unmatchedt_167_04",
+     "c": "unmatchedt_en_mothman_04",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_mothman_05",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_mothman_06",
      "n": 3
     },
     {
-     "c": "unmatchedt_167_05",
+     "c": "unmatchedt_en_mothman_07",
      "n": 3
     },
     {
-     "c": "unmatchedt_167_06",
+     "c": "unmatchedt_en_mothman_08",
      "n": 2
     },
     {
-     "c": "unmatchedt_167_07",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_167_08",
+     "c": "unmatchedt_en_mothman_09",
      "n": 2
     },
     {
-     "c": "unmatchedt_167_09",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_167_10",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_167_11",
+     "c": "unmatchedt_en_mothman_10",
      "n": 3
     }
    ],
-   "da_completare": true,
-   "ritratto": "pedine/blue_invasion_token.dat",
-   "ritratto_gregario": "pedine/yellow_invasion_token.dat",
-   "pv_verificato": true
-  },
-  "unmatchedt_mothman": {
-   "nome": "MOTHMAN",
-   "motto": "",
-   "colore": "#557799",
-   "emblema": "scudo",
-   "difficolta": 2,
-   "mov": 2,
-   "stile": "Combattente importato: completa punti vita, abilità e valori delle carte dall'Editor.",
-   "ia": {
-    "aggressivita": 1.0,
-    "prudenza": 1.0,
-    "distanza": 0
-   },
-   "eroe": {
-    "nome": "Doom",
-    "pv": 16
-   },
-   "gregari": [],
-   "abilita": [],
-   "mazzo": [
-    {
-     "c": "unmatchedt_10_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_8_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_5_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_5_01",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_5_02",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_5_03",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_5_04",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_5_05",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_5_06",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_5_07",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_5_08",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_5_09",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_5_10",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_5_11",
-     "n": 3
-    }
-   ],
-   "da_completare": true,
+   "da_completare": false,
    "ritratto": "pedine/doom.dat",
-   "pv_verificato": true
+   "pv_verificato": true,
+   "scheda_verificata": true,
+   "carte_riferimento": true
   },
   "unmatchedt_muhammad_ali": {
    "nome": "Muhammad Ali",
@@ -22135,147 +21753,84 @@
    "emblema": "scudo",
    "difficolta": 2,
    "mov": 3,
-   "stile": "Combattente importato: completa punti vita, abilità e valori delle carte dall'Editor.",
+   "stile": "Mazzo ricostruito dall'elenco di riferimento, con testi tradotti in italiano e senza immagine. Le abilità speciali sono scritte sulla scheda ma non sono ancora automatiche.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
     "distanza": 0
    },
    "eroe": {
-    "nome": "Custom_Token",
+    "nome": "Muhammad Ali",
     "pv": 16
    },
    "gregari": [],
-   "abilita": [],
-   "mazzo": [
+   "abilita": [
     {
-     "c": "unmatchedt_176_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_01",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_02",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_03",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_04",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_05",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_06",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_07",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_08",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_09",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_10",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_11",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_12",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_13",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_14",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_15",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_16",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_17",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_18",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_19",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_20",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_21",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_22",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_23",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_24",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_25",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_26",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_27",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_28",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_176_29",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_4_00",
-     "n": 1
+     "nome": "Un bellissimo montante",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "Comincia la partita con la postura Vola come una farfalla. Dopo che attacchi, se hai vinto il combattimento, cambia postura. VOLA COME UNA FARFALLA: puoi attaccare da 2 spazi di distanza. PUNGI COME UN'APE: +2 ai tuoi attacchi."
     }
    ],
-   "da_completare": true,
+   "mazzo": [
+    {
+     "c": "unmatchedt_en_muhammad_ali_00",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_muhammad_ali_01",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_muhammad_ali_02",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_muhammad_ali_03",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_muhammad_ali_04",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_muhammad_ali_05",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_muhammad_ali_06",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_muhammad_ali_07",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_muhammad_ali_08",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_muhammad_ali_09",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_muhammad_ali_10",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_muhammad_ali_11",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_muhammad_ali_12",
+     "n": 2
+    }
+   ],
+   "da_completare": false,
    "ritratto": "pedine/custom_token.dat",
-   "pv_verificato": true
+   "pv_verificato": true,
+   "scheda_verificata": true,
+   "carte_riferimento": true
   },
   "unmatchedt_shredder": {
    "nome": "Shredder",
@@ -22439,146 +21994,88 @@
    "emblema": "scudo",
    "difficolta": 2,
    "mov": 2,
-   "stile": "Combattente importato: completa punti vita, abilità e valori delle carte dall'Editor.",
+   "stile": "Mazzo ricostruito dall'elenco di riferimento, con testi tradotti in italiano e senza immagine. Le abilità speciali sono scritte sulla scheda ma non sono ancora automatiche.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
     "distanza": 0
    },
    "eroe": {
-    "nome": "Doc Holliday",
-    "pv": 14
+    "nome": "Wyatt Earp",
+    "pv": 15,
+    "distanza": true
    },
-   "gregari": [],
-   "abilita": [],
-   "mazzo": [
+   "gregari": [
     {
-     "c": "unmatchedt_187_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_01",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_02",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_03",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_04",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_05",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_06",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_07",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_08",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_09",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_10",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_11",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_12",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_13",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_14",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_15",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_16",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_17",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_18",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_19",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_20",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_21",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_22",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_23",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_24",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_25",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_26",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_27",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_28",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_187_29",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_4_01",
-     "n": 1
+     "nome": "Doc Holliday",
+     "pv": 8,
+     "n": 1,
+     "distanza": true
     }
    ],
-   "da_completare": true,
-   "ritratto": "pedine/doc_holliday.dat"
+   "abilita": [
+    {
+     "nome": "Resa dei conti",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "Dopo che attacchi e vinci il combattimento, scegli un effetto (non lo stesso due volte nello stesso turno): pesca 1 carta; guadagna 1 azione gratuita per attaccare; muovi il tuo combattente di 1 spazio."
+    }
+   ],
+   "mazzo": [
+    {
+     "c": "unmatchedt_en_wyatt_earp_00",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_wyatt_earp_01",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_wyatt_earp_02",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_wyatt_earp_03",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_wyatt_earp_04",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_wyatt_earp_05",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_wyatt_earp_06",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_wyatt_earp_07",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_wyatt_earp_08",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_wyatt_earp_09",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_en_wyatt_earp_10",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_en_wyatt_earp_11",
+     "n": 2
+    }
+   ],
+   "da_completare": false,
+   "ritratto": "pedine/doc_holliday.dat",
+   "pv_verificato": true,
+   "scheda_verificata": true,
+   "carte_riferimento": true
   },
   "unmatchedt_george_washington": {
    "nome": "George Washington",
