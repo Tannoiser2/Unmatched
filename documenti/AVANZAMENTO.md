@@ -206,3 +206,8 @@ Confronto con il modulo «Ru e EN»:
 - 4 porte (i segni di artiglio sulla plancia): stato `porte` (aperte all'inizio). Durante la manovra: chiudere è gratis, aprire costa 1 spazio di movimento del combattente; al massimo 3 chiuse (i 3 segnalini del regolamento). Una porta chiusa toglie il collegamento (movimento, attacchi, adiacenza) e spezza la zona se è sul percorso più breve.
 - L'IA non usa le porte (le lascia aperte). Vista 3D: le porte non sono ancora disegnate. Telefono: etichette generiche "Chiudi/Apri porta N".
 - DA VERIFICARE: il regolamento parla di 3 segnalini ma sulla plancia vedo 4 segni di artiglio; ho usato 4 posti con massimo 3 chiuse. Grandi combattenti non gestiti (non ce ne sono in questo set).
+
+## Controllo di bilanciamento (IA livello 2, 30-40 partite per coppia)
+- Pandora: 63% contro Loki, 100% contro Bloody Mary, 40% contro Spider-Man, 25% contro Golden Bat.
+- Donatello: 43% contro Golden Bat, 53% contro Loki, 60% contro Spider-Man.
+- Le percentuali basse viste prima (7,5% e 22,5%) erano campioni troppo piccoli: nessuna modifica a regole o IA. Da riprovare a mano con partite vere.
