@@ -169,3 +169,8 @@ Confronto con il modulo «Ru e EN»:
 - `ui/vista_3d.gd`: l'eroe con modello usa la miniatura, gli altri il gettone col ritratto. Pedine ferme, mai rivolte alla camera.
 - Non fatto: terreni 3D veri (la mappa e ancora il tabellone 2D steso su un piano), idle animate, prova su iPad.
 - Test: motore 59/59, abilita 70/70, simulazione 0 errori 0 stalli, glifi ok.
+
+## 31 dicembre - 9 combattenti nuovi dal modulo TH
+- Importati Titania, Donatello, Michelangelo, Raffaello, Ancient Leshen, Robert Muldoon, Shredder, Krang, Yennefer e Triss (strumenti/th9_dati.py + strumenti/importa_th9.py): mazzi da 30 carte con immagini, valori e testi italiani letti a mano.
+- Effetti automatici solo su una parte delle carte; le abilità sono scritte ma non ancora automatiche. Krang: il simbolo "?" è il Dado della Distruzione Suprema (non implementato; lo slancio delle carte col dado è stato messo a 2/3 dove visibile, il resto è testo). Da Krang mancano le macchine, da Muldoon le trappole, da Shredder i soldati del Piede.
+- Miniature 3D per 8 dei 9 (Muldoon senza modello): argilla senza texture.

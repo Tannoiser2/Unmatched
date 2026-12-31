@@ -1,0 +1,167 @@
+# Dati letti a mano dalle carte del modulo TTS «Unmatched TH» per i 9 combattenti nuovi.
+# C(nn, nome, tipo, valore, slancio, chi, testo_it, fx)  -  nn = numero della carta unica (come nelle schede di controllo)
+def C(nn, nome, tipo, val, sl, chi, testo, fx=None):
+    return {"nn": nn, "nome": nome, "tipo": tipo, "val": val, "slancio": sl, "chi": chi, "testo": testo, "fx": fx or []}
+D = {}
+D["titania"] = {"nome": "Titania", "pv": 12, "mov": 2, "distanza": True, "gregari": [{"nome": "Oberon", "pv": 6, "n": 1}],
+ "colore": "#a24ca8", "abilita_testo": ("Magia fatata", "Se all'inizio del tuo turno non hai un incanto scoperto, scopri la prima carta del tuo mazzo incanti. Il suo effetto è continuo finché resta scoperta."),
+ "carte": [
+  C(0, "Quanto folli sono questi mortali", "stratagemma", 0, 2, "gregario", "Scegli un avversario, guarda la sua mano e scegli una carta. Quell'avversario la rimescola nel suo mazzo."),
+  C(1, "Dono del Piccolo Popolo", "stratagemma", 0, 2, "tutti", "Scegli 2 effetti diversi: un combattente recupera 2 salute; pesca 2 carte; muovi due combattenti fino a 2 spazi ciascuno."),
+  C(2, "Uno sguardo fugace", "stratagemma", 0, 4, "eroe", "Infliggi 2 danni a un combattente qualsiasi nella zona di Titania."),
+  C(3, "Ma un sogno", "difesa", 0, 2, "eroe", "IMMEDIATAMENTE: annulla tutti gli effetti sulla carta del tuo avversario, ignora il suo valore e riportala nella mano dell'avversario. DOPO IL COMBATTIMENTO: pesca 1 carta."),
+  C(4, "Protezione dei boschi fatati", "difesa", 2, 1, "tutti", "IMMEDIATAMENTE: puoi scartare il tuo incanto. Se lo fai, annulla tutti gli effetti sulla carta del tuo avversario."),
+  C(5, "La luna guarda in basso", "versatile", 3, 2, "eroe", "DOPO IL COMBATTIMENTO: metti un incanto scartato in fondo al tuo mazzo incanti."),
+  C(6, "Saggia quanto bella", "versatile", 2, 2, "eroe", "DOPO IL COMBATTIMENTO: pesca 1 carta. Puoi scartare il tuo incanto per pescare 2 carte invece."),
+  C(7, "Portato via", "versatile", 4, 1, "tutti", "DOPO IL COMBATTIMENTO: muovi il tuo combattente fino a 2 spazi. Puoi scartare il tuo incanto: se lo fai, piazza il tuo combattente in qualsiasi spazio."),
+  C(8, "Canto fatato", "versatile", 3, 2, "tutti", "DURANTE IL COMBATTIMENTO: puoi scartare il tuo incanto. Se lo fai, il valore di questa carta è 5."),
+  C(9, "Dono d'addio", "versatile", 2, 1, "tutti", "DOPO IL COMBATTIMENTO: puoi infliggere 2 danni a ogni combattente nel combattimento.",
+    [{"quando": "dopo", "op": "facoltativo", "msg": "Infliggere 2 danni a ogni combattente nel combattimento?", "fai": [{"op": "danno", "n": 2, "a": "avv"}, {"op": "danno", "n": 2, "a": "io"}]}]),
+  C(10, "Incontro al chiaro di luna", "attacco", 5, 2, "gregario", "DOPO IL COMBATTIMENTO: piazza Oberon in uno spazio adiacente a Titania."),
+  C(11, "Regina delle fate", "attacco", 2, 3, "eroe", "DURANTE IL COMBATTIMENTO: aumenta di 1 il valore di questa carta per ogni incanto nella pila degli scarti incanti."),
+ ]}
+
+D["donatello"] = {"nome": "Donatello", "pv": 14, "mov": 2, "distanza": False, "gregari": [{"nome": "Metalhead", "pv": 7, "n": 1}],
+ "colore": "#6b8e23", "abilita_testo": ("Inventivo", "Quando fai manovra puoi pescare 2 carte invece di 1. Se lo fai, metti una carta della tua mano in fondo al mazzo. Dopo aver giocato un'invenzione, infilala sotto questa carta."),
+ "carte": [
+  C(0, "Furgone da festa!", "stratagemma", 0, 2, "eroe", "Muovi un combattente alleato fino a 5 spazi. Può attraversare i combattenti avversari. Poi infliggi 2 danni a un combattente avversario che ha attraversato."),
+  C(1, "Bomba fumogena", "stratagemma", 0, 3, "eroe", "Rimuovi dal gioco fino a 4 carte stratagemma nella tua pila degli scarti. Guadagni altrettante azioni. INVENZIONE: quando giochi uno stratagemma, guadagni 1 azione."),
+  C(2, "Rete di autodifesa", "difesa", 2, 3, "eroe", "DOPO IL COMBATTIMENTO: rimuovi dal gioco fino a 4 carte difesa o versatili nella tua pila degli scarti. Donatello recupera altrettanta salute. INVENZIONE: aggiungi +1 al valore delle tue difese."),
+  C(3, "Granata elettrica", "attacco", 2, 3, "eroe", "DURANTE IL COMBATTIMENTO: rimuovi dal gioco fino a 4 carte attacco o versatili nella tua pila degli scarti. Aggiungi +1 al valore di questa carta per ogni carta rimossa. INVENZIONE: aggiungi +1 al valore dei tuoi attacchi."),
+  C(4, "Il futuro del ninjutsu", "stratagemma", 0, 1, "gregario", "Guarda la prima carta di un mazzo qualsiasi. Puoi metterla in fondo. Pesca 1 carta. Guadagni 1 azione."),
+  C(5, "Donatello costruisce macchine", "stratagemma", 0, 3, "eroe", "Tu e ogni altro giocatore alleato potete riprendere in mano una carta attacco, versatile o difesa dalla vostra pila degli scarti. Pesca 1 carta."),
+  C(6, "Bastone bo", "difesa", 3, 2, "eroe", "DOPO IL COMBATTIMENTO: infliggi 1 danno a un combattente avversario adiacente a Donatello. Pesca 1 carta.",
+    [{"quando": "dopo", "op": "danno", "n": 1, "a": "scelta_nemico_adiacente"}, {"quando": "dopo", "op": "pesca", "n": 1}]),
+  C(7, "Eroi in mezzo guscio", "difesa", 5, 1, "eroe", ""),
+  C(8, "Potenziamenti non collaudati", "versatile", 3, 2, "gregario", "DURANTE IL COMBATTIMENTO: scarta la carta in fondo al tuo mazzo. Aggiungi il suo valore di SLANCIO al valore di questa carta."),
+  C(9, "Cambio di mira", "versatile", 2, 2, "eroe", "DOPO IL COMBATTIMENTO: muovi un altro combattente nella zona di Donatello fino a 3 spazi. Può attraversare gli altri combattenti."),
+  C(10, "Cortocircuito", "versatile", 3, 2, "tutti", "IMMEDIATAMENTE: annulla tutti gli effetti DOPO IL COMBATTIMENTO sulla carta del tuo avversario."),
+  C(11, "Colpo rapido", "versatile", 3, 1, "tutti", "DOPO IL COMBATTIMENTO: pesca 1 carta.", [{"quando": "dopo", "op": "pesca", "n": 1}]),
+  C(12, "Potere delle tartarughe!", "attacco", 3, 3, "tutti", "DURANTE IL COMBATTIMENTO: puoi POTENZIARE questa carta.", [{"quando": "durante", "op": "potenzia_attacco"}]),
+  C(13, "Pensare in anticipo", "attacco", 3, 2, "tutti", "DOPO IL COMBATTIMENTO: se hai vinto il combattimento, puoi mettere la tua pila degli scarti in fondo al tuo mazzo."),
+ ]}
+
+D["michelangelo"] = {"nome": "Michelangelo", "pv": 14, "mov": 3, "distanza": False, "gregari": [{"nome": "April O'Neil", "pv": 6, "n": 1, "distanza": True}],
+ "colore": "#e07a1f", "abilita_testo": ("Pizza party", "Dopo che attacchi o giochi uno stratagemma, pesca 1 carta. La dimensione iniziale e massima della tua mano è 3."),
+ "carte": [
+  C(0, "Hi-yaaaah!!", "attacco", 4, 3, "eroe", "DOPO IL COMBATTIMENTO: infliggi 1 danno a un combattente avversario adiacente. Puoi mettere una carta dalla tua mano in fondo al mazzo per guadagnare 1 azione."),
+  C(1, "Pestaggio chiassoso", "attacco", 2, 1, "eroe", "DOPO IL COMBATTIMENTO: guadagni 1 azione. Se hai vinto il combattimento, guadagni 2 azioni invece.",
+    [{"quando": "dopo", "op": "azione", "n": 1, "se": {"vinto": False}}, {"quando": "dopo", "op": "azione", "n": 2, "se": {"vinto": True}}]),
+  C(2, "Potere delle tartarughe!!", "attacco", 3, 3, "eroe", "DURANTE IL COMBATTIMENTO: puoi POTENZIARE questo attacco.", [{"quando": "durante", "op": "potenzia_attacco"}]),
+  C(3, "Indagine a mano pesante", "attacco", 0, 3, "gregario", "DOPO IL COMBATTIMENTO: infliggi 1 danno al combattente avversario. Guadagni 1 azione.",
+    [{"quando": "dopo", "op": "danno", "n": 1, "a": "avv"}, {"quando": "dopo", "op": "azione", "n": 1}]),
+  C(4, "Cowabunga!!", "versatile", 3, 2, "eroe", "DURANTE IL COMBATTIMENTO: aggiungi +1 al valore di questa carta per ogni altra carta che hai giocato in questo turno."),
+  C(5, "Consegna garantita", "versatile", 3, 1, "tutti", "IMMEDIATAMENTE: puoi mettere una carta dalla tua mano in fondo al mazzo per annullare tutti gli effetti sulla carta del tuo avversario. DOPO IL COMBATTIMENTO: se la tua mano è vuota, pesca 2 carte."),
+  C(6, "Andiamo!!", "versatile", 3, 2, "tutti", "DOPO IL COMBATTIMENTO: muovi un combattente alleato fino a 3 spazi.", [{"quando": "dopo", "op": "muovi", "n": 3, "a": "scelta_alleato"}]),
+  C(7, "Di nuovo per il bis", "difesa", 2, 1, "tutti", "DOPO IL COMBATTIMENTO: rimescola 2 carte a caso della tua pila degli scarti nel tuo mazzo."),
+  C(8, "Eroi in mezzo guscio", "difesa", 5, 2, "eroe", ""),
+  C(9, "Michelangelo è un animale da festa!!", "stratagemma", 0, 2, "eroe", "Ogni combattente alleato recupera 1 salute.", [{"quando": "gioco", "op": "cura", "n": 1, "a": "alleati"}]),
+  C(10, "Nunchaku", "stratagemma", 0, 2, "eroe", "Aggiungi +1 al valore degli attacchi di Michelangelo in questo turno. Guadagni 1 azione."),
+  C(11, "Inserimento nel guscio", "stratagemma", 0, 3, "gregario", "Scegli due effetti diversi: ogni avversario scarta 1 carta; muovi un combattente alleato fino a 2 spazi; metti una carta dalla tua mano in fondo al mazzo per guadagnare 1 azione; rimescola 2 carte a caso della tua pila degli scarti nel tuo mazzo."),
+ ]}
+
+D["raphael"] = {"nome": "Raffaello", "pv": 17, "mov": 2, "distanza": False, "gregari": [{"nome": "Casey Jones", "pv": 8, "n": 1, "distanza": True}],
+ "colore": "#b02a2a", "abilita_testo": ("Problemi di rabbia", "In ognuno dei tuoi turni, la prima volta che perdi un combattimento, guadagni 1 azione."),
+ "carte": [
+  C(0, "Raffaello è figo ma maleducato", "stratagemma", 0, 2, "eroe", "Infliggi 1 danno a ogni combattente avversario adiacente ad almeno un combattente alleato. Pesca 1 carta."),
+  C(1, "Eroi in mezzo guscio", "difesa", 5, 2, "eroe", ""),
+  C(2, "Tiro secco", "versatile", 2, 2, "gregario", "DURANTE IL COMBATTIMENTO: se Casey è adiacente al combattente avversario, il valore di questa carta è 6."),
+  C(3, "È ora di restituire!", "versatile", 2, 1, "tutti", "DURANTE IL COMBATTIMENTO: se in questo turno hai perso un combattimento, il valore di questa carta è 5."),
+  C(4, "Implacabile", "versatile", 3, 1, "tutti", "DOPO IL COMBATTIMENTO: rimescola questa carta nel tuo mazzo. Poi pesca 1 carta."),
+  C(5, "Rompi qualcosa", "versatile", 2, 1, "eroe", "IMMEDIATAMENTE: annulla tutti gli effetti DURANTE e DOPO IL COMBATTIMENTO sulla carta del tuo avversario. DOPO IL COMBATTIMENTO: se in questo modo non è stato annullato alcun effetto, infliggi 2 danni a un combattente avversario adiacente."),
+  C(6, "Sai", "versatile", 4, 2, "eroe", ""),
+  C(7, "Fuoricampo!", "attacco", 3, 2, "gregario", "DOPO IL COMBATTIMENTO: se hai vinto il combattimento, muovi il combattente avversario fino a 3 spazi.",
+    [{"quando": "dopo", "op": "muovi", "n": 3, "a": "avv", "se": {"vinto": True}}]),
+  C(8, "Potere delle tartarughe!", "attacco", 3, 3, "eroe", "DURANTE IL COMBATTIMENTO: puoi POTENZIARE questo attacco.", [{"quando": "durante", "op": "potenzia_attacco"}]),
+  C(9, "Facciamolo!", "attacco", 1, 3, "eroe", "DOPO IL COMBATTIMENTO: pesca 1 carta. Se hai vinto il combattimento, pesca 2 carte invece.",
+    [{"quando": "dopo", "op": "pesca", "n": 1, "se": {"vinto": False}}, {"quando": "dopo", "op": "pesca", "n": 2, "se": {"vinto": True}}]),
+  C(10, "Controllo della folla", "attacco", 2, 1, "tutti", "DOPO IL COMBATTIMENTO: pesca 1 carta per ogni combattente avversario adiacente. Infliggi 1 danno a ciascuno di quei combattenti."),
+  C(11, "Furia scatenata", "attacco", 3, 4, "eroe", "DURANTE IL COMBATTIMENTO: scarta un numero qualsiasi di carte difesa o versatili. Aggiungi +2 al valore di questa carta per ogni carta scartata in questo modo."),
+ ]}
+
+D["ancient_leshen"] = {"nome": "Ancient Leshen", "pv": 13, "mov": 1, "distanza": True, "gregari": [{"nome": "Lupi", "pv": 1, "n": 2}],
+ "colore": "#4f6b2a", "abilita_testo": ("Cuore della foresta", "Aggiungi +3 al valore degli attacchi del Leshen se ha già attaccato in questo turno. I tuoi Lupi hanno un valore di movimento di 3."),
+ "carte": [
+  C(0, "Svanire nell'omicidio", "stratagemma", 0, 3, "eroe", "Infliggi 1 danno a ogni combattente avversario nella zona del Leshen. Rimuovi il Leshen dal tabellone. All'inizio del tuo prossimo turno, piazza il Leshen in qualsiasi spazio. Poi pesca 1 carta."),
+  C(1, "Forza del branco", "stratagemma", 0, 1, "eroe", "Evoca un Lupo nella zona del Leshen. IN CORSO: all'inizio del tuo turno, il Leshen recupera 1 salute. Scarta questa carta alla fine del tuo turno se non ci sono Lupi nella zona del Leshen."),
+  C(2, "Guardiano primordiale", "difesa", 5, 2, "eroe", "DURANTE IL COMBATTIMENTO: il tuo avversario scarta la prima carta del suo mazzo. Aggiungi il suo valore di SLANCIO al valore della sua carta. DOPO IL COMBATTIMENTO: muovi ogni Lupo fino a 3 spazi."),
+  C(3, "Attacco incalzante", "versatile", 2, 2, "gregario", "DURANTE IL COMBATTIMENTO: aggiungi +2 al valore di questa carta per ogni tuo combattente adiacente al combattente avversario."),
+  C(4, "Piedi piantati", "versatile", 4, 3, "tutti", "DOPO IL COMBATTIMENTO: se il tuo combattente non ha lasciato il proprio spazio in questo turno, pesca 1 carta."),
+  C(5, "Combattere con astuzia", "versatile", 3, 1, "tutti", "DOPO IL COMBATTIMENTO: infliggi 1 danno a ogni combattente avversario adiacente al tuo combattente.",
+    [{"quando": "dopo", "op": "danno", "n": 1, "a": "nemici_adiacenti"}]),
+  C(6, "Ululati inquietanti", "attacco", 1, 1, "gregario", "DOPO IL COMBATTIMENTO: muovi il combattente avversario fino a 2 spazi. Guadagni 1 azione.",
+    [{"quando": "dopo", "op": "muovi", "n": 2, "a": "avv"}, {"quando": "dopo", "op": "azione", "n": 1}]),
+  C(7, "La natura abbonda", "attacco", 2, 2, "tutti", "DOPO IL COMBATTIMENTO: pesca 1 carta per ogni tuo combattente adiacente al combattente avversario."),
+  C(8, "Comanda la foresta", "attacco", 4, 2, "tutti", "DOPO IL COMBATTIMENTO: se hai vinto il combattimento, il tuo avversario scarta 1 carta.",
+    [{"quando": "dopo", "op": "scarta", "n": 1, "chi": "avv", "modo": "scelta", "se": {"vinto": True}}]),
+  C(9, "Schianto primordiale", "attacco", 4, 3, "eroe", "DOPO IL COMBATTIMENTO: evoca un Lupo nella zona del Leshen. Poi muovi ogni Lupo fino a 3 spazi."),
+  C(10, "Stormo di uccelli", "attacco", 5, 1, "eroe", "DOPO IL COMBATTIMENTO: puoi piazzare il Leshen in qualsiasi spazio."),
+ ]}
+
+D["robert_muldoon"] = {"nome": "Robert Muldoon", "pv": 14, "mov": 3, "distanza": True, "gregari": [{"nome": "Operai InGen", "pv": 1, "n": 3, "distanza": True}],
+ "colore": "#e8742a", "abilita_testo": ("Trappole", "All'inizio del tuo turno puoi piazzare una trappola. Ogni volta che una delle tue trappole viene rimessa nella scatola, pesca una carta. Muldoon inizia con 8 trappole."),
+ "carte": [
+  C(0, "Detonazione a distanza", "stratagemma", 0, 2, "tutti", "Scegli una trappola nella stessa zona di uno qualsiasi dei tuoi Operai InGen. Infliggi 1 danno a ogni combattente avversario adiacente a quella trappola. Rimetti quella trappola nella scatola."),
+  C(1, "Chiamare rinforzi", "stratagemma", 0, 3, "eroe", "Scegli 2 effetti diversi: piazza fino a 3 trappole; piazza tutti i tuoi Operai InGen sconfitti (se ce ne sono) nella zona di Muldoon; pesca 2 carte."),
+  C(2, "Ho cacciato quasi tutto ciò che può dare la caccia a te", "difesa", 4, 1, "eroe", "DOPO IL COMBATTIMENTO: muovi ognuno dei tuoi combattenti fino a 5 spazi. Puoi muoverli attraverso spazi che contengono combattenti avversari."),
+  C(3, "Avanzata tattica", "versatile", 3, 3, "gregario", "DOPO IL COMBATTIMENTO: muovi ognuno dei tuoi Operai InGen fino a 2 spazi."),
+  C(4, "Balzo via", "versatile", 4, 2, "tutti", "DOPO IL COMBATTIMENTO: se hai vinto il combattimento, scegli uno dei combattenti nel combattimento e muovilo fino a 4 spazi."),
+  C(5, "Finta", "versatile", 2, 1, "tutti", "IMMEDIATAMENTE: annulla tutti gli effetti sulla carta del tuo avversario.", [{"quando": "subito", "op": "annulla"}]),
+  C(6, "Ricompattarsi", "versatile", 1, 1, "tutti", "DOPO IL COMBATTIMENTO: pesca 1 carta. Se hai vinto il combattimento, pesca 2 carte invece.",
+    [{"quando": "dopo", "op": "pesca", "n": 1, "se": {"vinto": False}}, {"quando": "dopo", "op": "pesca", "n": 2, "se": {"vinto": True}}]),
+  C(7, "Colpo lacerante", "attacco", 3, 1, "tutti", "DOPO IL COMBATTIMENTO: muovi il combattente avversario fino a 3 spazi.", [{"quando": "dopo", "op": "muovi", "n": 3, "a": "avv"}]),
+  C(8, "Secondo colpo", "attacco", 2, 3, "tutti", "DURANTE IL COMBATTIMENTO: puoi POTENZIARE questo attacco.", [{"quando": "durante", "op": "potenzia_attacco"}]),
+  C(9, "Sparatele!", "attacco", 3, 1, "eroe", "DURANTE IL COMBATTIMENTO: se questa è la tua prima azione del turno, il valore di questa carta è 5."),
+  C(10, "Andrebbero distrutti tutti", "attacco", 4, 3, "eroe", "DURANTE IL COMBATTIMENTO: +1 a questo attacco per ogni segnalino trappola adiacente al combattente avversario."),
+ ]}
+
+D["shredder"] = {"nome": "Shredder", "pv": 15, "mov": 3, "distanza": False, "gregari": [{"nome": "Bebop e Rocksteady", "pv": 7, "n": 1}],
+ "colore": "#5a3d7a", "abilita_testo": ("Maestro del Clan", "All'inizio del tuo turno, schiera un soldato del Clan del Piede su un percorso adiacente a un combattente alleato. Puoi attaccare i combattenti avversari adiacenti ai soldati del Piede. Se un avversario potenzia la sua manovra, può rimuovere tutti i soldati del Piede attraverso cui si muove il suo eroe."),
+ "carte": [
+  C(0, "Attacco a sciame", "attacco", 5, 3, "eroe", "DURANTE IL COMBATTIMENTO: aggiungi +1 al valore di questa carta per ogni soldato del Piede adiacente."),
+  C(1, "Ferocia", "attacco", 4, 2, "tutti", "DOPO IL COMBATTIMENTO: se hai vinto il combattimento, infliggi 1 danno a ogni combattente adiacente al tuo combattente.",
+    [{"quando": "dopo", "op": "danno", "n": 1, "a": "nemici_adiacenti", "se": {"vinto": True}}]),
+  C(2, "Scorta burbera", "attacco", 4, 2, "gregario", "DOPO IL COMBATTIMENTO: schiera 2 soldati del Piede ovunque. Muovi Shredder fino a 2 spazi."),
+  C(3, "Fare squadra", "attacco", 3, 2, "gregario", "DURANTE IL COMBATTIMENTO: se il combattente avversario è adiacente a 2 o più soldati del Piede, il valore di questa carta è 6."),
+  C(4, "Maestro del Piede", "versatile", 2, 2, "eroe", "DOPO IL COMBATTIMENTO: infliggi 1 danno a ogni combattente avversario adiacente a un soldato del Piede."),
+  C(5, "Colpo di disturbo", "versatile", 3, 1, "eroe", "IMMEDIATAMENTE: il valore della carta del tuo avversario è uguale al suo valore stampato e non può essere modificato."),
+  C(6, "Tattiche sconcertanti", "versatile", 2, 3, "eroe", "IMMEDIATAMENTE: annulla tutti gli effetti sulla carta del tuo avversario. Se sono schierati 10 o più soldati del Piede, ignora anche il valore di quella carta.", [{"quando": "subito", "op": "annulla"}]),
+  C(7, "Tiro lungo", "versatile", 3, 1, "tutti", "DURANTE IL COMBATTIMENTO: se il combattente avversario non è adiacente al tuo combattente, il valore di questa carta è 5."),
+  C(8, "Pensa forte", "versatile", 3, 2, "gregario", "DOPO IL COMBATTIMENTO: pesca 1 carta per ogni soldato del Piede adiacente al combattente avversario."),
+  C(9, "Tutto secondo i piani", "difesa", 3, 2, "eroe", "DOPO IL COMBATTIMENTO: il tuo avversario guadagna 1 azione. Alla fine di questo turno, se non ha giocato uno stratagemma, scarta 2 carte."),
+  C(10, "Difesa magistrale", "difesa", 2, 3, "eroe", "DOPO IL COMBATTIMENTO: Shredder recupera 1 salute per ogni soldato del Piede adiacente."),
+  C(11, "Sudditi obbedienti", "stratagemma", 0, 3, "eroe", "Guadagni 1 azione per ogni soldato del Piede adiacente a Shredder."),
+  C(12, "Tornate al lavoro!", "stratagemma", 0, 2, "eroe", "Bebop e Rocksteady recuperano 3 salute, anche se sono sconfitti. Piazzali in uno spazio il più vicino possibile a Shredder."),
+ ]}
+
+# Krang: il simbolo "?" delle carte e' il risultato del Dado della Distruzione Suprema (non ancora implementato)
+D["krang"] = {"nome": "Krang", "pv": 16, "mov": 1, "distanza": False, "gregari": [],
+ "colore": "#c25a98", "abilita_testo": ("DOOOOOM", "Krang ha 3 macchine del giorno del giudizio. Inizia con una macchina attiva. Dopo che tiri il Dado della Distruzione Suprema, puoi disattivare una macchina attiva per ritirare il dado. Aggiungi +1 al tuo valore di movimento per ogni macchina attiva."),
+ "carte": [
+  C(0, "Braccia androide: flagello", "attacco", 2, 3, "eroe", "DOPO IL COMBATTIMENTO: se il valore stampato della carta del tuo avversario è inferiore a ?, o se non ha giocato una carta, scarta 2 carte."),
+  C(1, "Braccia androide: missili", "attacco", 1, 1, "eroe", "Puoi giocare questa carta scoperta come attacco a distanza. DURANTE IL COMBATTIMENTO: aumenta il valore di questa carta di ?."),
+  C(2, "Braccia androide: bombapotente", "attacco", 3, 2, "eroe", "DURANTE IL COMBATTIMENTO: puoi POTENZIARE questa carta. DOPO IL COMBATTIMENTO: muovi il combattente avversario di un numero di spazi fino al danno da combattimento inflitto."),
+  C(3, "Benvenuti al Technodrome!", "versatile", 2, 2, "eroe", "IMMEDIATAMENTE: scegli uno: annulla tutti gli effetti sulla carta del tuo avversario; attiva una macchina."),
+  C(4, "Signore della Dimensione X", "versatile", 3, 3, "eroe", "DOPO IL COMBATTIMENTO: rivela la prima carta del tuo mazzo e di quello del tuo avversario. Se il nome della tua carta è più lungo, pescala."),
+  C(5, "Portale pandimensionale", "versatile", 3, 2, "eroe", "DOPO IL COMBATTIMENTO: piazza un combattente del combattimento in qualsiasi spazio. Non può lasciare quello spazio in questo turno. Entrambi i giocatori mettono ? carte a caso dalla mano in fondo al mazzo, poi entrambi pescano 2 carte."),
+  C(6, "Unità di amplificazione molecolare", "versatile", 2, 2, "eroe", "IMMEDIATAMENTE: attiva una macchina. DURANTE IL COMBATTIMENTO: aumenta il valore di questa carta di ?."),
+  C(7, "Minimizzatore", "difesa", 0, 1, "eroe", "IMMEDIATAMENTE: riduci di 4 il valore della carta del tuo avversario. DOPO IL COMBATTIMENTO: termina il turno."),
+  C(8, "QI di 968", "stratagemma", 0, 2, "eroe", "Attiva tutte le macchine. Pesca ? carte. Krang recupera ? salute."),
+  C(9, "Braccia androide: ali", "stratagemma", 0, 3, "eroe", "Muovi Krang fino a ? spazi. Krang può muoversi attraverso i combattenti avversari. Poi infliggi 1 danno a ogni combattente avversario attraverso cui Krang si è mosso. Guadagni 1 azione."),
+ ]}
+
+D["yennefer_triss"] = {"nome": "Yennefer", "pv": 14, "mov": 2, "distanza": True, "gregari": [{"nome": "Triss", "pv": 6, "n": 1, "distanza": True}],
+ "colore": "#6a3fa0", "abilita_testo": ("Maga di Vengerberg", "All'inizio della partita scegli Yennefer o Triss come tuo eroe. IMMEDIATAMENTE: se Yennefer attacca, puoi POTENZIARE il suo attacco. (Questo effetto non può essere annullato.)"),
+ "carte": [
+  C(0, "Loggia delle Maghe", "stratagemma", 0, 2, "tutti", "Ogni giocatore rivela contemporaneamente una carta dalla propria mano e pesca un numero di carte pari al valore di SLANCIO della sua carta. Poi il giocatore (o i giocatori) che ha pescato più carte infligge altrettanti danni al proprio eroe."),
+  C(1, "Consigliera del re", "stratagemma", 0, 2, "tutti", "Ogni tuo combattente recupera 1 salute. Pesca 1 carta. IN CORSO: i tuoi valori di SLANCIO sono +1. Scarta questa carta alla fine del tuo turno se non hai attaccato."),
+  C(2, "Catene paralizzanti", "difesa", 2, 2, "tutti", "IMMEDIATAMENTE: il valore della carta del tuo avversario è uguale al suo valore stampato e non può essere modificato."),
+  C(3, "Barriera magica", "difesa", 4, 3, "tutti", "IMMEDIATAMENTE: il tuo combattente recupera 1 salute.", [{"quando": "subito", "op": "cura", "n": 1, "a": "io"}]),
+  C(4, "Telepatia", "versatile", 3, 1, "tutti", "IMMEDIATAMENTE: il tuo avversario può scartare 1 carta. Se non lo fa, annulla tutti gli effetti sulla sua carta."),
+  C(5, "Pronta e scattante", "versatile", 2, 2, "tutti", "DOPO IL COMBATTIMENTO: piazza il tuo combattente in qualsiasi spazio della sua zona. Pesca 1 carta."),
+  C(6, "Fulmine globulare", "versatile", 3, 1, "tutti", "DOPO IL COMBATTIMENTO: se hai vinto il combattimento, il tuo avversario scarta 1 carta. Altrimenti, entrambi i giocatori scartano 1 carta."),
+  C(7, "Esplosione echeggiante", "attacco", 3, 1, "tutti", "DOPO IL COMBATTIMENTO: se hai vinto il combattimento, rimetti questa carta in mano."),
+  C(8, "Portale verso ovunque", "attacco", 1, 2, "tutti", "DOPO IL COMBATTIMENTO: piazza un combattente del combattimento in qualsiasi spazio. Guadagni 1 azione.", [{"quando": "dopo", "op": "azione", "n": 1}]),
+  C(9, "Grandinata di Merigold", "attacco", 4, 3, "gregario", "DOPO IL COMBATTIMENTO: il tuo avversario sceglie uno: scarta 2 carte; infligge 3 danni al proprio eroe; scarta le prime 4 carte del suo mazzo."),
+  C(10, "Incenerire", "attacco", 7, 2, "eroe", "Gli effetti di questa carta non possono essere annullati. DURANTE IL COMBATTIMENTO: il tuo avversario può scartare 2 carte per ignorare il valore di questa carta."),
+ ]}

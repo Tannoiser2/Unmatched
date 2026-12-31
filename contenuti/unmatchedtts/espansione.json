@@ -17788,6 +17788,1385 @@
    "testo_en": "After combat: Draw a number of cards equal to the amount of combat damage dealt to the opposing fighter.",
    "nome_en": "Student of War",
    "effetti_a_mano": true
+  },
+  "unmatchedt_th_titania_00": {
+   "nome": "Quanto folli sono questi mortali",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "gregario",
+   "testo": "Scegli un avversario, guarda la sua mano e scegli una carta. Quell'avversario la rimescola nel suo mazzo.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_titania_00.dat"
+  },
+  "unmatchedt_th_titania_01": {
+   "nome": "Dono del Piccolo Popolo",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Scegli 2 effetti diversi: un combattente recupera 2 salute; pesca 2 carte; muovi due combattenti fino a 2 spazi ciascuno.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_titania_01.dat"
+  },
+  "unmatchedt_th_titania_02": {
+   "nome": "Uno sguardo fugace",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 4,
+   "chi": "eroe",
+   "testo": "Infliggi 2 danni a un combattente qualsiasi nella zona di Titania.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_titania_02.dat"
+  },
+  "unmatchedt_th_titania_03": {
+   "nome": "Ma un sogno",
+   "tipo": "difesa",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "IMMEDIATAMENTE: annulla tutti gli effetti sulla carta del tuo avversario, ignora il suo valore e riportala nella mano dell'avversario. DOPO IL COMBATTIMENTO: pesca 1 carta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_titania_03.dat"
+  },
+  "unmatchedt_th_titania_04": {
+   "nome": "Protezione dei boschi fatati",
+   "tipo": "difesa",
+   "val": 2,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "IMMEDIATAMENTE: puoi scartare il tuo incanto. Se lo fai, annulla tutti gli effetti sulla carta del tuo avversario.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_titania_04.dat"
+  },
+  "unmatchedt_th_titania_05": {
+   "nome": "La luna guarda in basso",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: metti un incanto scartato in fondo al tuo mazzo incanti.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_titania_05.dat"
+  },
+  "unmatchedt_th_titania_06": {
+   "nome": "Saggia quanto bella",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: pesca 1 carta. Puoi scartare il tuo incanto per pescare 2 carte invece.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_titania_06.dat"
+  },
+  "unmatchedt_th_titania_07": {
+   "nome": "Portato via",
+   "tipo": "versatile",
+   "val": 4,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: muovi il tuo combattente fino a 2 spazi. Puoi scartare il tuo incanto: se lo fai, piazza il tuo combattente in qualsiasi spazio.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_titania_07.dat"
+  },
+  "unmatchedt_th_titania_08": {
+   "nome": "Canto fatato",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DURANTE IL COMBATTIMENTO: puoi scartare il tuo incanto. Se lo fai, il valore di questa carta è 5.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_titania_08.dat"
+  },
+  "unmatchedt_th_titania_09": {
+   "nome": "Dono d'addio",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: puoi infliggere 2 danni a ogni combattente nel combattimento.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "facoltativo",
+     "msg": "Infliggere 2 danni a ogni combattente nel combattimento?",
+     "fai": [
+      {
+       "op": "danno",
+       "n": 2,
+       "a": "avv"
+      },
+      {
+       "op": "danno",
+       "n": 2,
+       "a": "io"
+      }
+     ]
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_titania_09.dat"
+  },
+  "unmatchedt_th_titania_10": {
+   "nome": "Incontro al chiaro di luna",
+   "tipo": "attacco",
+   "val": 5,
+   "slancio": 2,
+   "chi": "gregario",
+   "testo": "DOPO IL COMBATTIMENTO: piazza Oberon in uno spazio adiacente a Titania.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_titania_10.dat"
+  },
+  "unmatchedt_th_titania_11": {
+   "nome": "Regina delle fate",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: aumenta di 1 il valore di questa carta per ogni incanto nella pila degli scarti incanti.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_titania_11.dat"
+  },
+  "unmatchedt_th_donatello_00": {
+   "nome": "Furgone da festa!",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Muovi un combattente alleato fino a 5 spazi. Può attraversare i combattenti avversari. Poi infliggi 2 danni a un combattente avversario che ha attraversato.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_donatello_00.dat"
+  },
+  "unmatchedt_th_donatello_01": {
+   "nome": "Bomba fumogena",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Rimuovi dal gioco fino a 4 carte stratagemma nella tua pila degli scarti. Guadagni altrettante azioni. INVENZIONE: quando giochi uno stratagemma, guadagni 1 azione.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_donatello_01.dat"
+  },
+  "unmatchedt_th_donatello_02": {
+   "nome": "Rete di autodifesa",
+   "tipo": "difesa",
+   "val": 2,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: rimuovi dal gioco fino a 4 carte difesa o versatili nella tua pila degli scarti. Donatello recupera altrettanta salute. INVENZIONE: aggiungi +1 al valore delle tue difese.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_donatello_02.dat"
+  },
+  "unmatchedt_th_donatello_03": {
+   "nome": "Granata elettrica",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: rimuovi dal gioco fino a 4 carte attacco o versatili nella tua pila degli scarti. Aggiungi +1 al valore di questa carta per ogni carta rimossa. INVENZIONE: aggiungi +1 al valore dei tuoi attacchi.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_donatello_03.dat"
+  },
+  "unmatchedt_th_donatello_04": {
+   "nome": "Il futuro del ninjutsu",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 1,
+   "chi": "gregario",
+   "testo": "Guarda la prima carta di un mazzo qualsiasi. Puoi metterla in fondo. Pesca 1 carta. Guadagni 1 azione.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_donatello_04.dat"
+  },
+  "unmatchedt_th_donatello_05": {
+   "nome": "Donatello costruisce macchine",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Tu e ogni altro giocatore alleato potete riprendere in mano una carta attacco, versatile o difesa dalla vostra pila degli scarti. Pesca 1 carta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_donatello_05.dat"
+  },
+  "unmatchedt_th_donatello_06": {
+   "nome": "Bastone bo",
+   "tipo": "difesa",
+   "val": 3,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: infliggi 1 danno a un combattente avversario adiacente a Donatello. Pesca 1 carta.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "scelta_nemico_adiacente"
+    },
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_donatello_06.dat"
+  },
+  "unmatchedt_th_donatello_07": {
+   "nome": "Eroi in mezzo guscio",
+   "tipo": "difesa",
+   "val": 5,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_donatello_07.dat"
+  },
+  "unmatchedt_th_donatello_08": {
+   "nome": "Potenziamenti non collaudati",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "gregario",
+   "testo": "DURANTE IL COMBATTIMENTO: scarta la carta in fondo al tuo mazzo. Aggiungi il suo valore di SLANCIO al valore di questa carta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_donatello_08.dat"
+  },
+  "unmatchedt_th_donatello_09": {
+   "nome": "Cambio di mira",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: muovi un altro combattente nella zona di Donatello fino a 3 spazi. Può attraversare gli altri combattenti.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_donatello_09.dat"
+  },
+  "unmatchedt_th_donatello_10": {
+   "nome": "Cortocircuito",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "IMMEDIATAMENTE: annulla tutti gli effetti DOPO IL COMBATTIMENTO sulla carta del tuo avversario.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_donatello_10.dat"
+  },
+  "unmatchedt_th_donatello_11": {
+   "nome": "Colpo rapido",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: pesca 1 carta.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_donatello_11.dat"
+  },
+  "unmatchedt_th_donatello_12": {
+   "nome": "Potere delle tartarughe!",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 3,
+   "chi": "tutti",
+   "testo": "DURANTE IL COMBATTIMENTO: puoi POTENZIARE questa carta.",
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "potenzia_attacco"
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_donatello_12.dat"
+  },
+  "unmatchedt_th_donatello_13": {
+   "nome": "Pensare in anticipo",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: se hai vinto il combattimento, puoi mettere la tua pila degli scarti in fondo al tuo mazzo.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_donatello_13.dat"
+  },
+  "unmatchedt_th_michelangelo_00": {
+   "nome": "Hi-yaaaah!!",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: infliggi 1 danno a un combattente avversario adiacente. Puoi mettere una carta dalla tua mano in fondo al mazzo per guadagnare 1 azione.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_michelangelo_00.dat"
+  },
+  "unmatchedt_th_michelangelo_01": {
+   "nome": "Pestaggio chiassoso",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: guadagni 1 azione. Se hai vinto il combattimento, guadagni 2 azioni invece.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "azione",
+     "n": 1,
+     "se": {
+      "vinto": false
+     }
+    },
+    {
+     "quando": "dopo",
+     "op": "azione",
+     "n": 2,
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_michelangelo_01.dat"
+  },
+  "unmatchedt_th_michelangelo_02": {
+   "nome": "Potere delle tartarughe!!",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: puoi POTENZIARE questo attacco.",
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "potenzia_attacco"
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_michelangelo_02.dat"
+  },
+  "unmatchedt_th_michelangelo_03": {
+   "nome": "Indagine a mano pesante",
+   "tipo": "attacco",
+   "val": 0,
+   "slancio": 3,
+   "chi": "gregario",
+   "testo": "DOPO IL COMBATTIMENTO: infliggi 1 danno al combattente avversario. Guadagni 1 azione.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "avv"
+    },
+    {
+     "quando": "dopo",
+     "op": "azione",
+     "n": 1
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_michelangelo_03.dat"
+  },
+  "unmatchedt_th_michelangelo_04": {
+   "nome": "Cowabunga!!",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: aggiungi +1 al valore di questa carta per ogni altra carta che hai giocato in questo turno.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_michelangelo_04.dat"
+  },
+  "unmatchedt_th_michelangelo_05": {
+   "nome": "Consegna garantita",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "IMMEDIATAMENTE: puoi mettere una carta dalla tua mano in fondo al mazzo per annullare tutti gli effetti sulla carta del tuo avversario. DOPO IL COMBATTIMENTO: se la tua mano è vuota, pesca 2 carte.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_michelangelo_05.dat"
+  },
+  "unmatchedt_th_michelangelo_06": {
+   "nome": "Andiamo!!",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: muovi un combattente alleato fino a 3 spazi.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 3,
+     "a": "scelta_alleato"
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_michelangelo_06.dat"
+  },
+  "unmatchedt_th_michelangelo_07": {
+   "nome": "Di nuovo per il bis",
+   "tipo": "difesa",
+   "val": 2,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: rimescola 2 carte a caso della tua pila degli scarti nel tuo mazzo.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_michelangelo_07.dat"
+  },
+  "unmatchedt_th_michelangelo_08": {
+   "nome": "Eroi in mezzo guscio",
+   "tipo": "difesa",
+   "val": 5,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_michelangelo_08.dat"
+  },
+  "unmatchedt_th_michelangelo_09": {
+   "nome": "Michelangelo è un animale da festa!!",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Ogni combattente alleato recupera 1 salute.",
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "cura",
+     "n": 1,
+     "a": "alleati"
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_michelangelo_09.dat"
+  },
+  "unmatchedt_th_michelangelo_10": {
+   "nome": "Nunchaku",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Aggiungi +1 al valore degli attacchi di Michelangelo in questo turno. Guadagni 1 azione.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_michelangelo_10.dat"
+  },
+  "unmatchedt_th_michelangelo_11": {
+   "nome": "Inserimento nel guscio",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 3,
+   "chi": "gregario",
+   "testo": "Scegli due effetti diversi: ogni avversario scarta 1 carta; muovi un combattente alleato fino a 2 spazi; metti una carta dalla tua mano in fondo al mazzo per guadagnare 1 azione; rimescola 2 carte a caso della tua pila degli scarti nel tuo mazzo.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_michelangelo_11.dat"
+  },
+  "unmatchedt_th_raphael_00": {
+   "nome": "Raffaello è figo ma maleducato",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Infliggi 1 danno a ogni combattente avversario adiacente ad almeno un combattente alleato. Pesca 1 carta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_raphael_00.dat"
+  },
+  "unmatchedt_th_raphael_01": {
+   "nome": "Eroi in mezzo guscio",
+   "tipo": "difesa",
+   "val": 5,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_raphael_01.dat"
+  },
+  "unmatchedt_th_raphael_02": {
+   "nome": "Tiro secco",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "gregario",
+   "testo": "DURANTE IL COMBATTIMENTO: se Casey è adiacente al combattente avversario, il valore di questa carta è 6.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_raphael_02.dat"
+  },
+  "unmatchedt_th_raphael_03": {
+   "nome": "È ora di restituire!",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DURANTE IL COMBATTIMENTO: se in questo turno hai perso un combattimento, il valore di questa carta è 5.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_raphael_03.dat"
+  },
+  "unmatchedt_th_raphael_04": {
+   "nome": "Implacabile",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: rimescola questa carta nel tuo mazzo. Poi pesca 1 carta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_raphael_04.dat"
+  },
+  "unmatchedt_th_raphael_05": {
+   "nome": "Rompi qualcosa",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "IMMEDIATAMENTE: annulla tutti gli effetti DURANTE e DOPO IL COMBATTIMENTO sulla carta del tuo avversario. DOPO IL COMBATTIMENTO: se in questo modo non è stato annullato alcun effetto, infliggi 2 danni a un combattente avversario adiacente.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_raphael_05.dat"
+  },
+  "unmatchedt_th_raphael_06": {
+   "nome": "Sai",
+   "tipo": "versatile",
+   "val": 4,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_raphael_06.dat"
+  },
+  "unmatchedt_th_raphael_07": {
+   "nome": "Fuoricampo!",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 2,
+   "chi": "gregario",
+   "testo": "DOPO IL COMBATTIMENTO: se hai vinto il combattimento, muovi il combattente avversario fino a 3 spazi.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 3,
+     "a": "avv",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_raphael_07.dat"
+  },
+  "unmatchedt_th_raphael_08": {
+   "nome": "Potere delle tartarughe!",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: puoi POTENZIARE questo attacco.",
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "potenzia_attacco"
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_raphael_08.dat"
+  },
+  "unmatchedt_th_raphael_09": {
+   "nome": "Facciamolo!",
+   "tipo": "attacco",
+   "val": 1,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: pesca 1 carta. Se hai vinto il combattimento, pesca 2 carte invece.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1,
+     "se": {
+      "vinto": false
+     }
+    },
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 2,
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_raphael_09.dat"
+  },
+  "unmatchedt_th_raphael_10": {
+   "nome": "Controllo della folla",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: pesca 1 carta per ogni combattente avversario adiacente. Infliggi 1 danno a ciascuno di quei combattenti.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_raphael_10.dat"
+  },
+  "unmatchedt_th_raphael_11": {
+   "nome": "Furia scatenata",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 4,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: scarta un numero qualsiasi di carte difesa o versatili. Aggiungi +2 al valore di questa carta per ogni carta scartata in questo modo.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_raphael_11.dat"
+  },
+  "unmatchedt_th_ancient_leshen_00": {
+   "nome": "Svanire nell'omicidio",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Infliggi 1 danno a ogni combattente avversario nella zona del Leshen. Rimuovi il Leshen dal tabellone. All'inizio del tuo prossimo turno, piazza il Leshen in qualsiasi spazio. Poi pesca 1 carta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_ancient_leshen_00.dat"
+  },
+  "unmatchedt_th_ancient_leshen_01": {
+   "nome": "Forza del branco",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Evoca un Lupo nella zona del Leshen. IN CORSO: all'inizio del tuo turno, il Leshen recupera 1 salute. Scarta questa carta alla fine del tuo turno se non ci sono Lupi nella zona del Leshen.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_ancient_leshen_01.dat"
+  },
+  "unmatchedt_th_ancient_leshen_02": {
+   "nome": "Guardiano primordiale",
+   "tipo": "difesa",
+   "val": 5,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: il tuo avversario scarta la prima carta del suo mazzo. Aggiungi il suo valore di SLANCIO al valore della sua carta. DOPO IL COMBATTIMENTO: muovi ogni Lupo fino a 3 spazi.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_ancient_leshen_02.dat"
+  },
+  "unmatchedt_th_ancient_leshen_03": {
+   "nome": "Attacco incalzante",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "gregario",
+   "testo": "DURANTE IL COMBATTIMENTO: aggiungi +2 al valore di questa carta per ogni tuo combattente adiacente al combattente avversario.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_ancient_leshen_03.dat"
+  },
+  "unmatchedt_th_ancient_leshen_04": {
+   "nome": "Piedi piantati",
+   "tipo": "versatile",
+   "val": 4,
+   "slancio": 3,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: se il tuo combattente non ha lasciato il proprio spazio in questo turno, pesca 1 carta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_ancient_leshen_04.dat"
+  },
+  "unmatchedt_th_ancient_leshen_05": {
+   "nome": "Combattere con astuzia",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: infliggi 1 danno a ogni combattente avversario adiacente al tuo combattente.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "nemici_adiacenti"
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_ancient_leshen_05.dat"
+  },
+  "unmatchedt_th_ancient_leshen_06": {
+   "nome": "Ululati inquietanti",
+   "tipo": "attacco",
+   "val": 1,
+   "slancio": 1,
+   "chi": "gregario",
+   "testo": "DOPO IL COMBATTIMENTO: muovi il combattente avversario fino a 2 spazi. Guadagni 1 azione.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "avv"
+    },
+    {
+     "quando": "dopo",
+     "op": "azione",
+     "n": 1
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_ancient_leshen_06.dat"
+  },
+  "unmatchedt_th_ancient_leshen_07": {
+   "nome": "La natura abbonda",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: pesca 1 carta per ogni tuo combattente adiacente al combattente avversario.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_ancient_leshen_07.dat"
+  },
+  "unmatchedt_th_ancient_leshen_08": {
+   "nome": "Comanda la foresta",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: se hai vinto il combattimento, il tuo avversario scarta 1 carta.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "scarta",
+     "n": 1,
+     "chi": "avv",
+     "modo": "scelta",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_ancient_leshen_08.dat"
+  },
+  "unmatchedt_th_ancient_leshen_09": {
+   "nome": "Schianto primordiale",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: evoca un Lupo nella zona del Leshen. Poi muovi ogni Lupo fino a 3 spazi.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_ancient_leshen_09.dat"
+  },
+  "unmatchedt_th_ancient_leshen_10": {
+   "nome": "Stormo di uccelli",
+   "tipo": "attacco",
+   "val": 5,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: puoi piazzare il Leshen in qualsiasi spazio.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_ancient_leshen_10.dat"
+  },
+  "unmatchedt_th_robert_muldoon_00": {
+   "nome": "Detonazione a distanza",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Scegli una trappola nella stessa zona di uno qualsiasi dei tuoi Operai InGen. Infliggi 1 danno a ogni combattente avversario adiacente a quella trappola. Rimetti quella trappola nella scatola.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_robert_muldoon_00.dat"
+  },
+  "unmatchedt_th_robert_muldoon_01": {
+   "nome": "Chiamare rinforzi",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Scegli 2 effetti diversi: piazza fino a 3 trappole; piazza tutti i tuoi Operai InGen sconfitti (se ce ne sono) nella zona di Muldoon; pesca 2 carte.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_robert_muldoon_01.dat"
+  },
+  "unmatchedt_th_robert_muldoon_02": {
+   "nome": "Ho cacciato quasi tutto ciò che può dare la caccia a te",
+   "tipo": "difesa",
+   "val": 4,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: muovi ognuno dei tuoi combattenti fino a 5 spazi. Puoi muoverli attraverso spazi che contengono combattenti avversari.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_robert_muldoon_02.dat"
+  },
+  "unmatchedt_th_robert_muldoon_03": {
+   "nome": "Avanzata tattica",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 3,
+   "chi": "gregario",
+   "testo": "DOPO IL COMBATTIMENTO: muovi ognuno dei tuoi Operai InGen fino a 2 spazi.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_robert_muldoon_03.dat"
+  },
+  "unmatchedt_th_robert_muldoon_04": {
+   "nome": "Balzo via",
+   "tipo": "versatile",
+   "val": 4,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: se hai vinto il combattimento, scegli uno dei combattenti nel combattimento e muovilo fino a 4 spazi.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_robert_muldoon_04.dat"
+  },
+  "unmatchedt_th_robert_muldoon_05": {
+   "nome": "Finta",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "IMMEDIATAMENTE: annulla tutti gli effetti sulla carta del tuo avversario.",
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla"
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_robert_muldoon_05.dat"
+  },
+  "unmatchedt_th_robert_muldoon_06": {
+   "nome": "Ricompattarsi",
+   "tipo": "versatile",
+   "val": 1,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: pesca 1 carta. Se hai vinto il combattimento, pesca 2 carte invece.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1,
+     "se": {
+      "vinto": false
+     }
+    },
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 2,
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_robert_muldoon_06.dat"
+  },
+  "unmatchedt_th_robert_muldoon_07": {
+   "nome": "Colpo lacerante",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: muovi il combattente avversario fino a 3 spazi.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 3,
+     "a": "avv"
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_robert_muldoon_07.dat"
+  },
+  "unmatchedt_th_robert_muldoon_08": {
+   "nome": "Secondo colpo",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 3,
+   "chi": "tutti",
+   "testo": "DURANTE IL COMBATTIMENTO: puoi POTENZIARE questo attacco.",
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "potenzia_attacco"
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_robert_muldoon_08.dat"
+  },
+  "unmatchedt_th_robert_muldoon_09": {
+   "nome": "Sparatele!",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: se questa è la tua prima azione del turno, il valore di questa carta è 5.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_robert_muldoon_09.dat"
+  },
+  "unmatchedt_th_robert_muldoon_10": {
+   "nome": "Andrebbero distrutti tutti",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: +1 a questo attacco per ogni segnalino trappola adiacente al combattente avversario.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_robert_muldoon_10.dat"
+  },
+  "unmatchedt_th_shredder_00": {
+   "nome": "Attacco a sciame",
+   "tipo": "attacco",
+   "val": 5,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: aggiungi +1 al valore di questa carta per ogni soldato del Piede adiacente.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_shredder_00.dat"
+  },
+  "unmatchedt_th_shredder_01": {
+   "nome": "Ferocia",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: se hai vinto il combattimento, infliggi 1 danno a ogni combattente adiacente al tuo combattente.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "nemici_adiacenti",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_shredder_01.dat"
+  },
+  "unmatchedt_th_shredder_02": {
+   "nome": "Scorta burbera",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 2,
+   "chi": "gregario",
+   "testo": "DOPO IL COMBATTIMENTO: schiera 2 soldati del Piede ovunque. Muovi Shredder fino a 2 spazi.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_shredder_02.dat"
+  },
+  "unmatchedt_th_shredder_03": {
+   "nome": "Fare squadra",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 2,
+   "chi": "gregario",
+   "testo": "DURANTE IL COMBATTIMENTO: se il combattente avversario è adiacente a 2 o più soldati del Piede, il valore di questa carta è 6.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_shredder_03.dat"
+  },
+  "unmatchedt_th_shredder_04": {
+   "nome": "Maestro del Piede",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: infliggi 1 danno a ogni combattente avversario adiacente a un soldato del Piede.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_shredder_04.dat"
+  },
+  "unmatchedt_th_shredder_05": {
+   "nome": "Colpo di disturbo",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "IMMEDIATAMENTE: il valore della carta del tuo avversario è uguale al suo valore stampato e non può essere modificato.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_shredder_05.dat"
+  },
+  "unmatchedt_th_shredder_06": {
+   "nome": "Tattiche sconcertanti",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "IMMEDIATAMENTE: annulla tutti gli effetti sulla carta del tuo avversario. Se sono schierati 10 o più soldati del Piede, ignora anche il valore di quella carta.",
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla"
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_shredder_06.dat"
+  },
+  "unmatchedt_th_shredder_07": {
+   "nome": "Tiro lungo",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DURANTE IL COMBATTIMENTO: se il combattente avversario non è adiacente al tuo combattente, il valore di questa carta è 5.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_shredder_07.dat"
+  },
+  "unmatchedt_th_shredder_08": {
+   "nome": "Pensa forte",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "gregario",
+   "testo": "DOPO IL COMBATTIMENTO: pesca 1 carta per ogni soldato del Piede adiacente al combattente avversario.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_shredder_08.dat"
+  },
+  "unmatchedt_th_shredder_09": {
+   "nome": "Tutto secondo i piani",
+   "tipo": "difesa",
+   "val": 3,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: il tuo avversario guadagna 1 azione. Alla fine di questo turno, se non ha giocato uno stratagemma, scarta 2 carte.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_shredder_09.dat"
+  },
+  "unmatchedt_th_shredder_10": {
+   "nome": "Difesa magistrale",
+   "tipo": "difesa",
+   "val": 2,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: Shredder recupera 1 salute per ogni soldato del Piede adiacente.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_shredder_10.dat"
+  },
+  "unmatchedt_th_shredder_11": {
+   "nome": "Sudditi obbedienti",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Guadagni 1 azione per ogni soldato del Piede adiacente a Shredder.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_shredder_11.dat"
+  },
+  "unmatchedt_th_shredder_12": {
+   "nome": "Tornate al lavoro!",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Bebop e Rocksteady recuperano 3 salute, anche se sono sconfitti. Piazzali in uno spazio il più vicino possibile a Shredder.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_shredder_12.dat"
+  },
+  "unmatchedt_th_krang_00": {
+   "nome": "Braccia androide: flagello",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: se il valore stampato della carta del tuo avversario è inferiore a ?, o se non ha giocato una carta, scarta 2 carte.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_krang_00.dat"
+  },
+  "unmatchedt_th_krang_01": {
+   "nome": "Braccia androide: missili",
+   "tipo": "attacco",
+   "val": 1,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Puoi giocare questa carta scoperta come attacco a distanza. DURANTE IL COMBATTIMENTO: aumenta il valore di questa carta di ?.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_krang_01.dat"
+  },
+  "unmatchedt_th_krang_02": {
+   "nome": "Braccia androide: bombapotente",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: puoi POTENZIARE questa carta. DOPO IL COMBATTIMENTO: muovi il combattente avversario di un numero di spazi fino al danno da combattimento inflitto.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_krang_02.dat"
+  },
+  "unmatchedt_th_krang_03": {
+   "nome": "Benvenuti al Technodrome!",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "IMMEDIATAMENTE: scegli uno: annulla tutti gli effetti sulla carta del tuo avversario; attiva una macchina.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_krang_03.dat"
+  },
+  "unmatchedt_th_krang_04": {
+   "nome": "Signore della Dimensione X",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: rivela la prima carta del tuo mazzo e di quello del tuo avversario. Se il nome della tua carta è più lungo, pescala.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_krang_04.dat"
+  },
+  "unmatchedt_th_krang_05": {
+   "nome": "Portale pandimensionale",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: piazza un combattente del combattimento in qualsiasi spazio. Non può lasciare quello spazio in questo turno. Entrambi i giocatori mettono ? carte a caso dalla mano in fondo al mazzo, poi entrambi pescano 2 carte.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_krang_05.dat"
+  },
+  "unmatchedt_th_krang_06": {
+   "nome": "Unità di amplificazione molecolare",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "IMMEDIATAMENTE: attiva una macchina. DURANTE IL COMBATTIMENTO: aumenta il valore di questa carta di ?.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_krang_06.dat"
+  },
+  "unmatchedt_th_krang_07": {
+   "nome": "Minimizzatore",
+   "tipo": "difesa",
+   "val": 0,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "IMMEDIATAMENTE: riduci di 4 il valore della carta del tuo avversario. DOPO IL COMBATTIMENTO: termina il turno.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_krang_07.dat"
+  },
+  "unmatchedt_th_krang_08": {
+   "nome": "QI di 968",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Attiva tutte le macchine. Pesca ? carte. Krang recupera ? salute.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_krang_08.dat"
+  },
+  "unmatchedt_th_krang_09": {
+   "nome": "Braccia androide: ali",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Muovi Krang fino a ? spazi. Krang può muoversi attraverso i combattenti avversari. Poi infliggi 1 danno a ogni combattente avversario attraverso cui Krang si è mosso. Guadagni 1 azione.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_krang_09.dat"
+  },
+  "unmatchedt_th_yennefer_triss_00": {
+   "nome": "Loggia delle Maghe",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Ogni giocatore rivela contemporaneamente una carta dalla propria mano e pesca un numero di carte pari al valore di SLANCIO della sua carta. Poi il giocatore (o i giocatori) che ha pescato più carte infligge altrettanti danni al proprio eroe.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_yennefer_triss_00.dat"
+  },
+  "unmatchedt_th_yennefer_triss_01": {
+   "nome": "Consigliera del re",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Ogni tuo combattente recupera 1 salute. Pesca 1 carta. IN CORSO: i tuoi valori di SLANCIO sono +1. Scarta questa carta alla fine del tuo turno se non hai attaccato.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_yennefer_triss_01.dat"
+  },
+  "unmatchedt_th_yennefer_triss_02": {
+   "nome": "Catene paralizzanti",
+   "tipo": "difesa",
+   "val": 2,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "IMMEDIATAMENTE: il valore della carta del tuo avversario è uguale al suo valore stampato e non può essere modificato.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_yennefer_triss_02.dat"
+  },
+  "unmatchedt_th_yennefer_triss_03": {
+   "nome": "Barriera magica",
+   "tipo": "difesa",
+   "val": 4,
+   "slancio": 3,
+   "chi": "tutti",
+   "testo": "IMMEDIATAMENTE: il tuo combattente recupera 1 salute.",
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "cura",
+     "n": 1,
+     "a": "io"
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_yennefer_triss_03.dat"
+  },
+  "unmatchedt_th_yennefer_triss_04": {
+   "nome": "Telepatia",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "IMMEDIATAMENTE: il tuo avversario può scartare 1 carta. Se non lo fa, annulla tutti gli effetti sulla sua carta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_yennefer_triss_04.dat"
+  },
+  "unmatchedt_th_yennefer_triss_05": {
+   "nome": "Pronta e scattante",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: piazza il tuo combattente in qualsiasi spazio della sua zona. Pesca 1 carta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_yennefer_triss_05.dat"
+  },
+  "unmatchedt_th_yennefer_triss_06": {
+   "nome": "Fulmine globulare",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: se hai vinto il combattimento, il tuo avversario scarta 1 carta. Altrimenti, entrambi i giocatori scartano 1 carta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_yennefer_triss_06.dat"
+  },
+  "unmatchedt_th_yennefer_triss_07": {
+   "nome": "Esplosione echeggiante",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: se hai vinto il combattimento, rimetti questa carta in mano.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_yennefer_triss_07.dat"
+  },
+  "unmatchedt_th_yennefer_triss_08": {
+   "nome": "Portale verso ovunque",
+   "tipo": "attacco",
+   "val": 1,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: piazza un combattente del combattimento in qualsiasi spazio. Guadagni 1 azione.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "azione",
+     "n": 1
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_yennefer_triss_08.dat"
+  },
+  "unmatchedt_th_yennefer_triss_09": {
+   "nome": "Grandinata di Merigold",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 3,
+   "chi": "gregario",
+   "testo": "DOPO IL COMBATTIMENTO: il tuo avversario sceglie uno: scarta 2 carte; infligge 3 danni al proprio eroe; scarta le prime 4 carte del suo mazzo.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_yennefer_triss_09.dat"
+  },
+  "unmatchedt_th_yennefer_triss_10": {
+   "nome": "Incenerire",
+   "tipo": "attacco",
+   "val": 7,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Gli effetti di questa carta non possono essere annullati. DURANTE IL COMBATTIMENTO: il tuo avversario può scartare 2 carte per ignorare il valore di questa carta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_th_yennefer_triss_10.dat"
   }
  },
  "combattenti": {
@@ -24268,6 +25647,788 @@
    "scheda_verificata": true,
    "carte_riferimento": true,
    "postura_iniziale": "moon_knight"
+  },
+  "unmatchedt_titania": {
+   "nome": "Titania",
+   "motto": "",
+   "colore": "#a24ca8",
+   "emblema": "scudo",
+   "difficolta": 2,
+   "mov": 2,
+   "stile": "Carte e abilità trascritte a mano dalle schede del modulo TTS; gli effetti non ancora automatici sono scritti sulla carta.",
+   "ia": {
+    "aggressivita": 1.0,
+    "prudenza": 1.0,
+    "distanza": 1
+   },
+   "eroe": {
+    "nome": "Titania",
+    "pv": 12,
+    "distanza": true
+   },
+   "gregari": [
+    {
+     "nome": "Oberon",
+     "pv": 6,
+     "n": 1
+    }
+   ],
+   "abilita": [
+    {
+     "nome": "Magia fatata",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "Se all'inizio del tuo turno non hai un incanto scoperto, scopri la prima carta del tuo mazzo incanti. Il suo effetto è continuo finché resta scoperta."
+    }
+   ],
+   "mazzo": [
+    {
+     "c": "unmatchedt_th_titania_00",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_titania_01",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_titania_02",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_titania_03",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_titania_04",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_titania_05",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_titania_06",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_titania_07",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_titania_08",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_titania_09",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_titania_10",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_titania_11",
+     "n": 2
+    }
+   ],
+   "da_completare": false,
+   "solo_valori": false,
+   "pv_verificato": true,
+   "scheda_eroe_th": true,
+   "ritratto_gregario": "pedine/oberon.dat"
+  },
+  "unmatchedt_donatello": {
+   "nome": "Donatello",
+   "motto": "",
+   "colore": "#6f2176",
+   "emblema": "scudo",
+   "difficolta": 2,
+   "mov": 2,
+   "stile": "Carte e abilità trascritte a mano dalle schede del modulo TTS; gli effetti non ancora automatici sono scritti sulla carta.",
+   "ia": {
+    "aggressivita": 1.0,
+    "prudenza": 1.0,
+    "distanza": 0
+   },
+   "eroe": {
+    "nome": "Donatello",
+    "pv": 14
+   },
+   "gregari": [
+    {
+     "nome": "Metalhead",
+     "pv": 7,
+     "n": 1
+    }
+   ],
+   "abilita": [
+    {
+     "nome": "Inventivo",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "Quando fai manovra puoi pescare 2 carte invece di 1. Se lo fai, metti una carta della tua mano in fondo al mazzo. Dopo aver giocato un'invenzione, infilala sotto questa carta."
+    }
+   ],
+   "mazzo": [
+    {
+     "c": "unmatchedt_th_donatello_00",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_donatello_01",
+     "n": 1
+    },
+    {
+     "c": "unmatchedt_th_donatello_02",
+     "n": 1
+    },
+    {
+     "c": "unmatchedt_th_donatello_03",
+     "n": 1
+    },
+    {
+     "c": "unmatchedt_th_donatello_04",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_donatello_05",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_donatello_06",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_donatello_07",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_donatello_08",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_donatello_09",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_donatello_10",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_donatello_11",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_donatello_12",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_donatello_13",
+     "n": 3
+    }
+   ],
+   "da_completare": false,
+   "solo_valori": false,
+   "pv_verificato": true,
+   "scheda_eroe_th": true,
+   "ritratto_gregario": "pedine/metalhead.dat"
+  },
+  "unmatchedt_michelangelo": {
+   "nome": "Michelangelo",
+   "motto": "",
+   "colore": "#e77204",
+   "emblema": "scudo",
+   "difficolta": 2,
+   "mov": 3,
+   "stile": "Carte e abilità trascritte a mano dalle schede del modulo TTS; gli effetti non ancora automatici sono scritti sulla carta.",
+   "ia": {
+    "aggressivita": 1.0,
+    "prudenza": 1.0,
+    "distanza": 0
+   },
+   "eroe": {
+    "nome": "Michelangelo",
+    "pv": 14
+   },
+   "gregari": [
+    {
+     "nome": "April O'Neil",
+     "pv": 6,
+     "n": 1,
+     "distanza": true
+    }
+   ],
+   "abilita": [
+    {
+     "nome": "Pizza party",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "Dopo che attacchi o giochi uno stratagemma, pesca 1 carta. La dimensione iniziale e massima della tua mano è 3."
+    }
+   ],
+   "mazzo": [
+    {
+     "c": "unmatchedt_th_michelangelo_00",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_michelangelo_01",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_michelangelo_02",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_michelangelo_03",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_michelangelo_04",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_michelangelo_05",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_michelangelo_06",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_michelangelo_07",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_michelangelo_08",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_michelangelo_09",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_michelangelo_10",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_michelangelo_11",
+     "n": 2
+    }
+   ],
+   "da_completare": false,
+   "solo_valori": false,
+   "pv_verificato": true,
+   "scheda_eroe_th": true
+  },
+  "unmatchedt_raphael": {
+   "nome": "Raffaello",
+   "motto": "",
+   "colore": "#a32135",
+   "emblema": "scudo",
+   "difficolta": 2,
+   "mov": 2,
+   "stile": "Carte e abilità trascritte a mano dalle schede del modulo TTS; gli effetti non ancora automatici sono scritti sulla carta.",
+   "ia": {
+    "aggressivita": 1.0,
+    "prudenza": 1.0,
+    "distanza": 0
+   },
+   "eroe": {
+    "nome": "Raffaello",
+    "pv": 17
+   },
+   "gregari": [
+    {
+     "nome": "Casey Jones",
+     "pv": 8,
+     "n": 1,
+     "distanza": true
+    }
+   ],
+   "abilita": [
+    {
+     "nome": "Problemi di rabbia",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "In ognuno dei tuoi turni, la prima volta che perdi un combattimento, guadagni 1 azione."
+    }
+   ],
+   "mazzo": [
+    {
+     "c": "unmatchedt_th_raphael_00",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_raphael_01",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_raphael_02",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_raphael_03",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_raphael_04",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_raphael_05",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_raphael_06",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_raphael_07",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_raphael_08",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_raphael_09",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_raphael_10",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_raphael_11",
+     "n": 2
+    }
+   ],
+   "da_completare": false,
+   "solo_valori": false,
+   "pv_verificato": true,
+   "scheda_eroe_th": true,
+   "ritratto_gregario": "pedine/casey_jones.dat"
+  },
+  "unmatchedt_ancient_leshen": {
+   "nome": "Ancient Leshen",
+   "motto": "",
+   "colore": "#7d9a4a",
+   "emblema": "scudo",
+   "difficolta": 2,
+   "mov": 1,
+   "stile": "Carte e abilità trascritte a mano dalle schede del modulo TTS; gli effetti non ancora automatici sono scritti sulla carta.",
+   "ia": {
+    "aggressivita": 1.0,
+    "prudenza": 1.0,
+    "distanza": 1
+   },
+   "eroe": {
+    "nome": "Ancient Leshen",
+    "pv": 13,
+    "distanza": true
+   },
+   "gregari": [
+    {
+     "nome": "Lupi",
+     "pv": 1,
+     "n": 2
+    }
+   ],
+   "abilita": [
+    {
+     "nome": "Cuore della foresta",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "Aggiungi +3 al valore degli attacchi del Leshen se ha già attaccato in questo turno. I tuoi Lupi hanno un valore di movimento di 3."
+    }
+   ],
+   "mazzo": [
+    {
+     "c": "unmatchedt_th_ancient_leshen_00",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_ancient_leshen_01",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_ancient_leshen_02",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_ancient_leshen_03",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_ancient_leshen_04",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_ancient_leshen_05",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_ancient_leshen_06",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_ancient_leshen_07",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_ancient_leshen_08",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_ancient_leshen_09",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_ancient_leshen_10",
+     "n": 2
+    }
+   ],
+   "da_completare": false,
+   "solo_valori": false,
+   "pv_verificato": true,
+   "scheda_eroe_th": true
+  },
+  "unmatchedt_robert_muldoon": {
+   "nome": "Robert Muldoon",
+   "motto": "",
+   "colore": "#e8742a",
+   "emblema": "scudo",
+   "difficolta": 2,
+   "mov": 3,
+   "stile": "Carte e abilità trascritte a mano dalle schede del modulo TTS; gli effetti non ancora automatici sono scritti sulla carta.",
+   "ia": {
+    "aggressivita": 1.0,
+    "prudenza": 1.0,
+    "distanza": 1
+   },
+   "eroe": {
+    "nome": "Robert Muldoon",
+    "pv": 14,
+    "distanza": true
+   },
+   "gregari": [
+    {
+     "nome": "Operai InGen",
+     "pv": 1,
+     "n": 3,
+     "distanza": true
+    }
+   ],
+   "abilita": [
+    {
+     "nome": "Trappole",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "All'inizio del tuo turno puoi piazzare una trappola. Ogni volta che una delle tue trappole viene rimessa nella scatola, pesca una carta. Muldoon inizia con 8 trappole."
+    }
+   ],
+   "mazzo": [
+    {
+     "c": "unmatchedt_th_robert_muldoon_00",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_robert_muldoon_01",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_robert_muldoon_02",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_robert_muldoon_03",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_robert_muldoon_04",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_robert_muldoon_05",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_robert_muldoon_06",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_robert_muldoon_07",
+     "n": 4
+    },
+    {
+     "c": "unmatchedt_th_robert_muldoon_08",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_robert_muldoon_09",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_robert_muldoon_10",
+     "n": 3
+    }
+   ],
+   "da_completare": false,
+   "solo_valori": false,
+   "pv_verificato": true,
+   "scheda_eroe_th": true,
+   "ritratto_gregario": "pedine/ingen_worker_darius.dat"
+  },
+  "unmatchedt_shredder": {
+   "nome": "Shredder",
+   "motto": "",
+   "colore": "#5a3d7a",
+   "emblema": "scudo",
+   "difficolta": 2,
+   "mov": 3,
+   "stile": "Carte e abilità trascritte a mano dalle schede del modulo TTS; gli effetti non ancora automatici sono scritti sulla carta.",
+   "ia": {
+    "aggressivita": 1.0,
+    "prudenza": 1.0,
+    "distanza": 0
+   },
+   "eroe": {
+    "nome": "Shredder",
+    "pv": 15
+   },
+   "gregari": [
+    {
+     "nome": "Bebop e Rocksteady",
+     "pv": 7,
+     "n": 1
+    }
+   ],
+   "abilita": [
+    {
+     "nome": "Maestro del Clan",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "All'inizio del tuo turno, schiera un soldato del Clan del Piede su un percorso adiacente a un combattente alleato. Puoi attaccare i combattenti avversari adiacenti ai soldati del Piede. Se un avversario potenzia la sua manovra, può rimuovere tutti i soldati del Piede attraverso cui si muove il suo eroe."
+    }
+   ],
+   "mazzo": [
+    {
+     "c": "unmatchedt_th_shredder_00",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_shredder_01",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_shredder_02",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_shredder_03",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_shredder_04",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_shredder_05",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_shredder_06",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_shredder_07",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_shredder_08",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_shredder_09",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_shredder_10",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_shredder_11",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_shredder_12",
+     "n": 2
+    }
+   ],
+   "da_completare": false,
+   "solo_valori": false,
+   "pv_verificato": true,
+   "scheda_eroe_th": true,
+   "ritratto_gregario": "pedine/bebop_rocksteady.dat"
+  },
+  "unmatchedt_krang": {
+   "nome": "Krang",
+   "motto": "",
+   "colore": "#ef619e",
+   "emblema": "scudo",
+   "difficolta": 2,
+   "mov": 1,
+   "stile": "Carte e abilità trascritte a mano dalle schede del modulo TTS; gli effetti non ancora automatici sono scritti sulla carta.",
+   "ia": {
+    "aggressivita": 1.0,
+    "prudenza": 1.0,
+    "distanza": 0
+   },
+   "eroe": {
+    "nome": "Krang",
+    "pv": 16
+   },
+   "gregari": [],
+   "abilita": [
+    {
+     "nome": "DOOOOOM",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "Krang ha 3 macchine del giorno del giudizio. Inizia con una macchina attiva. Dopo che tiri il Dado della Distruzione Suprema, puoi disattivare una macchina attiva per ritirare il dado. Aggiungi +1 al tuo valore di movimento per ogni macchina attiva."
+    }
+   ],
+   "mazzo": [
+    {
+     "c": "unmatchedt_th_krang_00",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_krang_01",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_krang_02",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_krang_03",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_krang_04",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_krang_05",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_krang_06",
+     "n": 4
+    },
+    {
+     "c": "unmatchedt_th_krang_07",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_krang_08",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_krang_09",
+     "n": 3
+    }
+   ],
+   "da_completare": false,
+   "solo_valori": false,
+   "pv_verificato": true,
+   "scheda_eroe_th": true
+  },
+  "unmatchedt_yennefer_triss": {
+   "nome": "Yennefer",
+   "motto": "",
+   "colore": "#384a60",
+   "emblema": "scudo",
+   "difficolta": 2,
+   "mov": 2,
+   "stile": "Carte e abilità trascritte a mano dalle schede del modulo TTS; gli effetti non ancora automatici sono scritti sulla carta.",
+   "ia": {
+    "aggressivita": 1.0,
+    "prudenza": 1.0,
+    "distanza": 1
+   },
+   "eroe": {
+    "nome": "Yennefer",
+    "pv": 14,
+    "distanza": true
+   },
+   "gregari": [
+    {
+     "nome": "Triss",
+     "pv": 6,
+     "n": 1,
+     "distanza": true
+    }
+   ],
+   "abilita": [
+    {
+     "nome": "Maga di Vengerberg",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "All'inizio della partita scegli Yennefer o Triss come tuo eroe. IMMEDIATAMENTE: se Yennefer attacca, puoi POTENZIARE il suo attacco. (Questo effetto non può essere annullato.)"
+    }
+   ],
+   "mazzo": [
+    {
+     "c": "unmatchedt_th_yennefer_triss_00",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_yennefer_triss_01",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_yennefer_triss_02",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_yennefer_triss_03",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_yennefer_triss_04",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_yennefer_triss_05",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_yennefer_triss_06",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_yennefer_triss_07",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_yennefer_triss_08",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_th_yennefer_triss_09",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_th_yennefer_triss_10",
+     "n": 3
+    }
+   ],
+   "da_completare": false,
+   "solo_valori": false,
+   "pv_verificato": true,
+   "scheda_eroe_th": true
   }
  },
  "mappe": {
