@@ -552,5 +552,25 @@ func _init() -> void:
 	m._op(s, {"op": "azione", "n": 1, "una_volta": "rabbia"}, {"g": int(s["turno"]["g"])})
 	controlla("Raffaello: l'azione extra vale una volta sola per turno", int(s["turno"]["azioni"]) == az0 + 1)
 
+	# Donatello: invenzioni
+	s = partita(T + "donatello", T + "golden_bat", 32)
+	var inv = ""
+	for c in s["giocatori"][0]["mazzo"]:
+		if str(m.def_carta(s, c).get("invenzione", "")) == "att_piu1":
+			inv = c
+	s["giocatori"][0]["mazzo"].erase(inv)
+	m._in_scarti(s, 0, inv, {})
+	controlla("l'invenzione resta sotto la scheda", inv in s["giocatori"][0]["invenzioni"] and not inv in s["giocatori"][0]["scarti"])
+	controlla("invenzione: +1 agli attacchi", m._n_inv(s, 0, "att_piu1") == 1)
+	var ss = s["giocatori"][0]
+	ss["scarti"] = []
+	for c in ss["mazzo"].slice(0, 6):
+		ss["scarti"].append(c)
+	ss["mazzo"] = ss["mazzo"].slice(6)
+	var az1 = int(s["turno"]["azioni"])
+	m._op(s, {"op": "rimuovi_scarti", "tipi": ["attacco", "difesa", "versatile", "stratagemma"], "max": 4, "dà": "azioni"}, {"g": 0, "p": int(m._eroe(s, 0)["id"])})
+	controlla("rimuove al massimo 4 carte dagli scarti", ss["scarti"].size() == 2)
+	controlla("dà altrettante azioni", int(s["turno"]["azioni"]) == az1 + 4)
+
 	print("== prove delle abilità: %d fatte, %d fallite ==" % [fatte, fallite])
 	quit(1 if fallite > 0 else 0)

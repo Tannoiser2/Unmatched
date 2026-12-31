@@ -18185,7 +18185,15 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Muovi un combattente alleato fino a 5 spazi. Può attraversare i combattenti avversari. Poi infliggi 2 danni a un combattente avversario che ha attraversato.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "muovi",
+     "n": 5,
+     "a": "scelta_alleato",
+     "attraversa": true
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_th_donatello_00.dat"
   },
@@ -18196,9 +18204,20 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Rimuovi dal gioco fino a 4 carte stratagemma nella tua pila degli scarti. Guadagni altrettante azioni. INVENZIONE: quando giochi uno stratagemma, guadagni 1 azione.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "rimuovi_scarti",
+     "tipi": [
+      "stratagemma"
+     ],
+     "max": 4,
+     "dà": "azioni"
+    }
+   ],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_th_donatello_01.dat"
+   "immagine": "carte/unmatchedt_th_donatello_01.dat",
+   "invenzione": "strat_azione"
   },
   "unmatchedt_th_donatello_02": {
    "nome": "Rete di autodifesa",
@@ -18207,9 +18226,21 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "DOPO IL COMBATTIMENTO: rimuovi dal gioco fino a 4 carte difesa o versatili nella tua pila degli scarti. Donatello recupera altrettanta salute. INVENZIONE: aggiungi +1 al valore delle tue difese.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "rimuovi_scarti",
+     "tipi": [
+      "difesa",
+      "versatile"
+     ],
+     "max": 4,
+     "dà": "cura"
+    }
+   ],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_th_donatello_02.dat"
+   "immagine": "carte/unmatchedt_th_donatello_02.dat",
+   "invenzione": "dif_piu1"
   },
   "unmatchedt_th_donatello_03": {
    "nome": "Granata elettrica",
@@ -18218,9 +18249,21 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "DURANTE IL COMBATTIMENTO: rimuovi dal gioco fino a 4 carte attacco o versatili nella tua pila degli scarti. Aggiungi +1 al valore di questa carta per ogni carta rimossa. INVENZIONE: aggiungi +1 al valore dei tuoi attacchi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "rimuovi_scarti",
+     "tipi": [
+      "attacco",
+      "versatile"
+     ],
+     "max": 4,
+     "dà": "valore"
+    }
+   ],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_th_donatello_03.dat"
+   "immagine": "carte/unmatchedt_th_donatello_03.dat",
+   "invenzione": "att_piu1"
   },
   "unmatchedt_th_donatello_04": {
    "nome": "Il futuro del ninjutsu",
@@ -18229,7 +18272,18 @@
    "slancio": 1,
    "chi": "gregario",
    "testo": "Guarda la prima carta di un mazzo qualsiasi. Puoi metterla in fondo. Pesca 1 carta. Guadagni 1 azione.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 1
+    },
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_th_donatello_04.dat"
   },
@@ -18240,7 +18294,18 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Tu e ogni altro giocatore alleato potete riprendere in mano una carta attacco, versatile o difesa dalla vostra pila degli scarti. Pesca 1 carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "recupera",
+     "dove": "mano"
+    },
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_th_donatello_05.dat"
   },
@@ -18285,7 +18350,13 @@
    "slancio": 2,
    "chi": "gregario",
    "testo": "DURANTE IL COMBATTIMENTO: scarta la carta in fondo al tuo mazzo. Aggiungi il suo valore di SLANCIO al valore di questa carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "scarta_mazzo_valore",
+     "da": "fondo"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_th_donatello_08.dat"
   },
@@ -18296,7 +18367,15 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "DOPO IL COMBATTIMENTO: muovi un altro combattente nella zona di Donatello fino a 3 spazi. Può attraversare gli altri combattenti.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 3,
+     "a": "scelta_alleato",
+     "attraversa": true
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_th_donatello_09.dat"
   },
@@ -18307,7 +18386,12 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "IMMEDIATAMENTE: annulla tutti gli effetti DOPO IL COMBATTIMENTO sulla carta del tuo avversario.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla_dopo"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_th_donatello_10.dat"
   },
@@ -18351,7 +18435,15 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "DOPO IL COMBATTIMENTO: se hai vinto il combattimento, puoi mettere la tua pila degli scarti in fondo al tuo mazzo.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "scarti_in_fondo",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_th_donatello_13.dat"
   },
@@ -26892,7 +26984,8 @@
      "nome": "Inventivo",
      "quando": "passiva",
      "fai": [],
-     "testo": "Quando fai manovra puoi pescare 2 carte invece di 1. Se lo fai, metti una carta della tua mano in fondo al mazzo. Dopo aver giocato un'invenzione, infilala sotto questa carta."
+     "testo": "Quando fai manovra puoi pescare 2 carte invece di 1. Se lo fai, metti una carta della tua mano in fondo al mazzo. Dopo aver giocato un'invenzione, infilala sotto questa carta.",
+     "auto": "parziale"
     }
    ],
    "mazzo": [

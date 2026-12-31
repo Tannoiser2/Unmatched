@@ -90,5 +90,20 @@ for ab in C['unmatchedt_loki']['abilita']:
     ab['dispettoso'] = True
     ab['auto'] = 'si'
 
+# ---------------- Donatello ----------------
+dn = 'unmatchedt_th_donatello_%02d'
+carta(dn % 0, [{"quando": "gioco", "op": "muovi", "n": 5, "a": "scelta_alleato", "attraversa": True}])
+carta(dn % 1, [{"quando": "gioco", "op": "rimuovi_scarti", "tipi": ["stratagemma"], "max": 4, "dà": "azioni"}], invenzione="strat_azione")
+carta(dn % 2, [{"quando": "dopo", "op": "rimuovi_scarti", "tipi": ["difesa", "versatile"], "max": 4, "dà": "cura"}], invenzione="dif_piu1")
+carta(dn % 3, [{"quando": "durante", "op": "rimuovi_scarti", "tipi": ["attacco", "versatile"], "max": 4, "dà": "valore"}], invenzione="att_piu1")
+carta(dn % 4, [{"quando": "gioco", "op": "pesca", "n": 1}, {"quando": "gioco", "op": "azione", "n": 1}])
+carta(dn % 5, [{"quando": "gioco", "op": "recupera", "dove": "mano"}, {"quando": "gioco", "op": "pesca", "n": 1}])
+carta(dn % 8, [{"quando": "durante", "op": "scarta_mazzo_valore", "da": "fondo"}])
+carta(dn % 9, [{"quando": "dopo", "op": "muovi", "n": 3, "a": "scelta_alleato", "attraversa": True}])
+carta(dn % 10, [{"quando": "subito", "op": "annulla_dopo"}])
+carta(dn % 13, [{"quando": "dopo", "op": "scarti_in_fondo", "se": {"vinto": True}}])
+for ab in C['unmatchedt_donatello']['abilita']:
+    ab['auto'] = 'parziale'
+
 json.dump(d, open(P, 'w'), ensure_ascii=False, indent=1)
 print('ok')

@@ -116,8 +116,8 @@ func _controlla(m: Motore, s: Dictionary) -> String:
 	var viste = {}
 	var tot = 0
 	for g in s["giocatori"]:
-		for pila in ["mazzo", "mano", "scarti"]:
-			for c in g[pila]:
+		for pila in ["mazzo", "mano", "scarti", "verso", "calderone", "invenzioni", "rimosse"]:
+			for c in g.get(pila, []):
 				if viste.has(c):
 					return "carta doppia %s" % c
 				viste[c] = true

@@ -731,9 +731,17 @@ func _decidi(s: Dictionary, f: Dictionary, o: Dictionary) -> void:
 			_conta(s, "stratagemma")
 			var d = def_carta(s, o["c"])
 			_conta_carta(s, s["carte"][o["c"]])
-			_scarta(s, g, o["c"])
+			if str(d.get("invenzione", "")) != "":
+				s["giocatori"][g]["mano"].erase(o["c"])
+				_metti_invenzione(s, g, o["c"])
+			else:
+				_scarta(s, g, o["c"])
 			_nota(s, "%s gioca %s." % [s["pedine"][int(o["p"])]["nome"], d["nome"]], {"k": "carta", "c": s["carte"][o["c"]], "g": g})
 			_innesca(s, g, "dopo_stratagemma", {"p": int(o["p"])})
+			var ninv = _n_inv(s, g, "strat_azione")
+			if ninv > 0:
+				s["turno"]["azioni"] = int(s["turno"]["azioni"]) + ninv
+				_nota(s, "Invenzione: %d azione in più." % ninv)
 			_spingi_fx(s, _ops(d, "gioco"), {"g": g, "p": int(o["p"]), "avv": -1, "carta": o["c"]})
 		"abilita":
 			var g = int(s["turno"]["g"])
@@ -927,8 +935,8 @@ func _risolvi(s: Dictionary, f: Dictionary) -> void:
 	match passo:
 		0:
 			cb["svelato"] = true
-			cb["va"] = int(da.get("val", 0)) + int(s["giocatori"][int(s["pedine"][int(cb["att"])]["g"])].get("fatica", 0))
-			cb["vd"] = int(dd.get("val", 0))
+			cb["va"] = int(da.get("val", 0)) + int(s["giocatori"][ga].get("fatica", 0)) + _n_inv(s, ga, "att_piu1")
+			cb["vd"] = int(dd.get("val", 0)) + (_n_inv(s, gd, "dif_piu1") if not dd.is_empty() else 0)
 			_conta_carta(s, s["carte"][cb["ca"]])
 			if not dd.is_empty():
 				_conta_carta(s, s["carte"][cb["cd"]])
@@ -974,12 +982,14 @@ func _risolvi(s: Dictionary, f: Dictionary) -> void:
 				else:
 					_nota(s, "%s para il colpo." % dif["nome"], {"k": "parata", "p": int(dif["id"])})
 		3:
+			var dopo_a = [] if bool(cb.get("no_dopo_a", false)) else _ops(da, "dopo")
+			var dopo_d = [] if bool(cb.get("no_dopo_d", false)) else _ops(dd, "dopo")
 			if primo_dif:
-				_spingi_fx(s, _ops(da, "dopo"), ctxa, "a")
-				_spingi_fx(s, _ops(dd, "dopo"), ctxd, "d")
+				_spingi_fx(s, dopo_a, ctxa, "a")
+				_spingi_fx(s, dopo_d, ctxd, "d")
 			else:
-				_spingi_fx(s, _ops(dd, "dopo"), ctxd, "d")
-				_spingi_fx(s, _ops(da, "dopo"), ctxa, "a")
+				_spingi_fx(s, dopo_d, ctxd, "d")
+				_spingi_fx(s, dopo_a, ctxa, "a")
 		4:
 			_innesca(s, ga, "dopo_attacco", ctxa)
 			var vinti = s["turno"].get("vinti", {})
@@ -1069,7 +1079,26 @@ func _loki_di(s: Dictionary, g: int) -> int:
 	return -1
 
 
+func _metti_invenzione(s: Dictionary, g: int, cid: String) -> void:
+	var gg = s["giocatori"][g]
+	if not gg.has("invenzioni"):
+		gg["invenzioni"] = []
+	gg["invenzioni"].append(cid)
+	_nota(s, "%s infila %s sotto la scheda." % [gg["nome"], def_carta(s, cid)["nome"]])
+
+
+func _n_inv(s: Dictionary, g: int, tipo: String) -> int:
+	var n = 0
+	for c in s["giocatori"][g].get("invenzioni", []):
+		if str(def_carta(s, c).get("invenzione", "")) == tipo:
+			n += 1
+	return n
+
+
 func _in_scarti(s: Dictionary, g: int, cid: String, ctx: Dictionary) -> void:
+	if str(def_carta(s, cid).get("invenzione", "")) != "":
+		_metti_invenzione(s, g, cid)
+		return
 	if bool(def_carta(s, cid).get("tranello", false)):
 		var lk = _loki_di(s, g)
 		if lk >= 0 and lk != g:
@@ -1534,6 +1563,41 @@ func _op(s: Dictionary, op: Dictionary, ctx: Dictionary) -> void:
 				var cr2 = s["giocatori"][lkr]["scarti"].pop_back()
 				s["giocatori"][lkr]["mano"].append(cr2)
 				_nota(s, "%s rimette in mano %s." % [s["giocatori"][lkr]["nome"], def_carta(s, cr2)["nome"]])
+		"annulla_dopo":
+			var cbn = s["comb"]
+			if not cbn.is_empty():
+				cbn["no_dopo_d" if ctx.get("lato", "") == "a" else "no_dopo_a"] = true
+				_nota(s, "Gli effetti DOPO IL COMBATTIMENTO della carta avversaria sono annullati.")
+		"rimuovi_scarti":
+			var gr = s["giocatori"][g]
+			var tipi = op.get("tipi", [])
+			var tolti = 0
+			for c in gr["scarti"].duplicate():
+				if tolti >= int(op.get("max", 4)):
+					break
+				if str(def_carta(s, c).get("tipo", "")) in tipi:
+					gr["scarti"].erase(c)
+					if not gr.has("rimosse"):
+						gr["rimosse"] = []
+					gr["rimosse"].append(c)
+					tolti += 1
+			if tolti > 0:
+				_nota(s, "%s rimuove dal gioco %d carte." % [gr["nome"], tolti])
+			match str(op.get("dà", "")):
+				"azioni":
+					s["turno"]["azioni"] = int(s["turno"]["azioni"]) + tolti
+				"cura":
+					_op(s, {"op": "cura", "n": tolti, "a": "io"}, ctx)
+				"valore":
+					_op(s, {"op": "valore", "n": tolti}, ctx)
+		"scarti_in_fondo":
+			var gsf = s["giocatori"][g]
+			if not gsf["scarti"].is_empty():
+				var nuovo = gsf["scarti"].duplicate()
+				nuovo.append_array(gsf["mazzo"])
+				gsf["mazzo"] = nuovo
+				gsf["scarti"] = []
+				_nota(s, "%s mette gli scarti in fondo al mazzo." % gsf["nome"])
 		"scambia_valori":
 			var cbs = s["comb"]
 			if not cbs.is_empty():

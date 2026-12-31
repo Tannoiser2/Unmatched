@@ -192,4 +192,5 @@ Confronto con il modulo «Ru e EN»:
 - Pandora: Vaso con le 7 sciagure lette dal PDF (piume, Speranza, Sventura, Dolore, Fatica...), 3 piume = danno pari alle sciagure rivelate, rimescolo a fine turno; i Cacodemoni partono in riserva. Carte attive: Bellezza di Afrodite, Senno di poi, Guidata dal fato, Curiosità di Hera, Inganno di Zeus.
 - Loki: Tranelli con effetto diverso se giocati da Loki o da altri, passaggio nella mano avversaria, ripresa se scartati, Ragnarok, Subdolo, Laevateinn (sceglie in automatico il Tranello, altrimenti il potenziamento più alto), Disputa crudele, Dio dispettoso, Mutaforma, Scommessa di Sindri. NON ancora: In cerca di guai.
 - Prove: abilità 99/99, motore 59/59. IA contro IA a livello 2 (40 partite): Pandora vince poco contro Golden Bat (7,5%), da tenere d'occhio.
-- Ancora da fare: Donatello (invenzioni), mappe (porte, nastro di Santa's Workshop), Adventures.
+- Donatello: invenzioni sotto la scheda (+1 attacchi, +1 difese, azione per stratagemma), rimozione scarti, Cortocircuito, Pensare in anticipo; Furgone senza il danno e Il futuro del ninjutsu senza l occhiata sono parziali.
+- Ancora da fare: mappe (porte, nastro di Santa's Workshop), Adventures.
