@@ -355,5 +355,17 @@ func _init() -> void:
 	m._danno(s, int(m._eroe(s, 0)["id"]), 1, 1)
 	controlla("subendo danno diventa Dark Willow", str(s["giocatori"][0]["postura"]) == "dark_willow")
 
+	s = partita(T + "martian_invader", T + "golden_bat", 20)
+	controlla("Invasore: 4 segnalini invasione inattivi", int(s["giocatori"][0]["ris"].get("in_giallo", 0)) == 1 and int(s["giocatori"][0]["ris"].get("giallo", 1)) == 0)
+	var mi = m._eroe(s, 0)
+	s["attesa"] = {}
+	s["pila"] = []
+	m._op(s, {"op": "scegli_fx", "chiave": "ondata", "opzionale": false, "opzioni": [
+		{"nome": "g", "costo": {"risorsa": "in_giallo", "n": 1}, "fai": [{"op": "ris_imposta", "risorsa": "giallo", "n": 1}]}]}, {"g": 0, "p": int(mi["id"])})
+	m._avanza(s)
+	if not s["attesa"].is_empty():
+		m.applica(s, 0)
+	controlla("attivare il segnalino lo accende e lo toglie dagli inattivi", int(s["giocatori"][0]["ris"]["giallo"]) == 1 and int(s["giocatori"][0]["ris"]["in_giallo"]) == 0)
+
 	print("== prove delle abilità: %d fatte, %d fallite ==" % [fatte, fallite])
 	quit(1 if fallite > 0 else 0)

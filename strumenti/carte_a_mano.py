@@ -193,6 +193,38 @@ FX.update({
  "dracula_12": [Gi("cura", n=2, a="io")],
 })
 
+def AT(c): return {"ris_min": {"risorsa": c, "n": 1}}
+FX.update({
+ "martian_invader_01": [D("evoca", n=2, dove="zona", se=AT("giallo"))],
+ "martian_invader_02": [D("pesca", n=2), opz("dopo", "mi2", "Piazzare l'Invasore in qualsiasi spazio?", [{"nome": "Piazza", "fai": [{"op": "piazza", "a": "io", "dove": "ovunque"}]}]) | {"se": AT("blu")}],
+ "martian_invader_03": [D("cura", n=2, a="io", se=AT("blu"))],
+ "martian_invader_04": [Su("annulla", se=AT("blu"))],
+ "martian_invader_05": [D("muovi", n=5, a="io")],
+ "martian_invader_06": [opz("gioco", "mi6", "Scegli un effetto.", [{"nome": "2 danni a un nemico nella zona", "fai": [{"op": "danno", "n": 2, "a": "scelta_nemico_zona"}]},
+                                                               {"nome": "1 danno a ogni nemico nella zona", "fai": [{"op": "danno", "n": 1, "a": "nemici_zona"}]}], False)],
+ "martian_invader_07": [Du("da_boost", fonte="mano_avv_caso", effetto="valore", se=AT("verde"))],
+ "martian_invader_09": [Gi("pesca", n=1)],
+ "martian_invader_10": [D("pesca", n=1)],
+ "martian_invader_11": [D("guarda_mano", se=dict(AT("verde"), vinto=True))],
+ "black_widow_06": [Du("annulla")],
+ "wyatt_earp_04": [D("pesca", n=1)],
+ "wyatt_earp_11": [Gi("pesca", n=2)],
+ "muhammad_ali_00": [D("azione", n=2, se={"mosso_turno": True})],
+ "muhammad_ali_04": [Du("imposta", n=5, se={"mosso_turno": True})],
+ "muhammad_ali_11": [Gi("cura", n=1, a="io"), Gi("pesca", n=2), Gi("scarta", n=1, chi="avv", modo="caso", se={"vinto_turno": True})],
+ "dr_jekyll_mr_hyde_03": [D("pesca", n=1, per="danno")],
+ "dr_jekyll_mr_hyde_05": [D("cura", n=2, a="io", se={"vinto": True})],
+ "dr_jekyll_mr_hyde_06": [D("muovi", n=2, a="io"), D("postura", nome="hyde")],
+ "dr_jekyll_mr_hyde_04": [D("postura", nome="jekyll")],
+ "dr_jekyll_mr_hyde_12": [Gi("cura", n=2, a="io"), Gi("pesca", n=1)],
+ "willow_06": [D("recupera", modo="caso", se={"vinto": True})],
+ "willow_11": [Gi("pesca", n=2)],
+ "sherlock_holmes_04": [D("danno", n=2, a="avv", se={"adiacente": True})],
+ "sherlock_holmes_07": [D("pesca", n=1, chi="avv", se={"vinto": True}), D("pesca", n=2, se={"combattimento_perso": True})],
+ "sherlock_holmes_10": [Gi("scarta", n=1, chi="avv", modo="scelta")],
+ "sherlock_holmes_12": [Gi("cura", n=1, a="io"), Gi("pesca", n=1)],
+})
+
 if __name__ == "__main__":
     path = next((a for a in sys.argv[1:] if not a.startswith("--")), "contenuti/unmatchedtts/espansione.json")
     d = json.load(open(path, encoding="utf-8"))

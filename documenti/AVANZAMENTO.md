@@ -129,3 +129,8 @@ Restano parziali: Beowulf (la sua carta 02 non è «non annullabile», 03 e 11 n
 - Yennenga: lo scudo di frecce apre una scelta quando subisce danno (nessuno o 1..N agli Arcieri). Willow (parziale): diventa Dark Willow quando lei o Tara subiscono danno, torna Willow a fine turno se adiacente a Tara; gli effetti delle carte Dark Willow non sono distinti.
 - Lasciati a testo: Ciri (carte Caos non marcate), Elektra (salute dopo la resurrezione non nota), Martian Invader, Pandora, Geralt, Jill Trent, Little Red (simboli del cestino), Loki, Daredevil, Spider-Man, Re Artù.
 - Carte scritte a mano anche per Geralt (00, 02, 06, 07, 09, 11) e Pandora (00, 01, 03, 04, 05, 09, 10): applicate solo le parti che il motore sa fare (non le parti su Tranelli, Sciagure rivelate, Equipaggiamento, ignora valore). Nuove condizioni `val_avv_is`, `avv_pv_min`. Carte automatiche: 879 su 1844.
+
+## Notte del 31 dicembre: più effetti di carte
+- Effetti scritti a mano (`strumenti/carte_a_mano.py`, ora 163 carte) per Chupacabra, Yennenga, Sun Wukong, Uomo Invisibile, Barbanera, Loki, Oda Nobunaga, She-Hulk, Dr Strange, Annie, Ciri, Eredin, Winter Soldier, Ms Marvel, Genio, T-Rex, Bloody Mary, Achille, Little Red, Dracula, Martian Invader, Black Widow, Wyatt Earp, Muhammad Ali, Jekyll/Hyde, Willow e Sherlock. Solo le parti che il motore sa fare; il resto resta a testo.
+- Martian Invader: 4 segnalini invasione (giallo, verde, blu, arancio) come risorse; dopo un attacco con 2+ danni evoca 2 Alieni e ne attiva uno; le carte con icona colore valgono solo se attivo.
+- Nuove condizioni: `avv_accerchiato` (avversario circondato da 2+ tuoi combattenti), `val_avv_is`, `avv_pv_min`, `segn_rango`.

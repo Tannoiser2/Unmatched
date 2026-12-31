@@ -4066,13 +4066,21 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "DOPO IL COMBATTIMENTO: Pesca un numero di carte pari ai danni che hai subito.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1,
+     "per": "danno"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_jekill_03.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_144.dat"
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_jekill_04": {
    "nome": "La pazzia si attenua",
@@ -4081,13 +4089,20 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "DOPO IL COMBATTIMENTO: Trasformati nel Dr. Jekyll.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "postura",
+     "nome": "jekyll"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_jekill_04.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_144.dat"
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_jekill_05": {
    "nome": "Medicazione frettolosa",
@@ -4096,13 +4111,24 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "DOPO IL COMBATTIMENTO: Se hai vinto il combattimento, recupera 2 punti salute.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "cura",
+     "n": 2,
+     "a": "io",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_jekill_05.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_144.dat"
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_jekill_06": {
    "nome": "Soccombere all'istinto",
@@ -4111,13 +4137,26 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "DOPO IL COMBATTIMENTO: Muovi fino a 2 spazi. Trasformati in Mr. Hyde.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "io"
+    },
+    {
+     "quando": "dopo",
+     "op": "postura",
+     "nome": "hyde"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_jekill_06.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_144.dat"
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_jekill_07": {
    "nome": "Finta",
@@ -4207,13 +4246,26 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Recupera 2 punti salute. Pesca fino a 3 carte. Aggiungine una alla tua mano e metti le altre in fondo al mazzo, nell’ordine che preferisci.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "cura",
+     "n": 2,
+     "a": "io"
+    },
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_jekill_12.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_144.dat"
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_loki_00": {
    "nome": "Tranello: Esca di Svaðilfari",
@@ -4709,13 +4761,24 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "DOPO IL COMBATTIMENTO: Se Holmes è adiacente al combattente avversario, infliggi 2 danni a quel combattente. SHERLOCK HOLMES xg",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 2,
+     "a": "avv",
+     "se": {
+      "adiacente": true
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_sherlock_holmes_04.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_180.dat"
+   "dorso": "dorsi/mazzo_180.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_sherlock_holmes_05": {
    "nome": "Un punto fermo in un'epoca che cambia",
@@ -4760,13 +4823,32 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "DOPO IL COMBATTIMENTO: Se hai vinto il combattimento, il tuo avversario pesca 1 carta. Se hai perso il combattimento, tu peschi 2 carte.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1,
+     "chi": "avv",
+     "se": {
+      "vinto": true
+     }
+    },
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 2,
+     "se": {
+      "combattimento_perso": true
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_sherlock_holmes_07.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_180.dat"
+   "dorso": "dorsi/mazzo_180.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_sherlock_holmes_08": {
    "nome": "Metodo di studio",
@@ -4805,13 +4887,22 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Scegli un avversario. Guarda la sua mano e scegli una carta da scartare.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "scarta",
+     "n": 1,
+     "chi": "avv",
+     "modo": "scelta"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_sherlock_holmes_10.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_180.dat"
+   "dorso": "dorsi/mazzo_180.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_sherlock_holmes_11": {
    "nome": "Maestro di travestimenti",
@@ -4835,13 +4926,26 @@
    "slancio": 2,
    "chi": "gregario",
    "testo": "Posiziona Dr. Watson in uno spazio adiacente a Holmes. Holmes rocupora 1 salute. Pesca 1 carta. SHERLOCK HOLMES Ta",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "cura",
+     "n": 1,
+     "a": "io"
+    },
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_sherlock_holmes_12.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_180.dat"
+   "dorso": "dorsi/mazzo_180.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_sun_wukong_00": {
    "nome": "Colpi infiniti",
@@ -7609,15 +7713,21 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Durante il combattimento: cancella tutti gli effetti DOPO IL COMBATTIMENTO sulla carta del tuo avversario.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "annulla"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_black_widow_06",
    "testo_en": "During combat: Cancel all AFTER COMBAT effects on your opponent's card.",
-   "nome_en": "Caught in a Web"
+   "nome_en": "Caught in a Web",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_black_widow_07": {
    "nome": "Il bacio della Vedova",
@@ -14522,15 +14632,25 @@
    "slancio": 2,
    "chi": "gregario",
    "testo": "Dopo il combattimento: se hai vinto il combattimento, scegli una carta dai tuoi scarti e aggiungila alla tua mano.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "recupera",
+     "modo": "caso",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_willow_06",
    "testo_en": "After combat: If you won the combat, choose a card in your discard pile and add it to your hand.",
-   "nome_en": "Knowledge of the Craft"
+   "nome_en": "Knowledge of the Craft",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_willow_07": {
    "nome": "Revoca",
@@ -14628,15 +14748,22 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Pesca 2 carte. (OSCURA) scarta le prime 2 carte del tuo mazzo. Infliggi 3 danni a un gregario nella tua zona (anche se è tuo).",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 2
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_willow_11",
    "testo_en": "Draw 2 cards. (DARK) Discard the top 2 cards of your deck. Deal 3 damage to a sidekick in your zone (even if it's your own).",
-   "nome_en": "Love and Loss"
+   "nome_en": "Love and Loss",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_willow_12": {
    "nome": "Resuscita",
@@ -15680,15 +15807,29 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "[GIALLO] Dopo il combattimento: evoca 2 Alieni in uno spazio della zona dell'Invasore Marziano.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "evoca",
+     "n": 2,
+     "dove": "zona",
+     "se": {
+      "ris_min": {
+       "risorsa": "giallo",
+       "n": 1
+      }
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_martian_invader_01",
    "testo_en": "[GIALLO] After combat: Summon 2 Aliens in a space in the Martian Invader's zone.",
-   "nome_en": "They're Coming for You"
+   "nome_en": "They're Coming for You",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_martian_invader_02": {
    "nome": "Dispositivo di occultamento",
@@ -15697,15 +15838,47 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Dopo il combattimento: pesca 2 carte. [BLU] Poi puoi piazzare l'Invasore Marziano in qualsiasi spazio.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 2
+    },
+    {
+     "quando": "dopo",
+     "op": "scegli_fx",
+     "chiave": "mi2",
+     "msg": "Piazzare l'Invasore in qualsiasi spazio?",
+     "opzionale": true,
+     "opzioni": [
+      {
+       "nome": "Piazza",
+       "fai": [
+        {
+         "op": "piazza",
+         "a": "io",
+         "dove": "ovunque"
+        }
+       ]
+      }
+     ],
+     "se": {
+      "ris_min": {
+       "risorsa": "blu",
+       "n": 1
+      }
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_martian_invader_02",
    "testo_en": "After combat: Draw 2 cards. [BLU] Then, you may place the Martian Invader in any space.",
-   "nome_en": "Cloaking Device"
+   "nome_en": "Cloaking Device",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_martian_invader_03": {
    "nome": "Campo di forza rigenerante",
@@ -15714,15 +15887,29 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "[BLU] Dopo il combattimento: l'Invasore Marziano recupera 2 salute.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "cura",
+     "n": 2,
+     "a": "io",
+     "se": {
+      "ris_min": {
+       "risorsa": "blu",
+       "n": 1
+      }
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_martian_invader_03",
    "testo_en": "[BLU] After combat: The Martian Invader recovers 2 health.",
-   "nome_en": "Regenerative Forcefield"
+   "nome_en": "Regenerative Forcefield",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_martian_invader_04": {
    "nome": "Raggio congelante",
@@ -15731,15 +15918,27 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "[BLU] Immediatamente: annulla tutti gli effetti sulla carta dell'avversario. [GIALLO] Durante il combattimento: se ci sono 3 o più Alieni adiacenti al combattente avversario, il valore di questa carta è 5.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla",
+     "se": {
+      "ris_min": {
+       "risorsa": "blu",
+       "n": 1
+      }
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_martian_invader_04",
    "testo_en": "[BLU] Immediately: Cancel all effects on your opponent's card. [GIALLO] During combat: If there are 3 or more Aliens adjacent to the opposing fighter, this card's value is 5 instead.",
-   "nome_en": "Freeze Ray"
+   "nome_en": "Freeze Ray",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_martian_invader_05": {
    "nome": "Luci nel cielo",
@@ -15748,15 +15947,23 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Dopo il combattimento: muovi l'Invasore Marziano fino a 5 spazi. Può attraversare i combattenti avversari. [ARANCIO] Poi infliggi 1 danno a ogni combattente avversario attraversato.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 5,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_martian_invader_05",
    "testo_en": "After combat: Move the Martian Invader up to 5 spaces. You may move it through opposing fighters. [ARANCIO] Then, deal 1 damage to each opposing fighter it moved through.",
-   "nome_en": "Lights in the Sky"
+   "nome_en": "Lights in the Sky",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_martian_invader_06": {
    "nome": "Esplosione di calore",
@@ -15765,15 +15972,46 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Scegli un effetto: infliggi 2 danni a un combattente avversario nella zona dell'Invasore Marziano; infliggi 1 danno a ogni combattente avversario nella zona dell'Invasore Marziano.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "scegli_fx",
+     "chiave": "mi6",
+     "msg": "Scegli un effetto.",
+     "opzionale": false,
+     "opzioni": [
+      {
+       "nome": "2 danni a un nemico nella zona",
+       "fai": [
+        {
+         "op": "danno",
+         "n": 2,
+         "a": "scelta_nemico_zona"
+        }
+       ]
+      },
+      {
+       "nome": "1 danno a ogni nemico nella zona",
+       "fai": [
+        {
+         "op": "danno",
+         "n": 1,
+         "a": "nemici_zona"
+        }
+       ]
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_martian_invader_06",
    "testo_en": "Choose one effect: deal 2 damage to an opposing fighter in the Martian Invader's zone; deal 1 damage to each opposing fighter in the Martian Invader's zone.",
-   "nome_en": "Heat Blast"
+   "nome_en": "Heat Blast",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_martian_invader_07": {
    "nome": "Esperimenti indicibili",
@@ -15782,15 +16020,29 @@
    "slancio": 3,
    "chi": "gregario",
    "testo": "Durante il combattimento: l'avversario scarta 1 carta a caso. [VERDE] Aggiungi il valore SLANCIO di quella carta al valore di questa carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "da_boost",
+     "fonte": "mano_avv_caso",
+     "effetto": "valore",
+     "se": {
+      "ris_min": {
+       "risorsa": "verde",
+       "n": 1
+      }
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_martian_invader_07",
    "testo_en": "During combat: Your opponent discards 1 random card. [VERDE] Add that card's BOOST value to this card's value.",
-   "nome_en": "Unspeakable Experimentation"
+   "nome_en": "Unspeakable Experimentation",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_martian_invader_08": {
    "nome": "Vantaggio telepatico",
@@ -15816,15 +16068,22 @@
    "slancio": 4,
    "chi": "gregario",
    "testo": "Scegli uno dei tuoi Alieni. Evoca 2 Alieni nello spazio di quell'Alieno. Pesca 1 carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_martian_invader_09",
    "testo_en": "Choose one of your Aliens. Summon 2 Aliens in that Alien's space. Draw 1 card.",
-   "nome_en": "Markings in the Fields"
+   "nome_en": "Markings in the Fields",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_martian_invader_10": {
    "nome": "Avanguardia marziana",
@@ -15833,15 +16092,22 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "[GIALLO] Durante il combattimento: aggiungi +1 al valore di questa carta per ogni Alieno adiacente al combattente avversario. Dopo il combattimento: pesca 1 carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_martian_invader_10",
    "testo_en": "[GIALLO] During combat: Add +1 to this card's value for each Alien adjacent to the opposing fighter. After combat: Draw 1 card.",
-   "nome_en": "Martian Vanguard"
+   "nome_en": "Martian Vanguard",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_martian_invader_11": {
    "nome": "Raggio di annullamento",
@@ -15850,15 +16116,28 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "[ARANCIO] Durante il combattimento: puoi cambiare il valore della carta dell'avversario nel suo valore SLANCIO. [VERDE] Dopo il combattimento: se hai vinto il combattimento, guarda la mano dell'avversario.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "guarda_mano",
+     "se": {
+      "ris_min": {
+       "risorsa": "verde",
+       "n": 1
+      },
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_martian_invader_11",
    "testo_en": "[ARANCIO] During combat: You may change the value of the opponent's card to its BOOST value. [VERDE] After combat: If you won the combat, look at your opponent's hand.",
-   "nome_en": "Nullification Beam"
+   "nome_en": "Nullification Beam",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_mothman_00": {
    "nome": "Volto della sciagura imminente",
@@ -16168,15 +16447,25 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Dopo il combattimento: se in questo turno hai inflitto 6 o più danni da combattimento, guadagna 2 azioni.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "azione",
+     "n": 2,
+     "se": {
+      "mosso_turno": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_muhammad_ali_00",
    "testo_en": "After combat: If you dealt 6 or more combat damage this turn, gain 2 actions.",
-   "nome_en": "The Greatest"
+   "nome_en": "The Greatest",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_muhammad_ali_01": {
    "nome": "Più forte della tecnica",
@@ -16258,15 +16547,25 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Durante il combattimento: se il tuo combattente ha iniziato questo turno in uno spazio diverso, il valore di questa carta diventa 5.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 5,
+     "se": {
+      "mosso_turno": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_muhammad_ali_04",
    "testo_en": "During combat: If your fighter started this turn in a different space, this card's value becomes 5.",
-   "nome_en": "Momentous Shift"
+   "nome_en": "Momentous Shift",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_muhammad_ali_05": {
    "nome": "Colpisci e muoviti",
@@ -16409,15 +16708,38 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Ali recupera 1 salute. Pesca 2 carte. Se in questo turno hai vinto un combattimento, ogni avversario scarta 1 carta a caso.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "cura",
+     "n": 1,
+     "a": "io"
+    },
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 2
+    },
+    {
+     "quando": "gioco",
+     "op": "scarta",
+     "n": 1,
+     "chi": "avv",
+     "modo": "caso",
+     "se": {
+      "vinto_turno": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_muhammad_ali_11",
    "testo_en": "Ali recovers 1 health. Draw 2 cards. If you won a combat this turn, each opponent discards 1 random card.",
-   "nome_en": "Louisville Lip"
+   "nome_en": "Louisville Lip",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_muhammad_ali_12": {
    "nome": "Al suono del gong",
@@ -16538,15 +16860,22 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Dopo il combattimento: se hai giocato questa carta per difendere, pesca 1 carta. Se l'hai giocata per attaccare, l'avversario scarta 1 carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_wyatt_earp_04",
    "testo_en": "After combat: If you played this card to defend, draw 1 card. If you played this card to attack, your opponent discards 1 card.",
-   "nome_en": "A Marshal and an Outlaw"
+   "nome_en": "A Marshal and an Outlaw",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_wyatt_earp_05": {
    "nome": "Sparatoria all'O.K. Corral",
@@ -16687,15 +17016,22 @@
    "slancio": 3,
    "chi": "gregario",
    "testo": "Pesca finché non hai 4 carte in mano. Guadagna 1 azione gratuita per attaccare.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 2
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_wyatt_earp_11",
    "testo_en": "Draw until you have 4 cards in your hand. Gain 1 free action to attack.",
-   "nome_en": "In Vino Veritas"
+   "nome_en": "In Vino Veritas",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_oda_nobunaga_00": {
    "nome": "Re Demone del Sesto Cielo",
@@ -20558,8 +20894,8 @@
      "quando": "passiva",
      "fai": [],
      "testo": "Quando Yennenga deve subire danni, puoi assegnare invece un qualsiasi numero di quei danni a uno o più Arcieri nella sua zona (non più danni della sua salute attuale).",
-     "scudo_gregari": true,
-     "auto": "completa"
+     "auto": "completa",
+     "scudo_gregari": true
     }
    ],
    "mazzo": [
@@ -20953,13 +21289,13 @@
       }
      ],
      "testo": "Quando Willow o Tara subiscono danno, Willow diventa Dark Willow. Alla fine del tuo turno, se Dark Willow è adiacente a Tara, torna Willow.",
+     "auto": "parziale",
      "postura_su_danno": "dark_willow",
      "se": {
       "io_tipo": "eroe",
       "postura": "dark_willow",
       "alleato_adiacente": true
-     },
-     "auto": "parziale"
+     }
     }
    ],
    "mazzo": [
@@ -22593,9 +22929,94 @@
     },
     {
      "nome": "Ondate d'invasione",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Cominci con tutti e 4 i segnalini invasione inattivi (coperti). Quando lanci un'ondata, evoca 2 Alieni in uno spazio della zona dell'Invasore, poi scegli un segnalino coperto e attivalo (giralo). Finché un segnalino è attivo, risolvi gli effetti sulle tue carte con l'icona corrispondente; se è inattivo, ignorali. I segnalini attivati restano attivi per tutta la partita. Icone: [GIALLO] convocazione, [VERDE] atomo, [BLU] quadrato, [ARANCIO] clessidra."
+     "quando": "dopo_attacco",
+     "fai": [
+      {
+       "op": "evoca",
+       "n": 2,
+       "dove": "zona"
+      },
+      {
+       "op": "scegli_fx",
+       "chiave": "ondata",
+       "msg": "Quale segnalino invasione attivare?",
+       "opzionale": false,
+       "opzioni": [
+        {
+         "nome": "Attiva il segnalino Giallo",
+         "costo": {
+          "risorsa": "in_giallo",
+          "n": 1
+         },
+         "fai": [
+          {
+           "op": "ris_imposta",
+           "risorsa": "giallo",
+           "n": 1
+          }
+         ]
+        },
+        {
+         "nome": "Attiva il segnalino Verde",
+         "costo": {
+          "risorsa": "in_verde",
+          "n": 1
+         },
+         "fai": [
+          {
+           "op": "ris_imposta",
+           "risorsa": "verde",
+           "n": 1
+          }
+         ]
+        },
+        {
+         "nome": "Attiva il segnalino Blu",
+         "costo": {
+          "risorsa": "in_blu",
+          "n": 1
+         },
+         "fai": [
+          {
+           "op": "ris_imposta",
+           "risorsa": "blu",
+           "n": 1
+          }
+         ]
+        },
+        {
+         "nome": "Attiva il segnalino Arancio",
+         "costo": {
+          "risorsa": "in_arancio",
+          "n": 1
+         },
+         "fai": [
+          {
+           "op": "ris_imposta",
+           "risorsa": "arancio",
+           "n": 1
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "testo": "Cominci con tutti e 4 i segnalini invasione inattivi (coperti). Quando lanci un'ondata, evoca 2 Alieni in uno spazio della zona dell'Invasore, poi scegli un segnalino coperto e attivalo (giralo). Finché un segnalino è attivo, risolvi gli effetti sulle tue carte con l'icona corrispondente; se è inattivo, ignorali. I segnalini attivati restano attivi per tutta la partita. Icone: [GIALLO] convocazione, [VERDE] atomo, [BLU] quadrato, [ARANCIO] clessidra.",
+     "se": {
+      "io_tipo": "eroe",
+      "danno_min": 2
+     },
+     "ris_inizio": {
+      "in_giallo": 1,
+      "in_verde": 1,
+      "in_blu": 1,
+      "in_arancio": 1,
+      "giallo": 0,
+      "verde": 0,
+      "blu": 0,
+      "arancio": 0
+     },
+     "auto": "parziale"
     }
    ],
    "mazzo": [

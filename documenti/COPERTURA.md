@@ -2,7 +2,7 @@
 
 Generato da `strumenti/copertura.py`. «Carte»: carte del mazzo con un testo, di cui il motore applica gli effetti da solo (le altre contano solo i valori). «Abilità»: automatica, parziale (una parte resta solo testo) o solo testo.
 
-Totali: abilità automatiche 32, parziali 16, solo testo 15. Carte con testo applicato in automatico: 1090 su 1844 (copie nei mazzi).
+Totali: abilità automatiche 32, parziali 17, solo testo 14. Carte con testo applicato in automatico: 1155 su 1844 (copie nei mazzi).
 
 | Combattente | Set | Carte | Abilità |
 |---|---|---|---|
@@ -14,7 +14,7 @@ Totali: abilità automatiche 32, parziali 16, solo testo 15. Carte con testo app
 | Beowulf | TTS | 19 su 30 | Furia: parziale |
 | Bigfoot | TTS | 19 su 27 | Solitario: completa |
 | Black Panther | TTS | 15 su 30 | Tuta di vibranio: parziale |
-| Black Widow | TTS | 13 su 31 | Missione pronta: completa |
+| Black Widow | TTS | 16 su 31 | Missione pronta: completa |
 | Bloody Mary | TTS | 9 su 30 | Specchio: completa |
 | Bruce Lee | TTS | 30 su 30 | nessuna registrata |
 | Brunilde la Fabbra | base | 24 su 30 | Forgiata nel fuoco: completa |
@@ -42,8 +42,8 @@ Totali: abilità automatiche 32, parziali 16, solo testo 15. Carte con testo app
 | Harry Houdini | TTS | 0 su 30 | Grande fuga: parziale |
 | Il Genio | TTS | 22 su 30 | Potere infinito: completa |
 | Il Monaco Senzanome | base | 30 su 30 | Mente quieta: completa |
-| Invasore Marziano | TTS | 0 su 30 | Terrore dall'alto: testo; Ondate d'invasione: testo |
-| Jekyll & Hyde | TTS | 5 su 30 | La doppia natura: parziale |
+| Invasore Marziano | TTS | 26 su 30 | Terrore dall'alto: testo; Ondate d'invasione: parziale |
+| Jekyll & Hyde | TTS | 16 su 30 | La doppia natura: parziale |
 | L'Uomo Invisibile | TTS | 13 su 30 | Nebbia: completa |
 | Leonardo | TTS | 0 su 0 | nessuna registrata |
 | Loki | TTS | 8 su 30 | Dispettoso: testo |
@@ -52,7 +52,7 @@ Totali: abilità automatiche 32, parziali 16, solo testo 15. Carte con testo app
 | Moon Knight | TTS | 13 su 30 | Identità: parziale |
 | Mothman | TTS | 18 su 27 | L'araldo della sciagura: parziale |
 | Ms. Marvel | TTS | 18 su 30 | Elastica: completa |
-| Muhammad Ali | TTS | 9 su 31 | Un bellissimo montante: completa |
+| Muhammad Ali | TTS | 16 su 31 | Un bellissimo montante: completa |
 | Nikola Tesla | TTS | 25 su 30 | Sovraccarico elettrico: parziale |
 | Oda Nobunaga | TTS | 28 su 31 | Maestro stratega: completa |
 | Pandora | TTS | 19 su 30 | Vaso di Pandora: testo |
@@ -61,7 +61,7 @@ Totali: abilità automatiche 32, parziali 16, solo testo 15. Carte con testo app
 | Re Artù | TTS | 18 su 29 | Scatto del re: testo |
 | Robin Hood | TTS | 13 su 27 | Tiro e fuga: completa |
 | She-Hulk | TTS | 17 su 30 | Lancia qualcosa: completa |
-| Sherlock Holmes | TTS | 5 su 28 | Mente imbattibile: parziale |
+| Sherlock Holmes | TTS | 14 su 28 | Mente imbattibile: parziale |
 | Sinbad | TTS | 30 su 30 | Viaggi: testo |
 | Spider-Man | TTS | 30 su 30 | Senso di ragno: testo |
 | Spike | TTS | 24 su 30 | Ombre: completa |
@@ -71,7 +71,7 @@ Totali: abilità automatiche 32, parziali 16, solo testo 15. Carte con testo app
 | The Wayward Sisters | TTS | 0 su 0 | nessuna registrata |
 | Tomoe Gozen | TTS | 0 su 0 | nessuna registrata |
 | William Shakespeare | TTS | 0 su 0 | nessuna registrata |
-| Willow | TTS | 10 su 30 | Dark Willow: parziale |
+| Willow | TTS | 14 su 30 | Dark Willow: parziale |
 | Winter Soldier | TTS | 9 su 30 | Lavaggio del cervello: completa |
-| Wyatt Earp | TTS | 10 su 27 | Resa dei conti: completa |
+| Wyatt Earp | TTS | 15 su 27 | Resa dei conti: completa |
 | Yennenga | TTS | 12 su 30 | Scudo di frecce: completa |
