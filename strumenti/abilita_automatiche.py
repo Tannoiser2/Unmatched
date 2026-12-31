@@ -94,6 +94,10 @@ A = {
           {"nome": "Attiva il segnalino Verde", "costo": {"risorsa": "in_verde", "n": 1}, "fai": [{"op": "ris_imposta", "risorsa": "verde", "n": 1}]},
           {"nome": "Attiva il segnalino Blu", "costo": {"risorsa": "in_blu", "n": 1}, "fai": [{"op": "ris_imposta", "risorsa": "blu", "n": 1}]},
           {"nome": "Attiva il segnalino Arancio", "costo": {"risorsa": "in_arancio", "n": 1}, "fai": [{"op": "ris_imposta", "risorsa": "arancio", "n": 1}]}]}]})},
+    "sinbad": {"Viaggi": ("completa", {"quando": "passiva", "mov_per_carte": {"dove": "scarti", "gruppo": "VOYAGE"}, "fai": []})},
+    "loki": {"Dispettoso": ("parziale", {"quando": "passiva", "mov_per_carte": {"dove": "mani_avv", "nome_inizia": "Tranello"}, "fai": []})},
+    "geralt_of_rivia": {"Sempre preparato": ("completa", {"quando": "passiva", "fai": []})},
+    "king_arthur": {"Scatto del re": ("parziale", {"quando": "attacca", "se": EROE, "fai": [{"op": "potenzia_attacco"}]})},
     "raptors": {"Branco": ("completa", {"quando": "attacca", "fai": [{"op": "valore", "n": 1, "per": "alleati_adiacenti"}]})},
     "sherlock_holmes": {"Mente imbattibile": ("parziale", {"quando": "passiva", "immune_annulla": True, "fai": []})},
     "wyatt_earp": {"Resa dei conti": ("completa", {"quando": "dopo_attacco", "se": {"vinto": True},
@@ -122,7 +126,7 @@ for k, c in d["combattenti"].items():
         if ab["nome"] not in A[key]:
             continue
         auto, campi = A[key][ab["nome"]]
-        for x in ("se", "riduci_danno", "immune_annulla", "extra", "portata", "postura", "attraversa", "ris_inizio", "ris_su_danno", "segn_inizio", "salto_segnalini", "mano_inizio_carta", "scudo_gregari", "postura_su_danno"):
+        for x in ("se", "riduci_danno", "immune_annulla", "extra", "portata", "postura", "attraversa", "ris_inizio", "ris_su_danno", "segn_inizio", "salto_segnalini", "mano_inizio_carta", "scudo_gregari", "postura_su_danno", "mov_per_carte"):
             ab.pop(x, None)
         ab.update(campi)
         ab["auto"] = auto

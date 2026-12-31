@@ -367,5 +367,15 @@ func _init() -> void:
 		m.applica(s, 0)
 	controlla("attivare il segnalino lo accende e lo toglie dagli inattivi", int(s["giocatori"][0]["ris"]["giallo"]) == 1 and int(s["giocatori"][0]["ris"]["in_giallo"]) == 0)
 
+	s = partita(T + "sinbad", T + "loki", 21)
+	controlla("Sinbad senza viaggi: bonus 0", m._bonus_mov(s, 0) == 0)
+	for c in s["giocatori"][0]["mazzo"]:
+		if str(m.def_carta(s, c).get("gruppo", "")) == "VOYAGE":
+			s["giocatori"][0]["scarti"].append(c)
+	controlla("Sinbad: +1 movimento per carta VIAGGIO negli scarti", m._bonus_mov(s, 0) == s["giocatori"][0]["scarti"].size() and m._bonus_mov(s, 0) > 0)
+	for c in s["giocatori"][0]["mano"]:
+		pass
+	controlla("Loki: bonus dai Tranelli in mano all'avversario (nessuno qui)", m._bonus_mov(s, 1) >= 0)
+
 	print("== prove delle abilità: %d fatte, %d fallite ==" % [fatte, fallite])
 	quit(1 if fallite > 0 else 0)

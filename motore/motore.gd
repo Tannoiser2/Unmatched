@@ -628,7 +628,7 @@ func _decidi(s: Dictionary, f: Dictionary, o: Dictionary) -> void:
 			s["turno"]["manovre"] = int(s["turno"].get("manovre", 0)) + 1
 			_nota(s, "%s manovra." % s["giocatori"][g]["nome"])
 			_pesca(s, g, int(s["regole"]["pesca_manovra"]), true)
-			s["pila"].append({"t": "mov", "g": g, "bonus": 0, "mossi": []})
+			s["pila"].append({"t": "mov", "g": g, "bonus": _bonus_mov(s, g), "mossi": []})
 			s["pila"].append({"t": "potenzia", "g": g})
 		"potenzia":
 			s["pila"].pop_back()
@@ -1713,6 +1713,30 @@ func _nodi_evoca(s: Dictionary, dove: String, pe: Dictionary) -> Array:
 			_:
 				out.append(n)
 	return out
+
+
+## Movimento extra da abilità: +1 per ogni carta di un gruppo (o con un certo inizio di nome) negli scarti o nelle mani avversarie.
+func _bonus_mov(s: Dictionary, g: int) -> int:
+	var tot = 0
+	for ab in def_comb(s, g).get("abilita", []):
+		if not ab.has("mov_per_carte"):
+			continue
+		var mp = ab["mov_per_carte"]
+		var liste = []
+		if str(mp.get("dove", "scarti")) == "scarti":
+			liste.append(s["giocatori"][g]["scarti"])
+		else:
+			for j in s["giocatori"].size():
+				if j != g:
+					liste.append(s["giocatori"][j]["mano"])
+		for l in liste:
+			for c in l:
+				var dc = def_carta(s, c)
+				if str(mp.get("gruppo", "")) != "" and str(dc.get("gruppo", "")) == str(mp["gruppo"]):
+					tot += 1
+				elif str(mp.get("nome_inizia", "")) != "" and str(dc.get("nome", "")).begins_with(str(mp["nome_inizia"])):
+					tot += 1
+	return tot
 
 
 func _fermi(s: Dictionary) -> bool:

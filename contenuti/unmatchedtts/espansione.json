@@ -18062,7 +18062,12 @@
      "nome": "Dispettoso",
      "quando": "passiva",
      "fai": [],
-     "testo": "Dopo che hai giocato un TRANELLO, metti quella carta nella mano del tuo avversario invece che nella pila degli scarti. Se un avversario scarta un TRANELLO dalla sua mano, rimetti quella carta nella tua mano o in cima al tuo mazzo. Aumenta di 1 il tuo movimento per ogni TRANELLO nelle mani dei tuoi avversari."
+     "testo": "Dopo che hai giocato un TRANELLO, metti quella carta nella mano del tuo avversario invece che nella pila degli scarti. Se un avversario scarta un TRANELLO dalla sua mano, rimetti quella carta nella tua mano o in cima al tuo mazzo. Aumenta di 1 il tuo movimento per ogni TRANELLO nelle mani dei tuoi avversari.",
+     "auto": "parziale",
+     "mov_per_carte": {
+      "dove": "mani_avv",
+      "nome_inizia": "Tranello"
+     }
     }
    ],
    "mazzo": [
@@ -18472,7 +18477,8 @@
      "nome": "Sempre preparato",
      "quando": "passiva",
      "fai": [],
-     "testo": "A inizio partita scegli l'equipaggiamento: una POZIONE, un'ARMATURA e una SPADA, e mescola 2 copie di ciascuna nel mazzo. In questa versione il mazzo comprende Blizzard, Armatura del Lupo Dimenticato e Spada d'Acciaio."
+     "testo": "A inizio partita scegli l'equipaggiamento: una POZIONE, un'ARMATURA e una SPADA, e mescola 2 copie di ciascuna nel mazzo. In questa versione il mazzo comprende Blizzard, Armatura del Lupo Dimenticato e Spada d'Acciaio.",
+     "auto": "completa"
     }
    ],
    "mazzo": [
@@ -22827,7 +22833,12 @@
      "nome": "Viaggi",
      "quando": "passiva",
      "fai": [],
-     "testo": "Quando fai manovra puoi muovere i combattenti di +1 spazio per ogni carta VIAGGIO nei tuoi scarti."
+     "testo": "Quando fai manovra puoi muovere i combattenti di +1 spazio per ogni carta VIAGGIO nei tuoi scarti.",
+     "auto": "completa",
+     "mov_per_carte": {
+      "dove": "scarti",
+      "gruppo": "VOYAGE"
+     }
     }
    ],
    "mazzo": [
@@ -23031,9 +23042,17 @@
    "abilita": [
     {
      "nome": "Scatto del re",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Quando Re Artù attacca, puoi fare SCATTO con quell'attacco: gioca la carta scatto coperta insieme alla carta attacco. Se l'avversario annulla gli effetti della carta attacco, lo scatto è scartato senza effetto."
+     "quando": "attacca",
+     "fai": [
+      {
+       "op": "potenzia_attacco"
+      }
+     ],
+     "testo": "Quando Re Artù attacca, puoi fare SCATTO con quell'attacco: gioca la carta scatto coperta insieme alla carta attacco. Se l'avversario annulla gli effetti della carta attacco, lo scatto è scartato senza effetto.",
+     "se": {
+      "io_tipo": "eroe"
+     },
+     "auto": "parziale"
     }
    ],
    "mazzo": [
@@ -23339,6 +23358,7 @@
       }
      ],
      "testo": "Cominci con tutti e 4 i segnalini invasione inattivi (coperti). Quando lanci un'ondata, evoca 2 Alieni in uno spazio della zona dell'Invasore, poi scegli un segnalino coperto e attivalo (giralo). Finché un segnalino è attivo, risolvi gli effetti sulle tue carte con l'icona corrispondente; se è inattivo, ignorali. I segnalini attivati restano attivi per tutta la partita. Icone: [GIALLO] convocazione, [VERDE] atomo, [BLU] quadrato, [ARANCIO] clessidra.",
+     "auto": "parziale",
      "se": {
       "io_tipo": "eroe",
       "danno_min": 2
@@ -23352,8 +23372,7 @@
       "verde": 0,
       "blu": 0,
       "arancio": 0
-     },
-     "auto": "parziale"
+     }
     }
    ],
    "mazzo": [
