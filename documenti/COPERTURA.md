@@ -2,7 +2,7 @@
 
 Generato da `strumenti/copertura.py`. «Carte»: carte del mazzo con un testo, di cui il motore applica gli effetti da solo (le altre contano solo i valori). «Abilità»: automatica, parziale (una parte resta solo testo) o solo testo.
 
-Totali: abilità automatiche 48, parziali 20, solo testo 16. Carte con testo applicato in automatico: 1393 su 2282 (copie nei mazzi).
+Totali: abilità automatiche 48, parziali 21, solo testo 15. Carte con testo applicato in automatico: 1417 su 2282 (copie nei mazzi).
 
 | Combattente | Set | Carte | Abilità |
 |---|---|---|---|
@@ -30,7 +30,7 @@ Totali: abilità automatiche 48, parziali 20, solo testo 16. Carte con testo app
 | Dama Vesper, Arciera delle Brume | base | 27 su 30 | Occhio di falco: completa |
 | Daredevil | TTS | 12 su 22 | Senso radar: parziale |
 | Doctor Strange | TTS | 13 su 30 | Patto oscuro: completa |
-| Donatello | TTS | 7 su 28 | Inventivo: testo |
+| Donatello | TTS | 28 su 28 | Inventivo: parziale |
 | Dottor Malachia, l'Alchimista | base | 27 su 30 | Esperimento: completa |
 | Dr. Ellie Sattler | TTS | 26 su 30 | Intuizione: parziale |
 | Dr. Jill Trent | TTS | 20 su 30 | Gadgetologia: testo |
@@ -49,7 +49,7 @@ Totali: abilità automatiche 48, parziali 20, solo testo 16. Carte con testo app
 | Krang | TTS | 0 su 30 | DOOOOOM: testo |
 | L'Uomo Invisibile | TTS | 13 su 30 | Nebbia: completa |
 | Leonardo | TTS | 9 su 26 | Tattica di squadra: completa |
-| Loki | TTS | 27 su 30 | Dispettoso: si |
+| Loki | TTS | 30 su 30 | Dispettoso: si |
 | Luke Cage | TTS | 20 su 28 | Pelle impenetrabile: completa |
 | Medusa | TTS | 21 su 30 | Sguardo: completa |
 | Michelangelo | TTS | 13 su 28 | Pizza party: completa; Pizza party (pesca): completa; Pizza party (stratagemma): completa |

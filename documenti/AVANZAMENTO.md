@@ -211,3 +211,8 @@ Confronto con il modulo «Ru e EN»:
 - Pandora: 63% contro Loki, 100% contro Bloody Mary, 40% contro Spider-Man, 25% contro Golden Bat.
 - Donatello: 43% contro Golden Bat, 53% contro Loki, 60% contro Spider-Man.
 - Le percentuali basse viste prima (7,5% e 22,5%) erano campioni troppo piccoli: nessuna modifica a regole o IA. Da riprovare a mano con partite vere.
+
+## Tre effetti completati
+- Loki, In cerca di guai: la difesa dell'avversario torna in mano, Loki guarda la mano e sceglie quale difesa deve giocare (solo difese usabili).
+- Donatello, Furgone da festa: 2 danni a un avversario attraversato (uno che sta su un percorso più breve fra partenza e arrivo).
+- Donatello, Il futuro del ninjutsu: guarda la prima carta di un mazzo qualsiasi e puoi metterla in fondo.

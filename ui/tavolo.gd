@@ -8,7 +8,7 @@ signal stato_cambiato(stato)
 
 const SEZIONE_REGOLE := {"azione": "turno", "mov": "manovra", "potenzia": "manovra", "difesa": "combattimento", "scarta": "mano",
 	"schiera": "preparazione", "sposta_fx": "effetti", "bersaglio": "effetti", "facolt": "effetti",
-	"potenzia_att": "combattimento", "scegli_scarto": "effetti", "guarda": "effetti", "scegli_fx": "effetti", "riscatto": "effetti", "vaso": "effetti", "lancia": "effetti", "spendi_quanti": "effetti", "scudo": "segnalini", "scegli_nodo": "segnalini"}
+	"potenzia_att": "combattimento", "scegli_scarto": "effetti", "guarda": "effetti", "scegli_fx": "effetti", "riscatto": "effetti", "vaso": "effetti", "forza": "effetti", "cima": "effetti", "lancia": "effetti", "spendi_quanti": "effetti", "scudo": "segnalini", "scegli_nodo": "segnalini"}
 
 var m: Motore
 var s: Dictionary
@@ -490,8 +490,14 @@ func _nome_opzione(o: Dictionary) -> String:
 			return "Subisco tutto io"
 		"scudo_k":
 			return "%d agli Arcieri" % int(o["k"])
-		"scarto", "vedi", "vedi_scarta", "lancia_carta":
+		"scarto", "vedi", "vedi_scarta", "lancia_carta", "forza_carta":
 			return m.def_carta(s, o["s"])["nome"]
+		"cima_di":
+			return "Mazzo di " + str(s["giocatori"][int(o["j"])]["nome"])
+		"cima_resta":
+			return "Lascia in cima: " + m.def_carta(s, o["s"])["nome"]
+		"cima_fondo":
+			return "Metti in fondo: " + m.def_carta(s, o["s"])["nome"]
 	return str(o["t"]).capitalize()
 
 

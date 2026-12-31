@@ -4557,7 +4557,12 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "IMMEDIATAMENTE: Se il tuo avversario ha giocato una carta, rimettila nella sua mano, guarda la sua mano e scegli 1 carta da fargli giocare.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "forza_difesa"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_loki_08.dat",
    "scheda_verificata": true,
@@ -18191,7 +18196,8 @@
      "op": "muovi",
      "n": 5,
      "a": "scelta_alleato",
-     "attraversa": true
+     "attraversa": true,
+     "danno_att": 2
     }
    ],
    "da_completare": false,
@@ -18273,6 +18279,10 @@
    "chi": "gregario",
    "testo": "Guarda la prima carta di un mazzo qualsiasi. Puoi metterla in fondo. Pesca 1 carta. Guadagni 1 azione.",
    "fx": [
+    {
+     "quando": "gioco",
+     "op": "cima_mazzo"
+    },
     {
      "quando": "gioco",
      "op": "pesca",

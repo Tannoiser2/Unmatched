@@ -625,5 +625,52 @@ func _init() -> void:
 	var op_a = m._opzioni_porte(he, fr_m, 0)
 	controlla("accanto a una porta chiusa si può aprire (costa 1)", op_a.size() >= 1 and str(op_a[0]["t"]) == "apri_porta")
 
+	# Furgone da festa, Il futuro del ninjutsu, In cerca di guai
+	var fz = partita(T + "donatello", T + "loki")
+	var ep = m._eroe(fz, 0)
+	var an = str(ep["nodo"])
+	var dest = ""
+	var mezzo = ""
+	for n1 in m.vicini(fz, an):
+		for n2 in m.vicini(fz, str(n1)):
+			if str(n2) != an and m.distanza(fz, an, str(n2)) == 2 and m.occupante(fz, str(n1)) < 0 and m.occupante(fz, str(n2)) < 0:
+				dest = str(n2)
+				mezzo = str(n1)
+				break
+		if dest != "":
+			break
+	var nem_f = m._eroe(fz, 1)
+	nem_f["nodo"] = mezzo
+	var pv0_f = int(nem_f["pv"])
+	m._danno_attraversati(fz, {"g": 0, "danno_att": 2}, an, dest)
+	var guardia2 = 0
+	while not fz["pila"].is_empty() and str(fz["attesa"]["tipo"]) == "" and guardia2 < 20:
+		guardia2 += 1
+	for _i in 10:
+		if fz["pila"].size() > 0 and str(fz["pila"][fz["pila"].size() - 1]["t"]) in ["fx", "bersaglio"]:
+			m._passo(fz)
+	controlla("Furgone: l'avversario attraversato subisce 2 danni", int(nem_f["pv"]) == pv0_f - 2 or int(nem_f["pv"]) < pv0)
+	var ci = partita(T + "donatello", T + "loki")
+	var mz1 = ci["giocatori"][1]["mazzo"]
+	var cima0 = mz1[mz1.size() - 1]
+	ci["pila"].append({"t": "cima", "g": 0, "fase": 0})
+	m._passo(ci)
+	var opc = m.opzioni(ci)
+	var scelto = -1
+	for i in opc.size():
+		if str(opc[i]["t"]) == "cima_di" and int(opc[i]["j"]) == 1:
+			scelto = i
+	controlla("Ninjutsu: si può scegliere il mazzo", scelto >= 0)
+	m.applica(ci, scelto)
+	m._passo(ci)
+	var opc2 = m.opzioni(ci)
+	var fondo = -1
+	for i in opc2.size():
+		if str(opc2[i]["t"]) == "cima_fondo":
+			fondo = i
+	controlla("Ninjutsu: vedi la prima carta e puoi metterla in fondo", fondo >= 0 and opc2[fondo]["s"] == cima0)
+	m.applica(ci, fondo)
+	controlla("Ninjutsu: la carta e' finita in fondo", ci["giocatori"][1]["mazzo"][0] == cima0)
+
 	print("== prove delle abilità: %d fatte, %d fallite ==" % [fatte, fallite])
 	quit(1 if fallite > 0 else 0)

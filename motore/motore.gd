@@ -724,6 +724,41 @@ func _passo(s: Dictionary) -> void:
 				return
 			opz.append({"t": "no"})
 			_chiedi(s, int(f["g"]), "lancia", opz, "Scarta una carta per infliggere danni pari al suo valore SCATTO?")
+		"forza":
+			var dfz = s["pedine"][int(s["comb"]["dif"])]
+			var opzf = []
+			var vistef = {}
+			for c in s["giocatori"][int(f["da"])]["mano"]:
+				var dz = s["carte"][c]
+				var cdz = cat["carte"][dz]
+				if not vistef.has(dz) and cdz["tipo"] in ["difesa", "versatile"] and _usabile(cdz, dfz):
+					vistef[dz] = true
+					opzf.append({"t": "forza_carta", "s": c})
+			if opzf.is_empty():
+				s["pila"].pop_back()
+				return
+			_chiedi(s, int(f["g"]), "forza", opzf, "Guarda la mano dell'avversario: scegli la carta che deve giocare in difesa.")
+		"cima":
+			var gc = int(f["g"])
+			if int(f["fase"]) == 0:
+				var opzc = []
+				for j in s["giocatori"].size():
+					if not s["giocatori"][j]["mazzo"].is_empty():
+						opzc.append({"t": "cima_di", "j": j})
+				if opzc.is_empty():
+					s["pila"].pop_back()
+					return
+				if opzc.size() == 1:
+					f["fase"] = 1
+					f["j"] = int(opzc[0]["j"])
+					return
+				_chiedi(s, gc, "cima", opzc, "Di quale mazzo guardi la prima carta?")
+			else:
+				var mz = s["giocatori"][int(f["j"])]["mazzo"]
+				if mz.is_empty():
+					s["pila"].pop_back()
+					return
+				_chiedi(s, gc, "cima", [{"t": "cima_resta", "s": mz[mz.size() - 1]}, {"t": "cima_fondo", "s": mz[mz.size() - 1]}], "Prima carta del mazzo: la lasci o la metti in fondo?")
 		"guarda":
 			var da = int(f["da"])
 			var opz = []
@@ -800,6 +835,8 @@ func _decidi(s: Dictionary, f: Dictionary, o: Dictionary) -> void:
 				f["mossi"].append(int(o["p"]))
 			else:
 				s["pila"].pop_back()
+				if int(f.get("danno_att", 0)) > 0:
+					_danno_attraversati(s, f, nodo_prima, str(o["n"]))
 			_nota(s, "%s si sposta." % p["nome"], {"k": "mov", "p": int(o["p"]), "n": o["n"]})
 		"chiudi_porta":
 			s["porte"][int(o["porta"])] = true
@@ -974,6 +1011,29 @@ func _decidi(s: Dictionary, f: Dictionary, o: Dictionary) -> void:
 			_nota(s, "%s scaglia %s: %d danni." % [s["giocatori"][gl]["nome"], dl["nome"], dmg])
 			if dmg > 0:
 				_spingi_fx(s, [{"op": "danno", "n": dmg, "a": "scelta_nemico_zona"}], f["ctx"])
+		"forza_carta":
+			s["pila"].pop_back()
+			var cbz = s["comb"]
+			var avz = int(f["da"])
+			s["giocatori"][avz]["mano"].erase(o["s"])
+			cbz["cd"] = o["s"]
+			var dzz = def_carta(s, o["s"])
+			cbz["vd"] = int(dzz.get("val", 0))
+			var difz = s["pedine"][int(cbz["dif"])]
+			var attz = s["pedine"][int(cbz["att"])]
+			_nota(s, "%s costringe %s a difendersi con %s." % [s["giocatori"][int(f["g"])]["nome"], s["giocatori"][avz]["nome"], dzz["nome"]])
+			_spingi_fx(s, _ops(dzz, "subito"), {"g": avz, "p": int(difz["id"]), "avv": int(attz["id"]), "carta": o["s"], "lato": "d"}, "d")
+		"cima_di":
+			f["j"] = int(o["j"])
+			f["fase"] = 1
+		"cima_resta":
+			s["pila"].pop_back()
+		"cima_fondo":
+			s["pila"].pop_back()
+			var mzo = s["giocatori"][int(f["j"])]["mazzo"]
+			if not mzo.is_empty():
+				mzo.push_front(mzo.pop_back())
+				_nota(s, "La prima carta del mazzo di %s va in fondo." % s["giocatori"][int(f["j"])]["nome"])
 		"vedi":
 			s["pila"].pop_back()
 		"vedi_scarta":
@@ -1962,6 +2022,22 @@ func _op(s: Dictionary, op: Dictionary, ctx: Dictionary) -> void:
 			if av3 >= 0 and not s["giocatori"][av3]["mazzo"].is_empty():
 				s["giocatori"][av3]["mazzo"].push_front(s["giocatori"][av3]["mazzo"].pop_back())
 				_nota(s, "La carta va in fondo al mazzo di %s." % s["giocatori"][av3]["nome"])
+		"forza_difesa":
+			# Loki, In cerca di guai: la difesa giocata torna in mano e Loki ne sceglie un'altra
+			var cbf = s.get("comb", {})
+			if cbf.is_empty() or str(cbf.get("cd", "")) == "":
+				return
+			var avf = _g_avv(s, ctx)
+			if avf < 0:
+				return
+			s["giocatori"][avf]["mano"].append(cbf["cd"])
+			_nota(s, "La difesa di %s torna nella sua mano." % s["giocatori"][avf]["nome"])
+			cbf["cd"] = ""
+			cbf["vd"] = 0
+			s["pila"].append({"t": "forza", "g": g, "da": avf})
+		"cima_mazzo":
+			# Il futuro del ninjutsu: guarda la prima carta di un mazzo qualsiasi, puoi metterla in fondo
+			s["pila"].append({"t": "cima", "g": g, "fase": 0})
 		"guarda_mano":
 			var av = _g_avv(s, ctx)
 			if av >= 0 and not s["giocatori"][av]["mano"].is_empty():
@@ -2030,13 +2106,36 @@ func _op(s: Dictionary, op: Dictionary, ctx: Dictionary) -> void:
 						p["stati"][nome] = {"n": n, "scade": str(op.get("scade", SCADENZE.get(nome, "inizio")))}
 						_nota(s, "%s: %s." % [p["nome"], nome], {"k": "stato", "p": pid, "nome": nome})
 					"muovi":
-						s["pila"].append({"t": "sposta_fx", "g": g, "p": pid, "n": n, "esatto": bool(op.get("esatto", false)), "attraversa": bool(op.get("attraversa", false))})
+						s["pila"].append({"t": "sposta_fx", "g": g, "p": pid, "n": n, "esatto": bool(op.get("esatto", false)), "attraversa": bool(op.get("attraversa", false)), "danno_att": int(op.get("danno_att", 0))})
 					"piazza":
 						if _fermi(s):
 							continue
 						var nodi = _nodi_piazza(s, str(op.get("dove", "ovunque")), p, ctx)
 						if not nodi.is_empty():
 							s["pila"].append({"t": "schiera", "p": pid, "nodi": nodi, "chi": g})
+
+
+## Furgone da festa: 2 danni a un avversario che il combattente mosso ha attraversato
+## (un avversario su uno dei percorsi più brevi fra partenza e arrivo).
+func _danno_attraversati(s: Dictionary, f: Dictionary, da: String, a: String) -> void:
+	var g = int(f["g"])
+	var tot = distanza(s, da, a)
+	var cand = []
+	for q in s["pedine"]:
+		if not viva(q) or q.get("riserva", false) or not nemici(s, g, int(q["g"])):
+			continue
+		var x = str(q["nodo"])
+		if x != da and x != a and distanza(s, da, x) + distanza(s, x, a) == tot:
+			cand.append(int(q["id"]))
+	if cand.is_empty():
+		return
+	var ctx = {"g": g, "p": int(_eroe(s, g)["id"])}
+	var op = {"op": "danno", "n": int(f["danno_att"])}
+	if cand.size() == 1:
+		op["a"] = "pid:%d" % cand[0]
+		_spingi_fx(s, [op], ctx)
+	else:
+		s["pila"].append({"t": "bersaglio", "op": op, "ctx": ctx, "cand": cand})
 
 
 func _g_avv(s: Dictionary, ctx: Dictionary) -> int:
