@@ -516,6 +516,10 @@ func _passo(s: Dictionary) -> void:
 				if not visti.has(d):
 					visti[d] = true
 					opz.append({"t": "potenzia_att", "c": c})
+			if s["giocatori"][g]["mano"].size() <= 2 and not s["giocatori"][g]["mazzo"].is_empty():
+				for ab_ in def_comb(s, g).get("abilita", []):
+					if ab_.has("scatto_cieco"):
+						opz.append({"t": "potenzia_cieco"})
 			_chiedi(s, g, "potenzia_att", opz, "Vuoi potenziare l'attacco scartando una carta?")
 		"scegli_scarto":
 			var g = int(f["g"])
@@ -700,6 +704,19 @@ func _decidi(s: Dictionary, f: Dictionary, o: Dictionary) -> void:
 			_spingi_fx(s, f["ops"], f["ctx"])
 		"no_fx":
 			s["pila"].pop_back()
+		"potenzia_cieco":
+			s["pila"].pop_back()
+			var g = int(f["g"])
+			var mz = s["giocatori"][g]["mazzo"]
+			if not mz.is_empty():
+				var cc = str(mz.back())
+				mz.erase(cc)
+				_scarta(s, g, cc)
+				var dc = def_carta(s, cc)
+				if not s["comb"].is_empty():
+					s["comb"]["va"] = int(s["comb"]["va"]) + int(dc.get("slancio", 0))
+				_nota(s, "%s scatta alla cieca con %s: +%d." % [s["giocatori"][g]["nome"], dc["nome"], int(dc.get("slancio", 0))])
+				_innesca(s, g, "scatto", {})
 		"potenzia_att", "no_potenzia":
 			s["pila"].pop_back()
 			var g = int(f["g"])

@@ -19471,7 +19471,8 @@
      "nome": "Senso di ragno",
      "quando": "passiva",
      "fai": [],
-     "testo": "Quando un avversario attacca Spider-Man, prima che tu scelga la difesa deve dichiararti il valore stampato della sua carta."
+     "testo": "Quando un avversario attacca Spider-Man, prima che tu scelga la difesa deve dichiararti il valore stampato della sua carta.",
+     "auto": "completa"
     }
    ],
    "mazzo": [
@@ -20779,7 +20780,9 @@
      "nome": "Senso radar",
      "quando": "passiva",
      "fai": [],
-     "testo": "DURANTE IL COMBATTIMENTO: se hai 2 o meno carte in mano, puoi fare SCATTO alla cieca con il tuo attacco o la tua difesa."
+     "testo": "DURANTE IL COMBATTIMENTO: se hai 2 o meno carte in mano, puoi fare SCATTO alla cieca con il tuo attacco o la tua difesa.",
+     "scatto_cieco": true,
+     "auto": "parziale"
     }
    ],
    "mazzo": [
@@ -23049,10 +23052,10 @@
       }
      ],
      "testo": "Quando Re Artù attacca, puoi fare SCATTO con quell'attacco: gioca la carta scatto coperta insieme alla carta attacco. Se l'avversario annulla gli effetti della carta attacco, lo scatto è scartato senza effetto.",
+     "auto": "parziale",
      "se": {
       "io_tipo": "eroe"
-     },
-     "auto": "parziale"
+     }
     }
    ],
    "mazzo": [

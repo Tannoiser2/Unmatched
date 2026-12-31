@@ -8,7 +8,7 @@ signal stato_cambiato(stato)
 
 const SEZIONE_REGOLE := {"azione": "turno", "mov": "manovra", "potenzia": "manovra", "difesa": "combattimento", "scarta": "mano",
 	"schiera": "preparazione", "sposta_fx": "effetti", "bersaglio": "effetti", "facolt": "effetti",
-	"potenzia_att": "combattimento", "scegli_scarto": "effetti", "guarda": "effetti", "scegli_fx": "effetti", "lancia": "effetti", "spendi_quanti": "effetti"}
+	"potenzia_att": "combattimento", "scegli_scarto": "effetti", "guarda": "effetti", "scegli_fx": "effetti", "lancia": "effetti", "spendi_quanti": "effetti", "scudo": "segnalini", "scegli_nodo": "segnalini"}
 
 var m: Motore
 var s: Dictionary
@@ -472,6 +472,8 @@ func _nome_opzione(o: Dictionary) -> String:
 			return str(o["nome"])
 		"quanti":
 			return "Spendo %d" % int(o["n"])
+		"potenzia_cieco":
+			return "Scatto alla cieca"
 		"scudo_no":
 			return "Subisco tutto io"
 		"scudo_k":

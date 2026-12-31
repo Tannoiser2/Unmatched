@@ -2,7 +2,7 @@
 
 Generato da `strumenti/copertura.py`. «Carte»: carte del mazzo con un testo, di cui il motore applica gli effetti da solo (le altre contano solo i valori). «Abilità»: automatica, parziale (una parte resta solo testo) o solo testo.
 
-Totali: abilità automatiche 32, parziali 17, solo testo 14. Carte con testo applicato in automatico: 1222 su 1844 (copie nei mazzi).
+Totali: abilità automatiche 35, parziali 20, solo testo 8. Carte con testo applicato in automatico: 1222 su 1844 (copie nei mazzi).
 
 | Combattente | Set | Carte | Abilità |
 |---|---|---|---|
@@ -27,7 +27,7 @@ Totali: abilità automatiche 32, parziali 17, solo testo 14. Carte con testo app
 | Cloak & Dagger | TTS | 20 su 30 | Umbra: testo; Rifrazione: testo |
 | Corvo, Maestro di Lama | base | 30 su 30 | Slancio: completa |
 | Dama Vesper, Arciera delle Brume | base | 27 su 30 | Occhio di falco: completa |
-| Daredevil | TTS | 12 su 22 | Senso radar: testo |
+| Daredevil | TTS | 12 su 22 | Senso radar: parziale |
 | Doctor Strange | TTS | 13 su 30 | Patto oscuro: completa |
 | Dottor Malachia, l'Alchimista | base | 27 su 30 | Esperimento: completa |
 | Dr. Ellie Sattler | TTS | 26 su 30 | Intuizione: parziale |
@@ -35,7 +35,7 @@ Totali: abilità automatiche 32, parziali 17, solo testo 14. Carte con testo app
 | Dracula | TTS | 14 su 30 | Sete di sangue: completa |
 | Elektra | TTS | 6 su 18 | Resurrezione: testo |
 | Eredin | TTS | 8 su 30 | Re della Caccia Selvaggia: parziale |
-| Geralt di Rivia | TTS | 23 su 27 | Sempre preparato: testo |
+| Geralt di Rivia | TTS | 23 su 27 | Sempre preparato: completa |
 | Ghost Rider | TTS | 26 su 30 | Fuoco infernale: parziale |
 | Golden Bat | TTS | 26 su 26 | Il primo supereroe: completa |
 | Hamlet | TTS | 0 su 0 | nessuna registrata |
@@ -46,7 +46,7 @@ Totali: abilità automatiche 32, parziali 17, solo testo 14. Carte con testo app
 | Jekyll & Hyde | TTS | 16 su 30 | La doppia natura: parziale |
 | L'Uomo Invisibile | TTS | 13 su 30 | Nebbia: completa |
 | Leonardo | TTS | 0 su 0 | nessuna registrata |
-| Loki | TTS | 8 su 30 | Dispettoso: testo |
+| Loki | TTS | 8 su 30 | Dispettoso: parziale |
 | Luke Cage | TTS | 20 su 28 | Pelle impenetrabile: completa |
 | Medusa | TTS | 21 su 30 | Sguardo: completa |
 | Moon Knight | TTS | 19 su 30 | Identità: parziale |
@@ -58,12 +58,12 @@ Totali: abilità automatiche 32, parziali 17, solo testo 14. Carte con testo app
 | Pandora | TTS | 19 su 30 | Vaso di Pandora: testo |
 | Philippa | TTS | 0 su 0 | nessuna registrata |
 | Raptor | TTS | 14 su 28 | Branco: completa |
-| Re Artù | TTS | 21 su 29 | Scatto del re: testo |
+| Re Artù | TTS | 21 su 29 | Scatto del re: parziale |
 | Robin Hood | TTS | 27 su 27 | Tiro e fuga: completa |
 | She-Hulk | TTS | 17 su 30 | Lancia qualcosa: completa |
 | Sherlock Holmes | TTS | 14 su 28 | Mente imbattibile: parziale |
-| Sinbad | TTS | 30 su 30 | Viaggi: testo |
-| Spider-Man | TTS | 30 su 30 | Senso di ragno: testo |
+| Sinbad | TTS | 30 su 30 | Viaggi: completa |
+| Spider-Man | TTS | 30 su 30 | Senso di ragno: completa |
 | Spike | TTS | 24 su 30 | Ombre: completa |
 | Squirrel Girl | TTS | 27 su 27 | Go Nuts!: completa |
 | Sun Wukong | TTS | 12 su 30 | Evocazione di cloni: completa |

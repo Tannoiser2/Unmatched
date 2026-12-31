@@ -98,6 +98,8 @@ A = {
     "loki": {"Dispettoso": ("parziale", {"quando": "passiva", "mov_per_carte": {"dove": "mani_avv", "nome_inizia": "Tranello"}, "fai": []})},
     "geralt_of_rivia": {"Sempre preparato": ("completa", {"quando": "passiva", "fai": []})},
     "king_arthur": {"Scatto del re": ("parziale", {"quando": "attacca", "se": EROE, "fai": [{"op": "potenzia_attacco"}]})},
+    "daredevil": {"Senso radar": ("parziale", {"quando": "passiva", "fai": [], "scatto_cieco": True})},
+    "spider_man": {"Senso di ragno": ("completa", {"quando": "passiva", "fai": []})},
     "raptors": {"Branco": ("completa", {"quando": "attacca", "fai": [{"op": "valore", "n": 1, "per": "alleati_adiacenti"}]})},
     "sherlock_holmes": {"Mente imbattibile": ("parziale", {"quando": "passiva", "immune_annulla": True, "fai": []})},
     "wyatt_earp": {"Resa dei conti": ("completa", {"quando": "dopo_attacco", "se": {"vinto": True},
@@ -126,7 +128,7 @@ for k, c in d["combattenti"].items():
         if ab["nome"] not in A[key]:
             continue
         auto, campi = A[key][ab["nome"]]
-        for x in ("se", "riduci_danno", "immune_annulla", "extra", "portata", "postura", "attraversa", "ris_inizio", "ris_su_danno", "segn_inizio", "salto_segnalini", "mano_inizio_carta", "scudo_gregari", "postura_su_danno", "mov_per_carte"):
+        for x in ("se", "riduci_danno", "immune_annulla", "extra", "portata", "postura", "attraversa", "ris_inizio", "ris_su_danno", "segn_inizio", "salto_segnalini", "mano_inizio_carta", "scudo_gregari", "postura_su_danno", "mov_per_carte", "scatto_cieco"):
             ab.pop(x, None)
         ab.update(campi)
         ab["auto"] = auto
@@ -136,6 +138,8 @@ for k, c in d["combattenti"].items():
             ab["fai"] = ACHILLE[0]["fai"]
             ab["extra"] = [ACHILLE[1]]
         fatte[auto].append(key)
+    if key == "spider_man":
+        c["eroe"]["rivela_attacco"] = True
     if key in POSTURA_INIZIALE:
         c["postura_iniziale"] = POSTURA_INIZIALE[key]
     if key in RISERVA:

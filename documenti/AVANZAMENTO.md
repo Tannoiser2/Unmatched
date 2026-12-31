@@ -140,3 +140,9 @@ Restano parziali: Beowulf (la sua carta 02 non è «non annullabile», 03 e 11 n
 - Comandi: mouse — sinistro trascina, destro ruota e inclina, rotella zoom; tocco — un dito sposta, due dita pizzicano per lo zoom, ruotano la mappa seguendo le dita e, salendo o scendendo, la inclinano. Clic e tocco scelgono nodi e pedine come nel 2D (raggio dal piano del tavolo).
 - Non fatto: modelli 3D veri e miniature animate (servono Meshy e le pose idle), tessere 3D, effetti 3D; i numeri dei danni restano piatti sul tabellone. Non provato su iPad vero.
 - Prove: `vista3d=1 yaw3d=35 pitch3d=32` nella riga di comando per fotografare la vista.
+
+## 31 dicembre, mattina: regole finali (prima tornata)
+- Spider-Man: «Senso di ragno» automatica (chi lo attacca dichiara il valore stampato prima della difesa).
+- Daredevil: «Senso radar» parziale: con 2 o meno carte in mano compare «Scatto alla cieca» nel potenziamento dell'attacco (scarta la prima carta del mazzo e ne usa il valore). In difesa non è ancora previsto.
+- Regolamento: nuova sezione «Segnalini, risorse e scelte».
+- Ancora solo testo: Elektra (non si conosce il segnavita dopo la rinascita), Ciri (carte Chaos non marcate nei dati), Pandora, Cappuccetto Rosso, Jill Trent, Cloak & Dagger (parziale).
