@@ -21020,9 +21020,15 @@
       }
      ],
      "testo": "Finché tutti i tuoi Cavalieri Rossi sono sconfitti, Eredin è INFURIATO. Se Eredin è INFURIATO, +1 al valore delle tue carte combattimento e il suo movimento è 3.",
-     "auto": "parziale",
+     "auto": "si",
      "se": {
       "gregari_max": 0
+     },
+     "mov_se": {
+      "se": {
+       "gregari_max": 0
+      },
+      "mov": 3
      }
     }
    ],
@@ -21977,7 +21983,7 @@
       }
      ],
      "testo": "Comincia con 1 bobina carica; alla fine del tuo turno carica 1 bobina. All'inizio del tuo turno, se entrambe le bobine sono cariche, infliggi 1 danno a ogni combattente avversario adiacente a Tesla e spostalo di 1 spazio.",
-     "auto": "parziale",
+     "auto": "si",
      "ris_inizio": {
       "bobine": 1
      },
@@ -21994,6 +22000,11 @@
        "fai": [
         {
          "op": "danno",
+         "n": 1,
+         "a": "nemici_adiacenti"
+        },
+        {
+         "op": "muovi",
          "n": 1,
          "a": "nemici_adiacenti"
         }
@@ -22930,15 +22941,36 @@
    "abilita": [
     {
      "nome": "Umbra",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Dopo che attacchi, se Cloak ha inflitto almeno 2 danni da combattimento, l'avversario scarta 1 carta."
+     "quando": "dopo_attacco",
+     "fai": [
+      {
+       "op": "scarta",
+       "n": 1,
+       "chi": "avv"
+      }
+     ],
+     "testo": "Dopo che attacchi, se Cloak ha inflitto almeno 2 danni da combattimento, l'avversario scarta 1 carta.",
+     "se": {
+      "vinto": true,
+      "danno_min": 2
+     },
+     "auto": "si"
     },
     {
      "nome": "Rifrazione",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Dopo che attacchi, se Dagger ha inflitto almeno 2 danni da combattimento, guadagna 1 azione."
+     "quando": "dopo_attacco",
+     "fai": [
+      {
+       "op": "azione",
+       "n": 1
+      }
+     ],
+     "testo": "Dopo che attacchi, se Dagger ha inflitto almeno 2 danni da combattimento, guadagna 1 azione.",
+     "se": {
+      "vinto": true,
+      "danno_min": 2
+     },
+     "auto": "si"
     }
    ],
    "mazzo": [
@@ -23231,7 +23263,7 @@
       }
      ],
      "testo": "Quando fai manovra e fai SCATTO, puoi piazzare Houdini in qualsiasi spazio invece di muoverlo (Bess si muove normalmente).",
-     "auto": "parziale",
+     "auto": "si",
      "se": {
       "io_tipo": "eroe"
      }
@@ -23413,12 +23445,12 @@
       {
        "op": "segnalino_metti",
        "tipo": "intuizione",
-       "dove": "io",
+       "dove": "alleati_mossi",
        "riserva": "intuizione"
       }
      ],
      "testo": "Ogni volta che la Dr. Sattler o il Dr. Malcolm si muovono, piazza un segnalino Intuizione nel loro nuovo spazio. Sattler comincia con 5 segnalini; non si possono spostare una volta piazzati.",
-     "auto": "parziale",
+     "auto": "si",
      "ris_inizio": {
       "intuizione": 5
      }
@@ -23602,7 +23634,9 @@
      "nome": "Resurrezione",
      "quando": "passiva",
      "fai": [],
-     "testo": "La prima volta che Elektra verrebbe sconfitta, rimuovi lei e tutta la Mano dal tabellone: non è sconfitta. All'inizio del tuo prossimo turno risorge: gira il segnavita, mescola gli scarti nel mazzo e rimetti Elektra e la Mano sul tabellone, ognuno in una zona diversa."
+     "testo": "La prima volta che Elektra verrebbe sconfitta, rimuovi lei e tutta la Mano dal tabellone: non è sconfitta. All'inizio del tuo prossimo turno risorge: gira il segnavita, mescola gli scarti nel mazzo e rimetti Elektra e la Mano sul tabellone, ognuno in una zona diversa.",
+     "resurrezione": true,
+     "auto": "si"
     }
    ],
    "mazzo": [
@@ -23674,11 +23708,35 @@
    "abilita": [
     {
      "nome": "Senso radar",
-     "quando": "passiva",
-     "fai": [],
+     "quando": "attacca",
+     "fai": [
+      {
+       "op": "potenzia_attacco",
+       "solo_cieco": true
+      }
+     ],
      "testo": "DURANTE IL COMBATTIMENTO: se hai 2 o meno carte in mano, puoi fare SCATTO alla cieca con il tuo attacco o la tua difesa.",
-     "auto": "parziale",
-     "scatto_cieco": true
+     "auto": "si",
+     "scatto_cieco": true,
+     "se": {
+      "io_tipo": "eroe",
+      "mano_max": 2
+     },
+     "extra": [
+      {
+       "quando": "difende",
+       "se": {
+        "io_tipo": "eroe",
+        "mano_max": 2
+       },
+       "fai": [
+        {
+         "op": "potenzia_difesa",
+         "solo_cieco": true
+        }
+       ]
+      }
+     ]
     }
    ],
    "mazzo": [
@@ -23744,10 +23802,11 @@
      "quando": "passiva",
      "fai": [],
      "testo": "Ghost Rider comincia con 5 Fuoco infernale. Quando fai manovra puoi spenderne 1: il movimento di Ghost Rider diventa 4, può attraversare combattenti avversari e infligge 1 danno a ciascuno di quelli attraversati.",
-     "auto": "parziale",
+     "auto": "si",
      "ris_inizio": {
       "fuoco": 5
-     }
+     },
+     "fuoco_infernale": true
     }
    ],
    "mazzo": [
@@ -24230,7 +24289,7 @@
       }
      ],
      "testo": "Quando Patroclo viene sconfitto, scarta 2 carte a caso dalla tua mano. Da quando Patroclo è sconfitto: +2 al valore di tutti gli attacchi di Achille; quando Achille vince un combattimento, pesca 1 carta.",
-     "auto": "parziale",
+     "auto": "si",
      "se": {
       "io_tipo": "eroe",
       "gregari_max": 0
@@ -24248,6 +24307,12 @@
          "n": 1
         }
        ]
+      }
+     ],
+     "su_gregario_ko": [
+      {
+       "op": "scarta",
+       "n": 2
       }
      ]
     }
@@ -24532,7 +24597,7 @@
       }
      ],
      "testo": "Quando Willow o Tara subiscono danno, Willow diventa Dark Willow. Alla fine del tuo turno, se Dark Willow è adiacente a Tara, torna Willow.",
-     "auto": "parziale",
+     "auto": "si",
      "postura_su_danno": "dark_willow",
      "se": {
       "io_tipo": "eroe",
@@ -24934,7 +24999,7 @@
       }
      ],
      "testo": "Inizia la partita come Dr. Jekyll. All'inizio del tuo turno puoi trasformarti in Dr. Jekyll o Mr. Hyde. Mentre sei Mr. Hyde: dopo la tua Manovra, subisci 1 danno.",
-     "auto": "parziale",
+     "auto": "si",
      "extra": [
       {
        "quando": "dopo_manovra",
@@ -25262,7 +25327,7 @@
      "quando": "passiva",
      "fai": [],
      "testo": "Gli effetti su Holmes e Dr. Watson non possono essere cancellati da un avversario. Gli effetti su carte CHIUNQUE possono essere cancellati.",
-     "auto": "parziale",
+     "auto": "si",
      "immune_annulla": true
     }
    ],
@@ -25969,7 +26034,7 @@
       }
      ],
      "testo": "Quando Re Artù attacca, puoi fare SCATTO con quell'attacco: gioca la carta scatto coperta insieme alla carta attacco. Se l'avversario annulla gli effetti della carta attacco, lo scatto è scartato senza effetto.",
-     "auto": "parziale",
+     "auto": "si",
      "se": {
       "io_tipo": "eroe"
      }
@@ -26775,7 +26840,7 @@
       }
      ],
      "testo": "All'inizio del tuo turno Moon Knight si muove fino a 2 spazi. Khonshu aggiunge +2 al valore dei suoi attacchi e non subisce danni se non da combattimento; Mr. Knight aggiunge +1 a tutte le sue difese. Alla fine del tuo turno passi alla identità successiva: Moon Knight, Khonshu, Mr. Knight.",
-     "auto": "parziale",
+     "auto": "si",
      "extra": [
       {
        "quando": "attacca",
@@ -26816,6 +26881,9 @@
          ]
         }
        ]
+      },
+      {
+       "immune_non_comb": "khonshu"
       }
      ]
     }
@@ -26995,7 +27063,8 @@
      "quando": "passiva",
      "fai": [],
      "testo": "Quando fai manovra puoi pescare 2 carte invece di 1. Se lo fai, metti una carta della tua mano in fondo al mazzo. Dopo aver giocato un'invenzione, infilala sotto questa carta.",
-     "auto": "parziale"
+     "auto": "si",
+     "inventivo": true
     }
    ],
    "mazzo": [
@@ -27297,15 +27366,25 @@
     {
      "nome": "Lupi",
      "pv": 1,
-     "n": 2
+     "n": 2,
+     "mov": 3
     }
    ],
    "abilita": [
     {
      "nome": "Cuore della foresta",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Aggiungi +3 al valore degli attacchi del Leshen se ha già attaccato in questo turno. I tuoi Lupi hanno un valore di movimento di 3."
+     "quando": "attacca",
+     "fai": [
+      {
+       "op": "valore",
+       "n": 3
+      }
+     ],
+     "testo": "Aggiungi +3 al valore degli attacchi del Leshen se ha già attaccato in questo turno. I tuoi Lupi hanno un valore di movimento di 3.",
+     "se": {
+      "attacchi_turno_min": 2
+     },
+     "auto": "si"
     }
    ],
    "mazzo": [
@@ -27639,9 +27718,14 @@
    "abilita": [
     {
      "nome": "Maga di Vengerberg",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "All'inizio della partita scegli Yennefer o Triss come tuo eroe. IMMEDIATAMENTE: se Yennefer attacca, puoi POTENZIARE il suo attacco. (Questo effetto non può essere annullato.)"
+     "quando": "attacca",
+     "fai": [
+      {
+       "op": "potenzia_attacco"
+      }
+     ],
+     "testo": "All'inizio della partita scegli Yennefer o Triss come tuo eroe. IMMEDIATAMENTE: se Yennefer attacca, puoi POTENZIARE il suo attacco. (Questo effetto non può essere annullato.)",
+     "auto": "parziale"
     }
    ],
    "mazzo": [

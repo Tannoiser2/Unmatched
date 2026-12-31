@@ -216,3 +216,7 @@ Confronto con il modulo «Ru e EN»:
 - Loki, In cerca di guai: la difesa dell'avversario torna in mano, Loki guarda la mano e sceglie quale difesa deve giocare (solo difese usabili).
 - Donatello, Furgone da festa: 2 danni a un avversario attraversato (uno che sta su un percorso più breve fra partenza e arrivo).
 - Donatello, Il futuro del ninjutsu: guarda la prima carta di un mazzo qualsiasi e puoi metterla in fondo.
+
+## Abilità completate nel giro finale
+Cloak & Dagger (Umbra, Rifrazione), Elektra (Resurrezione), Ancient Leshen, Yennefer (potenzia, scelta Yennefer/Triss non implementata), Eredin (mov 3), Tesla (spostamento di 1), Daredevil (scatto alla cieca anche in difesa), Ghost Rider (Fuoco infernale: mov 4, danno a chi attraversi), Achille (Patroclo: scarta 2), Moon Knight (Khonshu immune ai danni non da combattimento), Dr. Sattler (segnalino su ogni alleato mosso), Donatello (Inventivo), Houdini, Jekyll, Sherlock, Willow, Re Artù.
+Restano solo testo/parziali per mancanza di dati o regole: Ciri (icone Caos), Jill Trent (gadget), Titania (incanti), Muldoon (trappole), Shredder, Krang, Marziano, Mothman (modalità cooperativa), Sorelle (calderone), Shakespeare (versi), Black Panther, T. Rex (pedina grande), Alice, Beowulf (Furia). Regole del set Witcher non disponibili.

@@ -322,7 +322,7 @@ func _opzioni_porte(s: Dictionary, f: Dictionary, g: int) -> Array:
 					out.append({"t": "chiudi_porta", "porta": i})
 					break
 			elif not int(p["id"]) in f["mossi"]:
-				var passi = int(p["mov"]) + int(f["bonus"]) - _stato(p, "lento") - int(f.get("spesa", {}).get(str(p["id"]), 0))
+				var passi = _mov_di(s, p) + int(f["bonus"]) - _stato(p, "lento") - int(f.get("spesa", {}).get(str(p["id"]), 0))
 				if passi >= 1:
 					out.append({"t": "apri_porta", "porta": i, "chi": int(p["id"])})
 					break
@@ -399,7 +399,7 @@ func raggiungibili(s: Dictionary, pid: int, passi: int, per_g: int = -1) -> Arra
 	var visti = {p["nodo"]: 0}
 	var coda = [p["nodo"]]
 	var out = []
-	var attraversa = false  # alcuni eroi (Buffy) passano attraverso i nemici
+	var attraversa = bool(s.get("_attr_forza", false))  # alcuni eroi (Buffy) passano attraverso i nemici
 	var salto = ""  # segnalini fra i quali ci si muove come se fossero adiacenti (nebbia)
 	if p["tipo"] == "eroe" and int(p["g"]) >= 0:
 		for ab in def_comb(s, int(p["g"])).get("abilita", []):
@@ -504,6 +504,7 @@ func _passo(s: Dictionary) -> void:
 			s["turno"]["partenze"] = partenze
 			s["turno"]["manovre"] = 0
 			s["turno"]["vinti"] = {}
+			s["turno"]["att_pid"] = {}
 			s["turno"]["fermi"] = false
 			s["turno"]["no_pesca"] = []
 			s["turno"]["usati"] = {}
@@ -512,6 +513,8 @@ func _passo(s: Dictionary) -> void:
 			_segn_inizio(s)
 			_nota(s, "Turno di %s." % s["giocatori"][g]["nome"])
 			s["pila"].append({"t": "azione"})
+			if bool(s["giocatori"][g].get("resur", false)):
+				_resurrezione(s, g)
 			_innesca(s, g, "inizio_turno", {})
 		"azione":
 			var g = int(s["turno"]["g"])
@@ -539,10 +542,16 @@ func _passo(s: Dictionary) -> void:
 			for p in ([] if _fermi(s) else s["pedine"]):
 				if int(p["g"]) != g or not viva(p) or int(p["id"]) in f["mossi"] or p["stati"].has("immobile"):
 					continue
-				var passi = max(0, int(p["mov"]) + int(f["bonus"]) - _stato(p, "lento") - int(f.get("spesa", {}).get(str(p["id"]), 0)))
+				var passi = max(0, (4 if int(f.get("fuoco", -1)) == int(p["id"]) else _mov_di(s, p)) + int(f["bonus"]) - _stato(p, "lento") - int(f.get("spesa", {}).get(str(p["id"]), 0)))
+				s["_attr_forza"] = int(f.get("fuoco", -1)) == int(p["id"])
 				for n in raggiungibili(s, int(p["id"]), passi):
 					opz.append({"t": "sposta", "p": int(p["id"]), "n": n})
+				s["_attr_forza"] = false
 			opz.append_array(_opzioni_porte(s, f, g))
+			if not f.has("fuoco"):
+				for p in s["pedine"]:
+					if int(p["g"]) == g and p["tipo"] == "eroe" and viva(p) and int(p["id"]) not in f["mossi"] and _ris(s, g, "fuoco") >= 1 and _ha_flag(s, g, "fuoco_infernale"):
+						opz.append({"t": "fuoco_infernale", "chi": int(p["id"])})
 			if opz.size() == 1:
 				s["pila"].pop_back()
 				return
@@ -614,7 +623,7 @@ func _passo(s: Dictionary) -> void:
 			var g = int(f["g"])
 			var opz = [{"t": "no_potenzia"}]
 			var visti = {}
-			for c in s["giocatori"][g]["mano"]:
+			for c in ([] if bool(f.get("solo_cieco", false)) else s["giocatori"][g]["mano"]):
 				var d = s["carte"][c]
 				if not visti.has(d):
 					visti[d] = true
@@ -623,7 +632,10 @@ func _passo(s: Dictionary) -> void:
 				for ab_ in def_comb(s, g).get("abilita", []):
 					if ab_.has("scatto_cieco"):
 						opz.append({"t": "potenzia_cieco"})
-			_chiedi(s, g, "potenzia_att", opz, "Vuoi potenziare l'attacco scartando una carta?")
+			if opz.size() == 1:
+				s["pila"].pop_back()
+				return
+			_chiedi(s, g, "potenzia_att", opz, "Vuoi potenziare la difesa?" if str(f.get("lato", "a")) == "d" else "Vuoi potenziare l'attacco scartando una carta?")
 		"scegli_scarto":
 			var g = int(f["g"])
 			var opz = []
@@ -724,6 +736,47 @@ func _passo(s: Dictionary) -> void:
 				return
 			opz.append({"t": "no"})
 			_chiedi(s, int(f["g"]), "lancia", opz, "Scarta una carta per infliggere danni pari al suo valore SCATTO?")
+		"inventivo":
+			var gi = int(f["g"])
+			if int(f["fase"]) == 0:
+				_chiedi(s, gi, "inventivo", [{"t": "inv_no"}, {"t": "inv_si"}], "Inventivo: peschi 1 carta in più (poi ne metti una in fondo al mazzo)?")
+			else:
+				var opzi = []
+				var vistei = {}
+				for c in s["giocatori"][gi]["mano"]:
+					if not vistei.has(s["carte"][c]):
+						vistei[s["carte"][c]] = true
+						opzi.append({"t": "inv_fondo", "c": c})
+				if opzi.is_empty():
+					s["pila"].pop_back()
+					return
+				_chiedi(s, gi, "inventivo", opzi, "Metti una carta della tua mano in fondo al mazzo.")
+		"resur":
+			var ir = int(f["i"])
+			if ir >= f["pids"].size():
+				s["pila"].pop_back()
+				return
+			var pr = s["pedine"][int(f["pids"][ir])]
+			var nodir = mappa(s)["nodi"]
+			var opzr = []
+			var altre = []
+			for n in nodir:
+				if occupante(s, n) >= 0:
+					continue
+				var libera = true
+				for z in nodir[n]["zone"]:
+					if z in f["zone"]:
+						libera = false
+				if libera:
+					opzr.append({"t": "resur_pone", "p": int(pr["id"]), "n": n})
+				else:
+					altre.append({"t": "resur_pone", "p": int(pr["id"]), "n": n})
+			if opzr.is_empty():
+				opzr = altre
+			if opzr.is_empty():
+				f["i"] = ir + 1
+				return
+			_chiedi(s, int(f["g"]), "resur", opzr, "Rimetti %s sul tabellone, in una zona diversa dalle altre." % pr["nome"])
 		"forza":
 			var dfz = s["pedine"][int(s["comb"]["dif"])]
 			var opzf = []
@@ -814,6 +867,8 @@ func _decidi(s: Dictionary, f: Dictionary, o: Dictionary) -> void:
 			_pesca(s, g, int(s["regole"]["pesca_manovra"]) + extra_pesca, true)
 			s["pila"].append({"t": "mov", "g": g, "bonus": _bonus_mov(s, g), "mossi": []})
 			s["pila"].append({"t": "potenzia", "g": g})
+			if _ha_flag(s, g, "inventivo") and not s["giocatori"][g]["mazzo"].is_empty():
+				s["pila"].append({"t": "inventivo", "g": g, "fase": 0})
 		"potenzia":
 			s["pila"].pop_back()
 			var g = int(f["g"])
@@ -833,11 +888,17 @@ func _decidi(s: Dictionary, f: Dictionary, o: Dictionary) -> void:
 			_opportunita(s, p, nodo_prima)
 			if f["t"] == "mov":
 				f["mossi"].append(int(o["p"]))
+				if int(f.get("fuoco", -1)) == int(o["p"]):
+					_danno_attraversati(s, {"g": int(f["g"]), "danno_att": 1, "tutti": true}, nodo_prima, str(o["n"]))
 			else:
 				s["pila"].pop_back()
 				if int(f.get("danno_att", 0)) > 0:
 					_danno_attraversati(s, f, nodo_prima, str(o["n"]))
 			_nota(s, "%s si sposta." % p["nome"], {"k": "mov", "p": int(o["p"]), "n": o["n"]})
+		"fuoco_infernale":
+			f["fuoco"] = int(o["chi"])
+			_ris_aggiungi(s, int(f["g"]), "fuoco", -1)
+			_nota(s, "%s spende 1 Fuoco infernale." % s["pedine"][int(o["chi"])]["nome"])
 		"chiudi_porta":
 			s["porte"][int(o["porta"])] = true
 			_nota(s, "%s chiude una porta." % s["giocatori"][int(f["g"])]["nome"], {"k": "porta", "porta": int(o["porta"]), "chiusa": true})
@@ -855,6 +916,9 @@ func _decidi(s: Dictionary, f: Dictionary, o: Dictionary) -> void:
 			var g = int(s["turno"]["g"])
 			s["turno"]["azioni"] = int(s["turno"]["azioni"]) - 1
 			_conta(s, "attacco")
+			var ap_ = s["turno"].get("att_pid", {})
+			ap_[str(o["p"])] = int(ap_.get(str(o["p"]), 0)) + 1
+			s["turno"]["att_pid"] = ap_
 			s["giocatori"][g]["mano"].erase(o["c"])
 			s["comb"] = {"att": int(o["p"]), "dif": int(o["b"]), "ca": o["c"], "cd": "", "va": 0, "vd": 0,
 				"annulla_a": false, "annulla_d": false, "danno": 0, "vinto": "", "svelato": false}
@@ -916,7 +980,7 @@ func _decidi(s: Dictionary, f: Dictionary, o: Dictionary) -> void:
 				_scarta(s, g, cc)
 				var dc = def_carta(s, cc)
 				if not s["comb"].is_empty():
-					s["comb"]["va"] = int(s["comb"]["va"]) + int(dc.get("slancio", 0))
+					_aggiungi_scatto(s, f, int(dc.get("slancio", 0)))
 				_nota(s, "%s scatta alla cieca con %s: +%d." % [s["giocatori"][g]["nome"], dc["nome"], int(dc.get("slancio", 0))])
 				_innesca(s, g, "scatto", {})
 		"potenzia_att", "no_potenzia":
@@ -926,7 +990,7 @@ func _decidi(s: Dictionary, f: Dictionary, o: Dictionary) -> void:
 				var d = def_carta(s, o["c"])
 				_scarta(s, g, o["c"])
 				if not s["comb"].is_empty():
-					s["comb"]["va"] = int(s["comb"]["va"]) + int(d.get("slancio", 0))
+					_aggiungi_scatto(s, f, int(d.get("slancio", 0)))
 				_nota(s, "%s potenzia l'attacco con %s: +%d." % [s["giocatori"][g]["nome"], d["nome"], int(d.get("slancio", 0))])
 				_innesca(s, g, "scatto", {})
 			elif bool(f.get("pesca_se_no", false)):
@@ -1011,6 +1075,25 @@ func _decidi(s: Dictionary, f: Dictionary, o: Dictionary) -> void:
 			_nota(s, "%s scaglia %s: %d danni." % [s["giocatori"][gl]["nome"], dl["nome"], dmg])
 			if dmg > 0:
 				_spingi_fx(s, [{"op": "danno", "n": dmg, "a": "scelta_nemico_zona"}], f["ctx"])
+		"inv_no":
+			s["pila"].pop_back()
+		"inv_si":
+			_pesca(s, int(f["g"]), 1, true)
+			f["fase"] = 1
+		"inv_fondo":
+			s["pila"].pop_back()
+			s["giocatori"][int(f["g"])]["mano"].erase(o["c"])
+			s["giocatori"][int(f["g"])]["mazzo"].push_front(o["c"])
+			_nota(s, "%s mette una carta in fondo al mazzo." % s["giocatori"][int(f["g"])]["nome"])
+		"resur_pone":
+			var prr = s["pedine"][int(o["p"])]
+			prr["nodo"] = o["n"]
+			prr["resur"] = false
+			for z in mappa(s)["nodi"][o["n"]]["zone"]:
+				if not (z in f["zone"]):
+					f["zone"].append(z)
+			f["i"] = int(f["i"]) + 1
+			_nota(s, "%s torna in campo." % prr["nome"], {"k": "mov", "p": int(o["p"]), "n": o["n"]})
 		"forza_carta":
 			s["pila"].pop_back()
 			var cbz = s["comb"]
@@ -1489,6 +1572,8 @@ func _cond(s: Dictionary, c: Dictionary, ctx: Dictionary) -> bool:
 				ok = not p.is_empty() and viva(p) and _gregari_in_zona(s, int(ctx["g"]), p["nodo"]) >= int(v)
 			"nemico_accerchiato_min":
 				ok = not _accerchiati(s, int(ctx["g"]), int(v)).is_empty()
+			"attacchi_turno_min":
+				ok = not p.is_empty() and int(s["turno"].get("att_pid", {}).get(str(p["id"]), 0)) >= int(v)
 			"mosso_turno":
 				ok = not p.is_empty() and (_partenza(s, p) != str(p["nodo"])) == bool(v)
 			"uno_mosso_turno":
@@ -1867,7 +1952,10 @@ func _op(s: Dictionary, op: Dictionary, ctx: Dictionary) -> void:
 			s["pila"].append({"t": "facolt", "ops": op.get("fai", []), "ctx": ctx, "msg": str(op.get("msg", "Vuoi applicare l'effetto?"))})
 		"potenzia_attacco":
 			if not s["comb"].is_empty() and ctx.get("lato", "") == "a":
-				s["pila"].append({"t": "potenzia_att", "g": g, "pesca_se_no": bool(op.get("pesca_se_no", false))})
+				s["pila"].append({"t": "potenzia_att", "g": g, "pesca_se_no": bool(op.get("pesca_se_no", false)), "lato": "a", "solo_cieco": bool(op.get("solo_cieco", false))})
+		"potenzia_difesa":
+			if not s["comb"].is_empty() and ctx.get("lato", "") == "d":
+				s["pila"].append({"t": "potenzia_att", "g": g, "lato": "d", "solo_cieco": bool(op.get("solo_cieco", false))})
 		"recupera":
 			var gg2 = s["giocatori"][g]
 			if str(op.get("modo", "scelta")) == "tutte":
@@ -1909,10 +1997,14 @@ func _op(s: Dictionary, op: Dictionary, ctx: Dictionary) -> void:
 			else:
 				var messo = false
 				for nn in nodi_s:
+					if rs != "" and _ris(s, g, rs) < 1:
+						break
 					if not segn_ha(s, tp, nn):
 						_segn_metti(s, tp, nn)
 						messo = true
-				if messo and rs != "":
+						if rs != "" and str(op.get("dove", "io")) == "alleati_mossi":
+							_ris_aggiungi(s, g, rs, -1)
+				if messo and rs != "" and str(op.get("dove", "io")) != "alleati_mossi":
 					_ris_aggiungi(s, g, rs, -1)
 		"segnalino_togli_tutti":
 			s["segn"].erase(str(op.get("tipo", "")))
@@ -2131,7 +2223,12 @@ func _danno_attraversati(s: Dictionary, f: Dictionary, da: String, a: String) ->
 		return
 	var ctx = {"g": g, "p": int(_eroe(s, g)["id"])}
 	var op = {"op": "danno", "n": int(f["danno_att"])}
-	if cand.size() == 1:
+	if bool(f.get("tutti", false)):
+		for cq in cand:
+			var op2 = op.duplicate(true)
+			op2["a"] = "pid:%d" % int(cq)
+			_spingi_fx(s, [op2], ctx)
+	elif cand.size() == 1:
 		op["a"] = "pid:%d" % cand[0]
 		_spingi_fx(s, [op], ctx)
 	else:
@@ -2310,7 +2407,7 @@ func _verifica_fine(s: Dictionary) -> void:
 	for j in s["giocatori"].size():
 		var gj = s["giocatori"][j]
 		var e = _eroe(s, j)
-		var dentro = viva(e)
+		var dentro = viva(e) or bool(gj.get("resur", false))
 		if str(s["regole"]["vittoria"]) == "tutti" or bool(def_comb(s, j).get("tutti_eroi", false)):
 			dentro = false
 			for p in s["pedine"]:
@@ -2335,6 +2432,53 @@ func _verifica_fine(s: Dictionary) -> void:
 
 
 # ───────────────────────── mattoni ─────────────────────────
+
+## Movimento effettivo: alcune abilità lo alzano a certe condizioni (Eredin infuriato).
+func _mov_di(s: Dictionary, p: Dictionary) -> int:
+	var m_ = int(p["mov"])
+	if p["tipo"] == "eroe" and int(p["g"]) >= 0:
+		for ab in def_comb(s, int(p["g"])).get("abilita", []):
+			if ab.has("mov_se"):
+				var ms = ab["mov_se"]
+				if _cond(s, ms.get("se", {}), {"g": int(p["g"]), "p": int(p["id"]), "avv": -1}):
+					m_ = maxi(m_, int(ms["mov"]))
+	return m_
+
+
+## Aggiunge il valore di scatto al lato giusto; se gli effetti dell'attacco sono stati annullati lo scatto non conta (Re Artù).
+func _aggiungi_scatto(s: Dictionary, f: Dictionary, v: int) -> void:
+	var cb = s["comb"]
+	if str(f.get("lato", "a")) == "d":
+		cb["vd"] = int(cb["vd"]) + v
+	elif not bool(cb.get("annulla_a", false)):
+		cb["va"] = int(cb["va"]) + v
+
+
+## Vero se una delle abilità del combattente ha quella chiave a vero.
+func _ha_flag(s: Dictionary, g: int, chiave: String) -> bool:
+	for ab in def_comb(s, g).get("abilita", []):
+		if bool(ab.get(chiave, false)):
+			return true
+	return false
+
+
+## Elektra risorge: rimescola gli scarti nel mazzo e rimette lei e la Mano, ognuno in una zona diversa.
+func _resurrezione(s: Dictionary, g: int) -> void:
+	var gj = s["giocatori"][g]
+	gj["resur"] = false
+	gj["mazzo"].append_array(gj["scarti"])
+	gj["scarti"] = []
+	_mescola(s, gj["mazzo"])
+	var pids = []
+	for q in s["pedine"]:
+		if int(q["g"]) == g and q.get("resur", false) and q["tipo"] == "eroe":
+			pids.append(int(q["id"]))
+	for q in s["pedine"]:
+		if int(q["g"]) == g and q.get("resur", false) and q["tipo"] != "eroe":
+			pids.append(int(q["id"]))
+	_nota(s, "%s risorge: gli scarti tornano nel mazzo." % s["pedine"][pids[0]]["nome"])
+	s["pila"].append({"t": "resur", "g": g, "pids": pids, "i": 0, "zone": []})
+
 
 func _eroe(s: Dictionary, g: int) -> Dictionary:
 	for p in s["pedine"]:
@@ -2529,6 +2673,12 @@ func _danno(s: Dictionary, pid: int, n: int, da_g: int) -> void:
 				if not arc.is_empty():
 					s["pila"].append({"t": "scudo", "p": pid, "n": n, "da": da_g, "arc": arc, "max": min(n, tot)})
 					return
+	if p["tipo"] == "eroe" and not bool(s.get("_danno_comb", false)):
+		for abi in def_comb(s, int(p["g"])).get("abilita", []):
+			for ex in abi.get("extra", []):
+				if str(ex.get("immune_non_comb", "")) != "" and str(s["giocatori"][int(p["g"])].get("postura", "")) == str(ex["immune_non_comb"]):
+					_nota(s, "%s non subisce danni che non siano da combattimento." % p["nome"])
+					return
 	for abp in def_comb(s, int(p["g"])).get("abilita", []):
 		if abp.has("postura_su_danno"):
 			s["giocatori"][int(p["g"])]["postura"] = str(abp["postura_su_danno"])
@@ -2541,9 +2691,26 @@ func _danno(s: Dictionary, pid: int, n: int, da_g: int) -> void:
 			if abr.has("ris_su_danno") and (not bool(abr["ris_su_danno"].get("solo_comb", false)) or bool(s.get("_danno_comb", false))):
 				var rd = abr["ris_su_danno"]
 				_ris_aggiungi(s, int(p["g"]), str(rd["risorsa"]), int(rd.get("n", 1)), int(rd.get("max", 99)))
+	if int(p["pv"]) <= 0 and p["tipo"] == "eroe" and _ha_flag(s, int(p["g"]), "resurrezione") and not bool(s["giocatori"][int(p["g"])].get("resur_usata", false)):
+		# Elektra: la prima volta non è sconfitta, esce dal tabellone con la Mano e risorge al turno dopo
+		var gr = int(p["g"])
+		s["giocatori"][gr]["resur_usata"] = true
+		s["giocatori"][gr]["resur"] = true
+		p["pv"] = int(p["pvmax"])
+		p["nodo"] = ""
+		for q in s["pedine"]:
+			if int(q["g"]) == gr and (q["tipo"] == "eroe" or (int(q["pv"]) > 0 and q["nodo"] != "")):
+				q["nodo"] = ""
+				q["resur"] = true
+		_nota(s, "%s non è sconfitta: lascia il tabellone con la Mano e risorgerà." % p["nome"], {"k": "ko", "p": pid})
+		return
 	if int(p["pv"]) <= 0:
 		_nota(s, "%s è sconfitto." % p["nome"], {"k": "ko", "p": pid})
 		p["nodo"] = ""
+		if p["tipo"] != "eroe":
+			for abk in def_comb(s, int(p["g"])).get("abilita", []):
+				if abk.has("su_gregario_ko"):
+					_spingi_fx(s, abk["su_gregario_ko"], {"g": int(p["g"]), "p": int(_eroe(s, int(p["g"])).get("id", -1)), "avv": -1, "carta": "", "abil": abk["nome"], "lato": ""})
 		if p.get("ricicla", false):
 			p["riserva"] = true
 			p["pv"] = int(p["pvmax"])
@@ -2602,6 +2769,10 @@ func _nodi_segn(s: Dictionary, dove: String, ctx: Dictionary) -> Array:
 		"io":
 			if not io.is_empty() and viva(io):
 				out.append(str(io["nodo"]))
+		"alleati_mossi":
+			for q in s["pedine"]:
+				if int(q["g"]) == int(ctx["g"]) and viva(q) and not q.get("riserva", false) and _partenza(s, q) != str(q["nodo"]):
+					out.append(str(q["nodo"]))
 		"avv":
 			if not av.is_empty() and viva(av):
 				out.append(str(av["nodo"]))

@@ -41,7 +41,7 @@ func scegli(s: Dictionary, livello: int) -> int:
 	var tipo = str(s["attesa"]["tipo"])
 	if tipo in ["azione", "difesa"]:
 		return _monte_carlo(s, g, livello, seme)
-	if tipo in ["mov", "sposta_fx", "bersaglio", "schiera"]:
+	if tipo in ["mov", "sposta_fx", "bersaglio", "schiera", "resur"]:
 		return _migliore_statica(d, g)
 	return _rapida(d)
 

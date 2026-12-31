@@ -15,7 +15,7 @@ for esp in ("base", "unmatchedtts"):
             if cd.get("fx"): auto += v["n"]
         ab = []
         for a in c.get("abilita", []):
-            st = a.get("auto") or ("completa" if a.get("fai") and a.get("quando") != "passiva" else "testo")
+            st = {"si": "completa"}.get(a.get("auto"), a.get("auto")) or ("completa" if a.get("fai") and a.get("quando") != "passiva" else "testo")
             ab.append((a["nome"], st))
             tot["ab_auto" if st == "completa" else "ab_par" if st == "parziale" else "ab_testo"] += 1
         tot["c_auto"] += auto; tot["c_testo"] += con_testo

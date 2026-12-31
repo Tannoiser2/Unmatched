@@ -672,5 +672,29 @@ func _init() -> void:
 	m.applica(ci, fondo)
 	controlla("Ninjutsu: la carta e' finita in fondo", ci["giocatori"][1]["mazzo"][0] == cima0)
 
+	# Elektra: Resurrezione
+	var el = partita(T + "elektra", T + "loki")
+	var hero_e = m._eroe(el, 0)
+	m._danno(el, int(hero_e["id"]), 99, 1)
+	controlla("Elektra non e' sconfitta la prima volta (fuori dal tabellone)", int(hero_e["pv"]) > 0 and hero_e["nodo"] == "" and int(el["vincitore"]) < 0)
+	var mano_fuori = 0
+	for q in el["pedine"]:
+		if int(q["g"]) == 0 and q["tipo"] != "eroe" and q["nodo"] == "" and int(q["pv"]) > 0:
+			mano_fuori += 1
+	controlla("anche la Mano esce dal tabellone", mano_fuori >= 1)
+	el["giocatori"][0]["scarti"].append(el["giocatori"][0]["mano"][0])
+	var mz_prima = el["giocatori"][0]["mazzo"].size()
+	m._resurrezione(el, 0)
+	controlla("a inizio turno gli scarti tornano nel mazzo", el["giocatori"][0]["scarti"].is_empty() and el["giocatori"][0]["mazzo"].size() > mz_prima)
+	var guard3 = 0
+	while not el["pila"].is_empty() and str(el["pila"][el["pila"].size() - 1]["t"]) == "resur" and guard3 < 40:
+		m._passo(el)
+		if str(el["attesa"]["tipo"]) == "resur":
+			m.applica(el, 0)
+		guard3 += 1
+	controlla("Elektra e la Mano tornano in campo", int(hero_e["pv"]) > 0 and hero_e["nodo"] != "")
+	m._danno(el, int(hero_e["id"]), 99, 1)
+	controlla("la seconda volta Elektra e' sconfitta", int(hero_e["pv"]) <= 0 or el["fine"] != "")
+
 	print("== prove delle abilità: %d fatte, %d fallite ==" % [fatte, fallite])
 	quit(1 if fallite > 0 else 0)
