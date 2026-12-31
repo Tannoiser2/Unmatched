@@ -194,3 +194,9 @@ Confronto con il modulo «Ru e EN»:
 - Prove: abilità 99/99, motore 59/59. IA contro IA a livello 2 (40 partite): Pandora vince poco contro Golden Bat (7,5%), da tenere d'occhio.
 - Donatello: invenzioni sotto la scheda (+1 attacchi, +1 difese, azione per stratagemma), rimozione scarti, Cortocircuito, Pensare in anticipo; Furgone senza il danno e Il futuro del ninjutsu senza l occhiata sono parziali.
 - Ancora da fare: mappe (porte, nastro di Santa's Workshop), Adventures.
+
+## Mappa Santa's Workshop (nastro e sensi unici)
+- Mappa `santa_workshop` generata da `strumenti/mappa_santa.py` (nodi rilevati + collegamenti corretti a mano sull'immagine).
+- Nastro trasportatore: a fine di OGNI turno chi è sul nastro avanza di uno spazio libero; dall'ultimo spazio si schiera nel cesto dei regali (spazio libero a scelta del proprietario). Campo `nastro` / `nastro_zona`.
+- Sensi unici: campo `sensi_unici` (coppie da→a); `vicini_mov` li applica a movimento e ricerca percorsi, restano adiacenti e nella stessa zona.
+- DA VERIFICARE a occhio: i collegamenti e le frecce dei sensi unici sono stati letti dall'immagine; alcuni potrebbero essere sbagliati. Porte di Heorot: ancora da fare. Combattenti grandi: il nastro non li sposta (non gestito).

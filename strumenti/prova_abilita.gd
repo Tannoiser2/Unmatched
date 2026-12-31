@@ -572,5 +572,29 @@ func _init() -> void:
 	controlla("rimuove al massimo 4 carte dagli scarti", ss["scarti"].size() == 2)
 	controlla("dà altrettante azioni", int(s["turno"]["azioni"]) == az1 + 4)
 
+	# Santa's Workshop: nastro e sensi unici
+	var sw = m.nuova_partita({"mappa": "santa_workshop", "seme": 5, "giocatori": [{"combattente": "unmatchedt_loki", "nome": "A"}, {"combattente": "unmatchedt_pandora", "nome": "B"}]})
+	var nast = m.mappa(sw)["nastro"]
+	controlla("la mappa ha un nastro di 6 spazi", nast.size() == 6)
+	var su = m.mappa(sw)["sensi_unici"]
+	controlla("i sensi unici sono 6", su.size() == 6)
+	var da = str(su[0][0])
+	var a_ = str(su[0][1])
+	controlla("contro il senso unico non si passa", not (a_ in m.vicini_mov(sw, a_) and false) and not (da in m.vicini_mov(sw, a_)))
+	controlla("nel senso della freccia si passa", a_ in m.vicini_mov(sw, da))
+	controlla("restano adiacenti", da in m.vicini(sw, a_))
+	for q in sw["pedine"]:
+		q["nodo"] = ""
+	sw["pedine"][0]["nodo"] = str(nast[0])
+	sw["pedine"][1]["nodo"] = str(nast[1])
+	sw["pedine"][2]["nodo"] = str(nast[4])
+	var fr = m._nastro(sw)
+	controlla("il nastro avanza di uno (catena)", sw["pedine"][1]["nodo"] == str(nast[2]) and sw["pedine"][0]["nodo"] == str(nast[1]))
+	controlla("chi e' al penultimo spazio arriva all'ultimo", sw["pedine"][2]["nodo"] == str(nast[5]))
+	controlla("nessuno finisce nel cesto prima", fr.is_empty())
+	sw["pedine"][3]["nodo"] = str(nast[2])
+	var fr2 = m._nastro(sw)
+	controlla("dall'ultimo spazio si va nel cesto dei regali", not fr2.is_empty() and sw["pedine"][2]["nodo"] == "")
+
 	print("== prove delle abilità: %d fatte, %d fallite ==" % [fatte, fallite])
 	quit(1 if fallite > 0 else 0)

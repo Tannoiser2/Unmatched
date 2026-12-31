@@ -236,6 +236,22 @@ func vicini(s: Dictionary, nodo: String) -> Array:
 	return nodi[nodo].get("vicini", [])
 
 
+## Vicini verso cui ci si può muovere: i sentieri a senso unico si percorrono solo nel verso della freccia.
+func vicini_mov(s: Dictionary, nodo: String) -> Array:
+	var su = mappa(s).get("sensi_unici", [])
+	if su.is_empty():
+		return vicini(s, nodo)
+	var out = []
+	for v in vicini(s, nodo):
+		var vietato = false
+		for c in su:
+			if str(c[0]) == str(v) and str(c[1]) == nodo:
+				vietato = true
+		if not vietato:
+			out.append(v)
+	return out
+
+
 func occupante(s: Dictionary, nodo: String) -> int:
 	for p in s["pedine"]:
 		if p["nodo"] == nodo and int(p["pv"]) > 0:
@@ -315,7 +331,7 @@ func raggiungibili(s: Dictionary, pid: int, passi: int, per_g: int = -1) -> Arra
 		var n = coda.pop_front()
 		if int(visti[n]) >= passi:
 			continue
-		var vic_n = vicini(s, n)
+		var vic_n = vicini_mov(s, n)
 		if salto != "" and segn_ha(s, salto, n):
 			vic_n = vic_n.duplicate()
 			for fn in s["segn"][salto]:
@@ -2060,6 +2076,7 @@ func _fine_turno(s: Dictionary, f: Dictionary) -> void:
 		_:
 			s["pila"].pop_back()
 			_scadi(s, g, "fine")
+			var fr_nastro = _nastro(s)
 			var gfv = s["giocatori"][g]
 			if gfv.has("vaso"):
 				gfv["vaso"]["mazzo"].append_array(gfv["vaso"]["riv"])
@@ -2079,6 +2096,8 @@ func _fine_turno(s: Dictionary, f: Dictionary) -> void:
 				_stallo(s)
 				return
 			s["pila"].append({"t": "inizio_turno"})
+			if not fr_nastro.is_empty():
+				s["pila"].append(fr_nastro)
 
 
 func _stallo(s: Dictionary) -> void:
@@ -2270,7 +2289,7 @@ func _esatti(s: Dictionary, pid: int, n: int, attraversa: bool) -> Array:
 			if occupante(s, nodo) < 0:
 				out[nodo] = true
 			continue
-		for v in vicini(s, nodo):
+		for v in vicini_mov(s, nodo):
 			if v in via:
 				continue
 			var o = occupante(s, v)
@@ -2421,6 +2440,49 @@ func _nodi_segn(s: Dictionary, dove: String, ctx: Dictionary) -> Array:
 			for n in mappa(s)["nodi"]:
 				out.append(n)
 	return out
+
+
+## Santa's Workshop: a fine di ogni turno chi sta sul nastro avanza di uno spazio (se è libero);
+## dall'ultimo spazio si finisce in uno spazio libero a scelta del cesto dei regali.
+func _nastro(s: Dictionary) -> Dictionary:
+	var N = mappa(s).get("nastro", [])
+	if N.is_empty():
+		return {}
+	var zona = str(mappa(s).get("nastro_zona", ""))
+	var nodi = mappa(s)["nodi"]
+	var si_muove = {}
+	var ult = str(N[N.size() - 1])
+	var po = occupante(s, ult)
+	var cesto = []
+	for n in nodi:
+		if zona in nodi[n]["zone"] and occupante(s, n) < 0:
+			cesto.append(n)
+	if po >= 0 and not cesto.is_empty():
+		si_muove[ult] = true
+	for i in range(N.size() - 2, -1, -1):
+		var a = str(N[i])
+		var b = str(N[i + 1])
+		if occupante(s, a) < 0:
+			continue
+		var ob = occupante(s, b)
+		if ob < 0 or si_muove.has(b):
+			si_muove[a] = true
+	# prima chi esce dal nastro, poi gli altri, tutti insieme
+	var spostati = []
+	for i in range(N.size() - 2, -1, -1):
+		var a2 = str(N[i])
+		if si_muove.has(a2):
+			spostati.append([occupante(s, a2), str(N[i + 1])])
+	var pe_fine = po if si_muove.has(ult) else -1
+	if pe_fine >= 0:
+		s["pedine"][pe_fine]["nodo"] = ""
+	for m in spostati:
+		s["pedine"][int(m[0])]["nodo"] = str(m[1])
+		_nota(s, "Il nastro porta %s avanti." % s["pedine"][int(m[0])]["nome"])
+	if pe_fine >= 0:
+		_nota(s, "Il nastro porta %s nel cesto dei regali." % s["pedine"][pe_fine]["nome"])
+		return {"t": "schiera", "p": pe_fine, "nodi": cesto, "chi": int(s["pedine"][pe_fine]["g"])}
+	return {}
 
 
 func _sciagure(s: Dictionary, g: int) -> Array:
