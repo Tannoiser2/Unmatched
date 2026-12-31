@@ -152,3 +152,9 @@ Restano parziali: Beowulf (la sua carta 02 non è «non annullabile», 03 e 11 n
 - Motore: condizione `cestino`, opzioni di `scegli_fx` con `se`, op `riprendi_carta`, condizione `gregario_adiacente_avv`, difesa con un attacco se il simbolo c'è (`difesa_se`).
 - Carte con simbolo e effetto vincolato: 00, 01, 03, 04, 05, 07, 08, 09, 11; la 02 (Cacciatore adiacente: valore 6) è applicata.
 - Limite: la carta «Mai lasciare il sentiero» (09) non ha un simbolo suo nei dati (nell'immagine compare in tre banner ma il mazzo ne ha 2 copie): conta come carta senza oggetto se finisce in cima agli scarti.
+
+## 31 dicembre: nuovo modulo TTS «Unmatched TH» (3628975560)
+Confronto con il modulo «Ru e EN»:
+- Ha i cartoncini eroe di tutti gli 8 combattenti che mancavano (copiati in `contenuti/unmatchedtts/eroi_th/`) e corregge i dati: Philippa 12 pv + Dijkstra (6 pv, mischia), Leonardo + Splinter (9 pv), R&G di Amleto 6 pv, Attori di Shakespeare 3 gettoni da 1 pv, Bruce Lee movimento 3.
+- Ha 9 combattenti in più (Ancient Leshen, Donatello, Krang, Michelangelo, Raphael, Robert Muldoon, Shredder, Titania, Yennefer e Triss) non ancora importati. Non ha Martian Invader, Mothman e Wyatt Earp, che restano dal vecchio modulo.
+- `strumenti/eroi_modulo_th.py` applica le schede: abilità automatiche per Bruce Lee, Bullseye (portata 5), Leonardo (muove un combattente di 1 a inizio turno), Philippa (pesca fino a 4), Tomoe Gozen (attacco d'opportunità: nuovo `_opportunita` nel motore), Amleto (Essere / Non essere). Shakespeare e Wayward Sisters: solo testo.

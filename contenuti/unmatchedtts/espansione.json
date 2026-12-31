@@ -17808,8 +17808,34 @@
     "nome": "Leonardo",
     "pv": 16
    },
-   "gregari": [],
-   "abilita": [],
+   "gregari": [
+    {
+     "nome": "Splinter",
+     "pv": 9,
+     "n": 1
+    }
+   ],
+   "abilita": [
+    {
+     "nome": "Tattica di squadra",
+     "quando": "inizio_turno",
+     "fai": [
+      {
+       "op": "facoltativo",
+       "msg": "Muovere un tuo combattente di 1 spazio?",
+       "fai": [
+        {
+         "op": "muovi",
+         "n": 1,
+         "a": "scelta_alleato"
+        }
+       ]
+      }
+     ],
+     "testo": "All'inizio del tuo turno puoi muovere un qualsiasi combattente di 1 spazio.",
+     "auto": "completa"
+    }
+   ],
    "mazzo": [
     {
      "c": "unmatchedt_845_00",
@@ -17866,7 +17892,8 @@
    ],
    "da_completare": false,
    "solo_valori": true,
-   "pv_verificato": true
+   "pv_verificato": true,
+   "scheda_eroe_th": true
   },
   "unmatchedt_blackbeard": {
    "nome": "Barbanera",
@@ -18268,10 +18295,36 @@
    },
    "eroe": {
     "nome": "Philippa",
-    "pv": 14
+    "pv": 12,
+    "distanza": true
    },
-   "gregari": [],
-   "abilita": [],
+   "gregari": [
+    {
+     "nome": "Dijkstra",
+     "pv": 6,
+     "n": 1
+    }
+   ],
+   "abilita": [
+    {
+     "nome": "Due passi avanti",
+     "quando": "fine_turno",
+     "fai": [
+      {
+       "op": "facoltativo",
+       "msg": "Pescare fino ad avere 4 carte in mano?",
+       "fai": [
+        {
+         "op": "pesca",
+         "fino_a": 4
+        }
+       ]
+      }
+     ],
+     "testo": "Alla fine del tuo turno puoi pescare finché hai 4 carte in mano.",
+     "auto": "completa"
+    }
+   ],
    "mazzo": [
     {
      "c": "unmatchedt_796_00",
@@ -18399,7 +18452,8 @@
     }
    ],
    "da_completare": false,
-   "solo_valori": true
+   "solo_valori": true,
+   "scheda_eroe_th": true
   },
   "unmatchedt_eredin": {
    "nome": "Eredin",
@@ -18682,11 +18736,18 @@
     "distanza": 0
    },
    "eroe": {
-    "nome": "Cauldron",
+    "nome": "The Wayward Sisters",
     "pv": 14
    },
    "gregari": [],
-   "abilita": [],
+   "abilita": [
+    {
+     "nome": "Brodo ribollente",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "Le tue carte vanno nel calderone invece che negli scarti. Dopo che attacchi puoi lanciare un incantesimo di cui hai gli ingredienti; se lo fai, scarta tutte le carte del calderone. (Sono tre eroine da 6 punti vita ciascuna.)"
+    }
+   ],
    "mazzo": [
     {
      "c": "unmatchedt_419_00",
@@ -18741,9 +18802,10 @@
      "n": 1
     }
    ],
-   "da_completare": false,
+   "da_completare": true,
    "ritratto": "pedine/cauldron.dat",
-   "solo_valori": true
+   "solo_valori": true,
+   "scheda_eroe_th": true
   },
   "unmatchedt_hamlet": {
    "nome": "Hamlet",
@@ -18765,11 +18827,68 @@
    "gregari": [
     {
      "nome": "Rosencrantz & Guildenstern",
-     "pv": 4,
+     "pv": 6,
      "n": 1
     }
    ],
-   "abilita": [],
+   "abilita": [
+    {
+     "nome": "La questione",
+     "quando": "inizio_turno",
+     "fai": [
+      {
+       "op": "scegli_fx",
+       "chiave": "amleto",
+       "msg": "Essere o non essere?",
+       "opzionale": false,
+       "opzioni": [
+        {
+         "nome": "Essere",
+         "fai": [
+          {
+           "op": "postura",
+           "nome": "essere"
+          }
+         ]
+        },
+        {
+         "nome": "Non essere (2 danni a un tuo combattente)",
+         "fai": [
+          {
+           "op": "danno",
+           "n": 2,
+           "a": "scelta_alleato"
+          },
+          {
+           "op": "postura",
+           "nome": "non_essere"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "pesca_extra_manovra": "essere",
+     "testo": "All'inizio del tuo turno scegli ESSERE o NON ESSERE. Se scegli NON ESSERE infliggi 2 danni a un tuo combattente. ESSERE: quando fai manovra pesca 1 carta in più. NON ESSERE: +2 al valore degli attacchi di Hamlet.",
+     "auto": "completa"
+    },
+    {
+     "nome": "Non essere",
+     "quando": "attacca",
+     "se": {
+      "io_tipo": "eroe",
+      "postura": "non_essere"
+     },
+     "fai": [
+      {
+       "op": "valore",
+       "n": 2
+      }
+     ],
+     "testo": "(parte di «La questione»)",
+     "auto": "completa"
+    }
+   ],
    "mazzo": [
     {
      "c": "unmatchedt_432_00",
@@ -18828,7 +18947,8 @@
    "ritratto": "pedine/custom_tile.dat",
    "ritratto_gregario": "pedine/rosencrantz_guildenstern.dat",
    "solo_valori": true,
-   "pv_verificato": true
+   "pv_verificato": true,
+   "scheda_eroe_th": true
   },
   "unmatchedt_william_shakespeare": {
    "nome": "William Shakespeare",
@@ -18844,11 +18964,24 @@
     "distanza": 0
    },
    "eroe": {
-    "nome": "Actor",
-    "pv": 14
+    "nome": "William Shakespeare",
+    "pv": 13
    },
-   "gregari": [],
-   "abilita": [],
+   "gregari": [
+    {
+     "nome": "Attori",
+     "pv": 1,
+     "n": 3
+    }
+   ],
+   "abilita": [
+    {
+     "nome": "Pentametro giambico",
+     "quando": "passiva",
+     "fai": [],
+     "testo": "Dopo che attacchi o difendi, aggiungi la tua carta al tuo verso. Quando il verso ha 10 o più sillabe, scartalo; se sono esattamente 10, risolvi l'effetto di completamento dell'ultima carta."
+    }
+   ],
    "mazzo": [
     {
      "c": "unmatchedt_426_00",
@@ -18919,9 +19052,10 @@
      "n": 1
     }
    ],
-   "da_completare": false,
+   "da_completare": true,
    "ritratto": "pedine/actor.dat",
-   "solo_valori": true
+   "solo_valori": true,
+   "scheda_eroe_th": true
   },
   "unmatchedt_oda_nobunaga": {
    "nome": "Oda Nobunaga",
@@ -19035,10 +19169,20 @@
    },
    "eroe": {
     "nome": "Tomoe Gozen",
-    "pv": 14
+    "pv": 14,
+    "distanza": true
    },
    "gregari": [],
-   "abilita": [],
+   "abilita": [
+    {
+     "nome": "Attacco d'opportunità",
+     "quando": "passiva",
+     "fai": [],
+     "opportunita": true,
+     "testo": "Quando un eroe avversario lascia la zona di Tomoe Gozen, infliggigli 1 danno.",
+     "auto": "completa"
+    }
+   ],
    "mazzo": [
     {
      "c": "unmatchedt_382_00",
@@ -19095,7 +19239,8 @@
    ],
    "da_completare": false,
    "solo_valori": true,
-   "pv_verificato": true
+   "pv_verificato": true,
+   "scheda_eroe_th": true
   },
   "unmatchedt_dr_jill_trent": {
    "nome": "Dr. Jill Trent",
@@ -20750,10 +20895,20 @@
    },
    "eroe": {
     "nome": "Bullseye",
-    "pv": 14
+    "pv": 14,
+    "distanza": true
    },
    "gregari": [],
-   "abilita": [],
+   "abilita": [
+    {
+     "nome": "Mira infallibile",
+     "quando": "passiva",
+     "fai": [],
+     "portata": 5,
+     "testo": "Bullseye può attaccare da un massimo di 5 spazi di distanza (ignorando le zone).",
+     "auto": "completa"
+    }
+   ],
    "mazzo": [
     {
      "c": "unmatchedt_514_00",
@@ -20807,7 +20962,8 @@
    "da_completare": false,
    "scheda_verificata": true,
    "abilita_mancante": true,
-   "effetti_completi": true
+   "effetti_completi": true,
+   "scheda_eroe_th": true
   },
   "unmatchedt_elektra": {
    "nome": "Elektra",
@@ -22852,7 +23008,7 @@
    "colore": "#557799",
    "emblema": "scudo",
    "difficolta": 2,
-   "mov": 2,
+   "mov": 3,
    "stile": "Tutte le carte sono attive. Manca l'abilità speciale: il cartoncino dell'eroe non è nel modulo.",
    "ia": {
     "aggressivita": 1.0,
@@ -22864,7 +23020,27 @@
     "pv": 14
    },
    "gregari": [],
-   "abilita": [],
+   "abilita": [
+    {
+     "nome": "Agile come il vento",
+     "quando": "fine_turno",
+     "fai": [
+      {
+       "op": "facoltativo",
+       "msg": "Muovere Bruce Lee di 1 spazio?",
+       "fai": [
+        {
+         "op": "muovi",
+         "n": 1,
+         "a": "io"
+        }
+       ]
+      }
+     ],
+     "testo": "Alla fine del tuo turno puoi muovere Bruce Lee di 1 spazio.",
+     "auto": "completa"
+    }
+   ],
    "mazzo": [
     {
      "c": "unmatchedt_918_00",
@@ -22938,7 +23114,8 @@
    "da_completare": false,
    "scheda_verificata": true,
    "abilita_mancante": true,
-   "effetti_completi": true
+   "effetti_completi": true,
+   "scheda_eroe_th": true
   },
   "unmatchedt_sinbad": {
    "nome": "Sinbad",

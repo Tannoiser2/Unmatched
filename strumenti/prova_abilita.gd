@@ -366,6 +366,44 @@ func _init() -> void:
 	controlla("cima agli scarti coltello", m._cestino_ha(s, 0, "coltello", "") and not m._cestino_ha(s, 0, "pelle", ""))
 	controlla("la carta in gioco non conta come cestino", m._cestino_ha(s, 0, "pelle", cc_ids["C'era una volta"]))
 
+	# Eroi dal modulo TH: Tomoe Gozen (attacco d'opportunita'), Philippa, Bullseye, Amleto
+	s = partita(T + "tomoe_gozen", T + "golden_bat", 22)
+	var tn = str(m._eroe(s, 0)["nodo"])
+	var en = m._eroe(s, 1)
+	var na = ""
+	var nb = ""
+	for a_ in m.mappa(s)["nodi"]:
+		if na != "":
+			break
+		if a_ != tn and m.stessa_zona(s, a_, tn):
+			for b_ in m.mappa(s)["nodi"]:
+				if m.adiacenti(s, a_, b_) and not m.stessa_zona(s, b_, tn):
+					na = a_
+					nb = b_
+					break
+	controlla("Tomoe: trovato un passo che esce dalla sua zona", na != "")
+	var pv_e = int(en["pv"])
+	en["nodo"] = nb
+	m._opportunita(s, en, na)
+	controlla("Tomoe: 1 danno all'eroe che lascia la sua zona", int(en["pv"]) == pv_e - 1)
+	pv_e = int(en["pv"])
+	en["nodo"] = na
+	m._opportunita(s, en, nb)
+	controlla("Tomoe: niente danno se entra o resta nella zona", int(en["pv"]) == pv_e)
+
+	s = partita(T + "philippa", T + "golden_bat", 23)
+	controlla("Philippa: 12 punti vita e Dijkstra", int(m._eroe(s, 0)["pv"]) == 12 and s["pedine"].size() >= 3)
+	var bl = partita(T + "bullseye", T + "golden_bat", 24)
+	var bp = m._eroe(bl, 0)
+	var bq = m._eroe(bl, 1)
+	var ok_port = false
+	for n_ in m.mappa(bl)["nodi"]:
+		if m.distanza(bl, str(bp["nodo"]), n_) == 5:
+			bq["nodo"] = n_
+			ok_port = m.puo_attaccare(bl, bp, bq)
+			break
+	controlla("Bullseye: ha la portata 5", ok_port)
+
 	s = partita(T + "martian_invader", T + "golden_bat", 20)
 	controlla("Invasore: 4 segnalini invasione inattivi", int(s["giocatori"][0]["ris"].get("in_giallo", 0)) == 1 and int(s["giocatori"][0]["ris"].get("giallo", 1)) == 0)
 	var mi = m._eroe(s, 0)

@@ -636,7 +636,11 @@ func _decidi(s: Dictionary, f: Dictionary, o: Dictionary) -> void:
 			_conta(s, "manovra")
 			s["turno"]["manovre"] = int(s["turno"].get("manovre", 0)) + 1
 			_nota(s, "%s manovra." % s["giocatori"][g]["nome"])
-			_pesca(s, g, int(s["regole"]["pesca_manovra"]), true)
+			var extra_pesca = 0
+			for ab_m in def_comb(s, g).get("abilita", []):
+				if ab_m.has("pesca_extra_manovra") and str(s["giocatori"][g].get("postura", "")) == str(ab_m["pesca_extra_manovra"]):
+					extra_pesca += 1
+			_pesca(s, g, int(s["regole"]["pesca_manovra"]) + extra_pesca, true)
 			s["pila"].append({"t": "mov", "g": g, "bonus": _bonus_mov(s, g), "mossi": []})
 			s["pila"].append({"t": "potenzia", "g": g})
 		"potenzia":
@@ -653,7 +657,9 @@ func _decidi(s: Dictionary, f: Dictionary, o: Dictionary) -> void:
 			s["pila"].pop_back()
 		"sposta":
 			var p = s["pedine"][int(o["p"])]
+			var nodo_prima = str(p["nodo"])
 			p["nodo"] = o["n"]
+			_opportunita(s, p, nodo_prima)
 			if f["t"] == "mov":
 				f["mossi"].append(int(o["p"]))
 			else:
@@ -960,6 +966,19 @@ func _cestino_simbolo(s: Dictionary, g: int, escludi: String) -> String:
 func _cestino_ha(s: Dictionary, g: int, simbolo: String, escludi: String) -> bool:
 	var c = _cestino_simbolo(s, g, escludi)
 	return c == simbolo or c == "jolly"
+
+
+# Attacco d'opportunita' (Tomoe Gozen): quando un eroe avversario lascia la sua zona subisce 1 danno.
+func _opportunita(s: Dictionary, p: Dictionary, prima: String) -> void:
+	if p["tipo"] != "eroe" or prima == "" or str(p["nodo"]) == "":
+		return
+	for t in s["pedine"]:
+		if t["tipo"] != "eroe" or not viva(t) or not nemici(s, int(t["g"]), int(p["g"])):
+			continue
+		for ab in def_comb(s, int(t["g"])).get("abilita", []):
+			if ab.has("opportunita") and stessa_zona(s, prima, str(t["nodo"])) and not stessa_zona(s, str(p["nodo"]), str(t["nodo"])):
+				_nota(s, "%s infligge 1 danno a %s (attacco d'opportunità)." % [t["nome"], p["nome"]])
+				_danno(s, int(p["id"]), 1, int(t["g"]))
 
 
 func _ops(d: Dictionary, quando: String) -> Array:
