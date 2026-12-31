@@ -23,7 +23,7 @@ var su_conferma: Callable
 
 func _ready() -> void:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	var ids = Gioco.cat["combattenti"].keys()
+	var ids = Gioco.pronti()
 	mappa_id = Gioco.cat["mappe"].keys()[0]
 	if posti.is_empty():
 		posti = [{"tipo": 0, "comb": ids[0], "nome": str(Gioco.imp["nome"])}, {"tipo": 2, "comb": ids[1 % ids.size()], "nome": ""}]
@@ -76,7 +76,7 @@ func _ready() -> void:
 		vs.add_child(hb)
 		hb.add_child(Gioco.pulsante("Aggiungi posto", func():
 			if posti.size() < 4:
-				var ids2 = Gioco.cat["combattenti"].keys()
+				var ids2 = Gioco.pronti()
 				posti.append({"tipo": 2, "comb": ids2[posti.size() % ids2.size()], "nome": ""})
 				_rifai(), 18))
 		hb.add_child(Gioco.pulsante("Togli posto", func():
@@ -95,7 +95,7 @@ func _ready() -> void:
 			bs.text = "Squadre: sì (2 contro 2)" if squadre else "Squadre: no"
 			if squadre:
 				while posti.size() < 4:
-					var ids2 = Gioco.cat["combattenti"].keys()
+					var ids2 = Gioco.pronti()
 					posti.append({"tipo": 2, "comb": ids2[posti.size() % ids2.size()], "nome": ""})
 			_rifai())
 		vs.add_child(bs)
@@ -143,7 +143,11 @@ func _cambia_comb(d: int) -> void:
 	var ids = Gioco.cat["combattenti"].keys()
 	ids.sort_custom(func(a, b): return str(Gioco.cat["combattenti"][a]["nome"]).naturalnocasecmp_to(str(Gioco.cat["combattenti"][b]["nome"])) < 0)
 	var i = ids.find(posti[attivo]["comb"])
-	posti[attivo]["comb"] = ids[(i + d + ids.size()) % ids.size()]
+	for _k in ids.size():
+		i = (i + d + ids.size()) % ids.size()
+		if not bool(Gioco.cat["combattenti"][ids[i]].get("incompleto", false)):
+			break
+	posti[attivo]["comb"] = ids[i]
 	_rifai()
 
 
@@ -228,13 +232,18 @@ func _disegna_griglia() -> void:
 		var scelto = ids[i] == posti[attivo]["comb"]
 		if scelto:
 			griglia.draw_circle(c, r * 1.22, Color.WHITE)
+		var inc = bool(Gioco.cat["combattenti"][ids[i]].get("incompleto", false))
 		Disegni.medaglione(griglia, Gioco.cat["combattenti"][ids[i]], c, r)
+		if inc:
+			griglia.draw_circle(c, r * 1.05, Color(0.35, 0.35, 0.35, 0.82))
 
 
 func _tocco_griglia(ev: InputEvent) -> void:
 	if ev is InputEventMouseButton and ev.pressed and ev.button_index == MOUSE_BUTTON_LEFT:
 		var ids = Gioco.cat["combattenti"].keys()
 		var i = clamp(int(ev.position.x / (griglia.size.x / ids.size())), 0, ids.size() - 1)
+		if bool(Gioco.cat["combattenti"][ids[i]].get("incompleto", false)):
+			return
 		posti[attivo]["comb"] = ids[i]
 		Gioco.suona("tocco")
 		_rifai()
@@ -259,6 +268,9 @@ static func disegna_scheda(c: Control, def: Dictionary) -> void:
 		Disegni.medaglione(c, def, cm, rm)
 	var x = cm.x + rm + 26
 	var larg = w - x - 20
+	if bool(def.get("incompleto", false)):
+		c.draw_rect(Rect2(0, 0, w, h), Color(0.3, 0.3, 0.3, 0.55))
+		c.draw_string(Gioco.font_titoli, Vector2(x, h - 14), "In arrivo: abilità non ancora complete", HORIZONTAL_ALIGNMENT_LEFT, larg, 18, Color("#d9d2c0"))
 	var ft = Gioco.font_titoli
 	var fs = int(clamp(w * 0.034, 24, 40))
 	c.draw_string(ft, Vector2(x, 20 + fs), str(def["nome"]), HORIZONTAL_ALIGNMENT_LEFT, larg, fs, Gioco.ORO)

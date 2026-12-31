@@ -30,7 +30,7 @@ func _ready() -> void:
 	avviso.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	avviso.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	corpo.add_child(avviso)
-	var ids = Gioco.cat["combattenti"].keys()
+	var ids = Gioco.pronti()
 	mappa_id = Gioco.cat["mappe"].keys()[0]
 	posti = [{"tipo": 0 if modo == "tv" else 1, "comb": ids[0]}, {"tipo": 0, "comb": ids[1 % ids.size()]}]
 	if not ripresa.is_empty():
@@ -125,7 +125,7 @@ func _costruisci() -> void:
 	vd.add_child(riga)
 	riga.add_child(Gioco.pulsante("Aggiungi posto", func():
 		if posti.size() < 4:
-			var ids = Gioco.cat["combattenti"].keys()
+			var ids = Gioco.pronti()
 			posti.append({"tipo": 0, "comb": ids[posti.size() % ids.size()]})
 			_cambiato(), 18))
 	riga.add_child(Gioco.pulsante("Togli posto", func():
@@ -138,7 +138,7 @@ func _costruisci() -> void:
 		bs.text = "Squadre: sì (2 contro 2)" if squadre else "Squadre: no"
 		if squadre:
 			while posti.size() < 4:
-				var ids = Gioco.cat["combattenti"].keys()
+				var ids = Gioco.pronti()
 				posti.append({"tipo": 0, "comb": ids[posti.size() % ids.size()]})
 		_cambiato())
 	riga.add_child(bs)
@@ -225,7 +225,7 @@ func _scrivi_cfg() -> void:
 		if int(posti[i]["tipo"]) == 0:
 			aperti.append(i)
 	var comb = []
-	for id in Gioco.cat["combattenti"]:
+	for id in Gioco.pronti():
 		var d = Gioco.cat["combattenti"][id]
 		# compatto: colore, difficoltà e stile solo se diversi dal comune (la pagina del telefono mette i valori di base)
 		var voce = {"id": id, "nome": str(d["nome"]).split(",")[0]}

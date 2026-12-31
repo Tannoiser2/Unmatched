@@ -21164,7 +21164,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "incompleto": true
   },
   "unmatchedt_geralt_of_rivia": {
    "nome": "Geralt di Rivia",
@@ -21431,7 +21432,8 @@
    "ritratto": "pedine/cauldron.dat",
    "solo_valori": false,
    "scheda_eroe_th": true,
-   "tutti_eroi": true
+   "tutti_eroi": true,
+   "incompleto": true
   },
   "unmatchedt_hamlet": {
    "nome": "Hamlet",
@@ -21675,7 +21677,8 @@
    "da_completare": false,
    "ritratto": "pedine/actor.dat",
    "solo_valori": false,
-   "scheda_eroe_th": true
+   "scheda_eroe_th": true,
+   "incompleto": true
   },
   "unmatchedt_oda_nobunaga": {
    "nome": "Oda Nobunaga",
@@ -21949,7 +21952,8 @@
    "ritratto_gregario": "pedine/daisy.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "incompleto": true
   },
   "unmatchedt_nikola_tesla": {
    "nome": "Nikola Tesla",
@@ -23411,7 +23415,8 @@
    "nota": "Mazzo incompleto nella copia web: mancano le carte proprie del combattente.",
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "incompleto": true
   },
   "unmatchedt_dr_sattler": {
    "nome": "Dr. Ellie Sattler",
@@ -26234,7 +26239,8 @@
    "pv_verificato": true,
    "scheda_verificata": true,
    "carte_riferimento": true,
-   "postura_iniziale": "grande"
+   "postura_iniziale": "grande",
+   "incompleto": true
   },
   "unmatchedt_martian_invader": {
    "nome": "Invasore Marziano",
@@ -26415,7 +26421,8 @@
    "ritratto_gregario": "pedine/yellow_invasion_token.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "incompleto": true
   },
   "unmatchedt_mothman": {
    "nome": "Mothman",
@@ -26562,7 +26569,8 @@
    "ritratto": "pedine/doom.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "incompleto": true
   },
   "unmatchedt_muhammad_ali": {
    "nome": "Muhammad Ali",
@@ -27031,7 +27039,8 @@
    "solo_valori": false,
    "pv_verificato": true,
    "scheda_eroe_th": true,
-   "ritratto_gregario": "pedine/oberon.dat"
+   "ritratto_gregario": "pedine/oberon.dat",
+   "incompleto": true
   },
   "unmatchedt_donatello": {
    "nome": "Donatello",
@@ -27522,7 +27531,8 @@
    "solo_valori": false,
    "pv_verificato": true,
    "scheda_eroe_th": true,
-   "ritratto_gregario": "pedine/ingen_worker_darius.dat"
+   "ritratto_gregario": "pedine/ingen_worker_darius.dat",
+   "incompleto": true
   },
   "unmatchedt_shredder": {
    "nome": "Shredder",
@@ -27614,7 +27624,8 @@
    "solo_valori": false,
    "pv_verificato": true,
    "scheda_eroe_th": true,
-   "ritratto_gregario": "pedine/bebop_rocksteady.dat"
+   "ritratto_gregario": "pedine/bebop_rocksteady.dat",
+   "incompleto": true
   },
   "unmatchedt_krang": {
    "nome": "Krang",
@@ -27687,7 +27698,8 @@
    "da_completare": false,
    "solo_valori": false,
    "pv_verificato": true,
-   "scheda_eroe_th": true
+   "scheda_eroe_th": true,
+   "incompleto": true
   },
   "unmatchedt_yennefer_triss": {
    "nome": "Yennefer",
@@ -27777,7 +27789,8 @@
    "da_completare": false,
    "solo_valori": false,
    "pv_verificato": true,
-   "scheda_eroe_th": true
+   "scheda_eroe_th": true,
+   "incompleto": true
   }
  },
  "mappe": {

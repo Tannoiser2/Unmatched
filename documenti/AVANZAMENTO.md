@@ -222,3 +222,5 @@ Cloak & Dagger (Umbra, Rifrazione), Elektra (Resurrezione), Ancient Leshen, Yenn
 Restano solo testo/parziali per mancanza di dati o regole: Ciri (icone Caos), Jill Trent (gadget), Titania (incanti), Muldoon (trappole), Shredder, Krang, Marziano, Mothman (modalità cooperativa), Sorelle (calderone), Shakespeare (versi), Black Panther, T. Rex (pedina grande), Alice, Beowulf (Furia). Regole del set Witcher non disponibili.
 
 Beowulf (Furia) e Black Panther (Tuta) verificati già implementati: marcati completi. Alice parte sempre GRANDE (scelta iniziale non offerta).
+
+Combattenti con abilità incomplete (flag `incompleto` nei dati, 13 del set TTS) sono grigi e non scegliibili in selezione, stanza e telefono, e non vengono scelti a caso.

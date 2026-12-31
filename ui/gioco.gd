@@ -166,6 +166,15 @@ func _crea_tema() -> Theme:
 	return t
 
 
+## Combattenti pronti (tutte le abilità automatiche); gli altri restano in grigio e non si scelgono.
+func pronti() -> Array:
+	var out = []
+	for id in cat["combattenti"].keys():
+		if not bool(cat["combattenti"][id].get("incompleto", false)):
+			out.append(id)
+	return out
+
+
 func titolo(testo: String, misura: int = 34, colore: Color = ORO) -> Label:
 	var l = Label.new()
 	l.text = testo
