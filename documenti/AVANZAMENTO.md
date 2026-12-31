@@ -134,3 +134,9 @@ Restano parziali: Beowulf (la sua carta 02 non è «non annullabile», 03 e 11 n
 - Effetti scritti a mano (`strumenti/carte_a_mano.py`, ora 163 carte) per Chupacabra, Yennenga, Sun Wukong, Uomo Invisibile, Barbanera, Loki, Oda Nobunaga, She-Hulk, Dr Strange, Annie, Ciri, Eredin, Winter Soldier, Ms Marvel, Genio, T-Rex, Bloody Mary, Achille, Little Red, Dracula, Martian Invader, Black Widow, Wyatt Earp, Muhammad Ali, Jekyll/Hyde, Willow e Sherlock. Solo le parti che il motore sa fare; il resto resta a testo.
 - Martian Invader: 4 segnalini invasione (giallo, verde, blu, arancio) come risorse; dopo un attacco con 2+ danni evoca 2 Alieni e ne attiva uno; le carte con icona colore valgono solo se attivo.
 - Nuove condizioni: `avv_accerchiato` (avversario circondato da 2+ tuoi combattenti), `val_avv_is`, `avv_pv_min`, `segn_rango`.
+
+## Vista 3D (31 dicembre)
+- Pulsante «3D» nella fascia del tavolo: il tabellone (disegnato dalla stessa MappaVista, su una texture, senza luce così i colori restano veri) è steso su un piano; le pedine sono gettoni in piedi con ritratto circolare, base del colore della squadra e punti vita davanti. Restano fermi sul tavolo, non seguono la camera. Luce ambiente morbida.
+- Comandi: mouse — sinistro trascina, destro ruota e inclina, rotella zoom; tocco — un dito sposta, due dita pizzicano per lo zoom, ruotano la mappa seguendo le dita e, salendo o scendendo, la inclinano. Clic e tocco scelgono nodi e pedine come nel 2D (raggio dal piano del tavolo).
+- Non fatto: modelli 3D veri e miniature animate (servono Meshy e le pose idle), tessere 3D, effetti 3D; i numeri dei danni restano piatti sul tabellone. Non provato su iPad vero.
+- Prove: `vista3d=1 yaw3d=35 pitch3d=32` nella riga di comando per fotografare la vista.

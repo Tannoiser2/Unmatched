@@ -26,6 +26,8 @@ var _pizzico_dist := 0.0
 var _pizzico_centro := Vector2.ZERO
 var _tempo := 0.0
 var interattiva := true
+var solo_tabellone := false   # usata dalla vista 3D: disegna il tabellone senza pedine
+var v3d: Vista3D = null
 
 
 func _ready() -> void:
@@ -98,7 +100,25 @@ func lampo(pid: int, testo: String, colore: Color, durata: float = 1.1) -> void:
 		lampi.append({"pos": mostra_nodo[pid], "t": 0.0, "durata": durata, "colore": colore, "testo": testo})
 
 
+func in_3d() -> bool:
+	return v3d != null
+
+
+func alterna_3d() -> void:
+	if v3d != null:
+		v3d.queue_free()
+		v3d = null
+	else:
+		v3d = Vista3D.new()
+		add_child(v3d)
+		v3d.costruisci(self)
+	queue_redraw()
+
+
 func _gui_input(ev: InputEvent) -> void:
+	if v3d != null:
+		v3d.entrata(ev)
+		return
 	if ev is InputEventScreenTouch:
 		if ev.pressed:
 			_tocchi[ev.index] = ev.position
@@ -214,7 +234,7 @@ func _raggio() -> float:
 
 
 func _draw() -> void:
-	if s.is_empty():
+	if s.is_empty() or v3d != null:
 		return
 	var mp = m.mappa(s)
 	var sc = _scala()
@@ -261,7 +281,7 @@ func _draw() -> void:
 	var ordine = mostra_nodo.keys()
 	ordine.sort_custom(func(a, b): return mostra_nodo[a].y < mostra_nodo[b].y)
 	for pid in ordine:
-		if nascoste.has(pid):
+		if nascoste.has(pid) or solo_tabellone:
 			continue
 		_pedina(pid, r)
 	# numeri ed effetti che salgono

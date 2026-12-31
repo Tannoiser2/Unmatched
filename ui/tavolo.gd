@@ -78,6 +78,8 @@ func _costruisci() -> void:
 	add_child(mappa)
 	mappa.nodo_scelto.connect(_su_nodo)
 	mappa.pedina_scelta.connect(_su_pedina)
+	if "vista3d=1" in OS.get_cmdline_user_args():
+		mappa.alterna_3d.call_deferred()
 	for g in cfg["giocatori"].size():
 		var p = Plancia.new()
 		p.tav = self
@@ -92,6 +94,7 @@ func _costruisci() -> void:
 	hb.add_theme_constant_override("separation", 10)
 	fascia.add_child(hb)
 	hb.add_child(Gioco.pulsante("Menu", _chiedi_uscita, 18))
+	hb.add_child(Gioco.pulsante("3D", func(): mappa.alterna_3d(), 18))
 	barra = Gioco.titolo("", 24)
 	barra.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	barra.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
