@@ -232,3 +232,5 @@ Immagini delle carte importate dai moduli TTS (TH/Ru-En) per 31 combattenti che 
 Miniature 3D: estratte dai bundle Unity dei moduli TTS (strumenti/bundle_a_glb.py: mesh alleggerita a 30000 facce, senza texture, grigio) per altri 20 combattenti; ora 56 modelli. Ritratti rifatti (render 3D per 56, ritaglio carta per 10). Mancano modelli e ritratti per: Pandora, Loki, Barbanera, Chupacabra, Golden Bat, Achille, Black Panther, Bloody Mary, Yennenga, Sorelle, Jill Trent, Tesla, Annie Christmas, Marziano, Mothman, Wyatt Earp (bundle negli altri moduli o non importati). Le carte dei moduli TH hanno illustrazioni sfocate con filigrana «Restoration Games» (così sono nel modulo).
 
 Altri 10 modelli 3D dai moduli (Pandora, Loki, Barbanera, Chupacabra, Golden Bat, Black Panther, Annie Christmas, Jill Trent, Tesla, Mothman): 66 modelli. Scartati Marziano e Wyatt Earp (mesh sbagliata). Senza modello: Achille, Bloody Mary, Yennenga, Sorelle.
+
+Recuperati i segnalini dei gregari (Shuri, Wong, Maria Hill, Misty Knight, Huntsman, Tara, Faith, Giles/Xander, Charlie, Doc Holliday) che il ritratto dell'eroe aveva sostituito.

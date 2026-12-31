@@ -22634,7 +22634,8 @@
    "ritratto": "ritratti/unmatchedt_annie_christmas.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "ritratto_gregario": "pedine/charlie.dat"
   },
   "unmatchedt_she_hulk": {
    "nome": "She-Hulk",
@@ -22915,7 +22916,8 @@
    "ritratto": "ritratti/unmatchedt_dr_strange.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "ritratto_gregario": "pedine/wong.dat"
   },
   "unmatchedt_winter_soldier": {
    "nome": "Winter Soldier",
@@ -23099,7 +23101,8 @@
    "ritratto": "ritratti/unmatchedt_black_panther.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "ritratto_gregario": "pedine/shuri.dat"
   },
   "unmatchedt_black_widow": {
    "nome": "Black Widow",
@@ -23203,7 +23206,8 @@
    "ritratto": "ritratti/unmatchedt_black_widow.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "ritratto_gregario": "pedine/maria_hill.dat"
   },
   "unmatchedt_squirrel_girl": {
    "nome": "Squirrel Girl",
@@ -24350,7 +24354,8 @@
    "ritratto": "ritratti/unmatchedt_luke_cage.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "ritratto_gregario": "pedine/misty_knight.dat"
   },
   "unmatchedt_sun_wukong": {
    "nome": "Sun Wukong",
@@ -24955,7 +24960,8 @@
    "ritratto": "ritratti/unmatchedt_little_red.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "ritratto_gregario": "pedine/huntsman.dat"
   },
   "unmatchedt_willow": {
    "nome": "Willow",
@@ -25062,7 +25068,8 @@
    "pv_verificato": true,
    "scheda_verificata": true,
    "carte_riferimento": true,
-   "postura_iniziale": "willow"
+   "postura_iniziale": "willow",
+   "ritratto_gregario": "pedine/tara.dat"
   },
   "unmatchedt_spike": {
    "nome": "Spike",
@@ -25261,7 +25268,8 @@
    "ritratto": "ritratti/unmatchedt_angel.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "ritratto_gregario": "pedine/faith.dat"
   },
   "unmatchedt_buffy": {
    "nome": "Buffy",
@@ -25355,7 +25363,8 @@
    "ritratto": "ritratti/unmatchedt_buffy.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "ritratto_gregario": "pedine/giles_xander.dat"
   },
   "unmatchedt_dr_jekyll_mr_hyde": {
    "nome": "Jekyll & Hyde",
@@ -27220,7 +27229,8 @@
    "ritratto": "ritratti/unmatchedt_wyatt_earp.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "ritratto_gregario": "pedine/doc_holliday.dat"
   },
   "unmatchedt_moon_knight": {
    "nome": "Moon Knight",
