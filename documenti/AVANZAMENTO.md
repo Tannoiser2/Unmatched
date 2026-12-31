@@ -178,3 +178,4 @@ Confronto con il modulo «Ru e EN»:
 ## 31 dicembre - testi delle carte TH e mazzi corretti
 - Leonardo, Tomoe Gozen, Philippa: tipo, valore, slancio, tipo di combattente e testo riletti dalle carte (`strumenti/th_testi.py`); tolta la 31a carta "eroe" inutile.
 - Hamlet, William Shakespeare, The Wayward Sisters: i mazzi erano sbagliati (numeri di mazzo del modulo che si ripetono tra personaggi, quindi molte carte erano di altri eroi). Ricomposti con le carte vere del modulo (`strumenti/th_hs.py`): 30 carte ciascuno, testi in italiano. Effetti ancora solo scritti: verso di Shakespeare, calderone e incantesimi delle Sisters (queste restano nascoste: tre eroine e incantesimi mancanti).
+- Sinbad, T. Rex, Harry Houdini: controllati con le carte del modulo TH (30 carte, valori, slancio e testi coincidono); tolta l'etichetta "solo valori". Ora l'unico combattente nascosto è The Wayward Sisters (tre eroine e incantesimi da implementare).
