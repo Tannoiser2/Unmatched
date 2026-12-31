@@ -22654,7 +22654,7 @@
       }
      ],
      "testo": "Ogni volta che fai SCATTO (BOOST), pesca 1 carta. Le carte conservate nella tuta di vibranio si possono usare solo per lo SCATTO.",
-     "auto": "parziale"
+     "auto": "si"
     }
    ],
    "mazzo": [
@@ -24402,7 +24402,7 @@
      "quando": "passiva",
      "fai": [],
      "testo": "Beowulf comincia con 1 Furia. Quando subisce danno guadagna 1 Furia, fino a un massimo di 3.",
-     "auto": "parziale",
+     "auto": "si",
      "ris_inizio": {
       "furia": 1
      },
