@@ -8,7 +8,7 @@ signal stato_cambiato(stato)
 
 const SEZIONE_REGOLE := {"azione": "turno", "mov": "manovra", "potenzia": "manovra", "difesa": "combattimento", "scarta": "mano",
 	"schiera": "preparazione", "sposta_fx": "effetti", "bersaglio": "effetti", "facolt": "effetti",
-	"potenzia_att": "combattimento", "scegli_scarto": "effetti", "guarda": "effetti", "scegli_fx": "effetti", "lancia": "effetti", "spendi_quanti": "effetti", "scudo": "segnalini", "scegli_nodo": "segnalini"}
+	"potenzia_att": "combattimento", "scegli_scarto": "effetti", "guarda": "effetti", "scegli_fx": "effetti", "riscatto": "effetti", "vaso": "effetti", "lancia": "effetti", "spendi_quanti": "effetti", "scudo": "segnalini", "scegli_nodo": "segnalini"}
 
 var m: Motore
 var s: Dictionary
@@ -470,6 +470,14 @@ func _nome_opzione(o: Dictionary) -> String:
 			return "Non potenziare"
 		"effetto":
 			return str(o["nome"])
+		"vaso_si":
+			return "Apro un'altra"
+		"vaso_no":
+			return "Mi fermo"
+		"paga_riscatto":
+			return "Pago"
+		"no_riscatto":
+			return "Non pago"
 		"quanti":
 			return "Spendo %d" % int(o["n"])
 		"potenzia_cieco":

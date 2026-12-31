@@ -49,6 +49,9 @@ func nuova_partita(cfg: Dictionary) -> Dictionary:
 		for ab0 in cd.get("abilita", []):
 			for kr in ab0.get("ris_inizio", {}):
 				g["ris"][kr] = int(ab0["ris_inizio"][kr])
+			if ab0.has("sciagure"):
+				g["vaso"] = {"mazzo": range(ab0["sciagure"].size()).map(func(k): return k), "riv": [], "speranza": false}
+				_mescola(s, g["vaso"]["mazzo"])
 		for voce in cd["mazzo"]:
 			for _k in int(voce["n"]):
 				var id = "c%d" % nc
@@ -557,6 +560,42 @@ func _passo(s: Dictionary) -> void:
 			if bool(f.get("opzionale", false)):
 				opz.append({"t": "no"})
 			_chiedi(s, int(f["g"]), "scegli_fx", opz, str(f.get("msg", "Scegli un effetto.")))
+		"vaso":
+			var gv = int(f["g"])
+			var V = s["giocatori"][gv]["vaso"]
+			if int(f["fase"]) == 0:
+				f["fase"] = 1
+				var ix = int(V["mazzo"].pop_back())
+				V["riv"].append(ix)
+				V["speranza"] = false
+				var sc = _sciagure(s, gv)[ix]
+				_nota(s, "Vaso di Pandora: %s." % str(sc["nome"]))
+				_spingi_fx(s, sc.get("fx", []), f["ctx"])
+				return
+			var piume = 0
+			for ix2 in V["riv"]:
+				piume += int(_sciagure(s, gv)[ix2].get("piume", 0))
+			if piume >= 3:
+				s["pila"].pop_back()
+				var dv = V["riv"].size()
+				_nota(s, "Tre piume: Pandora subisce %d danni." % dv)
+				_danno(s, int(_eroe(s, gv)["id"]), dv, -1)
+				return
+			if V["mazzo"].is_empty():
+				s["pila"].pop_back()
+				return
+			var mv = "Aprire un'altra sciagura? (piume %d su 3)" % piume
+			if bool(V["speranza"]):
+				mv += " In cima c'è: %s." % str(_sciagure(s, gv)[int(V["mazzo"].back())]["nome"])
+			_chiedi(s, gv, "vaso", [{"t": "vaso_si"}, {"t": "vaso_no"}], mv)
+		"riscatto":
+			var bbr = int(f["bb"])
+			var pagante = int(f["g"])
+			if _tesoro(s, bbr) < int(f["n"]) or pagante < 0:
+				s["pila"].pop_back()
+				_spingi_fx(s, f["fai"], f["ctx"], str(f.get("lato", "")))
+				return
+			_chiedi(s, pagante, "riscatto", [{"t": "paga_riscatto"}, {"t": "no_riscatto"}], "Pagare %d dobloni a Barbanera per evitare l'effetto?" % int(f["n"]))
 		"scudo":
 			var opz_sc = [{"t": "scudo_no"}]
 			for k in range(1, int(f["max"]) + 1):
@@ -746,13 +785,31 @@ func _decidi(s: Dictionary, f: Dictionary, o: Dictionary) -> void:
 			var g = int(f["g"])
 			var gg = s["giocatori"][g]
 			gg["scarti"].erase(o["s"])
-			if str(f.get("dove", "mano")) == "mazzo":
+			if str(f.get("dove", "mano")) == "cima":
+				gg["mazzo"].append(o["s"])
+				_nota(s, "%s rimette %s in cima al mazzo." % [gg["nome"], def_carta(s, o["s"])["nome"]])
+			elif str(f.get("dove", "mano")) == "mazzo":
 				gg["mazzo"].append(o["s"])
 				_mescola(s, gg["mazzo"])
 				_nota(s, "%s rimescola %s nel mazzo." % [gg["nome"], def_carta(s, o["s"])["nome"]])
 			else:
 				gg["mano"].append(o["s"])
 				_nota(s, "%s riprende %s dagli scarti." % [gg["nome"], def_carta(s, o["s"])["nome"]])
+		"vaso_si":
+			f["fase"] = 0
+		"vaso_no":
+			s["pila"].pop_back()
+		"paga_riscatto":
+			s["pila"].pop_back()
+			var bb2 = int(f["bb"])
+			_ris_aggiungi(s, bb2, "dobloni", int(f["n"]))
+			if not s["comb"].is_empty():
+				s["comb"]["dobl"] = int(s["comb"].get("dobl", 0)) + int(f["n"])
+			_nota(s, "%s paga %d dobloni: l'effetto viene ignorato." % [s["giocatori"][int(f["g"])]["nome"], int(f["n"])])
+		"no_riscatto":
+			s["pila"].pop_back()
+			_nota(s, "%s non paga: l'effetto si risolve." % s["giocatori"][int(f["g"])]["nome"])
+			_spingi_fx(s, f["fai"], f["ctx"], str(f.get("lato", "")))
 		"effetto":
 			s["pila"].pop_back()
 			var us = s["turno"].get("usati", {})
@@ -870,7 +927,7 @@ func _risolvi(s: Dictionary, f: Dictionary) -> void:
 	match passo:
 		0:
 			cb["svelato"] = true
-			cb["va"] = int(da.get("val", 0))
+			cb["va"] = int(da.get("val", 0)) + int(s["giocatori"][int(s["pedine"][int(cb["att"])]["g"])].get("fatica", 0))
 			cb["vd"] = int(dd.get("val", 0))
 			_conta_carta(s, s["carte"][cb["ca"]])
 			if not dd.is_empty():
@@ -911,7 +968,9 @@ func _risolvi(s: Dictionary, f: Dictionary) -> void:
 							_nota(s, "%s: %s riduce il danno." % [dif["nome"], ab["nome"]])
 				cb["danno"] = danno
 				if danno > 0:
+					s["_danno_comb"] = true
 					_danno(s, int(dif["id"]), danno, ga)
+					s["_danno_comb"] = false
 				else:
 					_nota(s, "%s para il colpo." % dif["nome"], {"k": "parata", "p": int(dif["id"])})
 		3:
@@ -996,7 +1055,37 @@ func _calderone_simboli(s: Dictionary, g: int) -> Array:
 	return out
 
 
+func _dispettoso(s: Dictionary, g: int) -> bool:
+	for ab in def_comb(s, g).get("abilita", []):
+		if bool(ab.get("dispettoso", false)):
+			return true
+	return false
+
+
+func _loki_di(s: Dictionary, g: int) -> int:
+	for j in s["giocatori"].size():
+		if _dispettoso(s, j) and not s["giocatori"][j]["fuori"]:
+			return j
+	return -1
+
+
 func _in_scarti(s: Dictionary, g: int, cid: String, ctx: Dictionary) -> void:
+	if bool(def_carta(s, cid).get("tranello", false)):
+		var lk = _loki_di(s, g)
+		if lk >= 0 and lk != g:
+			s["giocatori"][lk]["scarti"].append(cid)
+			_nota(s, "Il Tranello torna negli scarti di %s." % s["giocatori"][lk]["nome"])
+			return
+		if lk == g:
+			var vit = -1
+			for j in s["giocatori"].size():
+				if nemici(s, g, j) and not s["giocatori"][j]["fuori"]:
+					vit = j
+					break
+			if vit >= 0:
+				s["giocatori"][vit]["mano"].append(cid)
+				_nota(s, "Il Tranello finisce nella mano di %s." % s["giocatori"][vit]["nome"])
+				return
 	var gg = s["giocatori"][g]
 	if _ha_calderone(s, g):
 		if not gg.has("calderone"):
@@ -1180,6 +1269,25 @@ func _cond(s: Dictionary, c: Dictionary, ctx: Dictionary) -> bool:
 				ok = (ctx.get("lato", "") == "a") == bool(v)
 			"gregari_adiacenti_avv_min":
 				ok = not a.is_empty() and _gregari_adiacenti(s, int(ctx["g"]), a["nodo"]) >= int(v)
+			"combattente":
+				ok = str(s["giocatori"][int(ctx["g"])]["comb"]) == str(v)
+			"non_combattente":
+				ok = str(s["giocatori"][int(ctx["g"])]["comb"]) != str(v)
+			"avv_giocato":
+				var ca_av = ""
+				if not s["comb"].is_empty():
+					ca_av = str(s["comb"]["cd"]) if ctx.get("lato", "") == "a" else str(s["comb"]["ca"])
+				ok = ca_av != "" and ca_av != "?" and str(def_carta(s, ca_av).get("nome", "")).begins_with(str(v))
+			"avv_giocato_non":
+				var ca_av2 = ""
+				if not s["comb"].is_empty():
+					ca_av2 = str(s["comb"]["cd"]) if ctx.get("lato", "") == "a" else str(s["comb"]["ca"])
+				ok = not (ca_av2 != "" and ca_av2 != "?" and str(def_carta(s, ca_av2).get("nome", "")).begins_with(str(v)))
+			"mano_avv_maggiore":
+				var avm = _g_avv(s, ctx)
+				ok = avm >= 0 and (s["giocatori"][avm]["mano"].size() > s["giocatori"][int(ctx["g"])]["mano"].size()) == bool(v)
+			"alleati_adiacenti_avv_min":
+				ok = not a.is_empty() and _alleati_adiacenti(s, int(ctx["g"]), a["nodo"], int(ctx.get("p", -1))) >= int(v)
 			"gregari_zona_avv_min":
 				ok = not a.is_empty() and _gregari_in_zona(s, int(ctx["g"]), a["nodo"]) >= int(v)
 			"gregari_zona_min":
@@ -1287,6 +1395,21 @@ func _quanto(s: Dictionary, op: Dictionary, ctx: Dictionary) -> int:
 			if not s["comb"].is_empty():
 				cvv = str(s["comb"]["cd"]) if ctx.get("lato", "") == "a" else str(s["comb"]["ca"])
 			n *= int(def_carta(s, cvv).get("val", 0)) if cvv != "" and cvv != "?" else 0
+		"carte_mano_avv":
+			var avc = _g_avv(s, ctx)
+			n *= s["giocatori"][avc]["mano"].size() if avc >= 0 else 0
+		"tranelli_mano_avv":
+			var ntr = 0
+			for j in s["giocatori"].size():
+				if j != int(ctx["g"]):
+					for c in s["giocatori"][j]["mano"]:
+						if bool(def_carta(s, c).get("tranello", false)):
+							ntr += 1
+			n *= ntr
+		"sciagure_rivelate":
+			n *= s["giocatori"][int(ctx["g"])]["vaso"]["riv"].size() if s["giocatori"][int(ctx["g"])].has("vaso") else 0
+		"dobloni_pagati":
+			n *= int(s["comb"].get("dobl", 0)) if not s["comb"].is_empty() else 0
 		"calderone_simboli":
 			n *= _calderone_simboli(s, int(ctx["g"])).size()
 		"gruppo_verso":
@@ -1352,6 +1475,8 @@ func _op(s: Dictionary, op: Dictionary, ctx: Dictionary) -> void:
 			var k = "va" if ctx.get("lato", "") == "a" else "vd"
 			if ctx.get("lato", "") == "" and int(ctx.get("p", -1)) >= 0:
 				k = "va" if int(cb["att"]) == int(ctx["p"]) else "vd"
+			if str(op.get("a", "io")) == "avv":
+				k = "vd" if k == "va" else "va"
 			cb[k] = max(0, int(cb[k]) + n)
 		"imposta", "azzera_avv":
 			var cb = s["comb"]
@@ -1394,11 +1519,86 @@ func _op(s: Dictionary, op: Dictionary, ctx: Dictionary) -> void:
 				if bool(ab.get("immune_annulla", false)):
 					_nota(s, "%s: gli effetti delle carte non possono essere annullati." % ab["nome"])
 					return
+			var carta_bers = str(cb["cd"]) if ctx.get("lato", "") == "a" else str(cb["ca"])
+			if carta_bers != "" and carta_bers != "?" and bool(def_carta(s, carta_bers).get("inannullabile", false)):
+				_nota(s, "Gli effetti di %s non possono essere annullati." % def_carta(s, carta_bers)["nome"])
+				return
 			if ctx.get("lato", "") == "a":
 				cb["annulla_d"] = true
 			else:
 				cb["annulla_a"] = true
 			_nota(s, "Gli effetti della carta avversaria sono annullati.")
+		"loki_riprende_scarto":
+			var lkr = _g_avv(s, ctx)
+			if lkr >= 0 and not s["giocatori"][lkr]["scarti"].is_empty():
+				var cr2 = s["giocatori"][lkr]["scarti"].pop_back()
+				s["giocatori"][lkr]["mano"].append(cr2)
+				_nota(s, "%s rimette in mano %s." % [s["giocatori"][lkr]["nome"], def_carta(s, cr2)["nome"]])
+		"scambia_valori":
+			var cbs = s["comb"]
+			if not cbs.is_empty():
+				var tmp = cbs["va"]
+				cbs["va"] = cbs["vd"]
+				cbs["vd"] = tmp
+				_nota(s, "I valori delle due carte sono scambiati.")
+		"avv_guarda_mia":
+			# l'avversario (Loki) guarda la mano di chi ha giocato e sceglie la carta da scartare
+			var lkv = _g_avv(s, ctx)
+			if lkv >= 0 and not s["giocatori"][g]["mano"].is_empty():
+				s["pila"].append({"t": "guarda", "g": lkv, "da": g, "scarta": true})
+		"sindri":
+			var avs = _g_avv(s, ctx)
+			if avs >= 0:
+				var oz = []
+				if not s["giocatori"][avs]["mano"].is_empty():
+					oz.append({"nome": "Scarto 1 carta", "fai": [{"op": "scarta", "n": 1, "chi": "avv", "modo": "scelta"}]})
+				oz.append({"nome": "Il valore della mia carta cala di 3", "fai": [{"op": "valore", "n": -3, "a": "avv"}]})
+				s["pila"].append({"t": "scegli_fx", "g": avs, "chiave": "sindri%d" % int(s["seq"]), "msg": "Scarti 1 carta? Altrimenti il valore della tua carta cala di 3.", "opzioni": oz, "ctx": ctx})
+		"rivela_mano_valore":
+			var avr2 = _g_avv(s, ctx)
+			if avr2 >= 0 and not s["giocatori"][avr2]["mano"].is_empty():
+				var mano2 = s["giocatori"][avr2]["mano"]
+				var scelta = ""
+				var mx = -1
+				for c in mano2:
+					var dcr = def_carta(s, c)
+					var pt = int(dcr.get("slancio", 0)) + (100 if bool(dcr.get("tranello", false)) else 0)
+					if pt > mx:
+						mx = pt
+						scelta = c
+				var dsc = def_carta(s, scelta)
+				_nota(s, "%s rivela %s." % [s["giocatori"][avr2]["nome"], dsc["nome"]])
+				if bool(dsc.get("tranello", false)):
+					mano2.erase(scelta)
+					s["giocatori"][g]["mano"].append(scelta)
+					_nota(s, "Il Tranello passa nella mano di %s." % s["giocatori"][g]["nome"])
+				else:
+					_op(s, {"op": "valore", "n": int(dsc.get("slancio", 0))}, ctx)
+		"scarta_mazzo_valore":
+			var gm = s["giocatori"][g]
+			if gm["mazzo"].is_empty():
+				return
+			var cm = gm["mazzo"].pop_back() if str(op.get("da", "cima")) == "cima" else gm["mazzo"].pop_front()
+			var vm = int(def_carta(s, cm).get("slancio", 0))
+			_nota(s, "%s scarta %s dal mazzo: +%d." % [gm["nome"], def_carta(s, cm)["nome"], vm])
+			gm["scarti"].append(cm)
+			_op(s, {"op": "valore", "n": vm}, ctx)
+		"apri_vaso":
+			if s["giocatori"][g].has("vaso") and not s["giocatori"][g]["vaso"]["mazzo"].is_empty():
+				s["pila"].append({"t": "vaso", "g": g, "fase": 0, "ctx": ctx})
+		"vaso_speranza":
+			if s["giocatori"][g].has("vaso"):
+				s["giocatori"][g]["vaso"]["speranza"] = true
+		"fatica":
+			s["giocatori"][g]["fatica"] = int(s["giocatori"][g].get("fatica", 0)) + n
+		"riscatto":
+			var avr = _g_avv(s, ctx)
+			s["pila"].append({"t": "riscatto", "g": avr, "bb": g, "n": n, "fai": op.get("fai", []), "ctx": ctx, "lato": str(ctx.get("lato", ""))})
+		"ruba_dobloni":
+			var rb = mini(n, _tesoro(s, g))
+			if rb > 0:
+				_ris_aggiungi(s, g, "dobloni", rb)
+				_nota(s, "%s ruba %d dobloni dallo Scrigno." % [s["giocatori"][g]["nome"], rb])
 		"calderone_scarta":
 			var gcz = s["giocatori"][g]
 			for c in gcz.get("calderone", []):
@@ -1708,6 +1908,10 @@ func _bersagli(s: Dictionary, sel: String, ctx: Dictionary) -> Array:
 				out.append(int(ctx["avv"]))
 		"eroe":
 			out.append(int(_eroe(s, g)["id"]))
+		"eroe_avv":
+			var gea = _g_avv(s, ctx)
+			if gea >= 0:
+				out.append(int(_eroe(s, gea)["id"]))
 		"gregari":
 			for p in s["pedine"]:
 				if int(p["g"]) == g and p["tipo"] == "gregario" and viva(p):
@@ -1792,6 +1996,13 @@ func _fine_turno(s: Dictionary, f: Dictionary) -> void:
 		_:
 			s["pila"].pop_back()
 			_scadi(s, g, "fine")
+			var gfv = s["giocatori"][g]
+			if gfv.has("vaso"):
+				gfv["vaso"]["mazzo"].append_array(gfv["vaso"]["riv"])
+				gfv["vaso"]["riv"] = []
+				gfv["vaso"]["speranza"] = false
+				_mescola(s, gfv["vaso"]["mazzo"])
+			gfv["fatica"] = 0
 			var n = s["giocatori"].size()
 			var prossimo = g
 			for _k in n:
@@ -2055,7 +2266,7 @@ func _danno(s: Dictionary, pid: int, n: int, da_g: int) -> void:
 	_nota(s, "%s subisce %d." % [p["nome"], n], {"k": "danno", "p": pid, "n": n})
 	if p["tipo"] == "eroe":
 		for abr in def_comb(s, int(p["g"])).get("abilita", []):
-			if abr.has("ris_su_danno"):
+			if abr.has("ris_su_danno") and (not bool(abr["ris_su_danno"].get("solo_comb", false)) or bool(s.get("_danno_comb", false))):
 				var rd = abr["ris_su_danno"]
 				_ris_aggiungi(s, int(p["g"]), str(rd["risorsa"]), int(rd.get("n", 1)), int(rd.get("max", 99)))
 	if int(p["pv"]) <= 0:
@@ -2148,6 +2359,18 @@ func _nodi_segn(s: Dictionary, dove: String, ctx: Dictionary) -> Array:
 	return out
 
 
+func _sciagure(s: Dictionary, g: int) -> Array:
+	for ab in def_comb(s, g).get("abilita", []):
+		if ab.has("sciagure"):
+			return ab["sciagure"]
+	return []
+
+
+func _tesoro(s: Dictionary, bb: int) -> int:
+	# i dobloni sono 3 in tutto: quelli sullo Scrigno sono quelli che Barbanera non ha
+	return maxi(0, 3 - _ris(s, bb, "dobloni"))
+
+
 func _ris(s: Dictionary, g: int, nome: String) -> int:
 	return int(s["giocatori"][g]["ris"].get(nome, 0))
 
@@ -2185,6 +2408,12 @@ func _pesca(s: Dictionary, g: int, n: int, fatica: bool) -> void:
 func _scarta(s: Dictionary, g: int, c: String) -> void:
 	var gg = s["giocatori"][g]
 	gg["mano"].erase(c)
+	if bool(def_carta(s, c).get("tranello", false)):
+		var lk = _loki_di(s, g)
+		if lk >= 0 and lk != g:
+			s["giocatori"][lk]["mano"].append(c)
+			_nota(s, "%s riprende il Tranello scartato." % s["giocatori"][lk]["nome"])
+			return
 	gg["scarti"].append(c)
 
 

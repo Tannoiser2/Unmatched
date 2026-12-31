@@ -23,6 +23,14 @@ func partita(a: String, b: String, seme: int = 3) -> Dictionary:
 	return s
 
 
+func _riserve(s: Dictionary, g: int) -> int:
+	var n = 0
+	for p in s["pedine"]:
+		if int(p["g"]) == g and p.get("riserva", false):
+			n += 1
+	return n
+
+
 func innesca(s: Dictionary, g: int, quando: String, ctx: Dictionary = {}) -> void:
 	s["attesa"] = {}
 	m._innesca(s, g, quando, ctx)
@@ -320,11 +328,80 @@ func _init() -> void:
 
 	s = partita(T + "blackbeard", T + "golden_bat", 15)
 	controlla("Barbanera comincia con 2 dobloni", int(s["giocatori"][0]["ris"].get("dobloni", 0)) == 2)
+	s["_danno_comb"] = true
 	m._danno(s, int(m._eroe(s, 0)["id"]), 2, 1)
 	controlla("subendo danno paga 1 doblone", int(s["giocatori"][0]["ris"]["dobloni"]) == 1)
 	for _k in 3:
 		m._danno(s, int(m._eroe(s, 0)["id"]), 1, 1)
 	controlla("i dobloni non vanno sotto zero", int(s["giocatori"][0]["ris"]["dobloni"]) == 0)
+	s["_danno_comb"] = false
+	var dob0 = int(s["giocatori"][0]["ris"]["dobloni"])
+	m._danno(s, int(m._eroe(s, 0)["id"]), 1, 1)
+	controlla("i danni fuori dal combattimento non costano dobloni", int(s["giocatori"][0]["ris"]["dobloni"]) == dob0)
+	# riscatto: con lo Scrigno vuoto l'effetto è immediato; altrimenti l'avversario sceglie
+	s["giocatori"][0]["ris"]["dobloni"] = 3
+	s["attesa"] = {}
+	var man0 = s["giocatori"][0]["mano"].size()
+	m._op(s, {"op": "riscatto", "n": 1, "fai": [{"op": "pesca", "n": 1}]}, {"g": 0, "p": int(m._eroe(s, 0)["id"]), "avv": int(m._eroe(s, 1)["id"])})
+	m._avanza(s)
+	controlla("riscatto con Scrigno vuoto: l'effetto si risolve", s["giocatori"][0]["mano"].size() == man0 + 1)
+	s["giocatori"][0]["ris"]["dobloni"] = 2
+	s["attesa"] = {}
+	m._op(s, {"op": "riscatto", "n": 1, "fai": [{"op": "pesca", "n": 1}]}, {"g": 0, "p": int(m._eroe(s, 0)["id"]), "avv": int(m._eroe(s, 1)["id"])})
+	m._avanza(s)
+	controlla("riscatto: chiede all'avversario", str(s["attesa"].get("tipo", "")) == "riscatto" and int(s["attesa"]["g"]) == 1)
+	var man1 = s["giocatori"][0]["mano"].size()
+	m.applica(s, 0)
+	controlla("pagando, i dobloni passano a Barbanera e l'effetto salta", int(s["giocatori"][0]["ris"]["dobloni"]) == 3 and s["giocatori"][0]["mano"].size() == man1)
+	s["giocatori"][0]["ris"]["dobloni"] = 1
+	s["attesa"] = {}
+	m._op(s, {"op": "riscatto", "n": 2, "fai": [{"op": "pesca", "n": 1}]}, {"g": 0, "p": int(m._eroe(s, 0)["id"]), "avv": int(m._eroe(s, 1)["id"])})
+	m._avanza(s)
+	m.applica(s, 1)
+	controlla("non pagando, l'effetto si risolve", s["giocatori"][0]["mano"].size() == man1 + 1 and int(s["giocatori"][0]["ris"]["dobloni"]) == 1)
+	s["giocatori"][0]["ris"]["dobloni"] = 1
+	s["attesa"] = {}
+	m._op(s, {"op": "ruba_dobloni", "n": 5}, {"g": 0})
+	controlla("ruba al massimo quanto c'è nello Scrigno", int(s["giocatori"][0]["ris"]["dobloni"]) == 3)
+
+	# Pandora: Vaso e piume
+	s = partita(T + "pandora", T + "golden_bat", 30)
+	var pan = m._eroe(s, 0)
+	controlla("Pandora comincia senza Cacodemoni in campo", _riserve(s, 0) == 2)
+	var vs = s["giocatori"][0]["vaso"]
+	s["pila"] = s["pila"].filter(func(f): return str(f["t"]) != "vaso")
+	vs["mazzo"] = [1, 0]
+	vs["riv"] = []
+	var pv0 = int(pan["pv"])
+	var man_p = s["giocatori"][0]["mano"].size()
+	s["attesa"] = {}
+	m._op(s, {"op": "apri_vaso"}, {"g": 0, "p": int(pan["id"]), "avv": -1})
+	m._avanza(s)
+	controlla("Vaso: dopo la prima sciagura chiede se continuare", str(s["attesa"].get("tipo", "")) == "vaso")
+	m.applica(s, 0)
+	controlla("tre piume: Pandora subisce un danno per sciagura rivelata", int(pan["pv"]) == pv0 - 2 and s["giocatori"][0]["mano"].size() == man_p + 1)
+	controlla("dopo le tre piume il Vaso si chiude", str(s["attesa"].get("tipo", "")) != "vaso")
+
+	# Loki: i Tranelli passano di mano
+	s = partita(T + "loki", T + "golden_bat", 31)
+	var tr = ""
+	for c in s["giocatori"][0]["mazzo"]:
+		if bool(m.def_carta(s, c).get("tranello", false)):
+			tr = c
+			break
+	controlla("Loki ha dei Tranelli nel mazzo", tr != "")
+	s["giocatori"][0]["mazzo"].erase(tr)
+	var mn1 = s["giocatori"][1]["mano"].size()
+	m._in_scarti(s, 0, tr, {})
+	controlla("un Tranello giocato da Loki finisce in mano all'avversario", s["giocatori"][1]["mano"].size() == mn1 + 1 and tr in s["giocatori"][1]["mano"])
+	controlla("Loki ha +1 movimento per quel Tranello", m._bonus_mov(s, 0) == 1)
+	s["giocatori"][1]["mano"].erase(tr)
+	m._in_scarti(s, 1, tr, {})
+	controlla("un Tranello giocato dall'avversario torna agli scarti di Loki", tr in s["giocatori"][0]["scarti"])
+	s["giocatori"][0]["scarti"].erase(tr)
+	s["giocatori"][1]["mano"].append(tr)
+	m._scarta(s, 1, tr)
+	controlla("se l'avversario scarta un Tranello, Loki lo riprende in mano", tr in s["giocatori"][0]["mano"])
 
 	s = partita(T + "invisible_man", T + "golden_bat", 16)
 	m._segn_inizio(s)

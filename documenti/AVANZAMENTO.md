@@ -186,3 +186,10 @@ Confronto con il modulo «Ru e EN»:
 - Regole base (bgg287249): azioni, mano 5/7, esaurimento con 2 danni, effetti del difensore per primi, vittoria all'eroe sconfitto: coincidono col motore.
 - Regole di set (bgg422492 Battle of Legends vol. 3, bgg432804 TMNT): attivati Michelangelo (mano da 3, pesca dopo attacco/stratagemma) e Raffaello (azione extra alla prima sconfitta del turno). Già attivi Leonardo e Chupacabra; parziali Barbanera e Loki.
 - Ancora da fare: porte (Heorot), nastro trasportatore e sensi unici di Santa's Workshop, combattenti grandi, doblone/tesoro di Barbanera, miserie di Pandora, trucchi di Loki, invenzioni di Donatello; gioco a squadre 2 contro 2 da verificare; modalità cooperativa «Adventures» (bgg358954 e bgg432803: Mothman, Martian Invader, Shredder, Krang) non presente.
+
+## Regole speciali del volume 3 (Barbanera, Pandora, Loki)
+- Barbanera: dobloni e Scrigno (3 in tutto), effetti dorati «a meno che non paghi» (riscatto: l'avversario sceglie se pagare, solo se lo Scrigno ne ha abbastanza), Saccheggio ruba dallo Scrigno, Queen Anne's Revenge cala col riscatto pagato ed è inannullabile, il doblone si paga solo sul danno da combattimento.
+- Pandora: Vaso con le 7 sciagure lette dal PDF (piume, Speranza, Sventura, Dolore, Fatica...), 3 piume = danno pari alle sciagure rivelate, rimescolo a fine turno; i Cacodemoni partono in riserva. Carte attive: Bellezza di Afrodite, Senno di poi, Guidata dal fato, Curiosità di Hera, Inganno di Zeus.
+- Loki: Tranelli con effetto diverso se giocati da Loki o da altri, passaggio nella mano avversaria, ripresa se scartati, Ragnarok, Subdolo, Laevateinn (sceglie in automatico il Tranello, altrimenti il potenziamento più alto), Disputa crudele, Dio dispettoso, Mutaforma, Scommessa di Sindri. NON ancora: In cerca di guai.
+- Prove: abilità 99/99, motore 59/59. IA contro IA a livello 2 (40 partite): Pandora vince poco contro Golden Bat (7,5%), da tenere d'occhio.
+- Ancora da fare: Donatello (invenzioni), mappe (porte, nastro di Santa's Workshop), Adventures.

@@ -2938,7 +2938,20 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Muovi ogni tuo combattente di un massimo di 3 spazi. Possono muoversi attraverso i combattenti avversari. Ruba 1 doblone dallo Scrigno.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "muovi",
+     "n": 3,
+     "a": "alleati",
+     "attraversa": true
+    },
+    {
+     "quando": "gioco",
+     "op": "ruba_dobloni",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_barbanera_00.dat",
    "scheda_verificata": true,
@@ -2953,13 +2966,21 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Gli effetti di questa carta non possono essere annullati. DURANTE IL COMBATTIMENTO: Riduci di 2 il valore di questa carta per ogni doblone pagato dal tuo avversario.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "valore",
+     "n": -2,
+     "per": "dobloni_pagati"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_barbanera_01.dat",
    "scheda_verificata": true,
    "solo_valori": true,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_497.dat"
+   "dorso": "dorsi/mazzo_497.dat",
+   "inannullabile": true
   },
   "unmatchedt_it_barbanera_02": {
    "nome": "Simbolo di terrore",
@@ -2994,7 +3015,18 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "IMMEDIATAMENTE: Annulla tutti gli effetti sulla carta del tuo avversario a meno che non €@@.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "riscatto",
+     "n": 2,
+     "fai": [
+      {
+       "op": "annulla"
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_barbanera_03.dat",
    "scheda_verificata": true,
@@ -3009,7 +3041,19 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "IMMEDIATAMENTE: Guarda la mano del tuo avversario e scegli 1 sua carta da fargli scartare a meno che non @.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "riscatto",
+     "n": 1,
+     "fai": [
+      {
+       "op": "guarda_mano",
+       "scarta": true
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_barbanera_04.dat",
    "scheda_verificata": true,
@@ -3024,7 +3068,20 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "DOPO IL COMBATTIMENTO: Infliggi 3 danni a un combattente avversario nella zona di Barbanera a meno",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "riscatto",
+     "n": 2,
+     "fai": [
+      {
+       "op": "danno",
+       "n": 3,
+       "a": "scelta_nemico_zona"
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_barbanera_05.dat",
    "scheda_verificata": true,
@@ -3120,7 +3177,27 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "DURANTE IL COMBATTIMENTO: Se un altro combattente alleato è adiacente al combattente avversario, il valore di questa carta è invece 5. DOPO IL COMBATTIMENTO: Ottieni",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 5,
+     "se": {
+      "alleati_adiacenti_avv_min": 1
+     }
+    },
+    {
+     "quando": "dopo",
+     "op": "riscatto",
+     "n": 1,
+     "fai": [
+      {
+       "op": "azione",
+       "n": 1
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_barbanera_09.dat",
    "scheda_verificata": true,
@@ -3135,7 +3212,43 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Barbanera recupera 2 salute a meno che non @. Evoca 1 Lupo di Mare in un qualsiasi spazio a meno che non @®. Ottieni 1 azione a meno che non @®.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "riscatto",
+     "n": 1,
+     "fai": [
+      {
+       "op": "cura",
+       "n": 2,
+       "a": "io"
+      }
+     ]
+    },
+    {
+     "quando": "gioco",
+     "op": "riscatto",
+     "n": 1,
+     "fai": [
+      {
+       "op": "evoca",
+       "n": 1,
+       "dove": "ovunque"
+      }
+     ]
+    },
+    {
+     "quando": "gioco",
+     "op": "riscatto",
+     "n": 1,
+     "fai": [
+      {
+       "op": "azione",
+       "n": 1
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_barbanera_10.dat",
    "scheda_verificata": true,
@@ -3150,7 +3263,32 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "IMMEDIATAMENTE: Il tuo avversario scarta ] carta casuale a meno che non @. DOPO IL COMBATTIMENTO: Infliggi 1 danno a ogni combattente avversario nella zona di Barbanera a meno",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "riscatto",
+     "n": 1,
+     "fai": [
+      {
+       "op": "scarta",
+       "n": 1,
+       "chi": "avv"
+      }
+     ]
+    },
+    {
+     "quando": "dopo",
+     "op": "riscatto",
+     "n": 1,
+     "fai": [
+      {
+       "op": "danno",
+       "n": 1,
+       "a": "nemici_zona"
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_barbanera_11.dat",
    "scheda_verificata": true,
@@ -4190,13 +4328,31 @@
    "slancio": 0,
    "chi": "tutti",
    "testo": "j Colloca un combattente avversario adiacente a Loki. 5 Loki rivela 1 carta dalla tua mano. = Scarta quella carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "piazza",
+     "dove": "adiacente_io",
+     "a": "scelta_nemico",
+     "se": {
+      "combattente": "unmatchedt_loki"
+     }
+    },
+    {
+     "quando": "gioco",
+     "op": "avv_guarda_mia",
+     "se": {
+      "non_combattente": "unmatchedt_loki"
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_loki_00.dat",
    "scheda_verificata": true,
    "solo_valori": true,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_469.dat"
+   "dorso": "dorsi/mazzo_469.dat",
+   "tranello": true
   },
   "unmatchedt_it_loki_01": {
    "nome": "Tranello: Salvataggio di Freyja",
@@ -4207,10 +4363,20 @@
    "testo": "DURANTE IL COMBATTIMENTO: —} Scambiai valori della tua carta con quelli della carta del tuo avversario. DOPO IL COMBATTIMENTO: Loki recupera 3 salute.",
    "fx": [
     {
+     "quando": "durante",
+     "op": "scambia_valori",
+     "se": {
+      "combattente": "unmatchedt_loki"
+     }
+    },
+    {
      "quando": "dopo",
      "op": "cura",
      "n": 3,
-     "a": "io"
+     "a": "eroe_avv",
+     "se": {
+      "non_combattente": "unmatchedt_loki"
+     }
     }
    ],
    "da_completare": false,
@@ -4219,7 +4385,8 @@
    "solo_valori": false,
    "lingua": "it",
    "dorso": "dorsi/mazzo_469.dat",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "tranello": true
   },
   "unmatchedt_it_loki_02": {
    "nome": "Ragnarök",
@@ -4228,13 +4395,21 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Gli effetti di questa carta non possono essere annullati. DURANTE IL COMBATTIMENTO: Aumenta di 3 il valore di questa carta per ogni TRANELLO nella mano del tuo",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "valore",
+     "n": 3,
+     "per": "tranelli_mano_avv"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_loki_02.dat",
    "scheda_verificata": true,
    "solo_valori": true,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_469.dat"
+   "dorso": "dorsi/mazzo_469.dat",
+   "inannullabile": true
   },
   "unmatchedt_it_loki_03": {
    "nome": "Subdolo",
@@ -4243,7 +4418,16 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "DURANTE IL COMBATTIMENTO: Se il tuo avversario ha più carte di te nella sua mano, il valore di questa carta è invece 6.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 6,
+     "se": {
+      "mano_avv_maggiore": true
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_loki_03.dat",
    "scheda_verificata": true,
@@ -4260,15 +4444,21 @@
    "testo": "Pesca 1 carta. DOPO IL COMBATTIMENTO: Infliggi 2 danni al tuo eroe.",
    "fx": [
     {
-     "quando": "gioco",
+     "quando": "dopo",
      "op": "pesca",
-     "n": 1
+     "n": 1,
+     "se": {
+      "combattente": "unmatchedt_loki"
+     }
     },
     {
      "quando": "dopo",
      "op": "danno",
      "n": 2,
-     "a": "io"
+     "a": "eroe",
+     "se": {
+      "non_combattente": "unmatchedt_loki"
+     }
     }
    ],
    "da_completare": false,
@@ -4277,7 +4467,8 @@
    "solo_valori": false,
    "lingua": "it",
    "dorso": "dorsi/mazzo_469.dat",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "tranello": true
   },
   "unmatchedt_it_loki_05": {
    "nome": "Lævateinn",
@@ -4286,7 +4477,12 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "DURANTE IL COMBATTIMENTO: Rivela 1 carta dalla mano del tuo avversario. Aggiungi il valore di POTENZIAMENTO di quella carta al valore di questa carta. Se riveli un TRANELLO, mettilo nella tua mano. - togixg",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "rivela_mano_valore"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_loki_05.dat",
    "scheda_verificata": true,
@@ -4306,6 +4502,14 @@
      "quando": "dopo",
      "op": "pesca",
      "n": 1
+    },
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1,
+     "se": {
+      "avv_giocato": "Tranello"
+     }
     }
    ],
    "da_completare": false,
@@ -4323,7 +4527,22 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "IMMEDIATAMENTE: Se il tuo avversario ha giocato un TRANELLO, ignora il valore di quella carta. Altrimenti, annulla tutti gli effetti sulla",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "azzera_avv",
+     "se": {
+      "avv_giocato": "Tranello"
+     }
+    },
+    {
+     "quando": "subito",
+     "op": "annulla",
+     "se": {
+      "avv_giocato_non": "Tranello"
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_loki_07.dat",
    "scheda_verificata": true,
@@ -4353,7 +4572,35 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "DURANTE IL COMBATTIMENTO: Scegli leffetto tra: » Aumenta di 1 il valore di questa carta per ogni carta nella mano del tuo avversario; » Ottieni ] azione, Loki xa",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "scegli_fx",
+     "chiave": "muta",
+     "msg": "Scegli l'effetto di Mutaforma.",
+     "opzioni": [
+      {
+       "nome": "+1 per ogni carta nella mano avversaria",
+       "fai": [
+        {
+         "op": "valore",
+         "n": 1,
+         "per": "carte_mano_avv"
+        }
+       ]
+      },
+      {
+       "nome": "Ottieni 1 azione",
+       "fai": [
+        {
+         "op": "azione",
+         "n": 1
+        }
+       ]
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_loki_09.dat",
    "scheda_verificata": true,
@@ -4368,13 +4615,29 @@
    "slancio": 0,
    "chi": "tutti",
    "testo": "DURANTE IL COMBATTIMENTO: Il tuo avversario può scartare ] carta. Se non lo fa, riduci di 3 il valore della sua carta. DOPO IL COMBATTIMENTO: Loki rimette nella sua mano la carta in cima alla sua pila degli scarti. Lom]",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "sindri",
+     "se": {
+      "combattente": "unmatchedt_loki"
+     }
+    },
+    {
+     "quando": "dopo",
+     "op": "loki_riprende_scarto",
+     "se": {
+      "non_combattente": "unmatchedt_loki"
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_loki_10.dat",
    "scheda_verificata": true,
    "solo_valori": true,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_469.dat"
+   "dorso": "dorsi/mazzo_469.dat",
+   "tranello": true
   },
   "unmatchedt_it_pandora_00": {
    "nome": "Bellezza di Afrodite",
@@ -4387,6 +4650,13 @@
     {
      "quando": "subito",
      "op": "annulla"
+    },
+    {
+     "quando": "dopo",
+     "op": "cura",
+     "n": 1,
+     "per": "sciagure_rivelate",
+     "a": "io"
     }
    ],
    "da_completare": false,
@@ -4430,7 +4700,16 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "DOPO IL COMBATTIMENTO: Se hai vinto il combattimento, rimetti in cima al tuo mazzo ] carta dalla tua pila degli scarti.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "recupera",
+     "dove": "cima",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_pandora_02.dat",
    "scheda_verificata": true,
@@ -4518,7 +4797,22 @@
    "slancio": 3,
    "chi": "tutti",
    "testo": "Scarta 1 carta dalla cima del tuo mazzo. Aggiungi il suo valore di POTENZIAMENTO al valore di questa carta. DOPO IL COMBATTIMENTO: Se hai vinto il combattimento, Pandora",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "scarta_mazzo_valore",
+     "da": "cima"
+    },
+    {
+     "quando": "dopo",
+     "op": "cura",
+     "n": 2,
+     "a": "io",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_pandora_06.dat",
    "scheda_verificata": true,
@@ -4533,7 +4827,18 @@
    "slancio": 4,
    "chi": "eroe",
    "testo": "DURANTE IL COMBATTIMENTO: Aumenta di 1 il valore di questa carta per ogni SCIAGURA rivelata. DOPO IL COMBATTIMENTO: Guarda la",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "valore",
+     "n": 1,
+     "per": "sciagure_rivelate"
+    },
+    {
+     "quando": "dopo",
+     "op": "guarda_mano"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_pandora_07.dat",
    "scheda_verificata": true,
@@ -4548,7 +4853,25 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Pesca 1 carta per ogni SCIAGURA rivelata. Muovi un combattente avversario di un massimo di 1 spazio. Ottieni ] azione.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 1,
+     "per": "sciagure_rivelate"
+    },
+    {
+     "quando": "gioco",
+     "op": "muovi",
+     "n": 1,
+     "a": "scelta_nemico"
+    },
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_pandora_08.dat",
    "scheda_verificata": true,
@@ -19977,14 +20300,15 @@
       }
      ],
      "testo": "Inizi la partita con 1 doblone sullo Scrigno e gli altri 2 in tuo possesso. All'inizio del tuo turno puoi pagare 1 doblone per ottenere 1 azione. Quando Barbanera subisce danni da combattimento, paga 1 doblone.",
-     "auto": "parziale",
+     "auto": "si",
      "ris_inizio": {
       "dobloni": 2
      },
      "ris_su_danno": {
       "risorsa": "dobloni",
       "n": -1,
-      "max": 99
+      "max": 99,
+      "solo_comb": true
      },
      "se": {
       "ris_min": {
@@ -20161,15 +20485,90 @@
     {
      "nome": "Cacodemoni",
      "pv": 1,
-     "n": 2
+     "n": 2,
+     "riserva": true
     }
    ],
    "abilita": [
     {
      "nome": "Vaso di Pandora",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "Inizi senza Cacodemoni sul tabellone. All'inizio del tuo turno, apri il Vaso di Pandora."
+     "quando": "inizio_turno",
+     "auto": "si",
+     "testo": "Inizi senza Cacodemoni sul tabellone. All'inizio del tuo turno apri il Vaso di Pandora: rivela 1 sciagura e risolvila, poi puoi rivelarne altre una alla volta. Se le piume arrivano a 3 o più ti fermi e Pandora subisce 1 danno per ogni sciagura rivelata. A fine turno rimescoli tutto.",
+     "fai": [
+      {
+       "op": "apri_vaso"
+      }
+     ],
+     "sciagure": [
+      {
+       "nome": "Sfortuna",
+       "piume": 2,
+       "fx": []
+      },
+      {
+       "nome": "Avidità",
+       "piume": 1,
+       "fx": [
+        {
+         "op": "pesca",
+         "n": 1
+        }
+       ]
+      },
+      {
+       "nome": "Speranza",
+       "piume": 0,
+       "fx": [
+        {
+         "op": "vaso_speranza"
+        }
+       ]
+      },
+      {
+       "nome": "Sventura",
+       "piume": 0,
+       "fx": [
+        {
+         "op": "evoca",
+         "n": 1,
+         "dove": "zona"
+        }
+       ]
+      },
+      {
+       "nome": "Confusione",
+       "piume": 0,
+       "fx": [
+        {
+         "op": "muovi",
+         "n": 1,
+         "a": "io"
+        }
+       ]
+      },
+      {
+       "nome": "Dolore",
+       "piume": 1,
+       "fx": [
+        {
+         "op": "danno",
+         "n": 1,
+         "a": "nemici_adiacenti"
+        }
+       ]
+      },
+      {
+       "nome": "Fatica",
+       "piume": 1,
+       "fx": [
+        {
+         "op": "fatica",
+         "n": 1
+        }
+       ]
+      }
+     ]
     }
    ],
    "mazzo": [
@@ -20251,11 +20650,12 @@
      "quando": "passiva",
      "fai": [],
      "testo": "Dopo che hai giocato un TRANELLO, metti quella carta nella mano del tuo avversario invece che nella pila degli scarti. Se un avversario scarta un TRANELLO dalla sua mano, rimetti quella carta nella tua mano o in cima al tuo mazzo. Aumenta di 1 il tuo movimento per ogni TRANELLO nelle mani dei tuoi avversari.",
-     "auto": "parziale",
+     "auto": "si",
      "mov_per_carte": {
       "dove": "mani_avv",
       "nome_inizia": "Tranello"
-     }
+     },
+     "dispettoso": true
     }
    ],
    "mazzo": [

@@ -2,7 +2,7 @@
 
 Generato da `strumenti/copertura.py`. «Carte»: carte del mazzo con un testo, di cui il motore applica gli effetti da solo (le altre contano solo i valori). «Abilità»: automatica, parziale (una parte resta solo testo) o solo testo.
 
-Totali: abilità automatiche 44, parziali 22, solo testo 16. Carte con testo applicato in automatico: 1343 su 2282 (copie nei mazzi).
+Totali: abilità automatiche 48, parziali 20, solo testo 16. Carte con testo applicato in automatico: 1393 su 2282 (copie nei mazzi).
 
 | Combattente | Set | Carte | Abilità |
 |---|---|---|---|
@@ -11,7 +11,7 @@ Totali: abilità automatiche 44, parziali 22, solo testo 16. Carte con testo app
 | Ancient Leshen | TTS | 8 su 30 | Cuore della foresta: testo |
 | Angel | TTS | 20 su 27 | Redenzione: completa |
 | Annie Christmas | TTS | 15 su 30 | Collana di perle: completa |
-| Barbanera | TTS | 10 su 30 | Da corsaro a pirata: parziale |
+| Barbanera | TTS | 30 su 30 | Da corsaro a pirata: si |
 | Beowulf | TTS | 19 su 30 | Furia: parziale |
 | Bigfoot | TTS | 19 su 27 | Solitario: completa |
 | Black Panther | TTS | 17 su 30 | Tuta di vibranio: parziale |
@@ -49,19 +49,19 @@ Totali: abilità automatiche 44, parziali 22, solo testo 16. Carte con testo app
 | Krang | TTS | 0 su 30 | DOOOOOM: testo |
 | L'Uomo Invisibile | TTS | 13 su 30 | Nebbia: completa |
 | Leonardo | TTS | 9 su 26 | Tattica di squadra: completa |
-| Loki | TTS | 8 su 30 | Dispettoso: parziale |
+| Loki | TTS | 27 su 30 | Dispettoso: si |
 | Luke Cage | TTS | 20 su 28 | Pelle impenetrabile: completa |
 | Medusa | TTS | 21 su 30 | Sguardo: completa |
-| Michelangelo | TTS | 13 su 28 | Pizza party: testo |
+| Michelangelo | TTS | 13 su 28 | Pizza party: completa; Pizza party (pesca): completa; Pizza party (stratagemma): completa |
 | Moon Knight | TTS | 19 su 30 | Identità: parziale |
 | Mothman | TTS | 18 su 27 | L'araldo della sciagura: parziale |
 | Ms. Marvel | TTS | 18 su 30 | Elastica: completa |
 | Muhammad Ali | TTS | 16 su 31 | Un bellissimo montante: completa |
 | Nikola Tesla | TTS | 25 su 30 | Sovraccarico elettrico: parziale |
 | Oda Nobunaga | TTS | 28 su 31 | Maestro stratega: completa |
-| Pandora | TTS | 19 su 30 | Vaso di Pandora: testo |
+| Pandora | TTS | 30 su 30 | Vaso di Pandora: si |
 | Philippa | TTS | 3 su 30 | Due passi avanti: completa |
-| Raffaello | TTS | 8 su 26 | Problemi di rabbia: testo |
+| Raffaello | TTS | 8 su 26 | Problemi di rabbia: completa |
 | Raptor | TTS | 14 su 28 | Branco: completa |
 | Re Artù | TTS | 21 su 29 | Scatto del re: parziale |
 | Robert Muldoon | TTS | 12 su 30 | Trappole: testo |

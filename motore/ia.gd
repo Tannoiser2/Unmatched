@@ -229,6 +229,26 @@ func _rapida(d: Dictionary) -> int:
 			return best
 		"potenzia":
 			return 0
+		"vaso":
+			# continua finché la probabilità di arrivare a 3 piume è bassa
+			var V = d["giocatori"][g]["vaso"]
+			var sc = m._sciagure(d, g)
+			var piume = 0
+			for ix in V["riv"]:
+				piume += int(sc[ix].get("piume", 0))
+			var rischio = 0
+			for ix2 in V["mazzo"]:
+				if piume + int(sc[ix2].get("piume", 0)) >= 3:
+					rischio += 1
+			var pr = float(rischio) / float(maxi(1, V["mazzo"].size()))
+			return 0 if pr < 0.2 else 1
+		"riscatto":
+			# paga più volentieri i riscatti da 1 doblone; ogni tanto lascia correre
+			var prezzo = 1
+			var fm = str(d["attesa"].get("msg", ""))
+			if fm.begins_with("Pagare 2"):
+				prezzo = 2
+			return 0 if _dado(d, 100) < (70 if prezzo == 1 else 45) else 1
 		"facolt":
 			return 0
 		"potenzia_att":
