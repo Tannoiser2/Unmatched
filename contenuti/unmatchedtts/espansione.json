@@ -26589,7 +26589,33 @@
      "nome": "Pizza party",
      "quando": "passiva",
      "fai": [],
-     "testo": "Dopo che attacchi o giochi uno stratagemma, pesca 1 carta. La dimensione iniziale e massima della tua mano è 3."
+     "testo": "Dopo che attacchi o giochi uno stratagemma, pesca 1 carta. La dimensione iniziale e massima della tua mano è 3.",
+     "mano_max": 3,
+     "auto": "completa"
+    },
+    {
+     "nome": "Pizza party (pesca)",
+     "quando": "dopo_attacco",
+     "fai": [
+      {
+       "op": "pesca",
+       "n": 1
+      }
+     ],
+     "testo": "(parte di «Pizza party»)",
+     "auto": "completa"
+    },
+    {
+     "nome": "Pizza party (stratagemma)",
+     "quando": "dopo_stratagemma",
+     "fai": [
+      {
+       "op": "pesca",
+       "n": 1
+      }
+     ],
+     "testo": "(parte di «Pizza party»)",
+     "auto": "completa"
     }
    ],
    "mazzo": [
@@ -26675,9 +26701,19 @@
    "abilita": [
     {
      "nome": "Problemi di rabbia",
-     "quando": "passiva",
-     "fai": [],
-     "testo": "In ognuno dei tuoi turni, la prima volta che perdi un combattimento, guadagni 1 azione."
+     "quando": "dopo_combattimento",
+     "fai": [
+      {
+       "op": "azione",
+       "n": 1,
+       "una_volta": "rabbia"
+      }
+     ],
+     "testo": "In ognuno dei tuoi turni, la prima volta che perdi un combattimento, guadagni 1 azione.",
+     "se": {
+      "combattimento_perso": true
+     },
+     "auto": "completa"
     }
    ],
    "mazzo": [

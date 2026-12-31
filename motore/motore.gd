@@ -391,7 +391,7 @@ func _passo(s: Dictionary) -> void:
 								gi["mazzo"].remove_at(ci)
 								_nota(s, "%s aggiunge una carta alla mano iniziale." % ab["nome"])
 								break
-				_pesca(s, g, int(s["regole"]["mano_iniziale"]), false)
+				_pesca(s, g, _lim_mano(s, g, "mano_iniziale"), false)
 			s["turno"] = {"g": 0, "azioni": 0, "n": 1}
 			s["pila"].append({"t": "inizio_turno"})
 		"inizio_turno":
@@ -694,6 +694,7 @@ func _decidi(s: Dictionary, f: Dictionary, o: Dictionary) -> void:
 			_conta_carta(s, s["carte"][o["c"]])
 			_scarta(s, g, o["c"])
 			_nota(s, "%s gioca %s." % [s["pedine"][int(o["p"])]["nome"], d["nome"]], {"k": "carta", "c": s["carte"][o["c"]], "g": g})
+			_innesca(s, g, "dopo_stratagemma", {"p": int(o["p"])})
 			_spingi_fx(s, _ops(d, "gioco"), {"g": g, "p": int(o["p"]), "avv": -1, "carta": o["c"]})
 		"abilita":
 			var g = int(s["turno"]["g"])
@@ -970,6 +971,14 @@ func verso_sillabe(s: Dictionary, g: int) -> int:
 	return tot
 
 
+## Mano iniziale e massima: alcuni eroi (Michelangelo) hanno un valore proprio.
+func _lim_mano(s: Dictionary, g: int, chiave: String) -> int:
+	for ab in def_comb(s, g).get("abilita", []):
+		if ab.has("mano_max"):
+			return int(ab["mano_max"])
+	return int(s["regole"][chiave])
+
+
 func _ha_calderone(s: Dictionary, g: int) -> bool:
 	for ab in def_comb(s, g).get("abilita", []):
 		if bool(ab.get("calderone", false)):
@@ -1093,7 +1102,7 @@ func _innesca(s: Dictionary, g: int, quando: String, ctx: Dictionary) -> void:
 	for ab in abil:
 		var qd = ab.get("quando", "")
 		if (qd is Array and quando in qd) or str(qd) == quando:
-			var c = {"g": g, "p": int(ctx.get("p", e["id"])), "avv": int(ctx.get("avv", -1)), "carta": "", "abil": ab["nome"]}
+			var c = {"g": g, "p": int(ctx.get("p", e["id"])), "avv": int(ctx.get("avv", -1)), "carta": "", "abil": ab["nome"], "lato": ctx.get("lato", "")}
 			if _cond(s, ab.get("se", {}), c):
 				_spingi_fx(s, ab.get("fai", []), c)
 
@@ -1403,6 +1412,11 @@ func _op(s: Dictionary, op: Dictionary, ctx: Dictionary) -> void:
 				gcr["mano"].append(cr)
 		"azione":
 			if g == int(s["turno"]["g"]):
+				var uv = "uv_" + str(op.get("una_volta", ""))
+				if str(op.get("una_volta", "")) != "" and s["turno"].get(uv, false):
+					return
+				if str(op.get("una_volta", "")) != "":
+					s["turno"][uv] = true
 				s["turno"]["azioni"] = int(s["turno"]["azioni"]) + n
 		"tetto":
 			if not s["comb"].is_empty() and ctx.get("lato", "") == "d":
@@ -1772,7 +1786,7 @@ func _fine_turno(s: Dictionary, f: Dictionary) -> void:
 		0:
 			_innesca(s, g, "fine_turno", {})
 		1:
-			var ecc = s["giocatori"][g]["mano"].size() - int(s["regole"]["limite_mano"])
+			var ecc = s["giocatori"][g]["mano"].size() - _lim_mano(s, g, "limite_mano")
 			if ecc > 0:
 				s["pila"].append({"t": "scarta", "g": g, "n": ecc})
 		_:

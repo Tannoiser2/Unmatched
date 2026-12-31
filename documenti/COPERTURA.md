@@ -2,7 +2,7 @@
 
 Generato da `strumenti/copertura.py`. «Carte»: carte del mazzo con un testo, di cui il motore applica gli effetti da solo (le altre contano solo i valori). «Abilità»: automatica, parziale (una parte resta solo testo) o solo testo.
 
-Totali: abilità automatiche 43, parziali 20, solo testo 18. Carte con testo applicato in automatico: 1317 su 2282 (copie nei mazzi).
+Totali: abilità automatiche 44, parziali 22, solo testo 16. Carte con testo applicato in automatico: 1343 su 2282 (copie nei mazzi).
 
 | Combattente | Set | Carte | Abilità |
 |---|---|---|---|
@@ -75,10 +75,10 @@ Totali: abilità automatiche 43, parziali 20, solo testo 18. Carte con testo app
 | Squirrel Girl | TTS | 27 su 27 | Go Nuts!: completa |
 | Sun Wukong | TTS | 12 su 30 | Evocazione di cloni: completa |
 | T. Rex | TTS | 24 su 30 | Combattente grande: parziale |
-| The Wayward Sisters | TTS | 0 su 30 | Brodo ribollente: testo |
+| The Wayward Sisters | TTS | 10 su 30 | Brodo ribollente: parziale; Incantesimi: completa |
 | Titania | TTS | 2 su 30 | Magia fatata: testo |
 | Tomoe Gozen | TTS | 3 su 30 | Attacco d'opportunità: completa |
-| William Shakespeare | TTS | 6 su 30 | Pentametro giambico: testo |
+| William Shakespeare | TTS | 22 su 30 | Pentametro giambico: parziale |
 | Willow | TTS | 14 su 30 | Dark Willow: parziale |
 | Winter Soldier | TTS | 9 su 30 | Lavaggio del cervello: completa |
 | Wyatt Earp | TTS | 15 su 27 | Resa dei conti: completa |

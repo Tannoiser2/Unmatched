@@ -465,5 +465,15 @@ func _init() -> void:
 		m._op(s, {"op": "calderone_scarta"}, {"g": 0})
 		controlla("calderone svuotato negli scarti", gw["calderone"].is_empty() and gw["scarti"].size() == 2)
 
+	# Michelangelo: mano da 3; Raffaello: azione extra alla prima sconfitta del turno
+	s = partita(T + "michelangelo", T + "loki", 24)
+	controlla("Michelangelo comincia con 3 carte", s["giocatori"][0]["mano"].size() == 3)
+	controlla("Michelangelo: limite mano 3", m._lim_mano(s, 0, "limite_mano") == 3 and m._lim_mano(s, 1, "limite_mano") == 7)
+	s = partita(T + "raphael", T + "loki", 25)
+	var az0 = int(s["turno"]["azioni"])
+	m._op(s, {"op": "azione", "n": 1, "una_volta": "rabbia"}, {"g": int(s["turno"]["g"])})
+	m._op(s, {"op": "azione", "n": 1, "una_volta": "rabbia"}, {"g": int(s["turno"]["g"])})
+	controlla("Raffaello: l'azione extra vale una volta sola per turno", int(s["turno"]["azioni"]) == az0 + 1)
+
 	print("== prove delle abilità: %d fatte, %d fallite ==" % [fatte, fallite])
 	quit(1 if fallite > 0 else 0)
