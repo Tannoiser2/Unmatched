@@ -93,12 +93,54 @@ FX.update({
  "pandora_10": [{"quando": "dopo", "op": "muovi", "n": 5, "a": "io"}],
 })
 
+def D(op, **k): return dict({"quando": "dopo", "op": op}, **k)
+def Du(op, **k): return dict({"quando": "durante", "op": op}, **k)
+def Su(op, **k): return dict({"quando": "subito", "op": op}, **k)
+def Gi(op, **k): return dict({"quando": "gioco", "op": op}, **k)
+FX.update({
+ "chupacabra_00": [Du("potenzia_attacco", se={"vinto_turno": True})],
+ "chupacabra_01": [D("danno", n=1, a="scelta_nemico_adiacente"), D("danno", n=1, a="scelta_nemico_adiacente"), D("cura", n=1, a="io")],
+ "chupacabra_02": [Gi("muovi", n=4, a="io"), Gi("azione", n=1)],
+ "chupacabra_03": [Du("valore", n=2, per="val_avv")],
+ "chupacabra_04": [Du("da_boost", fonte="mano_avv_caso", effetto="valore")],
+ "chupacabra_05": [D("cura", n=1, a="io"), D("cura", n=1, a="io", se={"vinto": True})],
+ "chupacabra_06": [D("azione", n=1, se={"pv_max": 7}), D("cura", n=1, a="io", se={"pv_max": 7})],
+ "chupacabra_07": [Su("annulla")],
+ "chupacabra_09": [Du("imposta", n=5, se={"pv_max": 7})],
+ "chupacabra_10": [Gi("scarta", n=1, chi="avv", modo="scelta")],
+ "yennenga_03": [D("danno", n=2, a="avv", se={"adiacente": True})],
+ "yennenga_05": [D("muovi", n=5, a="io")],
+ "yennenga_06": [D("muovi", n=4, a="avv"), D("scarta", n=1, chi="avv", modo="scelta")],
+ "yennenga_10": [Gi("muovi", n=2, a="io"), Gi("cura", n=1, a="io"), Gi("pesca", n=1)],
+ "yennenga_11": [Gi("azione", n=2)],
+ "sun_wukong_00": [Du("valore", n=1, per="alleati_adiacenti")],
+ "sun_wukong_09": [D("danno", n=1, a="nemici_adiacenti")],
+ "sun_wukong_10": [Gi("pesca", n=1), Gi("pesca", n=1, chi="avv")],
+ "sun_wukong_11": [Gi("cura", n=1, a="io")],
+ "invisible_man_00": [Su("annulla")],
+ "invisible_man_02": [Du("imposta", n=5, se=su("nebbia", "io"))],
+ "invisible_man_06": [D("pesca", n=1)],
+ "invisible_man_10": [Gi("danno", n=2, a="scelta_nemico", se=su("nebbia", "io"))],
+ "invisible_man_12": [Gi("danno", n=1, a="scelta_nemico_adiacente", se=su("nebbia", "io", True)), Gi("danno", n=3, a="scelta_nemico_adiacente", se=su("nebbia", "io"))],
+ "invisible_man_13": [Gi("azione", n=1)],
+ "blackbeard_02": [D("cura", n=2, a="io", se={"nemico_adiacente": True})],
+ "blackbeard_06": [D("muovi", n=2, a="io"), D("danno", n=1, a="nemici_adiacenti")],
+ "blackbeard_07": [Du("potenzia_attacco"), D("pesca", n=1, se={"vinto": True})],
+ "blackbeard_08": [D("evoca", n=1, dove="adiacente")],
+ "loki_01": [D("cura", n=3, a="io")],
+ "loki_04": [Gi("pesca", n=1), D("danno", n=2, a="io")],
+ "loki_06": [D("pesca", n=1)],
+})
+
 if __name__ == "__main__":
     path = next((a for a in sys.argv[1:] if not a.startswith("--")), "contenuti/unmatchedtts/espansione.json")
     d = json.load(open(path, encoding="utf-8"))
     n = 0
     for k, fx in FX.items():
-        c = d["carte"].get("unmatchedt_en_" + k) or d["carte"].get("unmatchedt_it_" + k)
+        nome, _, num = k.rpartition("_")
+        mz = d["combattenti"].get("unmatchedt_" + nome, {}).get("mazzo", [])
+        cid = next((x["c"] for x in mz if x["c"].endswith("_" + num)), None)
+        c = d["carte"].get(cid) if cid else (d["carte"].get("unmatchedt_en_" + k) or d["carte"].get("unmatchedt_it_" + k))
         if c is None: print("manca", k); continue
         c["fx"] = json.loads(json.dumps(fx)); c["solo_valori"] = False; c["effetti_a_mano"] = True; n += 1
     json.dump(d, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

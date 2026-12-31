@@ -3012,13 +3012,24 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "DOPO IL COMBATTIMENTO: Se è adiacente a un combattente avversario, Barbanera recupera 2 salute. ia",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "cura",
+     "n": 2,
+     "a": "io",
+     "se": {
+      "nemico_adiacente": true
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_barbanera_02.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_497.dat"
+   "dorso": "dorsi/mazzo_497.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_barbanera_03": {
    "nome": "Parlé",
@@ -3072,13 +3083,27 @@
    "slancio": 3,
    "chi": "gregario",
    "testo": "DOPO IL COMBATTIMENTO: Muovi il tuo combattente di un massimo di 2 spazi. Poi infliggi 1 danno a ogni combattente adiacente a lui.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "io"
+    },
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "nemici_adiacenti"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_barbanera_06.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_497.dat"
+   "dorso": "dorsi/mazzo_497.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_barbanera_07": {
    "nome": "Niente preda, niente paga",
@@ -3087,13 +3112,27 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "DURANTE IL COMBATTIMENTO: Puoi POTENZIARE questa carta. DOPO IL COMBATTIMENTO: Se hai vinto il combattimento, pesca 1 carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "potenzia_attacco"
+    },
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1,
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_barbanera_07.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_497.dat"
+   "dorso": "dorsi/mazzo_497.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_barbanera_08": {
    "nome": "Giù dalle brande!",
@@ -3102,13 +3141,21 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "DOPO IL COMBATTIMENTO: Evoca ] Lupo di Mare nella zona di Barbanera.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "evoca",
+     "n": 1,
+     "dove": "adiacente"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_barbanera_08.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_497.dat"
+   "dorso": "dorsi/mazzo_497.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_barbanera_09": {
    "nome": "Nessuna pietà",
@@ -3370,13 +3417,22 @@
    "slancio": 4,
    "chi": "tutti",
    "testo": "DURANTE IL COMBATTIMENTO: Se hai già vinto un combattimento in questo turno, puoi POTENZIARE questa carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "potenzia_attacco",
+     "se": {
+      "vinto_turno": true
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_chupacapra_00.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_437.dat"
+   "dorso": "dorsi/mazzo_437.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_chupacapra_01": {
    "nome": "Zanne e coda",
@@ -3385,13 +3441,33 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "DOPO IL COMBATTIMENTO: Infliggi 1 danno a un massimo di 2 combattenti adiacenti al Chupacabra. Il Chupacabra recupera 1 salute per ogni combattente danneggiato in",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "scelta_nemico_adiacente"
+    },
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "scelta_nemico_adiacente"
+    },
+    {
+     "quando": "dopo",
+     "op": "cura",
+     "n": 1,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_chupacapra_01.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_437.dat"
+   "dorso": "dorsi/mazzo_437.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_chupacapra_02": {
    "nome": "Viaggiatore notturno",
@@ -3400,13 +3476,26 @@
    "slancio": 3,
    "chi": "tutti",
    "testo": "Muovi il tuo combattente di un massimo di 4 spazi. Può muoversi attraverso i combattenti avversari. Ottieni 1 azione.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "muovi",
+     "n": 4,
+     "a": "io"
+    },
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_chupacapra_02.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_437.dat"
+   "dorso": "dorsi/mazzo_437.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_chupacapra_03": {
    "nome": "Più soffrono...",
@@ -3415,13 +3504,21 @@
    "slancio": 3,
    "chi": "tutti",
    "testo": "DURANTE IL COMBATTIMENTO: Il valore di questa carta è pari al doppio del valore stampato sulla carta del tuo avversario.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "valore",
+     "n": 2,
+     "per": "val_avv"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_chupacapra_03.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_437.dat"
+   "dorso": "dorsi/mazzo_437.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_chupacapra_04": {
    "nome": "Imboscata",
@@ -3430,13 +3527,21 @@
    "slancio": 3,
    "chi": "tutti",
    "testo": "DURANTE IL COMBATTIMENTO: Il tuo avversario scarta ] carta casuale. Aggiungi il valore di POTENZIAMENTO di quella carta al valore di",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "da_boost",
+     "fonte": "mano_avv_caso",
+     "effetto": "valore"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_chupacapra_04.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_437.dat"
+   "dorso": "dorsi/mazzo_437.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_chupacapra_05": {
    "nome": "Balzo famelico",
@@ -3445,13 +3550,30 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "DOPO IL COMBATTIMENTO: Il Chupacabra recupera 1 salute. Se hai vinto il combattimento, recupera invece 2.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "cura",
+     "n": 1,
+     "a": "io"
+    },
+    {
+     "quando": "dopo",
+     "op": "cura",
+     "n": 1,
+     "a": "io",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_chupacapra_05.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_437.dat"
+   "dorso": "dorsi/mazzo_437.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_chupacapra_06": {
    "nome": "Nutrimento",
@@ -3460,13 +3582,32 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "DOPO IL COMBATTIMENTO: Se il Chupacabra ha salute pari o inferiore a 7, ottieni 1 azione ed esso recupera ] salute.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "azione",
+     "n": 1,
+     "se": {
+      "pv_max": 7
+     }
+    },
+    {
+     "quando": "dopo",
+     "op": "cura",
+     "n": 1,
+     "a": "io",
+     "se": {
+      "pv_max": 7
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_chupacapra_06.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_437.dat"
+   "dorso": "dorsi/mazzo_437.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_chupacapra_07": {
    "nome": "Finta",
@@ -3475,13 +3616,19 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "IMMEDIATAMENTE: Annulla tutti gli effetti sulla carta del tuo avversario.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_chupacapra_07.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_437.dat"
+   "dorso": "dorsi/mazzo_437.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_chupacapra_08": {
    "nome": "Resistenza naturale",
@@ -3505,13 +3652,23 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "DURANTE IL COMBATTIMENTO: Se il Chupacabra ha salute pari o inferiore a 7, il valore di questa carta è invece 5.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 5,
+     "se": {
+      "pv_max": 7
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_chupacapra_09.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_437.dat"
+   "dorso": "dorsi/mazzo_437.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_chupacapra_10": {
    "nome": "Inquietare",
@@ -3520,13 +3677,22 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Scegli 1 avversario con un combattente nella zona del Chupacabra. Quell’avversario scarta 1 carta. Puoi infliggere 2 danni al Chupacabra per fargli invece",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "scarta",
+     "n": 1,
+     "chi": "avv",
+     "modo": "scelta"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_chupacapra_10.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_437.dat"
+   "dorso": "dorsi/mazzo_437.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_dracula_00": {
    "nome": "Bisogno di nutrimento",
@@ -3967,13 +4133,21 @@
    "slancio": 0,
    "chi": "tutti",
    "testo": "DURANTE IL COMBATTIMENTO: —} Scambiai valori della tua carta con quelli della carta del tuo avversario. DOPO IL COMBATTIMENTO: Loki recupera 3 salute.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "cura",
+     "n": 3,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_loki_01.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_469.dat"
+   "dorso": "dorsi/mazzo_469.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_loki_02": {
    "nome": "Ragnarök",
@@ -4012,13 +4186,26 @@
    "slancio": 0,
    "chi": "eroe",
    "testo": "Pesca 1 carta. DOPO IL COMBATTIMENTO: Infliggi 2 danni al tuo eroe.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 1
+    },
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 2,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_loki_04.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_469.dat"
+   "dorso": "dorsi/mazzo_469.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_loki_05": {
    "nome": "Lævateinn",
@@ -4042,13 +4229,20 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "DOPO IL COMBATTIMENTO: Pesca 1 carta. Se il tuo avversario ha giocato un TRANELLO, pesca invece 2 carte.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_loki_06.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_469.dat"
+   "dorso": "dorsi/mazzo_469.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_loki_07": {
    "nome": "Dio dispettoso",
@@ -4552,13 +4746,21 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "DURANTE IL COMBATTIMENTO: Per ogni altro tuo combattente alleato adiacente al combattente avversario, aumenta il valore di questa carta di +1. DOPO IL COMBATTIMENTO: Guadagna",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "valore",
+     "n": 1,
+     "per": "alleati_adiacenti"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_sun_wukong_00.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_144.dat"
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_sun_wukong_01": {
    "nome": "Ruyi jingo bang",
@@ -4687,13 +4889,21 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "DOPO IL COMBATTIMENTO: Infliggi 1 danno a ogni combattente avversario adiacente al tuo combattente.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "nemici_adiacenti"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_sun_wukong_09.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_144.dat"
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_sun_wukong_10": {
    "nome": "Occhi ardenti che scrutano",
@@ -4702,13 +4912,26 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Guarda la mano di carte del tuo avversario, scegli 1 carta e mettila in fondo al suo mazzo. Pescate entrambi ] carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 1
+    },
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 1,
+     "chi": "avv"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_sun_wukong_10.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_144.dat"
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_sun_wukong_11": {
    "nome": "Forma di fenice",
@@ -4717,13 +4940,21 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Sun Wukong recupera 1 salute per ogni Clone sulla mappa.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "cura",
+     "n": 1,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_sun_wukong_11.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_144.dat"
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_uomo_invisibile_00": {
    "nome": "Attacco a sorpresa",
@@ -4732,13 +4963,19 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "IMMEDIATAMENTE: Cancella tutti gli effetti sulla carta del tuo avversario DOPO IL COMBATTIMENTO: Se l'Uomo Invisibile è in uno spazio con un segnalino nebbia, sposta quel segnalino in un altro spazio. gna",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_uomo_invisibile_00.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_182.dat"
+   "dorso": "dorsi/mazzo_182.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_uomo_invisibile_01": {
    "nome": "Sgattaiolare",
@@ -4762,13 +4999,26 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "DURANTE IL COMBATTIMENTO: Se l'Uomo Invisibile ha iniziato questo turno in uno spazio con un segnalino nebbia, il valore di questa carta è considerato 5.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 5,
+     "se": {
+      "su_segnalino": {
+       "tipo": "nebbia",
+       "chi": "io"
+      }
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_uomo_invisibile_02.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_182.dat"
+   "dorso": "dorsi/mazzo_182.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_uomo_invisibile_03": {
    "nome": "Nascosto nell'ombra",
@@ -4822,13 +5072,20 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "DOPO IL COMBATTIMENTO: Pesca 1 carta. Sposta 1 segnalino nebbia fino a 2 spazi, poi il tuo avversario sposta un segnalino nebbia differente fino a 2 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_uomo_invisibile_06.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_182.dat"
+   "dorso": "dorsi/mazzo_182.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_uomo_invisibile_07": {
    "nome": "Meditare vendetta",
@@ -4882,13 +5139,27 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Se l'Uomo Invisibile è su uno spazio con un segnalino nebbia, infliggi 2 danni a un combattente avversario a’ tua scelta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "danno",
+     "n": 2,
+     "a": "scelta_nemico",
+     "se": {
+      "su_segnalino": {
+       "tipo": "nebbia",
+       "chi": "io"
+      }
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_uomo_invisibile_10.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_182.dat"
+   "dorso": "dorsi/mazzo_182.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_uomo_invisibile_11": {
    "nome": "Svanito",
@@ -4912,13 +5183,40 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Infliggi 1 danno a un combattente adiacente. Se l'Uomo Invisibile è in uno spazio con un segnalino nebbia, infliggi invece 3 danni. Il tuo avversario sposta poi un segnalino nebbia fino a 2 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "danno",
+     "n": 1,
+     "a": "scelta_nemico_adiacente",
+     "se": {
+      "su_segnalino": {
+       "tipo": "nebbia",
+       "chi": "io",
+       "assente": true
+      }
+     }
+    },
+    {
+     "quando": "gioco",
+     "op": "danno",
+     "n": 3,
+     "a": "scelta_nemico_adiacente",
+     "se": {
+      "su_segnalino": {
+       "tipo": "nebbia",
+       "chi": "io"
+      }
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_uomo_invisibile_12.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_182.dat"
+   "dorso": "dorsi/mazzo_182.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_uomo_invisibile_13": {
    "nome": "Nebbia fitta",
@@ -4927,13 +5225,20 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Sposta 1 segnalino nebbia in uno spazio differente. Ottieni 1 azione.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_uomo_invisibile_13.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_182.dat"
+   "dorso": "dorsi/mazzo_182.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_yennenga_00": {
    "nome": "Pioggia di frecce",
@@ -4987,13 +5292,24 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "DOPO IL COMBATTIMENTO: Se il combattente avversario è adiacente i a Yennenga, infliggi 2 danni a quel combattente.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 2,
+     "a": "avv",
+     "se": {
+      "adiacente": true
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_yennenga_03.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_144.dat"
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_yennenga_04": {
    "nome": "Fauci della bestia",
@@ -5017,13 +5333,21 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "ti DOPO IL COMBATTIMENTO: Sposta Yennenga di un massimo di 5 spazi. Può spostarsi attraverso combattenti avversari. Dopodiché, infliggi 1 danno a ogni combattente avversario attraverso il quale",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 5,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_yennenga_05.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_144.dat"
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_yennenga_06": {
    "nome": "Bloccare la preda",
@@ -5032,13 +5356,28 @@
    "slancio": 2,
    "chi": "gregario",
    "testo": "DOPO IL COMBATTIMENTO: Sposta il combattente avversario di un massimo di 4 spazi. Il tuo avversario scarta ] carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 4,
+     "a": "avv"
+    },
+    {
+     "quando": "dopo",
+     "op": "scarta",
+     "n": 1,
+     "chi": "avv",
+     "modo": "scelta"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_yennenga_06.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_144.dat"
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_yennenga_07": {
    "nome": "Dividi e conquista",
@@ -5092,13 +5431,32 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Sposta ciascuno dei tuoi combattenti di un massimo di 2 spazi. Ognuno dei tuoi combattenti recupera ] salute. Pesca 1 carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "muovi",
+     "n": 2,
+     "a": "io"
+    },
+    {
+     "quando": "gioco",
+     "op": "cura",
+     "n": 1,
+     "a": "io"
+    },
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_yennenga_10.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_144.dat"
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_yennenga_11": {
    "nome": "Signora della caccia",
@@ -5107,13 +5465,20 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Guadagna 2 azioni.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 2
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_yennenga_11.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_144.dat"
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_pandora_11": {
    "nome": "Vesti celestiali",

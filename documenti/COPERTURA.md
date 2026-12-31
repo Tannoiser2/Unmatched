@@ -2,7 +2,7 @@
 
 Generato da `strumenti/copertura.py`. «Carte»: carte del mazzo con un testo, di cui il motore applica gli effetti da solo (le altre contano solo i valori). «Abilità»: automatica, parziale (una parte resta solo testo) o solo testo.
 
-Totali: abilità automatiche 32, parziali 16, solo testo 15. Carte con testo applicato in automatico: 879 su 1844 (copie nei mazzi).
+Totali: abilità automatiche 32, parziali 16, solo testo 15. Carte con testo applicato in automatico: 959 su 1844 (copie nei mazzi).
 
 | Combattente | Set | Carte | Abilità |
 |---|---|---|---|
@@ -10,7 +10,7 @@ Totali: abilità automatiche 32, parziali 16, solo testo 15. Carte con testo app
 | Alice | TTS | 25 su 30 | Grande e piccola: parziale |
 | Angel | TTS | 20 su 27 | Redenzione: completa |
 | Annie Christmas | TTS | 7 su 30 | Collana di perle: completa |
-| Barbanera | TTS | 0 su 30 | Da corsaro a pirata: parziale |
+| Barbanera | TTS | 10 su 30 | Da corsaro a pirata: parziale |
 | Beowulf | TTS | 19 su 30 | Furia: parziale |
 | Bigfoot | TTS | 19 su 27 | Solitario: completa |
 | Black Panther | TTS | 15 su 30 | Tuta di vibranio: parziale |
@@ -22,7 +22,7 @@ Totali: abilità automatiche 32, parziali 16, solo testo 15. Carte con testo app
 | Bullseye | TTS | 30 su 30 | nessuna registrata |
 | Capitana Riva Tempesta | base | 22 su 30 | Ciurma: completa |
 | Cappuccetto Rosso | TTS | 8 su 30 | Cestino: testo |
-| Chupacabra | TTS | 0 su 30 | La fame: completa |
+| Chupacabra | TTS | 28 su 30 | La fame: completa |
 | Ciri | TTS | 6 su 30 | Potere incontenibile: testo |
 | Cloak & Dagger | TTS | 14 su 30 | Umbra: testo; Rifrazione: testo |
 | Corvo, Maestro di Lama | base | 30 su 30 | Slancio: completa |
@@ -44,9 +44,9 @@ Totali: abilità automatiche 32, parziali 16, solo testo 15. Carte con testo app
 | Il Monaco Senzanome | base | 30 su 30 | Mente quieta: completa |
 | Invasore Marziano | TTS | 0 su 30 | Terrore dall'alto: testo; Ondate d'invasione: testo |
 | Jekyll & Hyde | TTS | 5 su 30 | La doppia natura: parziale |
-| L'Uomo Invisibile | TTS | 0 su 30 | Nebbia: completa |
+| L'Uomo Invisibile | TTS | 13 su 30 | Nebbia: completa |
 | Leonardo | TTS | 0 su 0 | nessuna registrata |
-| Loki | TTS | 0 su 30 | Dispettoso: testo |
+| Loki | TTS | 8 su 30 | Dispettoso: testo |
 | Luke Cage | TTS | 13 su 28 | Pelle impenetrabile: completa |
 | Medusa | TTS | 21 su 30 | Sguardo: completa |
 | Moon Knight | TTS | 13 su 30 | Identità: parziale |
@@ -66,7 +66,7 @@ Totali: abilità automatiche 32, parziali 16, solo testo 15. Carte con testo app
 | Spider-Man | TTS | 30 su 30 | Senso di ragno: testo |
 | Spike | TTS | 24 su 30 | Ombre: completa |
 | Squirrel Girl | TTS | 27 su 27 | Go Nuts!: completa |
-| Sun Wukong | TTS | 0 su 30 | Evocazione di cloni: completa |
+| Sun Wukong | TTS | 9 su 30 | Evocazione di cloni: completa |
 | T. Rex | TTS | 6 su 30 | Combattente grande: parziale |
 | The Wayward Sisters | TTS | 0 su 0 | nessuna registrata |
 | Tomoe Gozen | TTS | 0 su 0 | nessuna registrata |
@@ -74,4 +74,4 @@ Totali: abilità automatiche 32, parziali 16, solo testo 15. Carte con testo app
 | Willow | TTS | 10 su 30 | Dark Willow: parziale |
 | Winter Soldier | TTS | 7 su 30 | Lavaggio del cervello: completa |
 | Wyatt Earp | TTS | 10 su 27 | Resa dei conti: completa |
-| Yennenga | TTS | 0 su 30 | Scudo di frecce: completa |
+| Yennenga | TTS | 12 su 30 | Scudo di frecce: completa |
