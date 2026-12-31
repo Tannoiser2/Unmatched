@@ -226,3 +226,5 @@ Beowulf (Furia) e Black Panther (Tuta) verificati già implementati: marcati com
 Combattenti con abilità incomplete (flag `incompleto` nei dati, 13 del set TTS) sono grigi e non scegliibili in selezione, stanza e telefono, e non vengono scelti a caso.
 
 Ritratti: render 3D dalla miniatura (33 combattenti, strumenti/ritratti_3d.gd) o ritaglio dell'illustrazione di una carta (16), applicati da strumenti/ritratti_applica.py in contenuti/unmatchedtts/ritratti/. 23 combattenti (carte solo in inglese, senza immagine né modello) restano col medaglione: servono le immagini dai moduli TTS.
+
+Immagini delle carte importate dai moduli TTS (TH/Ru-En) per 31 combattenti che avevano solo i valori (367 carte): facce estratte, chiave tipo/valore/slancio letta con OCR (strumenti/facce_chiave.py), abbinamento ottimo (facce_assegna.py, facce_applica.py). Saltati per dati locali non allineati (facce duplicate): Eredin, Ciri, Geralt, Jill Trent, Tesla, Annie Christmas. Senza mazzo nei moduli presenti: Marziano, Mothman, Wyatt Earp.

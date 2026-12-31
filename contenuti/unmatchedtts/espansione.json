@@ -5985,7 +5985,8 @@
    "testo_en": "During combat: if the opposing fighter is a hero, this card's value is 5 instead.",
    "nome_en": "Claws That Catch",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_alice_00.dat"
   },
   "unmatchedt_en_alice_01": {
    "nome": "Fauci che mordono",
@@ -6002,7 +6003,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_alice_01",
    "testo_en": "After combat: Deal 2 damage to any one fighter adjacent to the Jabberwock.",
-   "nome_en": "Jaws That Bite"
+   "nome_en": "Jaws That Bite",
+   "immagine": "carte/unmatchedt_en_alice_01.dat"
   },
   "unmatchedt_en_alice_02": {
    "nome": "Snicker-snack",
@@ -6019,7 +6021,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_alice_02",
    "testo_en": "After combat: If you won the combat, look at your opponent's hand and choose 1 card for them to discard.",
-   "nome_en": "Snicker-Snack"
+   "nome_en": "Snicker-Snack",
+   "immagine": "carte/unmatchedt_en_alice_02.dat"
   },
   "unmatchedt_en_alice_03": {
    "nome": "Oh, giorno frabbiosissimo!",
@@ -6048,7 +6051,8 @@
    "testo_en": "After combat: Change size.",
    "nome_en": "O Frabjous Day!",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_alice_03.dat"
   },
   "unmatchedt_en_alice_04": {
    "nome": "L'altro lato del fungo",
@@ -6083,7 +6087,8 @@
    "testo_en": "After combat: Move Alice up to 3 spaces. Change size.",
    "nome_en": "The Other Side of the Mushroom",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_alice_04.dat"
   },
   "unmatchedt_en_alice_05": {
    "nome": "Lo specchio",
@@ -6100,7 +6105,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_alice_05",
    "testo_en": "After combat: Choose 2 different effects: - draw 2 cards - Alice recovers 3 health - place Alice in any other space",
-   "nome_en": "Looking Glass"
+   "nome_en": "Looking Glass",
+   "immagine": "carte/unmatchedt_en_alice_05.dat"
   },
   "unmatchedt_en_alice_06": {
    "nome": "Cambiamento improvviso",
@@ -6128,7 +6134,8 @@
    "testo_en": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead.",
    "nome_en": "Momentous Shift",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_alice_06.dat"
   },
   "unmatchedt_en_alice_07": {
    "nome": "Schermaglia",
@@ -6157,7 +6164,8 @@
    "testo_en": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces.",
    "nome_en": "Skirmish",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_alice_07.dat"
   },
   "unmatchedt_en_alice_08": {
    "nome": "Il nemico vorpal",
@@ -6183,7 +6191,8 @@
    "testo_en": "During combat: Discard the top card of your deck. Add its BOOST value to this card's value.",
    "nome_en": "Manxome Foe",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_alice_08.dat"
   },
   "unmatchedt_en_alice_09": {
    "nome": "Finta",
@@ -6206,7 +6215,8 @@
    "id": "unmatchedt_en_alice_09",
    "effetti_compilati": true,
    "testo_en": "Immediately: Cancel all effects on your opponent's card.",
-   "nome_en": "Feint"
+   "nome_en": "Feint",
+   "immagine": "carte/unmatchedt_en_alice_09.dat"
   },
   "unmatchedt_en_alice_10": {
    "nome": "Riorganizzarsi",
@@ -6238,7 +6248,8 @@
    "id": "unmatchedt_en_alice_10",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead.",
-   "nome_en": "Regroup"
+   "nome_en": "Regroup",
+   "immagine": "carte/unmatchedt_en_alice_10.dat"
   },
   "unmatchedt_en_alice_11": {
    "nome": "Matto come un cappellaio",
@@ -6273,7 +6284,8 @@
    "testo_en": "After combat: Move each of your fighters up to 2 spaces. Change size.",
    "nome_en": "Mad as a Hatter",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_alice_11.dat"
   },
   "unmatchedt_en_alice_12": {
    "nome": "Sono in ritardo, sono in ritardo",
@@ -6308,7 +6320,8 @@
    "testo_en": "After combat: Move Alice up to 5 spaces. Change size.",
    "nome_en": "I'm Late, I'm Late",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_alice_12.dat"
   },
   "unmatchedt_en_alice_13": {
    "nome": "Mangiami",
@@ -6343,7 +6356,8 @@
    "testo_en": "Move Alice up to 3 spaces. Change size.",
    "nome_en": "Eat Me",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_alice_13.dat"
   },
   "unmatchedt_en_alice_14": {
    "nome": "Bevimi",
@@ -6377,7 +6391,8 @@
    "testo_en": "Draw 2 cards. Change size.",
    "nome_en": "Drink Me",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_alice_14.dat"
   },
   "unmatchedt_en_angel_00": {
    "nome": "Cinque su cinque",
@@ -6404,7 +6419,8 @@
    "testo_en": "After combat: Move Faith up to 5 spaces. She may move through opposing fighters.",
    "nome_en": "Five by Five",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_angel_00.dat"
   },
   "unmatchedt_en_angel_01": {
    "nome": "Disimpegno",
@@ -6430,7 +6446,8 @@
    "testo_en": "After combat: Choose an empty space in this fighter's zone. Place this fighter in that space.",
    "nome_en": "Disengage",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_angel_01.dat"
   },
   "unmatchedt_en_angel_02": {
    "nome": "Saggezza dei secoli",
@@ -6454,7 +6471,8 @@
    "id": "unmatchedt_en_angel_02",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 1 card.",
-   "nome_en": "Wisdom of Ages"
+   "nome_en": "Wisdom of Ages",
+   "immagine": "carte/unmatchedt_en_angel_02.dat"
   },
   "unmatchedt_en_angel_03": {
    "nome": "Maledetto con un'anima",
@@ -6483,7 +6501,8 @@
    "testo_en": "After combat: If you lost the combat, recover 1 health.",
    "nome_en": "Cursed with a Soul",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_angel_03.dat"
   },
   "unmatchedt_en_angel_04": {
    "nome": "Angelus, flagello d'Europa",
@@ -6500,7 +6519,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_angel_04",
    "testo_en": "",
-   "nome_en": "Angelus, Scourge of Europe"
+   "nome_en": "Angelus, Scourge of Europe",
+   "immagine": "carte/unmatchedt_en_angel_04.dat"
   },
   "unmatchedt_en_angel_05": {
    "nome": "Tormentato dai volti",
@@ -6517,7 +6537,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_angel_05",
    "testo_en": "After combat: If you lost the combat, you may place Angel in any space in his zone.",
-   "nome_en": "Haunted by the Faces"
+   "nome_en": "Haunted by the Faces",
+   "immagine": "carte/unmatchedt_en_angel_05.dat"
   },
   "unmatchedt_en_angel_06": {
    "nome": "La Cacciatrice ribelle",
@@ -6543,7 +6564,8 @@
    "testo_en": "After combat: Deal 1 damage to each opposing fighter adjacent to Faith.",
    "nome_en": "The Rogue Slayer",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_angel_06.dat"
   },
   "unmatchedt_en_angel_07": {
    "nome": "Finta",
@@ -6566,7 +6588,8 @@
    "id": "unmatchedt_en_angel_07",
    "effetti_compilati": true,
    "testo_en": "Immediately: Cancel all effects on your opponent's card.",
-   "nome_en": "Feint"
+   "nome_en": "Feint",
+   "immagine": "carte/unmatchedt_en_angel_07.dat"
   },
   "unmatchedt_en_angel_08": {
    "nome": "Riorganizzarsi",
@@ -6598,7 +6621,8 @@
    "id": "unmatchedt_en_angel_08",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead.",
-   "nome_en": "Regroup"
+   "nome_en": "Regroup",
+   "immagine": "carte/unmatchedt_en_angel_08.dat"
   },
   "unmatchedt_en_angel_09": {
    "nome": "Cambiamento improvviso",
@@ -6626,7 +6650,8 @@
    "testo_en": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead.",
    "nome_en": "Momentous Shift",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_angel_09.dat"
   },
   "unmatchedt_en_angel_10": {
    "nome": "Rimuginare",
@@ -6643,7 +6668,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_angel_10",
    "testo_en": "After combat: If you lost the combat, the opposing fighter takes 1 damage.",
-   "nome_en": "Brooding"
+   "nome_en": "Brooding",
+   "immagine": "carte/unmatchedt_en_angel_10.dat"
   },
   "unmatchedt_en_angel_11": {
    "nome": "Assassina dei morti",
@@ -6660,7 +6686,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_angel_11",
    "testo_en": "Deal 2 damage to one opposing fighter adjacent to Faith.",
-   "nome_en": "Killer of the Dead"
+   "nome_en": "Killer of the Dead",
+   "immagine": "carte/unmatchedt_en_angel_11.dat"
   },
   "unmatchedt_en_annie_christmas_00": {
    "nome": "Carte truccate",
@@ -6943,7 +6970,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_beowulf_00",
    "testo_en": "After combat: Wiglaf may swap spaces with Beowulf.",
-   "nome_en": "Hot for the Battle"
+   "nome_en": "Hot for the Battle",
+   "immagine": "carte/unmatchedt_en_beowulf_00.dat"
   },
   "unmatchedt_en_beowulf_01": {
    "nome": "Poema epico",
@@ -6976,7 +7004,8 @@
    "id": "unmatchedt_en_beowulf_01",
    "testo_en": "Immediately: Gain 1 Rage. During combat: This card's value is +1 for each Rage you have. (You do not spend Rage for this effect.)",
    "nome_en": "Epic Poem",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_beowulf_01.dat"
   },
   "unmatchedt_en_beowulf_02": {
    "nome": "L'antico cimelio",
@@ -7038,7 +7067,8 @@
    "id": "unmatchedt_en_beowulf_02",
    "testo_en": "This card's effects cannot be canceled. During combat: You may spend 2 Rage to make this card's value 5 instead. You may spend 1 Rage to BOOST this card. (You may do both.)",
    "nome_en": "The Ancient Heirloom",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_beowulf_02.dat"
   },
   "unmatchedt_en_beowulf_03": {
    "nome": "Nessuno sfida l'invincibile",
@@ -7055,7 +7085,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_beowulf_03",
    "testo_en": "After combat: If you attacked a sidekick and won the combat, you may spend 3 Rage to defeat that sidekick.",
-   "nome_en": "No Contest Expecteth"
+   "nome_en": "No Contest Expecteth",
+   "immagine": "carte/unmatchedt_en_beowulf_03.dat"
   },
   "unmatchedt_en_beowulf_04": {
    "nome": "Lotta mortale",
@@ -7072,7 +7103,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_beowulf_04",
    "testo_en": "After combat: If you won the combat, draw 2 cards. If you lost the combat, your opponent draws 2 cards.",
-   "nome_en": "Fatal Struggle"
+   "nome_en": "Fatal Struggle",
+   "immagine": "carte/unmatchedt_en_beowulf_04.dat"
   },
   "unmatchedt_en_beowulf_05": {
    "nome": "All'altezza di Grendel",
@@ -7115,7 +7147,8 @@
    "id": "unmatchedt_en_beowulf_05",
    "testo_en": "Immediately: You may spend 2 Rage to deal damage to the opposing fighter equal to the printed value of their card.",
    "nome_en": "The Equal of Grendel",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_beowulf_05.dat"
   },
   "unmatchedt_en_beowulf_06": {
    "nome": "Il Re guerriero",
@@ -7214,7 +7247,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_beowulf_09",
    "testo_en": "Wiglaf deals 1 damage to each adjacent fighter. If Beowulf was dealt damage this way, gain 1 action.",
-   "nome_en": "Remnant of Valor"
+   "nome_en": "Remnant of Valor",
+   "immagine": "carte/unmatchedt_en_beowulf_09.dat"
   },
   "unmatchedt_en_beowulf_10": {
    "nome": "Vigore e coraggio",
@@ -7239,7 +7273,8 @@
    "id": "unmatchedt_en_beowulf_10",
    "testo_en": "Choose an opponent. They discard 1 random card. Gain rage equal to its BOOST value.",
    "nome_en": "Vigor and Courage",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_beowulf_10.dat"
   },
   "unmatchedt_en_beowulf_11": {
    "nome": "Corno potorio dorato",
@@ -7256,7 +7291,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_beowulf_11",
    "testo_en": "Spend any amount of Rage. Choose a different effect for each Rage spent: - draw 2 cards - move Beowulf up to 4 spaces - Beowulf recovers 2 health.",
-   "nome_en": "Golden Drinking Horn"
+   "nome_en": "Golden Drinking Horn",
+   "immagine": "carte/unmatchedt_en_beowulf_11.dat"
   },
   "unmatchedt_en_bigfoot_00": {
    "nome": "Più grande della vita",
@@ -7273,7 +7309,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_bigfoot_00",
    "testo_en": "",
-   "nome_en": "Larger Than Life"
+   "nome_en": "Larger Than Life",
+   "immagine": "carte/unmatchedt_en_bigfoot_00.dat"
   },
   "unmatchedt_en_bigfoot_01": {
    "nome": "Ferocia",
@@ -7290,7 +7327,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_bigfoot_01",
    "testo_en": "After combat: If you won the combat, deal 1 damage to each fighter adjacent to Bigfoot.",
-   "nome_en": "Savagery"
+   "nome_en": "Savagery",
+   "immagine": "carte/unmatchedt_en_bigfoot_01.dat"
   },
   "unmatchedt_en_bigfoot_02": {
    "nome": "Disimpegno",
@@ -7316,7 +7354,8 @@
    "testo_en": "After combat: Choose an empty space in this fighter's zone. Place this fighter in that space.",
    "nome_en": "Disengage",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_bigfoot_02.dat"
   },
   "unmatchedt_en_bigfoot_03": {
    "nome": "È solo la tua immaginazione",
@@ -7339,7 +7378,8 @@
    "id": "unmatchedt_en_bigfoot_03",
    "effetti_compilati": true,
    "testo_en": "Immediately: Cancel all effects on your opponent's card.",
-   "nome_en": "It's Just Your Imagination"
+   "nome_en": "It's Just Your Imagination",
+   "immagine": "carte/unmatchedt_en_bigfoot_03.dat"
   },
   "unmatchedt_en_bigfoot_04": {
    "nome": "Schermaglia",
@@ -7368,7 +7408,8 @@
    "testo_en": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces.",
    "nome_en": "Skirmish",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_bigfoot_04.dat"
   },
   "unmatchedt_en_bigfoot_05": {
    "nome": "Bufala",
@@ -7395,7 +7436,8 @@
    "testo_en": "After combat: Move your fighter up to 5 spaces. You may move that fighter through spaces containing opposing fighters.",
    "nome_en": "Hoax",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_bigfoot_05.dat"
   },
   "unmatchedt_en_bigfoot_06": {
    "nome": "Cambiamento improvviso",
@@ -7423,7 +7465,8 @@
    "testo_en": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead.",
    "nome_en": "Momentous Shift",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_bigfoot_06.dat"
   },
   "unmatchedt_en_bigfoot_07": {
    "nome": "Finta",
@@ -7446,7 +7489,8 @@
    "id": "unmatchedt_en_bigfoot_07",
    "effetti_compilati": true,
    "testo_en": "Immediately: Cancel all effects on your opponent's card.",
-   "nome_en": "Feint"
+   "nome_en": "Feint",
+   "immagine": "carte/unmatchedt_en_bigfoot_07.dat"
   },
   "unmatchedt_en_bigfoot_08": {
    "nome": "Riorganizzarsi",
@@ -7478,7 +7522,8 @@
    "id": "unmatchedt_en_bigfoot_08",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead.",
-   "nome_en": "Regroup"
+   "nome_en": "Regroup",
+   "immagine": "carte/unmatchedt_en_bigfoot_08.dat"
   },
   "unmatchedt_en_bigfoot_09": {
    "nome": "Corna di Jackalope",
@@ -7495,7 +7540,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_bigfoot_09",
    "testo_en": "Move the Jackalope up to 5 spaces. You may move the Jackalope through spaces containing opposing fighters. Then deal 2 damage to any one fighter adjacent to the Jackalope.",
-   "nome_en": "Jackalope Horns"
+   "nome_en": "Jackalope Horns",
+   "immagine": "carte/unmatchedt_en_bigfoot_09.dat"
   },
   "unmatchedt_en_bigfoot_10": {
    "nome": "Attraverso gli alberi",
@@ -7512,7 +7558,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_bigfoot_10",
    "testo_en": "Move Bigfoot up to 5 spaces. You may move Bigfoot through spaces containing opposing fighters.",
-   "nome_en": "Crash Through the Trees"
+   "nome_en": "Crash Through the Trees",
+   "immagine": "carte/unmatchedt_en_bigfoot_10.dat"
   },
   "unmatchedt_en_black_panther_00": {
    "nome": "Onda d'urto di vibranio",
@@ -7536,7 +7583,8 @@
    "testo_en": "During combat: You may BOOST this card.",
    "nome_en": "Vibranium Shockwave",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_black_panther_00.dat"
   },
   "unmatchedt_en_black_panther_01": {
    "nome": "Analizza e correggi",
@@ -7553,7 +7601,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_black_panther_01",
    "testo_en": "After combat: Reveal the top card of your opponent's deck and store it in your Vibranium Suit.",
-   "nome_en": "Analyze and Adjust"
+   "nome_en": "Analyze and Adjust",
+   "immagine": "carte/unmatchedt_en_black_panther_01.dat"
   },
   "unmatchedt_en_black_panther_02": {
    "nome": "Maglia a microtrama",
@@ -7570,7 +7619,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_black_panther_02",
    "testo_en": "During combat: You may BOOST this card.",
-   "nome_en": "Microweave Mesh"
+   "nome_en": "Microweave Mesh",
+   "immagine": "carte/unmatchedt_en_black_panther_02.dat"
   },
   "unmatchedt_en_black_panther_03": {
    "nome": "Schivata",
@@ -7594,7 +7644,8 @@
    "id": "unmatchedt_en_black_panther_03",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 1 card.",
-   "nome_en": "Evade"
+   "nome_en": "Evade",
+   "immagine": "carte/unmatchedt_en_black_panther_03.dat"
   },
   "unmatchedt_en_black_panther_04": {
    "nome": "Processore di nanotriage",
@@ -7619,7 +7670,8 @@
    "id": "unmatchedt_en_black_panther_04",
    "testo_en": "After combat: Shuri recovers 1 health. If Black Panther is in the same zone as Shuri, he also recovers 1 health.",
    "nome_en": "Nanotriage Processor",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_black_panther_04.dat"
   },
   "unmatchedt_en_black_panther_05": {
    "nome": "Intuizione degli antenati",
@@ -7636,7 +7688,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_black_panther_05",
    "testo_en": "After combat: If you won the combat, reveal the top card of your opponent's deck and store it in your Vibranium Suit.",
-   "nome_en": "Ancestral Insight"
+   "nome_en": "Ancestral Insight",
+   "immagine": "carte/unmatchedt_en_black_panther_05.dat"
   },
   "unmatchedt_en_black_panther_06": {
    "nome": "Artigli anti-metallo",
@@ -7666,7 +7719,8 @@
    "testo_en": "During combat: Add the BOOST value of the opposing fighter's card to this card's value. Then, You may BOOST this card.",
    "nome_en": "Anti-Metal Claws",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_black_panther_06.dat"
   },
   "unmatchedt_en_black_panther_07": {
    "nome": "Wakanda per sempre!",
@@ -7683,7 +7737,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_black_panther_07",
    "testo_en": "During combat: You may BOOST this card up to two times. (Draw a card for Black Panther's special ability each time you BOOST.)",
-   "nome_en": "Wakanda Forever!"
+   "nome_en": "Wakanda Forever!",
+   "immagine": "carte/unmatchedt_en_black_panther_07.dat"
   },
   "unmatchedt_en_black_panther_08": {
    "nome": "Riflessi felini",
@@ -7712,7 +7767,8 @@
    "testo_en": "After combat: If you won the combat, move one of the fighters in the combat up to 3 spaces.",
    "nome_en": "Cat-Like Reflexes",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_black_panther_08.dat"
   },
   "unmatchedt_en_black_panther_09": {
    "nome": "Finta",
@@ -7735,7 +7791,8 @@
    "id": "unmatchedt_en_black_panther_09",
    "effetti_compilati": true,
    "testo_en": "Immediately: Cancel all effects on your opponent's card.",
-   "nome_en": "Feint"
+   "nome_en": "Feint",
+   "immagine": "carte/unmatchedt_en_black_panther_09.dat"
   },
   "unmatchedt_en_black_panther_10": {
    "nome": "Riorganizzarsi",
@@ -7767,7 +7824,8 @@
    "id": "unmatchedt_en_black_panther_10",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead.",
-   "nome_en": "Regroup"
+   "nome_en": "Regroup",
+   "immagine": "carte/unmatchedt_en_black_panther_10.dat"
   },
   "unmatchedt_en_black_panther_11": {
    "nome": "Scansione remota tattica",
@@ -7784,7 +7842,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_black_panther_11",
    "testo_en": "Choose an opponent. Reveal the top 2 cards of their deck and store them in your Vibranium Suit.",
-   "nome_en": "Tactical Remote Scanning"
+   "nome_en": "Tactical Remote Scanning",
+   "immagine": "carte/unmatchedt_en_black_panther_11.dat"
   },
   "unmatchedt_en_black_panther_12": {
    "nome": "Pantera in agguato",
@@ -7816,7 +7875,8 @@
    "testo_en": "Move each of your fighters up to 3 spaces. They may move through opposing fighters. Gain 1 action.",
    "nome_en": "Stalking Panther",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_black_panther_12.dat"
   },
   "unmatchedt_en_black_widow_00": {
    "nome": "Il pungiglione della Vedova",
@@ -7841,7 +7901,8 @@
    "id": "unmatchedt_en_black_widow_00",
    "effetti_compilati": true,
    "testo_en": "After combat: Move Black Widow up to 3 spaces.",
-   "nome_en": "Widow's Sting"
+   "nome_en": "Widow's Sting",
+   "immagine": "carte/unmatchedt_en_black_widow_00.dat"
   },
   "unmatchedt_en_black_widow_01": {
    "nome": "Il morso della Vedova",
@@ -7869,7 +7930,8 @@
    "id": "unmatchedt_en_black_widow_01",
    "effetti_compilati": true,
    "testo_en": "After combat: If you won the combat, your opponent discards 1 card.",
-   "nome_en": "Widow's Bite"
+   "nome_en": "Widow's Bite",
+   "immagine": "carte/unmatchedt_en_black_widow_01.dat"
   },
   "unmatchedt_en_black_widow_02": {
    "nome": "Finta a vuoto",
@@ -7905,7 +7967,8 @@
    "testo_en": "After combat: If you lost the combat, draw 1 card and gain 1 action.",
    "nome_en": "Fake Out",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_black_widow_02.dat"
   },
   "unmatchedt_en_black_widow_03": {
    "nome": "Replica di Life Model",
@@ -7922,7 +7985,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_black_widow_03",
    "testo_en": "After combat: If Maria Hill was defeated, place her adjacent to Black Widow. If you do, set Maria Hill's health to 3.",
-   "nome_en": "Life Model Decoy"
+   "nome_en": "Life Model Decoy",
+   "immagine": "carte/unmatchedt_en_black_widow_03.dat"
   },
   "unmatchedt_en_black_widow_04": {
    "nome": "Doppia identità",
@@ -7939,7 +8003,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_black_widow_04",
    "testo_en": "Immediately: Black Widow and Maria Hill may swap spaces. If they do, your other fighter is now the defender.",
-   "nome_en": "Double Identity"
+   "nome_en": "Double Identity",
+   "immagine": "carte/unmatchedt_en_black_widow_04.dat"
   },
   "unmatchedt_en_black_widow_05": {
    "nome": "Direttrice facente funzione dello S.H.I.E.L.D.",
@@ -7956,7 +8021,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_black_widow_05",
    "testo_en": "After combat: Move each of your fighters up to 3 spaces. They may move through opposing fighters. Then, shuffle 1 scheme from your discard pile into your deck.",
-   "nome_en": "Acting Director of S.H.I.E.L.D."
+   "nome_en": "Acting Director of S.H.I.E.L.D.",
+   "immagine": "carte/unmatchedt_en_black_widow_05.dat"
   },
   "unmatchedt_en_black_widow_06": {
    "nome": "Intrappolato nella ragnatela",
@@ -7979,7 +8045,8 @@
    "id": "unmatchedt_en_black_widow_06",
    "testo_en": "During combat: Cancel all AFTER COMBAT effects on your opponent's card.",
    "nome_en": "Caught in a Web",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_black_widow_06.dat"
   },
   "unmatchedt_en_black_widow_07": {
    "nome": "Il bacio della Vedova",
@@ -7996,7 +8063,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_black_widow_07",
    "testo_en": "Immediately: The opposing fighter may not leave their space for the rest of the turn.",
-   "nome_en": "Widow's Kiss"
+   "nome_en": "Widow's Kiss",
+   "immagine": "carte/unmatchedt_en_black_widow_07.dat"
   },
   "unmatchedt_en_black_widow_08": {
    "nome": "La linea della Vedova",
@@ -8022,7 +8090,8 @@
    "testo_en": "After combat: Move the opposing fighter up to 2 spaces.",
    "nome_en": "Widow's Line",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_black_widow_08.dat"
   },
   "unmatchedt_en_black_widow_09": {
    "nome": "Finta",
@@ -8045,7 +8114,8 @@
    "id": "unmatchedt_en_black_widow_09",
    "effetti_compilati": true,
    "testo_en": "Immediately: Cancel all effects on your opponent's card.",
-   "nome_en": "Feint"
+   "nome_en": "Feint",
+   "immagine": "carte/unmatchedt_en_black_widow_09.dat"
   },
   "unmatchedt_en_black_widow_10": {
    "nome": "La mossa di Budapest",
@@ -8062,7 +8132,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_black_widow_10",
    "testo_en": "Mission: You have 2 or fewer other cards in your hand. Draw 5 cards. Each opponent discards 1 random card. Acquire a new mission.",
-   "nome_en": "The Budapest Gambit"
+   "nome_en": "The Budapest Gambit",
+   "immagine": "carte/unmatchedt_en_black_widow_10.dat"
   },
   "unmatchedt_en_black_widow_11": {
    "nome": "L'agenda di Firenze",
@@ -8079,7 +8150,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_black_widow_11",
    "testo_en": "Mission: Black Widow is adjacent to an opposing hero. Deal 2 damage to each opposing fighter in Black Widow's zone. Acquire a new mission.",
-   "nome_en": "The Firenze Agenda"
+   "nome_en": "The Firenze Agenda",
+   "immagine": "carte/unmatchedt_en_black_widow_11.dat"
   },
   "unmatchedt_en_black_widow_12": {
    "nome": "La direttiva di Kinshasa",
@@ -8096,7 +8168,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_black_widow_12",
    "testo_en": "Mission: Black Widow is in your starting space. Choose an opponent. They discard 2 cards. Acquire a new mission.",
-   "nome_en": "The Kinshasa Directive"
+   "nome_en": "The Kinshasa Directive",
+   "immagine": "carte/unmatchedt_en_black_widow_12.dat"
   },
   "unmatchedt_en_black_widow_13": {
    "nome": "La sanzione di Madripoor",
@@ -8113,7 +8186,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_black_widow_13",
    "testo_en": "Mission: Black Widow is in an opponent's starting space. Deal 2 damage to each of that opponent's fighters. Acquire a new mission.",
-   "nome_en": "The Madripoor Sanction"
+   "nome_en": "The Madripoor Sanction",
+   "immagine": "carte/unmatchedt_en_black_widow_13.dat"
   },
   "unmatchedt_en_black_widow_14": {
    "nome": "Il Protocollo Mosca",
@@ -8154,7 +8228,8 @@
    "id": "unmatchedt_en_buffy_00",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 1 card.",
-   "nome_en": "Military Knowledge"
+   "nome_en": "Military Knowledge",
+   "immagine": "carte/unmatchedt_en_buffy_00.dat"
   },
   "unmatchedt_en_buffy_01": {
    "nome": "Mr. Pointy",
@@ -8171,7 +8246,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_buffy_01",
    "testo_en": "",
-   "nome_en": "Mr. Pointy"
+   "nome_en": "Mr. Pointy",
+   "immagine": "carte/unmatchedt_en_buffy_01.dat"
   },
   "unmatchedt_en_buffy_02": {
    "nome": "Colpo audace",
@@ -8214,7 +8290,8 @@
    "testo_en": "After combat: Move your fighter up to 4 spaces.",
    "nome_en": "Swift Strike",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_buffy_03.dat"
   },
   "unmatchedt_en_buffy_04": {
    "nome": "Calcio a ruota",
@@ -8231,7 +8308,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_buffy_04",
    "testo_en": "After combat: You may move Buffy up to 3 spaces. Then, deal 1 damage to each opposing fighter adjacent to her.",
-   "nome_en": "Cartwheel Kick"
+   "nome_en": "Cartwheel Kick",
+   "immagine": "carte/unmatchedt_en_buffy_04.dat"
   },
   "unmatchedt_en_buffy_05": {
    "nome": "Braccio destro",
@@ -8273,7 +8351,8 @@
    "id": "unmatchedt_en_buffy_06",
    "effetti_compilati": true,
    "testo_en": "After combat: Buffy recovers 1 health.",
-   "nome_en": "Rapid Recovery"
+   "nome_en": "Rapid Recovery",
+   "immagine": "carte/unmatchedt_en_buffy_06.dat"
   },
   "unmatchedt_en_buffy_07": {
    "nome": "Forza della Cacciatrice",
@@ -8290,7 +8369,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_buffy_07",
    "testo_en": "After combat: You may move all fighters adjacent to Buffy to another space in their zone. Then, deal 1 damage to each fighter you moved.",
-   "nome_en": "Slayer's Strength"
+   "nome_en": "Slayer's Strength",
+   "immagine": "carte/unmatchedt_en_buffy_07.dat"
   },
   "unmatchedt_en_buffy_08": {
    "nome": "Schermaglia",
@@ -8319,7 +8399,8 @@
    "testo_en": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces.",
    "nome_en": "Skirmish",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_buffy_08.dat"
   },
   "unmatchedt_en_buffy_09": {
    "nome": "Riorganizzarsi",
@@ -8351,7 +8432,8 @@
    "id": "unmatchedt_en_buffy_09",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead.",
-   "nome_en": "Regroup"
+   "nome_en": "Regroup",
+   "immagine": "carte/unmatchedt_en_buffy_09.dat"
   },
   "unmatchedt_en_buffy_10": {
    "nome": "Finta",
@@ -8374,7 +8456,8 @@
    "id": "unmatchedt_en_buffy_10",
    "effetti_compilati": true,
    "testo_en": "Immediately: Cancel all effects on your opponent's card.",
-   "nome_en": "Feint"
+   "nome_en": "Feint",
+   "immagine": "carte/unmatchedt_en_buffy_10.dat"
   },
   "unmatchedt_en_buffy_11": {
    "nome": "Intuito",
@@ -8453,7 +8536,8 @@
    "id": "unmatchedt_en_cloak_dagger_00",
    "testo_en": "This card's effects cannot be canceled. After combat: If you won the combat, your fighter takes damage equal to the amount of damage you dealt.",
    "nome_en": "Lightforce Barrage",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_cloak_dagger_00.dat"
   },
   "unmatchedt_en_cloak_dagger_01": {
    "nome": "Dimensione della Forza Oscura",
@@ -8485,7 +8569,8 @@
    "id": "unmatchedt_en_cloak_dagger_01",
    "testo_en": "After combat: Place the opposing fighter in any space. Your opponent discards 1 card.",
    "nome_en": "Darkforce Dimension",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_cloak_dagger_01.dat"
   },
   "unmatchedt_en_cloak_dagger_02": {
    "nome": "Incanala l'oscurità",
@@ -8502,7 +8587,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_cloak_dagger_02",
    "testo_en": "After combat: If Cloak played this card, place the opposing fighter adjacent to Dagger and gain 1 action.",
-   "nome_en": "Channel the Dark"
+   "nome_en": "Channel the Dark",
+   "immagine": "carte/unmatchedt_en_cloak_dagger_02.dat"
   },
   "unmatchedt_en_cloak_dagger_03": {
    "nome": "Nel vuoto",
@@ -8526,7 +8612,8 @@
    "testo_en": "During combat: You may BOOST this attack.",
    "nome_en": "Into the Void",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_cloak_dagger_03.dat"
   },
   "unmatchedt_en_cloak_dagger_04": {
    "nome": "Impatto imperioso",
@@ -8550,7 +8637,8 @@
    "id": "unmatchedt_en_cloak_dagger_04",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 1 card.",
-   "nome_en": "Commanding Impact"
+   "nome_en": "Commanding Impact",
+   "immagine": "carte/unmatchedt_en_cloak_dagger_04.dat"
   },
   "unmatchedt_en_cloak_dagger_05": {
    "nome": "Ombra vivente",
@@ -8567,7 +8655,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_cloak_dagger_05",
    "testo_en": "During combat: If Dagger played this card, she swaps spaces with Cloak, Cloak is now the defender, and the value of this card is 4 instead.",
-   "nome_en": "Living Shadow"
+   "nome_en": "Living Shadow",
+   "immagine": "carte/unmatchedt_en_cloak_dagger_05.dat"
   },
   "unmatchedt_en_cloak_dagger_06": {
    "nome": "Nell'oscurità",
@@ -8593,7 +8682,8 @@
    "testo_en": "After combat: Choose one of the fighters in the combat and move them up to 3 spaces.",
    "nome_en": "Into Darkness",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_cloak_dagger_06.dat"
   },
   "unmatchedt_en_cloak_dagger_07": {
    "nome": "Equilibrio perfetto",
@@ -8610,7 +8700,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_cloak_dagger_07",
    "testo_en": "During combat: If Cloak and Dagger are both adjacent to the opposing fighter, the value of this card is 6 instead.",
-   "nome_en": "Perfect Balance"
+   "nome_en": "Perfect Balance",
+   "immagine": "carte/unmatchedt_en_cloak_dagger_07.dat"
   },
   "unmatchedt_en_cloak_dagger_08": {
    "nome": "La luce vivente",
@@ -8627,7 +8718,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_cloak_dagger_08",
    "testo_en": "After combat: If Cloak played this to defend, Dagger recovers 2 health. If Dagger played this to attack, Cloak recovers 2 health.",
-   "nome_en": "The Living Light"
+   "nome_en": "The Living Light",
+   "immagine": "carte/unmatchedt_en_cloak_dagger_08.dat"
   },
   "unmatchedt_en_cloak_dagger_09": {
    "nome": "Attraversare la Forza Oscura",
@@ -8653,7 +8745,8 @@
    "testo_en": "After combat: Move each of your fighters up to 2 spaces.",
    "nome_en": "Traverse the Darkforce",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_cloak_dagger_09.dat"
   },
   "unmatchedt_en_cloak_dagger_10": {
    "nome": "Finta",
@@ -8676,7 +8769,8 @@
    "id": "unmatchedt_en_cloak_dagger_10",
    "effetti_compilati": true,
    "testo_en": "Immediately: Cancel all effects on your opponent's card.",
-   "nome_en": "Feint"
+   "nome_en": "Feint",
+   "immagine": "carte/unmatchedt_en_cloak_dagger_10.dat"
   },
   "unmatchedt_en_cloak_dagger_11": {
    "nome": "Destino scelto",
@@ -8700,7 +8794,8 @@
    "id": "unmatchedt_en_cloak_dagger_11",
    "testo_en": "Deal up to 4 damage to one of your fighters. Your other fighter recovers that amount of health. Draw 2 cards",
    "nome_en": "Chosen Fate",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_cloak_dagger_11.dat"
   },
   "unmatchedt_en_daredevil_00": {
    "nome": "L'uomo senza paura",
@@ -8717,7 +8812,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_daredevil_00",
    "testo_en": "During combat: You may BLIND BOOST this attack. (This is in addition to any BLIND BOOST from Daredevil's special ability.)",
-   "nome_en": "Man Without Fear"
+   "nome_en": "Man Without Fear",
+   "immagine": "carte/unmatchedt_en_daredevil_00.dat"
   },
   "unmatchedt_en_daredevil_01": {
    "nome": "Il diavolo di Hell's Kitchen",
@@ -8734,7 +8830,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_daredevil_01",
    "testo_en": "During combat: If you have no cards in your deck, the value of this card is 8 instead. After combat: Shuffle this card and the top four cards of your discard pile into your deck.",
-   "nome_en": "Devil of Hell's Kitchen"
+   "nome_en": "Devil of Hell's Kitchen",
+   "immagine": "carte/unmatchedt_en_daredevil_01.dat"
   },
   "unmatchedt_en_daredevil_02": {
    "nome": "Figlio di un pugile",
@@ -8762,7 +8859,8 @@
    "id": "unmatchedt_en_daredevil_02",
    "testo_en": "After combat: If you lost the combat, deal 2 damage to a fighter adjacent to Daredevil.",
    "nome_en": "Son Of A Boxer",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_daredevil_02.dat"
   },
   "unmatchedt_en_daredevil_03": {
    "nome": "Finta",
@@ -8785,7 +8883,8 @@
    "id": "unmatchedt_en_daredevil_03",
    "effetti_compilati": true,
    "testo_en": "Immediately: Cancel all effects on your opponent's card.",
-   "nome_en": "Feint"
+   "nome_en": "Feint",
+   "immagine": "carte/unmatchedt_en_daredevil_03.dat"
   },
   "unmatchedt_en_daredevil_04": {
    "nome": "Mettersi in ginocchio",
@@ -8811,7 +8910,8 @@
    "testo_en": "After combat: Discard the top card of your deck. Recover health equal to its BOOST value.",
    "nome_en": "Take A Knee",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_daredevil_04.dat"
   },
   "unmatchedt_en_daredevil_05": {
    "nome": "Rampino",
@@ -8836,7 +8936,8 @@
    "id": "unmatchedt_en_daredevil_05",
    "effetti_compilati": true,
    "testo_en": "After combat: Move Daredevil up to 2 spaces.",
-   "nome_en": "Grappling Hook"
+   "nome_en": "Grappling Hook",
+   "immagine": "carte/unmatchedt_en_daredevil_05.dat"
   },
   "unmatchedt_en_daredevil_06": {
    "nome": "Attraverso le avversità",
@@ -8853,7 +8954,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_daredevil_06",
    "testo_en": "Move Daredevil up to 4 spaces. He may move through opposing fighters. Deal 1 damage to each opposing fighter Daredevil moves through.",
-   "nome_en": "Through Adversity"
+   "nome_en": "Through Adversity",
+   "immagine": "carte/unmatchedt_en_daredevil_06.dat"
   },
   "unmatchedt_en_daredevil_07": {
    "nome": "Una pausa",
@@ -8870,7 +8972,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_daredevil_07",
    "testo_en": "Choose an attack, defense, or versatile card from your discard pile and return it to your hand.",
-   "nome_en": "Breather"
+   "nome_en": "Breather",
+   "immagine": "carte/unmatchedt_en_daredevil_07.dat"
   },
   "unmatchedt_en_dr_strange_00": {
    "nome": "I venti di Watoomb",
@@ -8887,7 +8990,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_strange_00",
    "testo_en": "After combat: Your opponent places Dr Strange in a starting space. Place the opposing fighter in another starting space. All players shuffle their decks.",
-   "nome_en": "The Winds of Watoomb"
+   "nome_en": "The Winds of Watoomb",
+   "immagine": "carte/unmatchedt_en_dr_strange_00.dat"
   },
   "unmatchedt_en_dr_strange_01": {
    "nome": "I fulmini di Balthakk",
@@ -8914,7 +9018,8 @@
    "id": "unmatchedt_en_dr_strange_01",
    "testo_en": "During combat: You may BLIND BOOST this card. After combat: If you won the combat, gain 1 action.",
    "nome_en": "Bolts of Balthakk",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_dr_strange_01.dat"
   },
   "unmatchedt_en_dr_strange_02": {
    "nome": "Gli anelli di Raggadorr",
@@ -8943,7 +9048,8 @@
    "id": "unmatchedt_en_dr_strange_02",
    "testo_en": "After combat: If you won the combat, your fighter and each friendly fighter adjacent to them recover health equal to the damage dealt.",
    "nome_en": "The Rings of Raggadorr",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_dr_strange_02.dat"
   },
   "unmatchedt_en_dr_strange_03": {
    "nome": "Le nebbie di Munnopor",
@@ -8960,7 +9066,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_strange_03",
    "testo_en": "Immediately: Discard your opponent's card. They reveal cards from their deck until they reveal an attack or versatile card they can play. They play that card and randomly put the rest of the revealed cards on the bottom of their deck.",
-   "nome_en": "The Mists of Munnopor"
+   "nome_en": "The Mists of Munnopor",
+   "immagine": "carte/unmatchedt_en_dr_strange_03.dat"
   },
   "unmatchedt_en_dr_strange_04": {
    "nome": "Discepolo fedele",
@@ -8977,7 +9084,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_strange_04",
    "testo_en": "After combat: If Wong is adjacent to the opposing fighter, deal 1 damage to the opposing fighter and draw 1 card.",
-   "nome_en": "Steadfast Disciple"
+   "nome_en": "Steadfast Disciple",
+   "immagine": "carte/unmatchedt_en_dr_strange_04.dat"
   },
   "unmatchedt_en_dr_strange_05": {
    "nome": "Mantello della levitazione",
@@ -9003,7 +9111,8 @@
    "id": "unmatchedt_en_dr_strange_05",
    "testo_en": "During combat: If Dr Strange is adjacent to the opposing fighter, ignore the value of your opponent's card.",
    "nome_en": "Cloak of Levitation",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_dr_strange_05.dat"
   },
   "unmatchedt_en_dr_strange_06": {
    "nome": "I sette soli di Cinnibus",
@@ -9020,7 +9129,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_strange_06",
    "testo_en": "If the value of this card is above 7, ignore its value. During combat: You may BLIND BOOST this card up to two times.",
-   "nome_en": "Seven Suns of Cinnibus"
+   "nome_en": "Seven Suns of Cinnibus",
+   "immagine": "carte/unmatchedt_en_dr_strange_06.dat"
   },
   "unmatchedt_en_dr_strange_07": {
    "nome": "Maestro di Kamar-Taj",
@@ -9037,7 +9147,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_strange_07",
    "testo_en": "During combat: If Dr Strange and Wong are adjacent, this card's value is 4 instead.",
-   "nome_en": "Master of Kamar-Taj"
+   "nome_en": "Master of Kamar-Taj",
+   "immagine": "carte/unmatchedt_en_dr_strange_07.dat"
   },
   "unmatchedt_en_dr_strange_08": {
    "nome": "Finta",
@@ -9060,7 +9171,8 @@
    "id": "unmatchedt_en_dr_strange_08",
    "effetti_compilati": true,
    "testo_en": "Immediately: Cancel all effects on your opponent's card.",
-   "nome_en": "Feint"
+   "nome_en": "Feint",
+   "immagine": "carte/unmatchedt_en_dr_strange_08.dat"
   },
   "unmatchedt_en_dr_strange_09": {
    "nome": "L'occhio di Agamotto",
@@ -9094,7 +9206,8 @@
    "testo_en": "Shuffle your hand into your deck. Draw 5 cards. Gain 1 action.",
    "nome_en": "Eye of Agamotto",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_dr_strange_09.dat"
   },
   "unmatchedt_en_dr_strange_10": {
    "nome": "No davvero, sono un dottore",
@@ -9111,7 +9224,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_strange_10",
    "testo_en": "Reveal a card from your hand and put it on top of your deck. Dr Strange or a friendly fighter adjacent to him recovers health equal to that card's boost value.",
-   "nome_en": "No Really, I'm a Doctor"
+   "nome_en": "No Really, I'm a Doctor",
+   "immagine": "carte/unmatchedt_en_dr_strange_10.dat"
   },
   "unmatchedt_en_dr_sattler_00": {
    "nome": "Non hai mai avuto il controllo, è un'illusione",
@@ -9142,7 +9256,8 @@
    "id": "unmatchedt_en_dr_sattler_00",
    "testo_en": "During combat: Increase the value of this card by the number of insight tokens on the board. Remove all insight tokens from the board.",
    "nome_en": "You Never Had Control, That's the Illusion",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_dr_sattler_00.dat"
   },
   "unmatchedt_en_dr_sattler_01": {
    "nome": "Chiudete le porte!",
@@ -9174,7 +9289,8 @@
    "testo_en": "After combat: Deal 2 damage to the opposing fighter. Move your fighter up to 2 spaces.",
    "nome_en": "Lock The Doors!",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_dr_sattler_01.dat"
   },
   "unmatchedt_en_dr_sattler_02": {
    "nome": "Il concetto di attrazione",
@@ -9205,7 +9321,8 @@
    "id": "unmatchedt_en_dr_sattler_02",
    "testo_en": "After combat: You may place your fighter on any space with an insight token.",
    "nome_en": "The Concept of Attraction",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_dr_sattler_02.dat"
   },
   "unmatchedt_en_dr_sattler_03": {
    "nome": "La donna erediterà la terra",
@@ -9242,7 +9359,8 @@
    "id": "unmatchedt_en_dr_sattler_03",
    "testo_en": "Immediately: Draw 1 card. Dr Sattler recovers health equal to the number of insight tokens on the board. Remove all insight tokens from the board.",
    "nome_en": "Woman Inherits the Earth",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_dr_sattler_03.dat"
   },
   "unmatchedt_en_dr_sattler_04": {
    "nome": "Con violenza, se necessario",
@@ -9267,7 +9385,8 @@
    "id": "unmatchedt_en_dr_sattler_04",
    "testo_en": "After combat: Deal 2 damage to each opposing fighter on or adjacent to a space with an insight token.",
    "nome_en": "Violently, If Necessary",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_dr_sattler_04.dat"
   },
   "unmatchedt_en_dr_sattler_05": {
    "nome": "Sessismo nelle situazioni di sopravvivenza",
@@ -9284,7 +9403,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_sattler_05",
    "testo_en": "During combat: If the opposing fighter is a hero, the value of this card is 4 instead. After combat: You may move Dr Sattler 1 space.",
-   "nome_en": "Sexism in Survival Situations"
+   "nome_en": "Sexism in Survival Situations",
+   "immagine": "carte/unmatchedt_en_dr_sattler_05.dat"
   },
   "unmatchedt_en_dr_sattler_06": {
    "nome": "Credo che siamo di nuovo in affari",
@@ -9311,7 +9431,8 @@
    "testo_en": "During combat: The value of this card is equal to the number of cards in your hand.",
    "nome_en": "I Think We're Back In Business",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_dr_sattler_06.dat"
   },
   "unmatchedt_en_dr_sattler_07": {
    "nome": "Caoticista",
@@ -9337,7 +9458,8 @@
    "id": "unmatchedt_en_dr_sattler_07",
    "testo_en": "After combat: Place an insight token in any space.",
    "nome_en": "Chaotician",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_dr_sattler_07.dat"
   },
   "unmatchedt_en_dr_sattler_08": {
    "nome": "La vita trova sempre una strada",
@@ -9363,7 +9485,8 @@
    "testo_en": "After combat: Your opponent discards the top card of their deck. Dr Malcolm and Dr Sattler recover health equal to that card's BOOST value.",
    "nome_en": "Life Finds a Way",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_dr_sattler_08.dat"
   },
   "unmatchedt_en_dr_sattler_09": {
    "nome": "Bisogna andare più veloci",
@@ -9380,7 +9503,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_sattler_09",
    "testo_en": "After combat: If you won the combat, you may place Dr Malcolm and Dr Sattler in any space.",
-   "nome_en": "Must Go Faster"
+   "nome_en": "Must Go Faster",
+   "immagine": "carte/unmatchedt_en_dr_sattler_09.dat"
   },
   "unmatchedt_en_dr_sattler_10": {
    "nome": "Ehi! Ehi! Ehi!",
@@ -9397,7 +9521,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_sattler_10",
    "testo_en": "After combat: Move your other fighter up to 4 spaces.",
-   "nome_en": "Hey! Hey! Hey!"
+   "nome_en": "Hey! Hey! Hey!",
+   "immagine": "carte/unmatchedt_en_dr_sattler_10.dat"
   },
   "unmatchedt_en_dr_sattler_11": {
    "nome": "Finta",
@@ -9420,7 +9545,8 @@
    "id": "unmatchedt_en_dr_sattler_11",
    "effetti_compilati": true,
    "testo_en": "Immediately: Cancel all effects on your opponent's card.",
-   "nome_en": "Feint"
+   "nome_en": "Feint",
+   "immagine": "carte/unmatchedt_en_dr_sattler_11.dat"
   },
   "unmatchedt_en_dr_sattler_12": {
    "nome": "Riorganizzarsi",
@@ -9452,7 +9578,8 @@
    "id": "unmatchedt_en_dr_sattler_12",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead.",
-   "nome_en": "Regroup"
+   "nome_en": "Regroup",
+   "immagine": "carte/unmatchedt_en_dr_sattler_12.dat"
   },
   "unmatchedt_en_dr_sattler_13": {
    "nome": "La futura ex signora Malcolm",
@@ -9488,7 +9615,8 @@
    "id": "unmatchedt_en_dr_sattler_13",
    "testo_en": "Draw 2 cards. Place an insight token in Dr Malcolm's space. Gain 1 action.",
    "nome_en": "The Future Ex-Mrs. Malcolm",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_dr_sattler_13.dat"
   },
   "unmatchedt_en_dr_jill_trent_00": {
    "nome": "Battaglia di ingegni",
@@ -9834,7 +9962,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_elektra_00",
    "testo_en": "After combat: You may deal 1 damage to your attacking fighter. If you do, return this card to your hand and gain 1 action.",
-   "nome_en": "The Fist"
+   "nome_en": "The Fist",
+   "immagine": "carte/unmatchedt_en_elektra_00.dat"
   },
   "unmatchedt_en_elektra_01": {
    "nome": "Assassina mistica",
@@ -9851,7 +9980,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_elektra_01",
    "testo_en": "After combat: Elektra takes 3 damage.RESURRECTED: Elektra takes no damage instead.",
-   "nome_en": "Mystic Assassin"
+   "nome_en": "Mystic Assassin",
+   "immagine": "carte/unmatchedt_en_elektra_01.dat"
   },
   "unmatchedt_en_elektra_02": {
    "nome": "Mani rosse",
@@ -9868,7 +9998,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_elektra_02",
    "testo_en": "After combat: Return a defeated Hand to a space in Elektra's zone.",
-   "nome_en": "Hands of Red"
+   "nome_en": "Hands of Red",
+   "immagine": "carte/unmatchedt_en_elektra_02.dat"
   },
   "unmatchedt_en_elektra_03": {
    "nome": "Intercettare",
@@ -9885,7 +10016,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_elektra_03",
    "testo_en": "During combat: RESURRECTED: You may reveal a card named SAI from your hand. If you do, the value of this card is 5 instead.",
-   "nome_en": "Intercept"
+   "nome_en": "Intercept",
+   "immagine": "carte/unmatchedt_en_elektra_03.dat"
   },
   "unmatchedt_en_elektra_04": {
    "nome": "Clan Snakeroot",
@@ -9902,7 +10034,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_elektra_04",
    "testo_en": "Immediately: Elektra may swap spaces with a Hand. If she does, that Hand is now the defender.",
-   "nome_en": "Snakeroot Clan"
+   "nome_en": "Snakeroot Clan",
+   "immagine": "carte/unmatchedt_en_elektra_04.dat"
   },
   "unmatchedt_en_elektra_05": {
    "nome": "Turbine",
@@ -9919,7 +10052,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_elektra_05",
    "testo_en": "After combat: RESURRECTED: Deal 1 damage to each adjacent opposing fighter.",
-   "nome_en": "Whirlwind"
+   "nome_en": "Whirlwind",
+   "immagine": "carte/unmatchedt_en_elektra_05.dat"
   },
   "unmatchedt_en_elektra_06": {
    "nome": "Avvolta nell'ombra",
@@ -9942,7 +10076,8 @@
    "id": "unmatchedt_en_elektra_06",
    "testo_en": "Immediately: Cancel all effects on your opponent's card. After combat: RESURRECTED: Move Elektra up to 3 spaces.",
    "nome_en": "Cloaked In Shadow",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_elektra_06.dat"
   },
   "unmatchedt_en_elektra_07": {
    "nome": "Sai",
@@ -9959,7 +10094,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_elektra_07",
    "testo_en": "",
-   "nome_en": "Sai"
+   "nome_en": "Sai",
+   "immagine": "carte/unmatchedt_en_elektra_07.dat"
   },
   "unmatchedt_en_elektra_08": {
    "nome": "Ninjutsu",
@@ -9984,7 +10120,8 @@
    "id": "unmatchedt_en_elektra_08",
    "testo_en": "After combat: Place your fighter in any space.",
    "nome_en": "Ninjitsu",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_elektra_08.dat"
   },
   "unmatchedt_en_elektra_09": {
    "nome": "Ipnotizzare",
@@ -10012,7 +10149,8 @@
    "id": "unmatchedt_en_elektra_09",
    "testo_en": "Choose an opponent and look at their hand. Gain 1 action.RESURRECTED: Choose 1 card for them to discard.",
    "nome_en": "Mesmerize",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_elektra_09.dat"
   },
   "unmatchedt_en_ghost_rider_00": {
    "nome": "Spirito di vendetta",
@@ -10053,7 +10191,8 @@
    "id": "unmatchedt_en_ghost_rider_00",
    "testo_en": "After combat: You may spend 1 Hellfire to draw 2 cards.",
    "nome_en": "Spirit Of Vengeance",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_ghost_rider_00.dat"
   },
   "unmatchedt_en_ghost_rider_01": {
    "nome": "Ho portato con me il diavolo",
@@ -10094,7 +10233,8 @@
    "id": "unmatchedt_en_ghost_rider_01",
    "testo_en": "After combat: You may spend 2 Hellfire to gain 1 action.",
    "nome_en": "I Brought The Devil With Me",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_ghost_rider_01.dat"
   },
   "unmatchedt_en_ghost_rider_02": {
    "nome": "Vampata di gloria",
@@ -10111,7 +10251,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_ghost_rider_02",
    "testo_en": "After combat: Spend any amount of Hellfire, Deal that much damage to each fighter in Ghost Rider's zone (including Ghost Rider).",
-   "nome_en": "Blaze of Glory"
+   "nome_en": "Blaze of Glory",
+   "immagine": "carte/unmatchedt_en_ghost_rider_02.dat"
   },
   "unmatchedt_en_ghost_rider_03": {
    "nome": "Attizzare le fiamme",
@@ -10140,7 +10281,8 @@
    "id": "unmatchedt_en_ghost_rider_03",
    "testo_en": "After combat: If you lost the combat, gain Hellfire equal to the combat damage you took.",
    "nome_en": "Stoke The Flames",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_ghost_rider_03.dat"
   },
   "unmatchedt_en_ghost_rider_04": {
    "nome": "Patto col diavolo",
@@ -10170,7 +10312,8 @@
    "id": "unmatchedt_en_ghost_rider_04",
    "testo_en": "During combat: You may spend any amount of Hellfire. Increase the value of this card by that amount.",
    "nome_en": "Deal With The Devil",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_ghost_rider_04.dat"
   },
   "unmatchedt_en_ghost_rider_05": {
    "nome": "Sono finalmente scappato dall'inferno",
@@ -10354,7 +10497,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_ghost_rider_10",
    "testo_en": "Move Ghost Rider and up to one adjacent fighter up to 4 spaces each. Gain 2 Hellfire. Gain 1 action.",
-   "nome_en": "Hell Rides With Me"
+   "nome_en": "Hell Rides With Me",
+   "immagine": "carte/unmatchedt_en_ghost_rider_10.dat"
   },
   "unmatchedt_en_ghost_rider_11": {
    "nome": "Catene di fuoco infernale",
@@ -10379,7 +10523,8 @@
    "id": "unmatchedt_en_ghost_rider_11",
    "testo_en": "Set your Hellfire to 5.",
    "nome_en": "Chains of Hellfire",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_ghost_rider_11.dat"
   },
   "unmatchedt_en_harry_houdini_00": {
    "nome": "La grande rivelazione",
@@ -10396,7 +10541,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_harry_houdini_00",
    "testo_en": "During combat: You may BOOST this card twice. After combat: Return one card you boosted with to your hand.",
-   "nome_en": "The Big Reveal"
+   "nome_en": "The Big Reveal",
+   "immagine": "carte/unmatchedt_en_harry_houdini_00.dat"
   },
   "unmatchedt_en_harry_houdini_01": {
    "nome": "Un'illusione di mia invenzione",
@@ -10413,7 +10559,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_harry_houdini_01",
    "testo_en": "Immediately: Your opponent may BOOST their card. During combat: You may BOOST this card.",
-   "nome_en": "An Illusion of My Own Design"
+   "nome_en": "An Illusion of My Own Design",
+   "immagine": "carte/unmatchedt_en_harry_houdini_01.dat"
   },
   "unmatchedt_en_harry_houdini_02": {
    "nome": "Gioco di prestigio",
@@ -10430,7 +10577,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_harry_houdini_02",
    "testo_en": "BOOSTED WITH: Draw 1 card. Immediately: You may return this card to your hand and choose a different card to play. Resolve all effects on that card as normal.",
-   "nome_en": "Sleight of Hand"
+   "nome_en": "Sleight of Hand",
+   "immagine": "carte/unmatchedt_en_harry_houdini_02.dat"
   },
   "unmatchedt_en_harry_houdini_03": {
    "nome": "Floritura",
@@ -10447,7 +10595,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_harry_houdini_03",
    "testo_en": "BOOSTED WITH: Draw 1 card. During combat: You may BOOST this card.",
-   "nome_en": "Flourish"
+   "nome_en": "Flourish",
+   "immagine": "carte/unmatchedt_en_harry_houdini_03.dat"
   },
   "unmatchedt_en_harry_houdini_04": {
    "nome": "Per il prossimo trucco",
@@ -10482,7 +10631,8 @@
    "id": "unmatchedt_en_harry_houdini_04",
    "testo_en": "After combat: Move one of your fighters up to 1 space. Draw 1 card. Gain 1 action.",
    "nome_en": "For My Next Trick",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_harry_houdini_04.dat"
   },
   "unmatchedt_en_harry_houdini_05": {
    "nome": "La grande fuga",
@@ -10510,7 +10660,8 @@
    "id": "unmatchedt_en_harry_houdini_05",
    "testo_en": "During combat: You may BOOST this card. After combat: If you won the combat, place your fighter in any space.",
    "nome_en": "Grand Escape",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_harry_houdini_05.dat"
   },
   "unmatchedt_en_harry_houdini_06": {
    "nome": "Tutto fa parte dello spettacolo",
@@ -10527,7 +10678,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_harry_houdini_06",
    "testo_en": "This card's effect cannot be canceled. BOOSTED WITH: Houdini recovers 2 health. After combat: If your fighter was defeated, set their health to 4 instead and place them in any space. (This effect happens even if Houdini was defeated.)",
-   "nome_en": "All Part of the Show"
+   "nome_en": "All Part of the Show",
+   "immagine": "carte/unmatchedt_en_harry_houdini_06.dat"
   },
   "unmatchedt_en_harry_houdini_07": {
    "nome": "Numero di sparizione",
@@ -10552,7 +10704,8 @@
    "id": "unmatchedt_en_harry_houdini_07",
    "testo_en": "After combat: Choose one of the fighters in the combat and move them up to 3 spaces. They may move through their opposing fighters.",
    "nome_en": "Vanishing Act",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_harry_houdini_07.dat"
   },
   "unmatchedt_en_harry_houdini_08": {
    "nome": "E la bella Bess!",
@@ -10569,7 +10722,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_harry_houdini_08",
    "testo_en": "If you discard this card as a result of an opponent's effect, draw 1 card. BOOSTED WITH: If it's your turn, gain 1 action.",
-   "nome_en": "And the Beautiful Bess!"
+   "nome_en": "And the Beautiful Bess!",
+   "immagine": "carte/unmatchedt_en_harry_houdini_08.dat"
   },
   "unmatchedt_en_harry_houdini_09": {
    "nome": "Fumo e specchi",
@@ -10586,7 +10740,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_harry_houdini_09",
    "testo_en": "Immediately: Houdini and Bess may swap spaces. If they do, your other fighter is now in the combat.",
-   "nome_en": "Smoke and Mirrors"
+   "nome_en": "Smoke and Mirrors",
+   "immagine": "carte/unmatchedt_en_harry_houdini_09.dat"
   },
   "unmatchedt_en_harry_houdini_10": {
    "nome": "Depistaggio",
@@ -10603,7 +10758,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_harry_houdini_10",
    "testo_en": "BOOSTED WITH: Deal 2 damage to any fighter. Immediately: Cancel all effects on your opponent's card.",
-   "nome_en": "Misdirection"
+   "nome_en": "Misdirection",
+   "immagine": "carte/unmatchedt_en_harry_houdini_10.dat"
   },
   "unmatchedt_en_harry_houdini_11": {
    "nome": "Un mago non rivela mai i suoi segreti",
@@ -10632,7 +10788,8 @@
    "id": "unmatchedt_en_harry_houdini_11",
    "testo_en": "Draw 2 cards. Gain 1 action. If an effect would let an opponent look at your hand, you may reveal this card and cancel that effect.",
    "nome_en": "A Magician Never Reveals His Secrets",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_harry_houdini_11.dat"
   },
   "unmatchedt_en_harry_houdini_12": {
    "nome": "Preparare la scena",
@@ -10656,7 +10813,8 @@
    "id": "unmatchedt_en_harry_houdini_12",
    "testo_en": "Draw 3 cards. Then, put a card in your hand on top of your deck. BOOSTED WITH: Look at an opponent's hand and choose a card for them to discard.",
    "nome_en": "Set the Stage",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_harry_houdini_12.dat"
   },
   "unmatchedt_en_king_arthur_00": {
    "nome": "Aiuta il Prescelto",
@@ -10683,7 +10841,8 @@
    "id": "unmatchedt_en_king_arthur_00",
    "effetti_compilati": true,
    "testo_en": "After combat: If you won the combat, draw 2 cards.",
-   "nome_en": "Aid the Chosen One"
+   "nome_en": "Aid the Chosen One",
+   "immagine": "carte/unmatchedt_en_king_arthur_00.dat"
   },
   "unmatchedt_en_king_arthur_01": {
    "nome": "Nobile sacrificio",
@@ -10700,7 +10859,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_king_arthur_01",
    "testo_en": "During combat: You may BOOST this attack. (This is in addition to any boost from King Arthur's special ability.)",
-   "nome_en": "Noble Sacrifice"
+   "nome_en": "Noble Sacrifice",
+   "immagine": "carte/unmatchedt_en_king_arthur_01.dat"
   },
   "unmatchedt_en_king_arthur_02": {
    "nome": "Excalibur",
@@ -10717,7 +10877,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_king_arthur_02",
    "testo_en": "",
-   "nome_en": "Excalibur"
+   "nome_en": "Excalibur",
+   "immagine": "carte/unmatchedt_en_king_arthur_02.dat"
   },
   "unmatchedt_en_king_arthur_03": {
    "nome": "L'aiuto di Morgana",
@@ -10741,7 +10902,8 @@
    "id": "unmatchedt_en_king_arthur_03",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 2 cards.",
-   "nome_en": "The Aid of Morgana"
+   "nome_en": "The Aid of Morgana",
+   "immagine": "carte/unmatchedt_en_king_arthur_03.dat"
   },
   "unmatchedt_en_king_arthur_04": {
    "nome": "Colpo fulmineo",
@@ -10767,7 +10929,8 @@
    "testo_en": "After combat: Move your fighter up to 4 spaces.",
    "nome_en": "Swift Strike",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_king_arthur_04.dat"
   },
   "unmatchedt_en_king_arthur_05": {
    "nome": "Smarrimento",
@@ -10784,7 +10947,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_king_arthur_05",
    "testo_en": "During combat: Prevent all damage After combat: You may place your fighter in any space. Notes The Merlin version of this card says \"Merlin\" instead of \"your fighter\".",
-   "nome_en": "Bewilderment"
+   "nome_en": "Bewilderment",
+   "immagine": "carte/unmatchedt_en_king_arthur_05.dat"
   },
   "unmatchedt_en_king_arthur_06": {
    "nome": "Il Santo Graal",
@@ -10801,7 +10965,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_king_arthur_06",
    "testo_en": "After combat: If King Arthur has 4 or less health but is not defeated, set his health to 8.",
-   "nome_en": "The Holy Grail"
+   "nome_en": "The Holy Grail",
+   "immagine": "carte/unmatchedt_en_king_arthur_06.dat"
   },
   "unmatchedt_en_king_arthur_07": {
    "nome": "Intervento divino",
@@ -10826,7 +10991,8 @@
    "id": "unmatchedt_en_king_arthur_07",
    "effetti_compilati": true,
    "testo_en": "After combat: Move King Arthur up to 5 spaces.",
-   "nome_en": "Divine Intervention"
+   "nome_en": "Divine Intervention",
+   "immagine": "carte/unmatchedt_en_king_arthur_07.dat"
   },
   "unmatchedt_en_king_arthur_08": {
    "nome": "Schermaglia",
@@ -10855,7 +11021,8 @@
    "testo_en": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces.",
    "nome_en": "Skirmish",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_king_arthur_08.dat"
   },
   "unmatchedt_en_king_arthur_09": {
    "nome": "Cambiamento improvviso",
@@ -10883,7 +11050,8 @@
    "testo_en": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead.",
    "nome_en": "Momentous Shift",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_king_arthur_09.dat"
   },
   "unmatchedt_en_king_arthur_10": {
    "nome": "Finta",
@@ -10906,7 +11074,8 @@
    "id": "unmatchedt_en_king_arthur_10",
    "effetti_compilati": true,
    "testo_en": "Immediately: Cancel all effects on your opponent's card.",
-   "nome_en": "Feint"
+   "nome_en": "Feint",
+   "immagine": "carte/unmatchedt_en_king_arthur_10.dat"
   },
   "unmatchedt_en_king_arthur_11": {
    "nome": "Riorganizzarsi",
@@ -10938,7 +11107,8 @@
    "id": "unmatchedt_en_king_arthur_11",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead.",
-   "nome_en": "Regroup"
+   "nome_en": "Regroup",
+   "immagine": "carte/unmatchedt_en_king_arthur_11.dat"
   },
   "unmatchedt_en_king_arthur_12": {
    "nome": "Profezia",
@@ -10962,7 +11132,8 @@
    "id": "unmatchedt_en_king_arthur_12",
    "testo_en": "Look at the top 4 cards of your deck. Add 2 of them to your hand and put the other 2 back on top of your deck, in any order.",
    "nome_en": "Prophecy",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_king_arthur_12.dat"
   },
   "unmatchedt_en_king_arthur_13": {
    "nome": "Spiriti inquieti",
@@ -10979,7 +11150,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_king_arthur_13",
    "testo_en": "Choose any space in Merlin's zone. Deal 2 damage to each opposing fighter in that space and in one adjacent space. If at least one fighter is defeated this way, draw 1 card.",
-   "nome_en": "Restless Spirits"
+   "nome_en": "Restless Spirits",
+   "immagine": "carte/unmatchedt_en_king_arthur_13.dat"
   },
   "unmatchedt_en_king_arthur_14": {
    "nome": "Comanda le tempeste",
@@ -11004,7 +11176,8 @@
    "id": "unmatchedt_en_king_arthur_14",
    "testo_en": "Move each fighter up to 3 spaces. (This includes opposing fighters.)",
    "nome_en": "Command the Storms",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_king_arthur_14.dat"
   },
   "unmatchedt_en_king_arthur_15": {
    "nome": "La Dama del Lago",
@@ -11021,7 +11194,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_king_arthur_15",
    "testo_en": "Search your deck and discard pile for the EXCALIBUR card. Add it to your hand. If you searched your deck, shuffle it.",
-   "nome_en": "The Lady of the Lake"
+   "nome_en": "The Lady of the Lake",
+   "immagine": "carte/unmatchedt_en_king_arthur_15.dat"
   },
   "unmatchedt_en_little_red_00": {
    "nome": "Che mani grandi che hai",
@@ -11071,7 +11245,8 @@
    "testo_en": "After combat: You may return this card to your hand. Instead, you may return the top card of your discard pile to your hand.",
    "nome_en": "What Large Hands You Have",
    "effetti_a_mano": true,
-   "simb": "belladonna"
+   "simb": "belladonna",
+   "immagine": "carte/unmatchedt_en_little_red_00.dat"
   },
   "unmatchedt_en_little_red_01": {
    "nome": "Che orecchie grandi che hai",
@@ -11090,7 +11265,8 @@
    "testo_en": "You may play this card as a defense card.",
    "nome_en": "What Big Ears You Have",
    "simb": "coltello",
-   "difesa_se": "coltello"
+   "difesa_se": "coltello",
+   "immagine": "carte/unmatchedt_en_little_red_01.dat"
   },
   "unmatchedt_en_little_red_02": {
    "nome": "Da tempo ti cercavo",
@@ -11117,7 +11293,8 @@
    "id": "unmatchedt_en_little_red_02",
    "testo_en": "During combat: If the Huntsman is adjacent to the opposing fighter, the value of this card is 6 instead.",
    "nome_en": "Long Have I Sought You",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_little_red_02.dat"
   },
   "unmatchedt_en_little_red_03": {
    "nome": "Che bocca terribilmente grande che hai",
@@ -11147,7 +11324,8 @@
    "testo_en": "After combat: Deal damage to the opposing fighter equal to the printed value of their card.",
    "nome_en": "What a Terrible Big Mouth You Have",
    "effetti_a_mano": true,
-   "simb": "pelle"
+   "simb": "pelle",
+   "immagine": "carte/unmatchedt_en_little_red_03.dat"
   },
   "unmatchedt_en_little_red_04": {
    "nome": "La pelle del lupo",
@@ -11176,7 +11354,8 @@
    "testo_en": "After combat: Draw 2 cards.",
    "nome_en": "The Wolf's Skin",
    "effetti_a_mano": true,
-   "simb": "pelle"
+   "simb": "pelle",
+   "immagine": "carte/unmatchedt_en_little_red_04.dat"
   },
   "unmatchedt_en_little_red_05": {
    "nome": "Che occhi grandi che hai",
@@ -11207,7 +11386,8 @@
    "testo_en": "Immediately: Cancel all effects on your opponent's card. Also ignore the value of your opponent's card.",
    "nome_en": "What Big Eyes You Have",
    "effetti_a_mano": true,
-   "simb": "belladonna"
+   "simb": "belladonna",
+   "immagine": "carte/unmatchedt_en_little_red_05.dat"
   },
   "unmatchedt_en_little_red_06": {
    "nome": "Cosa c'è nel mio cestino?",
@@ -11225,7 +11405,8 @@
    "id": "unmatchedt_en_little_red_06",
    "testo_en": "( counts as any one symbol.)",
    "nome_en": "What's That In My Basket?",
-   "simb": "jolly"
+   "simb": "jolly",
+   "immagine": "carte/unmatchedt_en_little_red_06.dat"
   },
   "unmatchedt_en_little_red_07": {
    "nome": "Pietre nella pancia",
@@ -11255,7 +11436,8 @@
    "nome_en": "Stones in the Belly",
    "effetti_compilati": true,
    "effetti_da_inglese": true,
-   "simb": "coltello"
+   "simb": "coltello",
+   "immagine": "carte/unmatchedt_en_little_red_07.dat"
   },
   "unmatchedt_en_little_red_08": {
    "nome": "C'era una volta",
@@ -11285,7 +11467,8 @@
    "testo_en": "After combat: Deal 3 damage to the opposing fighter.",
    "nome_en": "Once Upon a Time",
    "effetti_a_mano": true,
-   "simb": "coltello"
+   "simb": "coltello",
+   "immagine": "carte/unmatchedt_en_little_red_08.dat"
   },
   "unmatchedt_en_little_red_09": {
    "nome": "Mai lasciare il sentiero",
@@ -11355,7 +11538,8 @@
    "id": "unmatchedt_en_little_red_09",
    "testo_en": "Place Little Red in any space. Gain 1 action. Deal 2 damage to each opposing fighter in Little Red's zone. Draw 3 cards.",
    "nome_en": "Never Leave the Path",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_little_red_09.dat"
   },
   "unmatchedt_en_little_red_10": {
    "nome": "Nel bosco",
@@ -11385,7 +11569,8 @@
    "id": "unmatchedt_en_little_red_10",
    "testo_en": "Move Little Red up to 3 spaces. Gain 1 action. Notes Each copy of INTO THE WOODS has one of the three symbols on it.",
    "nome_en": "Into the Woods",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_little_red_10.dat"
   },
   "unmatchedt_en_little_red_11": {
    "nome": "Una storia dei Grimm",
@@ -11437,7 +11622,8 @@
    "testo_en": "Little Red Recovers 2 health. Little Red recovers 4 health instead.",
    "nome_en": "A Grimm Tale",
    "effetti_a_mano": true,
-   "simb": "pelle"
+   "simb": "pelle",
+   "immagine": "carte/unmatchedt_en_little_red_11.dat"
   },
   "unmatchedt_en_luke_cage_00": {
    "nome": "Santo Natale!",
@@ -11454,7 +11640,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_luke_cage_00",
    "testo_en": "",
-   "nome_en": "Sweet Christmas!"
+   "nome_en": "Sweet Christmas!",
+   "immagine": "carte/unmatchedt_en_luke_cage_00.dat"
   },
   "unmatchedt_en_luke_cage_01": {
    "nome": "Fatti pagare",
@@ -11481,7 +11668,8 @@
    "id": "unmatchedt_en_luke_cage_01",
    "effetti_compilati": true,
    "testo_en": "After combat: If you won the combat, draw 2 cards.",
-   "nome_en": "Get Paid"
+   "nome_en": "Get Paid",
+   "immagine": "carte/unmatchedt_en_luke_cage_01.dat"
   },
   "unmatchedt_en_luke_cage_02": {
    "nome": "Eroe a pagamento",
@@ -11505,7 +11693,8 @@
    "testo_en": "During combat: You may BOOST this attack.",
    "nome_en": "Hero For Hire",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_luke_cage_02.dat"
   },
   "unmatchedt_en_luke_cage_03": {
    "nome": "Impatto imperioso",
@@ -11529,7 +11718,8 @@
    "id": "unmatchedt_en_luke_cage_03",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 1 card.",
-   "nome_en": "Commanding Impact"
+   "nome_en": "Commanding Impact",
+   "immagine": "carte/unmatchedt_en_luke_cage_03.dat"
   },
   "unmatchedt_en_luke_cage_04": {
    "nome": "Ancora in piedi",
@@ -11546,7 +11736,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_luke_cage_04",
    "testo_en": "After combat: If you won the combat, choose 2 cards in your discard pile and shuffle them into your deck.",
-   "nome_en": "Still Standing"
+   "nome_en": "Still Standing",
+   "immagine": "carte/unmatchedt_en_luke_cage_04.dat"
   },
   "unmatchedt_en_luke_cage_05": {
    "nome": "Mi copri le spalle?",
@@ -11563,7 +11754,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_luke_cage_05",
    "testo_en": "Immediately: Misty Knight may swap spaces with Luke Cage. If she does, Luke Cage is now the defender.",
-   "nome_en": "Got My Back?"
+   "nome_en": "Got My Back?",
+   "immagine": "carte/unmatchedt_en_luke_cage_05.dat"
   },
   "unmatchedt_en_luke_cage_06": {
    "nome": "Pelle come il titanio",
@@ -11592,7 +11784,8 @@
    "id": "unmatchedt_en_luke_cage_06",
    "testo_en": "After combat: If you lost the combat, deal damage to the opposing fighter equal to the amount of combat damage you took.",
    "nome_en": "Skin Like Titanium",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_luke_cage_06.dat"
   },
   "unmatchedt_en_luke_cage_07": {
    "nome": "Power Man",
@@ -11609,7 +11802,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_luke_cage_07",
    "testo_en": "After combat: Move the opposing fighter up to 3 spaces. You may move them through other opposing fighters. Deal 1 damage to them and each opposing fighter they moved through.",
-   "nome_en": "Power Man"
+   "nome_en": "Power Man",
+   "immagine": "carte/unmatchedt_en_luke_cage_07.dat"
   },
   "unmatchedt_en_luke_cage_08": {
    "nome": "Provocazioni",
@@ -11632,7 +11826,8 @@
    "id": "unmatchedt_en_luke_cage_08",
    "testo_en": "Immediately: Cancel all effects on your opponent's card. After combat: If you won the combat, end the turn.",
    "nome_en": "Trash Talk",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_luke_cage_08.dat"
   },
   "unmatchedt_en_luke_cage_09": {
    "nome": "Respinta",
@@ -11658,7 +11853,8 @@
    "testo_en": "After combat: Move the opposing fighter up to 3 spaces.",
    "nome_en": "Pushback",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_luke_cage_09.dat"
   },
   "unmatchedt_en_luke_cage_10": {
    "nome": "Figlia del Drago",
@@ -11675,7 +11871,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_luke_cage_10",
    "testo_en": "During combat: If Misty Knight is adjacent to the opposing fighter, the value of this card is 6 instead.",
-   "nome_en": "Daughter of the Dragon"
+   "nome_en": "Daughter of the Dragon",
+   "immagine": "carte/unmatchedt_en_luke_cage_10.dat"
   },
   "unmatchedt_en_luke_cage_11": {
    "nome": "Riorganizzarsi",
@@ -11707,7 +11904,8 @@
    "id": "unmatchedt_en_luke_cage_11",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead.",
-   "nome_en": "Regroup"
+   "nome_en": "Regroup",
+   "immagine": "carte/unmatchedt_en_luke_cage_11.dat"
   },
   "unmatchedt_en_luke_cage_12": {
    "nome": "Dove sono i miei soldi?",
@@ -11731,7 +11929,8 @@
    "id": "unmatchedt_en_luke_cage_12",
    "testo_en": "Place Luke Cage adjacent to the nearest opposing fighter. Gain 1 action.",
    "nome_en": "Where's My Money?",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_luke_cage_12.dat"
   },
   "unmatchedt_en_medusa_00": {
    "nome": "Sguardo di pietra",
@@ -11748,7 +11947,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_medusa_00",
    "testo_en": "After combat: If you won the combat, deal 8 damage to the opposing fighter.",
-   "nome_en": "Gaze of Stone"
+   "nome_en": "Gaze of Stone",
+   "immagine": "carte/unmatchedt_en_medusa_00.dat"
   },
   "unmatchedt_en_medusa_01": {
    "nome": "Secondo colpo",
@@ -11772,7 +11972,8 @@
    "testo_en": "During combat: You may BOOST this attack.",
    "nome_en": "Second Shot",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_medusa_01.dat"
   },
   "unmatchedt_en_medusa_02": {
    "nome": "Sibilo e strisciata",
@@ -11797,7 +11998,8 @@
    "id": "unmatchedt_en_medusa_02",
    "effetti_compilati": true,
    "testo_en": "After combat: Your opponent discards 1 card.",
-   "nome_en": "Hiss and Slither"
+   "nome_en": "Hiss and Slither",
+   "immagine": "carte/unmatchedt_en_medusa_02.dat"
   },
   "unmatchedt_en_medusa_03": {
    "nome": "I segugi del possente Zeus",
@@ -11814,7 +12016,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_medusa_03",
    "testo_en": "After combat: Move each Harpy up to 3 spaces.",
-   "nome_en": "The Hounds of Mighty Zeus"
+   "nome_en": "The Hounds of Mighty Zeus",
+   "immagine": "carte/unmatchedt_en_medusa_03.dat"
   },
   "unmatchedt_en_medusa_04": {
    "nome": "Artigli che stringono",
@@ -11839,7 +12042,8 @@
    "id": "unmatchedt_en_medusa_04",
    "effetti_compilati": true,
    "testo_en": "After combat: Your opponent discards 1 card.",
-   "nome_en": "Clutching Claws"
+   "nome_en": "Clutching Claws",
+   "immagine": "carte/unmatchedt_en_medusa_04.dat"
   },
   "unmatchedt_en_medusa_05": {
    "nome": "Scatto",
@@ -11865,7 +12069,8 @@
    "testo_en": "After combat: Move your fighter up to 3 spaces.",
    "nome_en": "Dash",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_medusa_05.dat"
   },
   "unmatchedt_en_medusa_06": {
    "nome": "Colpo da cecchino",
@@ -11889,7 +12094,8 @@
    "id": "unmatchedt_en_medusa_06",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 1 card.",
-   "nome_en": "Snipe"
+   "nome_en": "Snipe",
+   "immagine": "carte/unmatchedt_en_medusa_06.dat"
   },
   "unmatchedt_en_medusa_07": {
    "nome": "Finta",
@@ -11912,7 +12118,8 @@
    "id": "unmatchedt_en_medusa_07",
    "effetti_compilati": true,
    "testo_en": "Immediately: Cancel all effects on your opponent's card.",
-   "nome_en": "Feint"
+   "nome_en": "Feint",
+   "immagine": "carte/unmatchedt_en_medusa_07.dat"
   },
   "unmatchedt_en_medusa_08": {
    "nome": "Riorganizzarsi",
@@ -11944,7 +12151,8 @@
    "id": "unmatchedt_en_medusa_08",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead.",
-   "nome_en": "Regroup"
+   "nome_en": "Regroup",
+   "immagine": "carte/unmatchedt_en_medusa_08.dat"
   },
   "unmatchedt_en_medusa_09": {
    "nome": "Uno sguardo fugace",
@@ -11961,7 +12169,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_medusa_09",
    "testo_en": "Deal 2 damage to any one fighter in Medusa's zone.",
-   "nome_en": "A Momentary Glance"
+   "nome_en": "A Momentary Glance",
+   "immagine": "carte/unmatchedt_en_medusa_09.dat"
   },
   "unmatchedt_en_medusa_10": {
    "nome": "Frenesia alata",
@@ -11978,7 +12187,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_medusa_10",
    "testo_en": "Move each of your fighters up to 3 spaces. You may move them through spaces containing opposing fighters. Then, return a defeated Harpy (if any) to any space in Medusa's zone.",
-   "nome_en": "Winged Frenzy"
+   "nome_en": "Winged Frenzy",
+   "immagine": "carte/unmatchedt_en_medusa_10.dat"
   },
   "unmatchedt_en_moon_knight_00": {
    "nome": "Non sono reale",
@@ -11995,7 +12205,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_moon_knight_00",
    "testo_en": "After combat: You may change to your next identity.",
-   "nome_en": "I'm Not Real"
+   "nome_en": "I'm Not Real",
+   "immagine": "carte/unmatchedt_en_moon_knight_00.dat"
   },
   "unmatchedt_en_moon_knight_01": {
    "nome": "Ecco perché vinco sempre",
@@ -12019,7 +12230,8 @@
    "testo_en": "During combat: You may BOOST this attack.",
    "nome_en": "That's Why I Always Win",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_moon_knight_01.dat"
   },
   "unmatchedt_en_moon_knight_02": {
    "nome": "Siamo tutti sulla stessa barca",
@@ -12046,7 +12258,8 @@
    "id": "unmatchedt_en_moon_knight_02",
    "effetti_compilati": true,
    "testo_en": "After combat: If you won the combat, draw 1 card.",
-   "nome_en": "We're All In This Together"
+   "nome_en": "We're All In This Together",
+   "immagine": "carte/unmatchedt_en_moon_knight_02.dat"
   },
   "unmatchedt_en_moon_knight_03": {
    "nome": "Per noi va benissimo",
@@ -12088,7 +12301,8 @@
    "id": "unmatchedt_en_moon_knight_03",
    "testo_en": "After combat: You may draw 2 cards. If you do, take 2 damage.",
    "nome_en": "Good Enough For Us",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_moon_knight_03.dat"
   },
   "unmatchedt_en_moon_knight_04": {
    "nome": "Ecco la parte",
@@ -12105,7 +12319,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_moon_knight_04",
    "testo_en": "After combat: If you won the combat, you may look at the top 3 cards of your opponent's deck and discard one of them. Place the other 2 back in any order.",
-   "nome_en": "That's The Part"
+   "nome_en": "That's The Part",
+   "immagine": "carte/unmatchedt_en_moon_knight_04.dat"
   },
   "unmatchedt_en_moon_knight_05": {
    "nome": "Pugno di Khonshu",
@@ -12133,7 +12348,8 @@
    "id": "unmatchedt_en_moon_knight_05",
    "testo_en": "After combat: If you won the combat, move the opposing fighter up to 4 spaces.",
    "nome_en": "Fist of Khonshu",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_moon_knight_05.dat"
   },
   "unmatchedt_en_moon_knight_06": {
    "nome": "Lascia che la tua follia ti guidi",
@@ -12159,7 +12375,8 @@
    "testo_en": "After combat: Discard the top card of your deck. Draw cards equal to that card's BOOST value.",
    "nome_en": "Let Your Insanity Guide You",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_moon_knight_06.dat"
   },
   "unmatchedt_en_moon_knight_07": {
    "nome": "Passato e presente si mescolano",
@@ -12176,7 +12393,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_moon_knight_07",
    "testo_en": "During combat: Add the BOOST value of the top card of your discard pile to this card's value.",
-   "nome_en": "Past and Present Intermingle"
+   "nome_en": "Past and Present Intermingle",
+   "immagine": "carte/unmatchedt_en_moon_knight_07.dat"
   },
   "unmatchedt_en_moon_knight_08": {
    "nome": "Una cosa perfettamente sana",
@@ -12193,7 +12411,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_moon_knight_08",
    "testo_en": "After combat: You may deal 2 damage to both fighters in the combat.",
-   "nome_en": "A Totally Sane Thing To Do"
+   "nome_en": "A Totally Sane Thing To Do",
+   "immagine": "carte/unmatchedt_en_moon_knight_08.dat"
   },
   "unmatchedt_en_moon_knight_09": {
    "nome": "Finta",
@@ -12216,7 +12435,8 @@
    "id": "unmatchedt_en_moon_knight_09",
    "effetti_compilati": true,
    "testo_en": "Immediately: Cancel all effects on your opponent's card.",
-   "nome_en": "Feint"
+   "nome_en": "Feint",
+   "immagine": "carte/unmatchedt_en_moon_knight_09.dat"
   },
   "unmatchedt_en_moon_knight_10": {
    "nome": "La follia ti terrà in vita",
@@ -12249,7 +12469,8 @@
    "id": "unmatchedt_en_moon_knight_10",
    "testo_en": "Recover 2 health. If you started your turn in a different space, gain 1 action.",
    "nome_en": "Madness Will Keep You Alive",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_moon_knight_10.dat"
   },
   "unmatchedt_en_moon_knight_11": {
    "nome": "Viaggiatori della notte",
@@ -12281,7 +12502,8 @@
    "testo_en": "Move your fighter up to 4 spaces. They may move through opposing fighters. Gain 1 action.",
    "nome_en": "Travelers of The Night",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_moon_knight_11.dat"
   },
   "unmatchedt_en_ms_marvel_00": {
    "nome": "Gran carica",
@@ -12298,7 +12520,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_ms_marvel_00",
    "testo_en": "During combat: If Ms Marvel's space shares no zones with the opposing fighter, you may BOOST this card.",
-   "nome_en": "Big Wind Up"
+   "nome_en": "Big Wind Up",
+   "immagine": "carte/unmatchedt_en_ms_marvel_00.dat"
   },
   "unmatchedt_en_ms_marvel_01": {
    "nome": "Non ti sto toccando",
@@ -12315,7 +12538,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_ms_marvel_01",
    "testo_en": "After combat: If Ms Marvel's space shares no zones with the opposing fighter, draw 2 cards.",
-   "nome_en": "I'm Not Touching You"
+   "nome_en": "I'm Not Touching You",
+   "immagine": "carte/unmatchedt_en_ms_marvel_01.dat"
   },
   "unmatchedt_en_ms_marvel_02": {
    "nome": "Fangirl",
@@ -12342,7 +12566,8 @@
    "testo_en": "During combat: The value of this card is equal to the number of cards in your hand.",
    "nome_en": "Fangirl",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_ms_marvel_02.dat"
   },
   "unmatchedt_en_ms_marvel_03": {
    "nome": "Fionda",
@@ -12367,7 +12592,8 @@
    "id": "unmatchedt_en_ms_marvel_03",
    "testo_en": "After combat: Place Ms Marvel in any space in her zone.",
    "nome_en": "Slingshot",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_ms_marvel_03.dat"
   },
   "unmatchedt_en_ms_marvel_04": {
    "nome": "Facile facile",
@@ -12400,7 +12626,8 @@
    "id": "unmatchedt_en_ms_marvel_04",
    "testo_en": "After combat: Draw 1 card. Then, if you have 4 or more cards in your hand, deal 1 damage to an adjacent fighter.",
    "nome_en": "Easy Peasy",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_ms_marvel_04.dat"
   },
   "unmatchedt_en_ms_marvel_05": {
    "nome": "Ingrandisciti",
@@ -12417,7 +12644,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_ms_marvel_05",
    "testo_en": "During combat: If Ms Marvel is in more zones than the opposing fighter, the value of this card is 6 instead.",
-   "nome_en": "Embiggen"
+   "nome_en": "Embiggen",
+   "immagine": "carte/unmatchedt_en_ms_marvel_05.dat"
   },
   "unmatchedt_en_ms_marvel_06": {
    "nome": "Rimpicciolisci! Rimpicciolisci! Rimpicciolisci!",
@@ -12434,7 +12662,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_ms_marvel_06",
    "testo_en": "After combat: Choose one effect. If Ms Marvel's space shares no zones with the opposing fighter, do both: - your opponent discards 1 card - move the opposing fighter up to 3 spaces",
-   "nome_en": "Shrink! Shrink! Shrink!"
+   "nome_en": "Shrink! Shrink! Shrink!",
+   "immagine": "carte/unmatchedt_en_ms_marvel_06.dat"
   },
   "unmatchedt_en_ms_marvel_07": {
    "nome": "Finta",
@@ -12457,7 +12686,8 @@
    "id": "unmatchedt_en_ms_marvel_07",
    "effetti_compilati": true,
    "testo_en": "Immediately: Cancel all effects on your opponent's card.",
-   "nome_en": "Feint"
+   "nome_en": "Feint",
+   "immagine": "carte/unmatchedt_en_ms_marvel_07.dat"
   },
   "unmatchedt_en_ms_marvel_08": {
    "nome": "Cambiamento improvviso",
@@ -12485,7 +12715,8 @@
    "testo_en": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead.",
    "nome_en": "Momentous Shift",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_ms_marvel_08.dat"
   },
   "unmatchedt_en_ms_marvel_09": {
    "nome": "Amici e famiglia",
@@ -12509,7 +12740,8 @@
    "id": "unmatchedt_en_ms_marvel_09",
    "testo_en": "Draw 2 cards. Then, you may spend an additional action to draw until you have 7 cards in your hand.",
    "nome_en": "Friends and Family",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_ms_marvel_09.dat"
   },
   "unmatchedt_en_ms_marvel_10": {
    "nome": "Gyros e patatine",
@@ -12542,7 +12774,8 @@
    "id": "unmatchedt_en_ms_marvel_10",
    "testo_en": "Recover 2 health. Then, if you have 4 or more cards in your hand, gain 1 action.",
    "nome_en": "Gyro and Fries",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_ms_marvel_10.dat"
   },
   "unmatchedt_en_nikola_tesla_00": {
    "nome": "7 Hertz",
@@ -13059,7 +13292,8 @@
    "testo_en": "After combat: Choose an empty space in this fighter's zone. Place this fighter in that space.",
    "nome_en": "Disengage",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_raptors_00.dat"
   },
   "unmatchedt_en_raptors_01": {
    "nome": "Che furba!",
@@ -13076,7 +13310,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_raptors_01",
    "testo_en": "After combat: If one or more of your Raptors is adjacent to the opposing fighter, gain 1 action.",
-   "nome_en": "Clever Girl"
+   "nome_en": "Clever Girl",
+   "immagine": "carte/unmatchedt_en_raptors_01.dat"
   },
   "unmatchedt_en_raptors_02": {
    "nome": "Cacciatori in branco",
@@ -13093,7 +13328,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_raptors_02",
    "testo_en": "After combat: If you won the combat, deal 1 damage to the opposing fighter for each of your Raptors adjacent to them.",
-   "nome_en": "Pack Hunters"
+   "nome_en": "Pack Hunters",
+   "immagine": "carte/unmatchedt_en_raptors_02.dat"
   },
   "unmatchedt_en_raptors_03": {
    "nome": "Ricordano",
@@ -13117,7 +13353,8 @@
    "id": "unmatchedt_en_raptors_03",
    "effetti_compilati": true,
    "testo_en": "After combat: Gain 1 action.",
-   "nome_en": "They Remember"
+   "nome_en": "They Remember",
+   "immagine": "carte/unmatchedt_en_raptors_03.dat"
   },
   "unmatchedt_en_raptors_04": {
    "nome": "Sventrare",
@@ -13134,7 +13371,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_raptors_04",
    "testo_en": "",
-   "nome_en": "Eviscerate"
+   "nome_en": "Eviscerate",
+   "immagine": "carte/unmatchedt_en_raptors_04.dat"
   },
   "unmatchedt_en_raptors_05": {
    "nome": "Imboscata",
@@ -13160,7 +13398,8 @@
    "testo_en": "During combat: Your opponent discards 1 random card. Add its BOOST value to this card's attack value.",
    "nome_en": "Ambush",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_raptors_05.dat"
   },
   "unmatchedt_en_raptors_06": {
    "nome": "Esca",
@@ -13177,7 +13416,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_raptors_06",
    "testo_en": "Immediately: Choose one of your other undefeated Raptors. You may place her adjacent to the opposing fighter.",
-   "nome_en": "Decoy"
+   "nome_en": "Decoy",
+   "immagine": "carte/unmatchedt_en_raptors_06.dat"
   },
   "unmatchedt_en_raptors_07": {
    "nome": "Divorato vivo",
@@ -13194,7 +13434,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_raptors_07",
    "testo_en": "After combat: If you won the combat, deal 1 damage to one adjacent opposing fighter.",
-   "nome_en": "Eaten Alive"
+   "nome_en": "Eaten Alive",
+   "immagine": "carte/unmatchedt_en_raptors_07.dat"
   },
   "unmatchedt_en_raptors_08": {
    "nome": "Finta",
@@ -13217,7 +13458,8 @@
    "id": "unmatchedt_en_raptors_08",
    "effetti_compilati": true,
    "testo_en": "Immediately: Cancel all effects on your opponent's card.",
-   "nome_en": "Feint"
+   "nome_en": "Feint",
+   "immagine": "carte/unmatchedt_en_raptors_08.dat"
   },
   "unmatchedt_en_raptors_09": {
    "nome": "Schema d'attacco coordinato",
@@ -13234,7 +13476,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_raptors_09",
    "testo_en": "Choose one of your Raptors. You may place each of your other Raptors in any space in the chosen Raptor's zone.",
-   "nome_en": "Coordinated Attack Pattern"
+   "nome_en": "Coordinated Attack Pattern",
+   "immagine": "carte/unmatchedt_en_raptors_09.dat"
   },
   "unmatchedt_en_raptors_10": {
    "nome": "Capire come funziona",
@@ -13258,7 +13501,8 @@
    "id": "unmatchedt_en_raptors_10",
    "testo_en": "Move each of your Raptors up to 3 spaces. You may move them through spaces containing opposing fighters. Gain 1 action.",
    "nome_en": "Working Things Out",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_raptors_10.dat"
   },
   "unmatchedt_en_robin_hood_00": {
    "nome": "L'occhio del cacciatore",
@@ -13275,7 +13519,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_robin_hood_00",
    "testo_en": "",
-   "nome_en": "A Hunter's Eye"
+   "nome_en": "A Hunter's Eye",
+   "immagine": "carte/unmatchedt_en_robin_hood_00.dat"
   },
   "unmatchedt_en_robin_hood_01": {
    "nome": "Colpo che disarma",
@@ -13300,7 +13545,8 @@
    "id": "unmatchedt_en_robin_hood_01",
    "testo_en": "After combat: Draw a number of cards equal to the amount of damage dealt to the opposing fighter.",
    "nome_en": "Disarming Shot",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_robin_hood_01.dat"
   },
   "unmatchedt_en_robin_hood_02": {
    "nome": "Colpo penetrante",
@@ -13324,7 +13570,8 @@
    "id": "unmatchedt_en_robin_hood_02",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 2 cards.",
-   "nome_en": "Piercing Shot"
+   "nome_en": "Piercing Shot",
+   "immagine": "carte/unmatchedt_en_robin_hood_02.dat"
   },
   "unmatchedt_en_robin_hood_03": {
    "nome": "Rapina in strada",
@@ -13347,7 +13594,8 @@
    "id": "unmatchedt_en_robin_hood_03",
    "testo_en": "Immediately: Cancel all effects on your opponent's card and ignore its defense value.",
    "nome_en": "Highway Robbery",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_robin_hood_03.dat"
   },
   "unmatchedt_en_robin_hood_04": {
    "nome": "Imboscata",
@@ -13373,7 +13621,8 @@
    "testo_en": "During combat: Your opponent discards 1 random card. Add its BOOST value to this card's attack value.",
    "nome_en": "Ambush",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_robin_hood_04.dat"
   },
   "unmatchedt_en_robin_hood_05": {
    "nome": "Difensori di Sherwood",
@@ -13397,7 +13646,8 @@
    "id": "unmatchedt_en_robin_hood_05",
    "testo_en": "After combat: Draw 1 card. Return a defeated Outlaw (if any) to any space in Robin Hood's zone.",
    "nome_en": "Defenders of Sherwood",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_robin_hood_05.dat"
   },
   "unmatchedt_en_robin_hood_06": {
    "nome": "Sarcasmo",
@@ -13424,7 +13674,8 @@
    "id": "unmatchedt_en_robin_hood_06",
    "testo_en": "After combat: If your fighter is adjacent to the opposing fighter, draw 1 card.",
    "nome_en": "Snark",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_robin_hood_06.dat"
   },
   "unmatchedt_en_robin_hood_07": {
    "nome": "Combattere con astuzia",
@@ -13450,7 +13701,8 @@
    "testo_en": "After combat: Deal 1 damage to each opposing fighter adjacent to your fighter.",
    "nome_en": "Wily Fighting",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_robin_hood_07.dat"
   },
   "unmatchedt_en_robin_hood_08": {
    "nome": "Finta",
@@ -13473,7 +13725,8 @@
    "id": "unmatchedt_en_robin_hood_08",
    "effetti_compilati": true,
    "testo_en": "Immediately: Cancel all effects on your opponent's card.",
-   "nome_en": "Feint"
+   "nome_en": "Feint",
+   "immagine": "carte/unmatchedt_en_robin_hood_08.dat"
   },
   "unmatchedt_en_robin_hood_09": {
    "nome": "Riorganizzarsi",
@@ -13505,7 +13758,8 @@
    "id": "unmatchedt_en_robin_hood_09",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead.",
-   "nome_en": "Regroup"
+   "nome_en": "Regroup",
+   "immagine": "carte/unmatchedt_en_robin_hood_09.dat"
   },
   "unmatchedt_en_robin_hood_10": {
    "nome": "Rubare ai ricchi",
@@ -13529,7 +13783,8 @@
    "id": "unmatchedt_en_robin_hood_10",
    "testo_en": "Draw 1 card, then choose an opponent. They may choose to discard 1 card. If they do not, draw 1 more card.",
    "nome_en": "Steal From the Rich",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_robin_hood_10.dat"
   },
   "unmatchedt_en_she_hulk_00": {
    "nome": "La selvaggia She-Hulk",
@@ -13546,7 +13801,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_she_hulk_00",
    "testo_en": "During combat: You may spend an additional action to make this card's value 9 instead.",
-   "nome_en": "The Savage She- Hulk"
+   "nome_en": "The Savage She- Hulk",
+   "immagine": "carte/unmatchedt_en_she_hulk_00.dat"
   },
   "unmatchedt_en_she_hulk_01": {
    "nome": "Sensazionale",
@@ -13563,7 +13819,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_she_hulk_01",
    "testo_en": "After combat: If you won the combat, you may choose a card in your discard pile and shuffle it into your deck.",
-   "nome_en": "Sensational"
+   "nome_en": "Sensational",
+   "immagine": "carte/unmatchedt_en_she_hulk_01.dat"
   },
   "unmatchedt_en_she_hulk_02": {
    "nome": "Minaccia di livello Omega",
@@ -13592,7 +13849,8 @@
    "id": "unmatchedt_en_she_hulk_02",
    "testo_en": "After combat: If you dealt 2 or more combat damage, your opponent discards 2 random cards.",
    "nome_en": "Omega-Level Threat",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_she_hulk_02.dat"
   },
   "unmatchedt_en_she_hulk_03": {
    "nome": "Lady Giustizia",
@@ -13618,7 +13876,8 @@
    "id": "unmatchedt_en_she_hulk_03",
    "testo_en": "During combat: Discard the top card of your opponent's deck. Increase the value of this card by twice that card's boost value.",
    "nome_en": "Lady Justice",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_she_hulk_03.dat"
   },
   "unmatchedt_en_she_hulk_04": {
    "nome": "La difesa ha concluso",
@@ -13643,7 +13902,8 @@
    "id": "unmatchedt_en_she_hulk_04",
    "testo_en": "After combat: Draw cards equal to the amount of combat damage you took.",
    "nome_en": "The Defense Rests",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_she_hulk_04.dat"
   },
   "unmatchedt_en_she_hulk_05": {
    "nome": "Diffida",
@@ -13666,7 +13926,8 @@
    "id": "unmatchedt_en_she_hulk_05",
    "testo_en": "Immediately: Cancel all effects on your opponent's card. During combat: If you are attacking, the value of this card is 4 instead.",
    "nome_en": "Cease and Desist",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_she_hulk_05.dat"
   },
   "unmatchedt_en_she_hulk_06": {
    "nome": "Legalese",
@@ -13683,7 +13944,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_she_hulk_06",
    "testo_en": "After combat: If you won the combat, your opponent chooses whether you both draw a card or both discard a card. If you lost the combat, you make the choice instead (see above).",
-   "nome_en": "Legalese"
+   "nome_en": "Legalese",
+   "immagine": "carte/unmatchedt_en_she_hulk_06.dat"
   },
   "unmatchedt_en_she_hulk_07": {
    "nome": "Colpo al plesso nervoso",
@@ -13700,7 +13962,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_she_hulk_07",
    "testo_en": "Immediately: If She-Hulk is adjacent to the opposing fighter, the opposing fighter may not leave their space this turn.",
-   "nome_en": "Nerve Cluster Strike"
+   "nome_en": "Nerve Cluster Strike",
+   "immagine": "carte/unmatchedt_en_she_hulk_07.dat"
   },
   "unmatchedt_en_she_hulk_08": {
    "nome": "Energia verde",
@@ -13728,7 +13991,8 @@
    "id": "unmatchedt_en_she_hulk_08",
    "testo_en": "After combat: If you won the combat, deal 1 damage to each fighter adjacent to She-Hulk.",
    "nome_en": "Green Energy",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_she_hulk_08.dat"
   },
   "unmatchedt_en_she_hulk_09": {
    "nome": "Doppio rischio",
@@ -13759,7 +14023,8 @@
    "testo_en": "Draw 2 cards and recover 2 health.",
    "nome_en": "Double Jeopardy",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_she_hulk_09.dat"
   },
   "unmatchedt_en_she_hulk_10": {
    "nome": "Jennifer Walters, avvocato",
@@ -13788,7 +14053,8 @@
    "id": "unmatchedt_en_she_hulk_10",
    "testo_en": "Place She-Hulk in a starting space. Draw 1 card. Gain 1 action.",
    "nome_en": "Jennifer Walters, Esq.",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_she_hulk_10.dat"
   },
   "unmatchedt_en_she_hulk_11": {
    "nome": "Balzo verso",
@@ -13805,7 +14071,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_she_hulk_11",
    "testo_en": "Move She-Hulk up to 4 spaces. She may move through opposing fighters. Then, if she is adjacent to an opposing fighter, gain 1 action.",
-   "nome_en": "Leap Toward"
+   "nome_en": "Leap Toward",
+   "immagine": "carte/unmatchedt_en_she_hulk_11.dat"
   },
   "unmatchedt_en_sinbad_00": {
    "nome": "Viaggio di ritorno",
@@ -13839,7 +14106,8 @@
    "nome_en": "Voyage Home",
    "gruppo": "VOYAGE",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_sinbad_00.dat"
   },
   "unmatchedt_en_sinbad_01": {
    "nome": "Viaggio all'isola che era una balena",
@@ -13873,7 +14141,8 @@
    "nome_en": "Voyage to the Island That Was a Whale",
    "gruppo": "VOYAGE",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_sinbad_01.dat"
   },
   "unmatchedt_en_sinbad_02": {
    "nome": "Viaggio alla valle dei serpenti giganti",
@@ -13905,7 +14174,8 @@
    "nome_en": "Voyage to the Valley of the Giant Snakes",
    "gruppo": "VOYAGE",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_sinbad_02.dat"
   },
   "unmatchedt_en_sinbad_03": {
    "nome": "Viaggio alla creatura dagli occhi di brace",
@@ -13940,7 +14210,8 @@
    "nome_en": "Voyage to the Creature With Eyes Like Coals of Fire",
    "gruppo": "VOYAGE",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_sinbad_03.dat"
   },
   "unmatchedt_en_sinbad_04": {
    "nome": "Viaggio dai cannibali con la radice della follia",
@@ -13980,7 +14251,8 @@
    "nome_en": "Voyage to the Cannibals With the Root of Madness",
    "gruppo": "VOYAGE",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_sinbad_04.dat"
   },
   "unmatchedt_en_sinbad_05": {
    "nome": "Viaggio alla città delle scimmie mangiauomini",
@@ -14014,7 +14286,8 @@
    "nome_en": "Voyage to the City of the Man-Eating Apes",
    "gruppo": "VOYAGE",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_sinbad_05.dat"
   },
   "unmatchedt_en_sinbad_06": {
    "nome": "Viaggio alla città del re di Serendib",
@@ -14047,7 +14320,8 @@
    "nome_en": "Voyage to the City of the King of Serendib",
    "gruppo": "VOYAGE",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_sinbad_06.dat"
   },
   "unmatchedt_en_sinbad_07": {
    "nome": "Per fortuna e per destino",
@@ -14071,7 +14345,8 @@
    "id": "unmatchedt_en_sinbad_07",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 2 cards.",
-   "nome_en": "By Fortune and Fate"
+   "nome_en": "By Fortune and Fate",
+   "immagine": "carte/unmatchedt_en_sinbad_07.dat"
   },
   "unmatchedt_en_sinbad_08": {
    "nome": "Impatto imperioso",
@@ -14095,7 +14370,8 @@
    "id": "unmatchedt_en_sinbad_08",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 1 card.",
-   "nome_en": "Commanding Impact"
+   "nome_en": "Commanding Impact",
+   "immagine": "carte/unmatchedt_en_sinbad_08.dat"
   },
   "unmatchedt_en_sinbad_09": {
    "nome": "Fatica e pericolo",
@@ -14120,7 +14396,8 @@
    "id": "unmatchedt_en_sinbad_09",
    "effetti_compilati": true,
    "testo_en": "After combat: Move Sinbad up to 3 spaces.",
-   "nome_en": "Toil and Danger"
+   "nome_en": "Toil and Danger",
+   "immagine": "carte/unmatchedt_en_sinbad_09.dat"
   },
   "unmatchedt_en_sinbad_10": {
    "nome": "Impresa",
@@ -14144,7 +14421,8 @@
    "id": "unmatchedt_en_sinbad_10",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 1 card.",
-   "nome_en": "Exploit"
+   "nome_en": "Exploit",
+   "immagine": "carte/unmatchedt_en_sinbad_10.dat"
   },
   "unmatchedt_en_sinbad_11": {
    "nome": "Balzo via",
@@ -14173,7 +14451,8 @@
    "testo_en": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 4 spaces.",
    "nome_en": "Leap Away",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_sinbad_11.dat"
   },
   "unmatchedt_en_sinbad_12": {
    "nome": "Cambiamento improvviso",
@@ -14201,7 +14480,8 @@
    "testo_en": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead.",
    "nome_en": "Momentous Shift",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_sinbad_12.dat"
   },
   "unmatchedt_en_sinbad_13": {
    "nome": "Finta",
@@ -14224,7 +14504,8 @@
    "id": "unmatchedt_en_sinbad_13",
    "effetti_compilati": true,
    "testo_en": "Immediately: Cancel all effects on your opponent's card.",
-   "nome_en": "Feint"
+   "nome_en": "Feint",
+   "immagine": "carte/unmatchedt_en_sinbad_13.dat"
   },
   "unmatchedt_en_sinbad_14": {
    "nome": "Riorganizzarsi",
@@ -14256,7 +14537,8 @@
    "id": "unmatchedt_en_sinbad_14",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead.",
-   "nome_en": "Regroup"
+   "nome_en": "Regroup",
+   "immagine": "carte/unmatchedt_en_sinbad_14.dat"
   },
   "unmatchedt_en_sinbad_15": {
    "nome": "Ricchezze senza pari",
@@ -14281,7 +14563,8 @@
    "testo_en": "Draw 3 cards.",
    "nome_en": "Riches Beyond Compare",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_sinbad_15.dat"
   },
   "unmatchedt_en_spike_00": {
    "nome": "L'assalto",
@@ -14311,7 +14594,8 @@
    "id": "unmatchedt_en_spike_00",
    "testo_en": "During combat: If Spike or the opposing fighter is in a space with a shadow token, the value of this card is 5 instead.",
    "nome_en": "The Rush",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_spike_00.dat"
   },
   "unmatchedt_en_spike_01": {
    "nome": "Arroganza",
@@ -14328,7 +14612,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_spike_01",
    "testo_en": "During combat: You may discard your hand (even if your hand is empty). If you do, the value of this card is 6 instead.",
-   "nome_en": "Arrogance"
+   "nome_en": "Arrogance",
+   "immagine": "carte/unmatchedt_en_spike_01.dat"
   },
   "unmatchedt_en_spike_02": {
    "nome": "Dannazione!",
@@ -14361,7 +14646,8 @@
    "id": "unmatchedt_en_spike_02",
    "testo_en": "After combat: Deal 1 damage to the opposing fighter, then deal an additional 1 damage for each space with a shadow token adjacent to them.",
    "nome_en": "Bloody Hell!",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_spike_02.dat"
   },
   "unmatchedt_en_spike_03": {
    "nome": "Balliamo",
@@ -14390,7 +14676,8 @@
    "id": "unmatchedt_en_spike_03",
    "testo_en": "During combat: If Spike or the opposing fighter is in a space with a shadow token, you may BOOST this card.",
    "nome_en": "Let's Dance",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_spike_03.dat"
   },
   "unmatchedt_en_spike_04": {
    "nome": "Empatia",
@@ -14425,7 +14712,8 @@
    "id": "unmatchedt_en_spike_04",
    "testo_en": "After combat: Draw 1 card. If the opposing fighter is in a space with a shadow token, draw 3 cards instead.",
    "nome_en": "Empathy",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_spike_04.dat"
   },
   "unmatchedt_en_spike_05": {
    "nome": "Sempre sorprendente",
@@ -14442,7 +14730,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_spike_05",
    "testo_en": "During combat: BLIND BOOST this card. If Drusilla's space has a shadow token, double the BOOST value.",
-   "nome_en": "Always Surprising"
+   "nome_en": "Always Surprising",
+   "immagine": "carte/unmatchedt_en_spike_05.dat"
   },
   "unmatchedt_en_spike_06": {
    "nome": "Balzo via",
@@ -14471,7 +14760,8 @@
    "testo_en": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 4 spaces.",
    "nome_en": "Leap Away",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_spike_06.dat"
   },
   "unmatchedt_en_spike_07": {
    "nome": "Finta",
@@ -14494,7 +14784,8 @@
    "id": "unmatchedt_en_spike_07",
    "effetti_compilati": true,
    "testo_en": "Immediately: Cancel all effects on your opponent's card.",
-   "nome_en": "Feint"
+   "nome_en": "Feint",
+   "immagine": "carte/unmatchedt_en_spike_07.dat"
   },
   "unmatchedt_en_spike_08": {
    "nome": "Schermaglia",
@@ -14523,7 +14814,8 @@
    "testo_en": "After combat: If you won the combat, choose one of the fighters in the combat and move them up to 2 spaces.",
    "nome_en": "Skirmish",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_spike_08.dat"
   },
   "unmatchedt_en_spike_09": {
    "nome": "Riorganizzarsi",
@@ -14555,7 +14847,8 @@
    "id": "unmatchedt_en_spike_09",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead.",
-   "nome_en": "Regroup"
+   "nome_en": "Regroup",
+   "immagine": "carte/unmatchedt_en_spike_09.dat"
   },
   "unmatchedt_en_spike_10": {
    "nome": "Cerca le ombre",
@@ -14585,7 +14878,8 @@
    "id": "unmatchedt_en_spike_10",
    "testo_en": "Draw 2 cards. Place a shadow token in Spike's space and each space adjacent to it.",
    "nome_en": "Seek the Shadows",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_spike_10.dat"
   },
   "unmatchedt_en_spike_11": {
    "nome": "La Vista",
@@ -14602,7 +14896,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_spike_11",
    "testo_en": "Choose an opponent and look at their hand. Choose a card for them to discard. If any of their fighters are in a space with a shadow token, choose 2 cards for them to discard instead.",
-   "nome_en": "The Sight"
+   "nome_en": "The Sight",
+   "immagine": "carte/unmatchedt_en_spike_11.dat"
   },
   "unmatchedt_en_t_rex_00": {
    "nome": "Affondo avventato",
@@ -14633,7 +14928,8 @@
    "id": "unmatchedt_en_t_rex_00",
    "testo_en": "After combat: Deal 3 damage to the opposing fighter. Then, take 3 damage.",
    "nome_en": "Reckless Lunge",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_t_rex_00.dat"
   },
   "unmatchedt_en_t_rex_01": {
    "nome": "Quando i dinosauri dominavano la Terra",
@@ -14677,7 +14973,8 @@
    "id": "unmatchedt_en_t_rex_01",
    "testo_en": "During combat: You may BOOST this card. After combat: If you won the combat, draw 1 card, gain 1 action, and take 2 damage.",
    "nome_en": "When Dinosaurs Ruled the Earth",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_t_rex_01.dat"
   },
   "unmatchedt_en_t_rex_02": {
    "nome": "7 tonnellate di muscoli",
@@ -14706,7 +15003,8 @@
    "id": "unmatchedt_en_t_rex_02",
    "testo_en": "During combat: Ignore the value of your opponent's card. After combat: Take 2 damage.",
    "nome_en": "15,000 Pounds of Muscle",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_t_rex_02.dat"
   },
   "unmatchedt_en_t_rex_03": {
    "nome": "Impatto imperioso",
@@ -14730,7 +15028,8 @@
    "id": "unmatchedt_en_t_rex_03",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 1 card.",
-   "nome_en": "Commanding Impact"
+   "nome_en": "Commanding Impact",
+   "immagine": "carte/unmatchedt_en_t_rex_03.dat"
   },
   "unmatchedt_en_t_rex_04": {
    "nome": "La stai solo facendo arrabbiare",
@@ -14747,7 +15046,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_t_rex_04",
    "testo_en": "During combat: You may BOOST this card. After combat: If you won the combat, return this card to your hand.",
-   "nome_en": "You're Just Making Her Angry"
+   "nome_en": "You're Just Making Her Angry",
+   "immagine": "carte/unmatchedt_en_t_rex_04.dat"
   },
   "unmatchedt_en_t_rex_05": {
    "nome": "Scatenarsi",
@@ -14775,7 +15075,8 @@
    "id": "unmatchedt_en_t_rex_05",
    "testo_en": "During combat: You may BOOST this card. After combat: If you won the combat, deal 1 damage to each opposing fighter in T-Rex's zone.",
    "nome_en": "Thrash",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_t_rex_05.dat"
   },
   "unmatchedt_en_t_rex_06": {
    "nome": "Ruggito terrificante",
@@ -14792,7 +15093,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_t_rex_06",
    "testo_en": "Immediately: Fighters cannot leave their spaces for the rest of the turn.",
-   "nome_en": "Terrifying Roar"
+   "nome_en": "Terrifying Roar",
+   "immagine": "carte/unmatchedt_en_t_rex_06.dat"
   },
   "unmatchedt_en_t_rex_07": {
    "nome": "Cambiamento improvviso",
@@ -14820,7 +15122,8 @@
    "testo_en": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead.",
    "nome_en": "Momentous Shift",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_t_rex_07.dat"
   },
   "unmatchedt_en_t_rex_08": {
    "nome": "Più vicina di quanto sembri",
@@ -14855,7 +15158,8 @@
    "id": "unmatchedt_en_t_rex_08",
    "testo_en": "Move your fighter up to 1 space. Draw 1 card. Gain 1 action. Notes Versions of this card feature the fighter's name instead of \"your fighter\" in the text.",
    "nome_en": "Closer Than She Appears",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_t_rex_08.dat"
   },
   "unmatchedt_en_t_rex_09": {
    "nome": "65 milioni di anni di istinto",
@@ -14872,7 +15176,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_t_rex_09",
    "testo_en": "Choose a card in your discard pile other than \"65 Million Years of Gut Instinct\" and return it to your hand.",
-   "nome_en": "65 Million Years of Gut Instinct"
+   "nome_en": "65 Million Years of Gut Instinct",
+   "immagine": "carte/unmatchedt_en_t_rex_09.dat"
   },
   "unmatchedt_en_t_rex_10": {
    "nome": "Increspature nell'acqua",
@@ -14907,7 +15212,8 @@
    "id": "unmatchedt_en_t_rex_10",
    "testo_en": "Place T-Rex in any space in her zone. Then, each opponent with a fighter adjacent to T-Rex discards 1 random card.",
    "nome_en": "Ripples in the Water",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_t_rex_10.dat"
   },
   "unmatchedt_en_the_genie_00": {
    "nome": "Il tuo desiderio è un ordine",
@@ -14924,7 +15230,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_the_genie_00",
    "testo_en": "After combat: If you won the combat, you may discard 2 cards to gain 1 action.",
-   "nome_en": "Your Wish is My Command"
+   "nome_en": "Your Wish is My Command",
+   "immagine": "carte/unmatchedt_en_the_genie_00.dat"
   },
   "unmatchedt_en_the_genie_01": {
    "nome": "Ira imprigionata",
@@ -14941,7 +15248,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_the_genie_01",
    "testo_en": "After combat: You may discard 2 cards to deal 2 damage to an adjacent opposing fighter.",
-   "nome_en": "Imprisoned Wrath"
+   "nome_en": "Imprisoned Wrath",
+   "immagine": "carte/unmatchedt_en_the_genie_01.dat"
   },
   "unmatchedt_en_the_genie_02": {
    "nome": "Sono libero",
@@ -14972,7 +15280,8 @@
    "id": "unmatchedt_en_the_genie_02",
    "testo_en": "After combat: Place the Genie in any empty space. Then, deal 1 damage to each adjacent fighter.",
    "nome_en": "I Am Freed",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_the_genie_02.dat"
   },
   "unmatchedt_en_the_genie_03": {
    "nome": "Attento a cosa desideri",
@@ -15000,7 +15309,8 @@
    "id": "unmatchedt_en_the_genie_03",
    "testo_en": "After combat: If you lost the combat, deal 1 damage to an adjacent opposing fighter.",
    "nome_en": "Careful What You Wish For",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_the_genie_03.dat"
   },
   "unmatchedt_en_the_genie_04": {
    "nome": "Tormento del prigioniero",
@@ -15017,7 +15327,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_the_genie_04",
    "testo_en": "After combat: Draw cards equal to the amount of combat damage you took.",
-   "nome_en": "Prisoner's Torment"
+   "nome_en": "Prisoner's Torment",
+   "immagine": "carte/unmatchedt_en_the_genie_04.dat"
   },
   "unmatchedt_en_the_genie_05": {
    "nome": "Di nuovo nella lampada",
@@ -15042,7 +15353,8 @@
    "id": "unmatchedt_en_the_genie_05",
    "effetti_compilati": true,
    "testo_en": "Immediately: The Genie recovers 4 health.",
-   "nome_en": "Back In The Lamp"
+   "nome_en": "Back In The Lamp",
+   "immagine": "carte/unmatchedt_en_the_genie_05.dat"
   },
   "unmatchedt_en_the_genie_06": {
    "nome": "Desiderare più desideri",
@@ -15073,7 +15385,8 @@
    "testo_en": "After combat: Your opponent draws 1 card. Draw 3 cards.",
    "nome_en": "Wishing For More Wishes",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_the_genie_06.dat"
   },
   "unmatchedt_en_the_genie_07": {
    "nome": "Non è un trucco da salotto",
@@ -15090,7 +15403,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_the_genie_07",
    "testo_en": "During combat: The value of your opponent's card is equal to its BOOST value.",
-   "nome_en": "This is No Parlor Trick"
+   "nome_en": "This is No Parlor Trick",
+   "immagine": "carte/unmatchedt_en_the_genie_07.dat"
   },
   "unmatchedt_en_the_genie_08": {
    "nome": "Di meno ho fatto dei sultani",
@@ -15115,7 +15429,8 @@
    "testo_en": "After combat: Look at your opponent's hand and choose a card for them to discard.",
    "nome_en": "I've Made Sultans Out of Less",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_the_genie_08.dat"
   },
   "unmatchedt_en_the_genie_09": {
    "nome": "Ti concedo la morte",
@@ -15140,7 +15455,8 @@
    "id": "unmatchedt_en_the_genie_09",
    "testo_en": "After combat: You may deal 1 damage to an adjacent fighter.",
    "nome_en": "I Grant You Death",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_the_genie_09.dat"
   },
   "unmatchedt_en_the_genie_10": {
    "nome": "Finta",
@@ -15163,7 +15479,8 @@
    "id": "unmatchedt_en_the_genie_10",
    "effetti_compilati": true,
    "testo_en": "Immediately: Cancel all effects on your opponent's card.",
-   "nome_en": "Feint"
+   "nome_en": "Feint",
+   "immagine": "carte/unmatchedt_en_the_genie_10.dat"
   },
   "unmatchedt_en_the_genie_11": {
    "nome": "Tre desideri",
@@ -15216,7 +15533,8 @@
    "id": "unmatchedt_en_the_genie_11",
    "testo_en": "Gain 1 action and choose one effect: - draw 5 cards - for the rest of your turn, your cards' values are 4 and cannot be changed - each opponent discards 2 cards",
    "nome_en": "Three Wishes",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_the_genie_11.dat"
   },
   "unmatchedt_en_willow_00": {
    "nome": "Scuoiato vivo",
@@ -15233,7 +15551,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_willow_00",
    "testo_en": "During combat: (DARK) BLIND BOOST this attack.",
-   "nome_en": "Flayed Alive"
+   "nome_en": "Flayed Alive",
+   "immagine": "carte/unmatchedt_en_willow_00.dat"
   },
   "unmatchedt_en_willow_01": {
    "nome": "Quando la buona magia fallisce",
@@ -15250,7 +15569,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_willow_01",
    "testo_en": "After combat: (DARK) Move Willow to any space in her zone. Discard the top card of your deck.",
-   "nome_en": "When Good Magic Fails"
+   "nome_en": "When Good Magic Fails",
+   "immagine": "carte/unmatchedt_en_willow_01.dat"
   },
   "unmatchedt_en_willow_02": {
    "nome": "Colpo lacerante",
@@ -15276,7 +15596,8 @@
    "testo_en": "After combat: Move the opposing fighter up to 3 spaces.",
    "nome_en": "Rending Shot",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_willow_02.dat"
   },
   "unmatchedt_en_willow_03": {
    "nome": "Colpo fulmineo",
@@ -15302,7 +15623,8 @@
    "testo_en": "After combat: Move your fighter up to 4 spaces.",
    "nome_en": "Swift Strike",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_willow_03.dat"
   },
   "unmatchedt_en_willow_04": {
    "nome": "Meditazione",
@@ -15319,7 +15641,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_willow_04",
    "testo_en": "After combat: (DARK) Become Willow.",
-   "nome_en": "Meditation"
+   "nome_en": "Meditation",
+   "immagine": "carte/unmatchedt_en_willow_04.dat"
   },
   "unmatchedt_en_willow_05": {
    "nome": "Magia nera",
@@ -15336,7 +15659,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_willow_05",
    "testo_en": "During combat: (DARK) BLIND BOOST this card.",
-   "nome_en": "Black Magic"
+   "nome_en": "Black Magic",
+   "immagine": "carte/unmatchedt_en_willow_05.dat"
   },
   "unmatchedt_en_willow_06": {
    "nome": "Conoscenza dell'arte",
@@ -15363,7 +15687,8 @@
    "id": "unmatchedt_en_willow_06",
    "testo_en": "After combat: If you won the combat, choose a card in your discard pile and add it to your hand.",
    "nome_en": "Knowledge of the Craft",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_willow_06.dat"
   },
   "unmatchedt_en_willow_07": {
    "nome": "Revoca",
@@ -15380,7 +15705,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_willow_07",
    "testo_en": "Immediately: Cancel any abilities on your opponent's card. Notes Even though the card text says abilities, the intention is for this card to cancel effects; this card was created before the wording was standardized.",
-   "nome_en": "Revoke"
+   "nome_en": "Revoke",
+   "immagine": "carte/unmatchedt_en_willow_07.dat"
   },
   "unmatchedt_en_willow_08": {
    "nome": "Hacker",
@@ -15397,7 +15723,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_willow_08",
    "testo_en": "After combat: Look at the top card of your deck, then choose to put it on the top of your deck or the bottom of your deck.",
-   "nome_en": "Hacker"
+   "nome_en": "Hacker",
+   "immagine": "carte/unmatchedt_en_willow_08.dat"
   },
   "unmatchedt_en_willow_09": {
    "nome": "Finta",
@@ -15420,7 +15747,8 @@
    "id": "unmatchedt_en_willow_09",
    "effetti_compilati": true,
    "testo_en": "Immediately: Cancel all effects on your opponent's card.",
-   "nome_en": "Feint"
+   "nome_en": "Feint",
+   "immagine": "carte/unmatchedt_en_willow_09.dat"
   },
   "unmatchedt_en_willow_10": {
    "nome": "Riorganizzarsi",
@@ -15452,7 +15780,8 @@
    "id": "unmatchedt_en_willow_10",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 1 card. If you won the combat, draw 2 cards instead.",
-   "nome_en": "Regroup"
+   "nome_en": "Regroup",
+   "immagine": "carte/unmatchedt_en_willow_10.dat"
   },
   "unmatchedt_en_willow_11": {
    "nome": "Amore e perdita",
@@ -15476,7 +15805,8 @@
    "id": "unmatchedt_en_willow_11",
    "testo_en": "Draw 2 cards. (DARK) Discard the top 2 cards of your deck. Deal 3 damage to a sidekick in your zone (even if it's your own).",
    "nome_en": "Love and Loss",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_willow_11.dat"
   },
   "unmatchedt_en_willow_12": {
    "nome": "Resuscita",
@@ -15493,7 +15823,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_willow_12",
    "testo_en": "Choose a friendly fighter who has been defeated. Place that fighter in any space in Willow's zone and set their health to 3.",
-   "nome_en": "Resurrect"
+   "nome_en": "Resurrect",
+   "immagine": "carte/unmatchedt_en_willow_12.dat"
   },
   "unmatchedt_en_winter_soldier_00": {
    "nome": "Braccio bionico",
@@ -15510,7 +15841,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_winter_soldier_00",
    "testo_en": "During combat: If Winter Soldier is adjacent to the opposing fighter, the value of this card is 6 instead. After combat: {RED ROOM} Your opponent moves each of their fighters up to 5 spaces.",
-   "nome_en": "Bionic Arm"
+   "nome_en": "Bionic Arm",
+   "immagine": "carte/unmatchedt_en_winter_soldier_00.dat"
   },
   "unmatchedt_en_winter_soldier_01": {
    "nome": "Tiratore scelto",
@@ -15527,7 +15859,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_winter_soldier_01",
    "testo_en": "During combat: Add +1 to this card's value for each space between you and the opposing fighter along the shortest path.",
-   "nome_en": "Marksman"
+   "nome_en": "Marksman",
+   "immagine": "carte/unmatchedt_en_winter_soldier_01.dat"
   },
   "unmatchedt_en_winter_soldier_02": {
    "nome": "Programmato per uccidere",
@@ -15544,7 +15877,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_winter_soldier_02",
    "testo_en": "After combat: {RED ROOM} If you won the combat, take 2 damage.",
-   "nome_en": "Programmed to Kill"
+   "nome_en": "Programmed to Kill",
+   "immagine": "carte/unmatchedt_en_winter_soldier_02.dat"
   },
   "unmatchedt_en_winter_soldier_03": {
    "nome": "Senza rimorso",
@@ -15561,7 +15895,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_winter_soldier_03",
    "testo_en": "After combat: {RED ROOM} Your opponent may draw 1 card.",
-   "nome_en": "Without Remorse"
+   "nome_en": "Without Remorse",
+   "immagine": "carte/unmatchedt_en_winter_soldier_03.dat"
   },
   "unmatchedt_en_winter_soldier_04": {
    "nome": "Completa la missione",
@@ -15578,7 +15913,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_winter_soldier_04",
    "testo_en": "During combat: You may BOOST this card. After combat: Deal damage to the opposing fighter equal to the amount of combat damage you took.",
-   "nome_en": "Complete the Mission"
+   "nome_en": "Complete the Mission",
+   "immagine": "carte/unmatchedt_en_winter_soldier_04.dat"
   },
   "unmatchedt_en_winter_soldier_05": {
    "nome": "Finta",
@@ -15601,7 +15937,8 @@
    "id": "unmatchedt_en_winter_soldier_05",
    "effetti_compilati": true,
    "testo_en": "Immediately: Cancel all effects on your opponent's card.",
-   "nome_en": "Feint"
+   "nome_en": "Feint",
+   "immagine": "carte/unmatchedt_en_winter_soldier_05.dat"
   },
   "unmatchedt_en_winter_soldier_06": {
    "nome": "Ricordi riflessi",
@@ -15618,7 +15955,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_winter_soldier_06",
    "testo_en": "After combat: {RED ROOM} Discard 2 random cards, then draw 2 cards",
-   "nome_en": "Reflex Memories"
+   "nome_en": "Reflex Memories",
+   "immagine": "carte/unmatchedt_en_winter_soldier_06.dat"
   },
   "unmatchedt_en_winter_soldier_07": {
    "nome": "Riprogramma",
@@ -15635,7 +15973,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_winter_soldier_07",
    "testo_en": "After combat: Choose 3 cards in your discard pile and shuffle them into your deck.",
-   "nome_en": "Reprogram"
+   "nome_en": "Reprogram",
+   "immagine": "carte/unmatchedt_en_winter_soldier_07.dat"
   },
   "unmatchedt_en_winter_soldier_08": {
    "nome": "Combattere con astuzia",
@@ -15661,7 +16000,8 @@
    "testo_en": "After combat: Deal 1 damage to each opposing fighter adjacent to your fighter.",
    "nome_en": "Wily Fighting",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_winter_soldier_08.dat"
   },
   "unmatchedt_en_winter_soldier_09": {
    "nome": "Nato in caserma",
@@ -15689,7 +16029,8 @@
    "id": "unmatchedt_en_winter_soldier_09",
    "effetti_compilati": true,
    "testo_en": "After combat: If you won the combat, Winter Soldier recovers 2 health.",
-   "nome_en": "Born in the Barracks"
+   "nome_en": "Born in the Barracks",
+   "immagine": "carte/unmatchedt_en_winter_soldier_09.dat"
   },
   "unmatchedt_en_winter_soldier_10": {
    "nome": "Un ragazzo di nome Bucky",
@@ -15713,7 +16054,8 @@
    "id": "unmatchedt_en_winter_soldier_10",
    "testo_en": "Ignore any {RED ROOM} effects on your cards for the rest of your turn. Gain 1 action.",
    "nome_en": "A Boy Named Bucky",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_winter_soldier_10.dat"
   },
   "unmatchedt_en_winter_soldier_11": {
    "nome": "Manipolazione",
@@ -15730,7 +16072,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_winter_soldier_11",
    "testo_en": "Draw until you have 5 cards in your hand. {RED ROOM} Each opponent may draw until they have 5 cards in their hand.",
-   "nome_en": "Manipulation"
+   "nome_en": "Manipulation",
+   "immagine": "carte/unmatchedt_en_winter_soldier_11.dat"
   },
   "unmatchedt_en_eredin_00": {
    "nome": "Sul colpo di grazia",
@@ -17178,7 +17521,8 @@
    "id": "unmatchedt_en_muhammad_ali_00",
    "testo_en": "After combat: If you dealt 6 or more combat damage this turn, gain 2 actions.",
    "nome_en": "The Greatest",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_muhammad_ali_00.dat"
   },
   "unmatchedt_en_muhammad_ali_01": {
    "nome": "Più forte della tecnica",
@@ -17195,7 +17539,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_muhammad_ali_01",
    "testo_en": "After combat: Look at your opponent's hand. If you won the combat, shuffle one of their cards into their deck.",
-   "nome_en": "Stronger Than the Skill"
+   "nome_en": "Stronger Than the Skill",
+   "immagine": "carte/unmatchedt_en_muhammad_ali_01.dat"
   },
   "unmatchedt_en_muhammad_ali_02": {
    "nome": "Ali Shuffle",
@@ -17212,7 +17557,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_muhammad_ali_02",
    "testo_en": "[FARFALLA] During combat: You may BOOST this card. After combat: If you won the combat, shuffle a non-scheme card from your discard pile into your deck.",
-   "nome_en": "Ali Shuffle"
+   "nome_en": "Ali Shuffle",
+   "immagine": "carte/unmatchedt_en_muhammad_ali_02.dat"
   },
   "unmatchedt_en_muhammad_ali_03": {
    "nome": "Jab",
@@ -17251,7 +17597,8 @@
    "testo_en": "After combat: Draw 1 card. Gain 1 action. [FARFALLA] Move your fighter up to 2 spaces.",
    "nome_en": "Jab",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_muhammad_ali_03.dat"
   },
   "unmatchedt_en_muhammad_ali_04": {
    "nome": "Cambio decisivo",
@@ -17278,7 +17625,8 @@
    "id": "unmatchedt_en_muhammad_ali_04",
    "testo_en": "During combat: If your fighter started this turn in a different space, this card's value becomes 5.",
    "nome_en": "Momentous Shift",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_muhammad_ali_04.dat"
   },
   "unmatchedt_en_muhammad_ali_05": {
    "nome": "Colpisci e muoviti",
@@ -17295,7 +17643,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_muhammad_ali_05",
    "testo_en": "[FARFALLA] During combat: The value of your opponent's card becomes its printed value and cannot change. After combat: Deal 1 damage to an adjacent fighter.",
-   "nome_en": "Stick and Move"
+   "nome_en": "Stick and Move",
+   "immagine": "carte/unmatchedt_en_muhammad_ali_05.dat"
   },
   "unmatchedt_en_muhammad_ali_06": {
    "nome": "Gioco di gambe",
@@ -17312,7 +17661,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_muhammad_ali_06",
    "testo_en": "Immediately: Move Ali up to 1 space. During combat: If Ali shares no zones with the opposing fighter, ignore the value of the opponent's card.",
-   "nome_en": "Fancy Footwork"
+   "nome_en": "Fancy Footwork",
+   "immagine": "carte/unmatchedt_en_muhammad_ali_06.dat"
   },
   "unmatchedt_en_muhammad_ali_07": {
    "nome": "Corpo a corpo",
@@ -17329,7 +17679,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_muhammad_ali_07",
    "testo_en": "Immediately: Place Ali adjacent to the opposing fighter. Neither fighter can leave their space this turn.",
-   "nome_en": "Close and Clinch"
+   "nome_en": "Close and Clinch",
+   "immagine": "carte/unmatchedt_en_muhammad_ali_07.dat"
   },
   "unmatchedt_en_muhammad_ali_08": {
    "nome": "Campione del mondo",
@@ -17346,7 +17697,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_muhammad_ali_08",
    "testo_en": "After combat: Move a fighter in the combat up to 2 spaces. [FARFALLA] Draw 1 card.",
-   "nome_en": "Champion of the World"
+   "nome_en": "Champion of the World",
+   "immagine": "carte/unmatchedt_en_muhammad_ali_08.dat"
   },
   "unmatchedt_en_muhammad_ali_09": {
    "nome": "Difficile essere umili",
@@ -17382,7 +17734,8 @@
    "testo_en": "[FARFALLA] During combat: Look at your opponent's hand. After combat: Move Ali up to 2 spaces.",
    "nome_en": "Hard to Be Humble",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_muhammad_ali_09.dat"
   },
   "unmatchedt_en_muhammad_ali_10": {
    "nome": "Rope-a-dope",
@@ -17412,7 +17765,8 @@
    "testo_en": "[FARFALLA] After combat: If you lost the combat, Ali recovers 3 health.",
    "nome_en": "Rope-a-Dope",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_muhammad_ali_10.dat"
   },
   "unmatchedt_en_muhammad_ali_11": {
    "nome": "La linguaccia di Louisville",
@@ -17452,7 +17806,8 @@
    "id": "unmatchedt_en_muhammad_ali_11",
    "testo_en": "Ali recovers 1 health. Draw 2 cards. If you won a combat this turn, each opponent discards 1 random card.",
    "nome_en": "Louisville Lip",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_muhammad_ali_11.dat"
   },
   "unmatchedt_en_muhammad_ali_12": {
    "nome": "Al suono del gong",
@@ -17489,7 +17844,8 @@
    "testo_en": "Move Ali up to 3 spaces. Ali recovers 2 health. Gain 1 action.",
    "nome_en": "Answer the Bell",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_muhammad_ali_12.dat"
   },
   "unmatchedt_en_wyatt_earp_00": {
    "nome": "Te ne starai lì a sanguinare?",
@@ -17769,7 +18125,8 @@
    "id": "unmatchedt_en_oda_nobunaga_00",
    "testo_en": "Deal 2 damage to each opposing flanked fighter.",
    "nome_en": "Demon King of the Sixth Heaven",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_oda_nobunaga_00.dat"
   },
   "unmatchedt_en_oda_nobunaga_01": {
    "nome": "Rinforzi",
@@ -17786,7 +18143,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_oda_nobunaga_01",
    "testo_en": "Choose two different effects: each friendly fighter recovers 1 health; draw 2 cards; gain 1 action.",
-   "nome_en": "Reinforce"
+   "nome_en": "Reinforce",
+   "immagine": "carte/unmatchedt_en_oda_nobunaga_01.dat"
   },
   "unmatchedt_en_oda_nobunaga_02": {
    "nome": "Far scattare la trappola",
@@ -17811,7 +18169,8 @@
    "id": "unmatchedt_en_oda_nobunaga_02",
    "testo_en": "Immediately: Your fighter may swap spaces with an adjacent friendly fighter. If they do, the other fighter is now the defender. After combat: Deal 1 damage to the opposing fighter.",
    "nome_en": "Spring the Trap",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_oda_nobunaga_02.dat"
   },
   "unmatchedt_en_oda_nobunaga_03": {
    "nome": "Pragmatismo",
@@ -17834,7 +18193,8 @@
    "id": "unmatchedt_en_oda_nobunaga_03",
    "effetti_compilati": true,
    "testo_en": "Immediately: Cancel all effects on your opponent's card.",
-   "nome_en": "Pragmatism"
+   "nome_en": "Pragmatism",
+   "immagine": "carte/unmatchedt_en_oda_nobunaga_03.dat"
   },
   "unmatchedt_en_oda_nobunaga_04": {
    "nome": "Pazienza e strategia",
@@ -17862,7 +18222,8 @@
    "id": "unmatchedt_en_oda_nobunaga_04",
    "testo_en": "After combat: If the opposing fighter is flanked, your fighter recovers 2 health.",
    "nome_en": "Patience and Strategy",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_oda_nobunaga_04.dat"
   },
   "unmatchedt_en_oda_nobunaga_05": {
    "nome": "Manovre di battaglia",
@@ -17893,7 +18254,8 @@
    "testo_en": "After combat: Draw 1 card. Then, move each of your fighters up to 2 spaces.",
    "nome_en": "Battle Maneuvers",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_oda_nobunaga_05.dat"
   },
   "unmatchedt_en_oda_nobunaga_06": {
    "nome": "Cambiamento improvviso",
@@ -17921,7 +18283,8 @@
    "testo_en": "During combat: If your fighter started this turn in a different space, this card's value is 5 instead.",
    "nome_en": "Momentous Shift",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "immagine": "carte/unmatchedt_en_oda_nobunaga_06.dat"
   },
   "unmatchedt_en_oda_nobunaga_07": {
    "nome": "Fuoco e fiamme",
@@ -17948,7 +18311,8 @@
    "id": "unmatchedt_en_oda_nobunaga_07",
    "testo_en": "During combat: If the opposing fighter is flanked, this card's value is 5 instead.",
    "nome_en": "Fire and Flames",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_oda_nobunaga_07.dat"
   },
   "unmatchedt_en_oda_nobunaga_08": {
    "nome": "Sole e Luna",
@@ -17974,7 +18338,8 @@
    "id": "unmatchedt_en_oda_nobunaga_08",
    "testo_en": "During combat: If the opposing fighter is flanked, ignore the value of your opponent's card.",
    "nome_en": "Sun and Moon",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_oda_nobunaga_08.dat"
   },
   "unmatchedt_en_oda_nobunaga_09": {
    "nome": "Fulmini e tuoni",
@@ -18006,7 +18371,8 @@
    "id": "unmatchedt_en_oda_nobunaga_09",
    "testo_en": "Immediately: If the opposing fighter is flanked, cancel all effects on your opponent's card. After combat: Move your fighter up to 2 spaces.",
    "nome_en": "Lightning and Thunder",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_oda_nobunaga_09.dat"
   },
   "unmatchedt_en_oda_nobunaga_10": {
    "nome": "Allievo della guerra",
@@ -18031,7 +18397,8 @@
    "id": "unmatchedt_en_oda_nobunaga_10",
    "testo_en": "After combat: Draw a number of cards equal to the amount of combat damage dealt to the opposing fighter.",
    "nome_en": "Student of War",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "immagine": "carte/unmatchedt_en_oda_nobunaga_10.dat"
   },
   "unmatchedt_th_titania_00": {
    "nome": "Quanto folli sono questi mortali",
