@@ -2796,13 +2796,27 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "DOPO IL COMBATTIMENTO: Infliggi 2 danni a entrambi i combattenti impegnati nel combattimento.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 2,
+     "a": "avv"
+    },
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 2,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_achille_00.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_144.dat"
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_achille_01": {
    "nome": "Il giorno del tuo fato",
@@ -2841,13 +2855,23 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "DOPO IL COMBATTIMENTO: Se Patroclo non è stato sconfitto, guadagna 1 azione.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "azione",
+     "n": 1,
+     "se": {
+      "gregari_min": 1
+     }
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_achille_03.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_144.dat"
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_achille_04": {
    "nome": "Sotto l'elmo di achille",
@@ -2922,13 +2946,21 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "DOPO IL COMBATTIMENTO: Infliggi 1 danno a ciascun combattente avversario adiacente al tuo combattente.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "nemici_adiacenti"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_achille_08.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_144.dat"
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_achille_09": {
    "nome": "Benedetti da hermes",
@@ -2967,13 +2999,21 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Infliggi 2 danni a un combattente avversario nella zona di Achille.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "danno",
+     "n": 2,
+     "a": "scelta_nemico_zona"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_achille_11.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_144.dat"
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_barbanera_00": {
    "nome": "Saccheggio",
@@ -3269,13 +3309,21 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "DURANTE IL COMBATTIMENTO: Il valore di questa carta è pari al valore stampato sulla carta del tuo» avversario.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "valore",
+     "n": 1,
+     "per": "val_avv"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_bloody_mary_04.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_144.dat"
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_bloody_mary_05": {
    "nome": "Sfuggente",
@@ -3402,13 +3450,26 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Sposta Bloody Mary di un massimo di 1 spazio. Pesca 1 carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "muovi",
+     "n": 1,
+     "a": "io"
+    },
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_bloody_mary_12.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_144.dat"
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_chupacapra_00": {
    "nome": "Odore di sangue",
@@ -3812,13 +3873,21 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "DOPO IL COMBATTIMENTO: Muovi il tuo combattente fino a 3 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 3,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_dracula_07.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_144.dat"
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_dracula_08": {
    "nome": "Approfittare",
@@ -3864,13 +3933,26 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Posiziona Dracula in uno spazio qualsiasi. Ottieni ] azione.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "piazza",
+     "a": "io",
+     "dove": "ovunque"
+    },
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_dracula_10.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_144.dat"
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_dracula_11": {
    "nome": "Sulla preda",
@@ -3879,13 +3961,27 @@
    "slancio": 4,
    "chi": "eroe",
    "testo": "Infliggi 1 danno a tutti i combattenti avversari adiacenti a Dracula. Dracula recupera 1 Salute per ogni danno inflitto.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "danno",
+     "n": 1,
+     "a": "nemici_adiacenti"
+    },
+    {
+     "quando": "gioco",
+     "op": "cura",
+     "n": 1,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_dracula_11.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_144.dat"
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_dracula_12": {
    "nome": "Battesimo di sangue",
@@ -3894,13 +3990,21 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Recupera 2 Salute. Riposiziona una Sorella sconfitta (se c'è) in un qualsiasi spazio della zona di Dracula.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "cura",
+     "n": 2,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_dracula_12.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_144.dat"
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_jekill_00": {
    "nome": "Contraccolpo",
@@ -10408,15 +10512,24 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Dopo il combattimento: infliggi al combattente avversario danni pari al valore stampato della sua carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "per": "val_avv",
+     "a": "avv"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_little_red_03",
    "testo_en": "After combat: Deal damage to the opposing fighter equal to the printed value of their card.",
-   "nome_en": "What a Terrible Big Mouth You Have"
+   "nome_en": "What a Terrible Big Mouth You Have",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_little_red_04": {
    "nome": "La pelle del lupo",
@@ -10449,15 +10562,25 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Immediatamente: cancella tutti gli effetti sulla carta del tuo avversario. Ignora anche il valore della carta del tuo avversario.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla"
+    },
+    {
+     "quando": "durante",
+     "op": "azzera_avv"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_little_red_05",
    "testo_en": "Immediately: Cancel all effects on your opponent's card. Also ignore the value of your opponent's card.",
-   "nome_en": "What Big Eyes You Have"
+   "nome_en": "What Big Eyes You Have",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_little_red_06": {
    "nome": "Cosa c'è nel mio cestino?",
@@ -10534,15 +10657,39 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Piazza Cappuccetto Rosso in uno spazio qualsiasi. Ottieni 1 azione. Infliggi 2 danni a ogni combattente avversario nella zona di Cappuccetto Rosso. Pesca 3 carte.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "piazza",
+     "a": "io",
+     "dove": "ovunque"
+    },
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    },
+    {
+     "quando": "gioco",
+     "op": "danno",
+     "n": 2,
+     "a": "nemici_zona"
+    },
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 3
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_little_red_09",
    "testo_en": "Place Little Red in any space. Gain 1 action. Deal 2 damage to each opposing fighter in Little Red's zone. Draw 3 cards.",
-   "nome_en": "Never Leave the Path"
+   "nome_en": "Never Leave the Path",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_little_red_10": {
    "nome": "Nel bosco",
@@ -10551,15 +10698,28 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Muovi Cappuccetto Rosso di un massimo di 3 spazi. Ottieni 1 azione. Nota: ogni copia di NEL BOSCO riporta uno dei tre simboli.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "muovi",
+     "n": 3,
+     "a": "io"
+    },
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_little_red_10",
    "testo_en": "Move Little Red up to 3 spaces. Gain 1 action. Notes Each copy of INTO THE WOODS has one of the three symbols on it.",
-   "nome_en": "Into the Woods"
+   "nome_en": "Into the Woods",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_little_red_11": {
    "nome": "Una storia dei Grimm",
@@ -11413,15 +11573,23 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Dopo il combattimento: piazza Ms Marvel in uno spazio qualsiasi della sua zona.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "piazza",
+     "a": "io",
+     "dove": "zona"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_ms_marvel_03",
    "testo_en": "After combat: Place Ms Marvel in any space in her zone.",
-   "nome_en": "Slingshot"
+   "nome_en": "Slingshot",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_ms_marvel_04": {
    "nome": "Facile facile",
@@ -11430,15 +11598,31 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Dopo il combattimento: pesca 1 carta. Poi, se hai 4 o più carte in mano, infliggi 1 danno a un combattente adiacente.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1
+    },
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "scelta_nemico_adiacente",
+     "se": {
+      "mano_min": 4
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_ms_marvel_04",
    "testo_en": "After combat: Draw 1 card. Then, if you have 4 or more cards in your hand, deal 1 damage to an adjacent fighter.",
-   "nome_en": "Easy Peasy"
+   "nome_en": "Easy Peasy",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_ms_marvel_05": {
    "nome": "Ingrandisciti",
@@ -11532,15 +11716,22 @@
    "slancio": 4,
    "chi": "eroe",
    "testo": "Pesca 2 carte. Poi puoi spendere un'azione in più per pescare fino ad avere 7 carte in mano.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 2
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_ms_marvel_09",
    "testo_en": "Draw 2 cards. Then, you may spend an additional action to draw until you have 7 cards in your hand.",
-   "nome_en": "Friends and Family"
+   "nome_en": "Friends and Family",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_ms_marvel_10": {
    "nome": "Gyros e patatine",
@@ -11549,15 +11740,31 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Recupera 2 salute. Poi, se hai 4 o più carte in mano, ottieni 1 azione.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "cura",
+     "n": 2,
+     "a": "io"
+    },
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1,
+     "se": {
+      "mano_min": 4
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_ms_marvel_10",
    "testo_en": "Recover 2 health. Then, if you have 4 or more cards in your hand, gain 1 action.",
-   "nome_en": "Gyro and Fries"
+   "nome_en": "Gyro and Fries",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_nikola_tesla_00": {
    "nome": "7 Hertz",
@@ -13581,15 +13788,29 @@
    "slancio": 4,
    "chi": "eroe",
    "testo": "Dopo il combattimento: infliggi 3 danni al combattente avversario. Poi subisci 3 danni.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 3,
+     "a": "avv"
+    },
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 3,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_t_rex_00",
    "testo_en": "After combat: Deal 3 damage to the opposing fighter. Then, take 3 damage.",
-   "nome_en": "Reckless Lunge"
+   "nome_en": "Reckless Lunge",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_t_rex_01": {
    "nome": "Quando i dinosauri dominavano la Terra",
@@ -13598,15 +13819,42 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Durante il combattimento: puoi fare SLANCIO con questa carta. Dopo il combattimento: se hai vinto il combattimento, pesca 1 carta, ottieni 1 azione e subisci 2 danni.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1,
+     "se": {
+      "vinto": true
+     }
+    },
+    {
+     "quando": "dopo",
+     "op": "azione",
+     "n": 1,
+     "se": {
+      "vinto": true
+     }
+    },
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 2,
+     "a": "io",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_t_rex_01",
    "testo_en": "During combat: You may BOOST this card. After combat: If you won the combat, draw 1 card, gain 1 action, and take 2 damage.",
-   "nome_en": "When Dinosaurs Ruled the Earth"
+   "nome_en": "When Dinosaurs Ruled the Earth",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_t_rex_02": {
    "nome": "7 tonnellate di muscoli",
@@ -13615,15 +13863,27 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Durante il combattimento: ignora il valore della carta del tuo avversario. Dopo il combattimento: subisci 2 danni.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "azzera_avv"
+    },
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 2,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_t_rex_02",
    "testo_en": "During combat: Ignore the value of your opponent's card. After combat: Take 2 damage.",
-   "nome_en": "15,000 Pounds of Muscle"
+   "nome_en": "15,000 Pounds of Muscle",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_t_rex_03": {
    "nome": "Impatto imperioso",
@@ -13673,15 +13933,26 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Durante il combattimento: puoi fare SLANCIO con questa carta. Dopo il combattimento: se hai vinto il combattimento, infliggi 1 danno a ogni combattente avversario nella zona del T-Rex.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "nemici_zona",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_t_rex_05",
    "testo_en": "During combat: You may BOOST this card. After combat: If you won the combat, deal 1 damage to each opposing fighter in T-Rex's zone.",
-   "nome_en": "Thrash"
+   "nome_en": "Thrash",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_t_rex_06": {
    "nome": "Ruggito terrificante",
@@ -13735,15 +14006,33 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Muovi il tuo combattente di 1 spazio. Pesca 1 carta. Ottieni 1 azione. Nota: alcune versioni di questa carta riportano il nome del combattente al posto di «il tuo combattente».",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "muovi",
+     "n": 1,
+     "a": "io"
+    },
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 1
+    },
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_t_rex_08",
    "testo_en": "Move your fighter up to 1 space. Draw 1 card. Gain 1 action. Notes Versions of this card feature the fighter's name instead of \"your fighter\" in the text.",
-   "nome_en": "Closer Than She Appears"
+   "nome_en": "Closer Than She Appears",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_t_rex_09": {
    "nome": "65 milioni di anni di istinto",
@@ -13769,15 +14058,33 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Piazza il T-Rex in uno spazio qualsiasi della sua zona. Poi ogni avversario con un combattente adiacente al T-Rex scarta 1 carta a caso.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "piazza",
+     "a": "io",
+     "dove": "zona"
+    },
+    {
+     "quando": "gioco",
+     "op": "scarta",
+     "n": 1,
+     "chi": "avv",
+     "modo": "caso",
+     "se": {
+      "nemico_adiacente": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_t_rex_10",
    "testo_en": "Place T-Rex in any space in her zone. Then, each opponent with a fighter adjacent to T-Rex discards 1 random card.",
-   "nome_en": "Ripples in the Water"
+   "nome_en": "Ripples in the Water",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_the_genie_00": {
    "nome": "Il tuo desiderio è un ordine",
@@ -13820,15 +14127,29 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Dopo il combattimento: piazza il Genio in uno spazio vuoto qualsiasi. Poi infliggi 1 danno a ogni combattente adiacente.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "piazza",
+     "a": "io",
+     "dove": "ovunque"
+    },
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "nemici_adiacenti"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_the_genie_02",
    "testo_en": "After combat: Place the Genie in any empty space. Then, deal 1 damage to each adjacent fighter.",
-   "nome_en": "I Am Freed"
+   "nome_en": "I Am Freed",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_the_genie_03": {
    "nome": "Attento a cosa desideri",
@@ -13837,15 +14158,26 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Dopo il combattimento: se hai perso il combattimento, infliggi 1 danno a un combattente avversario adiacente.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "scelta_nemico_adiacente",
+     "se": {
+      "combattimento_perso": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_the_genie_03",
    "testo_en": "After combat: If you lost the combat, deal 1 damage to an adjacent opposing fighter.",
-   "nome_en": "Careful What You Wish For"
+   "nome_en": "Careful What You Wish For",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_the_genie_04": {
    "nome": "Tormento del prigioniero",
@@ -13969,15 +14301,23 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Dopo il combattimento: puoi infliggere 1 danno a un combattente adiacente.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "scelta_nemico_adiacente"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_the_genie_09",
    "testo_en": "After combat: You may deal 1 damage to an adjacent fighter.",
-   "nome_en": "I Grant You Death"
+   "nome_en": "I Grant You Death",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_the_genie_10": {
    "nome": "Finta",
@@ -14009,15 +14349,51 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Ottieni 1 azione e scegli un effetto: - pesca 5 carte - per il resto del tuo turno i valori delle tue carte sono 4 e non possono essere modificati - ogni avversario scarta 2 carte.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    },
+    {
+     "quando": "gioco",
+     "op": "scegli_fx",
+     "chiave": "gn11",
+     "msg": "Scegli un effetto.",
+     "opzionale": false,
+     "opzioni": [
+      {
+       "nome": "Pesca 5 carte",
+       "fai": [
+        {
+         "op": "pesca",
+         "n": 5
+        }
+       ]
+      },
+      {
+       "nome": "Ogni avversario scarta 2 carte",
+       "fai": [
+        {
+         "op": "scarta",
+         "n": 2,
+         "chi": "avv",
+         "modo": "scelta"
+        }
+       ]
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_the_genie_11",
    "testo_en": "Gain 1 action and choose one effect: - draw 5 cards - for the rest of your turn, your cards' values are 4 and cannot be changed - each opponent discards 2 cards",
-   "nome_en": "Three Wishes"
+   "nome_en": "Three Wishes",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_willow_00": {
    "nome": "Scuoiato vivo",
@@ -14482,15 +14858,22 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Ignora tutti gli effetti {STANZA ROSSA} sulle tue carte per il resto del turno. Ottieni 1 azione.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_winter_soldier_10",
    "testo_en": "Ignore any {RED ROOM} effects on your cards for the rest of your turn. Gain 1 action.",
-   "nome_en": "A Boy Named Bucky"
+   "nome_en": "A Boy Named Bucky",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_winter_soldier_11": {
    "nome": "Manipolazione",

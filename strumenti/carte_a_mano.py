@@ -159,6 +159,40 @@ FX.update({
  "dr_strange_05": [Du("azzera_avv", se={"adiacente": True})],
 })
 
+M4 = {"mano_min": 4}
+FX.update({
+ "winter_soldier_10": [Gi("azione", n=1)],
+ "ms_marvel_03": [D("piazza", a="io", dove="zona")],
+ "ms_marvel_04": [D("pesca", n=1), D("danno", n=1, a="scelta_nemico_adiacente", se=M4)],
+ "ms_marvel_09": [Gi("pesca", n=2)],
+ "ms_marvel_10": [Gi("cura", n=2, a="io"), Gi("azione", n=1, se=M4)],
+ "the_genie_02": [D("piazza", a="io", dove="ovunque"), D("danno", n=1, a="nemici_adiacenti")],
+ "the_genie_03": [D("danno", n=1, a="scelta_nemico_adiacente", se={"combattimento_perso": True})],
+ "the_genie_09": [D("danno", n=1, a="scelta_nemico_adiacente")],
+ "the_genie_11": [Gi("azione", n=1), opz("gioco", "gn11", "Scegli un effetto.", [{"nome": "Pesca 5 carte", "fai": [{"op": "pesca", "n": 5}]},
+                                                                           {"nome": "Ogni avversario scarta 2 carte", "fai": [{"op": "scarta", "n": 2, "chi": "avv", "modo": "scelta"}]}], False)],
+ "t_rex_00": [D("danno", n=3, a="avv"), D("danno", n=3, a="io")],
+ "t_rex_01": [D("pesca", n=1, se={"vinto": True}), D("azione", n=1, se={"vinto": True}), D("danno", n=2, a="io", se={"vinto": True})],
+ "t_rex_02": [Du("azzera_avv"), D("danno", n=2, a="io")],
+ "t_rex_05": [D("danno", n=1, a="nemici_zona", se={"vinto": True})],
+ "t_rex_08": [Gi("muovi", n=1, a="io"), Gi("pesca", n=1), Gi("azione", n=1)],
+ "t_rex_10": [Gi("piazza", a="io", dove="zona"), Gi("scarta", n=1, chi="avv", modo="caso", se={"nemico_adiacente": True})],
+ "bloody_mary_04": [Du("valore", n=1, per="val_avv")],
+ "bloody_mary_12": [Gi("muovi", n=1, a="io"), Gi("pesca", n=1)],
+ "achilles_00": [D("danno", n=2, a="avv"), D("danno", n=2, a="io")],
+ "achilles_03": [D("azione", n=1, se={"gregari_min": 1})],
+ "achilles_08": [D("danno", n=1, a="nemici_adiacenti")],
+ "achilles_11": [Gi("danno", n=2, a="scelta_nemico_zona")],
+ "little_red_03": [D("danno", n=1, per="val_avv", a="avv")],
+ "little_red_05": [Su("annulla"), Du("azzera_avv")],
+ "little_red_09": [Gi("piazza", a="io", dove="ovunque"), Gi("azione", n=1), Gi("danno", n=2, a="nemici_zona"), Gi("pesca", n=3)],
+ "little_red_10": [Gi("muovi", n=3, a="io"), Gi("azione", n=1)],
+ "dracula_07": [D("muovi", n=3, a="io")],
+ "dracula_10": [Gi("piazza", a="io", dove="ovunque"), Gi("azione", n=1)],
+ "dracula_11": [Gi("danno", n=1, a="nemici_adiacenti"), Gi("cura", n=1, a="io")],
+ "dracula_12": [Gi("cura", n=2, a="io")],
+})
+
 if __name__ == "__main__":
     path = next((a for a in sys.argv[1:] if not a.startswith("--")), "contenuti/unmatchedtts/espansione.json")
     d = json.load(open(path, encoding="utf-8"))
