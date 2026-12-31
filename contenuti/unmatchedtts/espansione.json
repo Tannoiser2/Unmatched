@@ -6,81 +6,68 @@
  "descrizione": "Contenuti importati da un modulo di Tabletop Simulator. Solo i combattenti con i valori compilati sono giocabili.",
  "carte": {
   "unmatchedt_845_00": {
-   "nome": "Carta 845-1",
+   "nome": "Katana",
    "tipo": "attacco",
    "val": 6,
    "slancio": 2,
-   "chi": "tutti",
+   "chi": "eroe",
    "testo": "",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_845_00.dat",
-   "dorso": "dorsi/mazzo_845.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_845.dat"
   },
   "unmatchedt_850_00": {
-   "nome": "Carta 850-1",
+   "nome": "Potere delle tartarughe!",
    "tipo": "attacco",
    "val": 3,
    "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: puoi POTENZIARE questa carta.",
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "potenzia_attacco"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_850_00.dat",
-   "dorso": "dorsi/mazzo_845.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_845.dat"
   },
   "unmatchedt_842_00": {
-   "nome": "Carta 842-1",
+   "nome": "Per il Maestro!",
    "tipo": "attacco",
    "val": 4,
    "slancio": 1,
    "chi": "tutti",
-   "testo": "",
-   "fx": [
-    {
-     "quando": "dopo",
-     "op": "muovi",
-     "n": 1,
-     "a": "io"
-    }
-   ],
+   "testo": "DOPO IL COMBATTIMENTO: muovi entrambi i combattenti nel combattimento fino a 1 spazio ciascuno. Puoi scartare 1 carta per guadagnare 1 azione.",
+   "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_842_00.dat",
    "dorso": "dorsi/mazzo_845.dat",
-   "solo_valori": true,
    "effetti_compilati": true,
    "effetti_parziali": true
   },
   "unmatchedt_841_00": {
-   "nome": "Carta 841-1",
+   "nome": "Capo senza paura",
    "tipo": "attacco",
    "val": 3,
    "slancio": 2,
    "chi": "tutti",
-   "testo": "",
-   "fx": [
-    {
-     "quando": "durante",
-     "op": "valore",
-     "n": 2,
-     "per": "alleati_adiacenti"
-    }
-   ],
+   "testo": "DURANTE IL COMBATTIMENTO: aggiungi +2 al valore di questa carta per ogni altro combattente alleato adiacente al combattente avversario.",
+   "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_841_00.dat",
    "dorso": "dorsi/mazzo_845.dat",
-   "solo_valori": true,
    "effetti_compilati": true
   },
   "unmatchedt_848_00": {
-   "nome": "Carta 848-1",
-   "tipo": "difesa",
+   "nome": "Colpo rapido",
+   "tipo": "versatile",
    "val": 3,
    "slancio": 3,
    "chi": "tutti",
-   "testo": "",
+   "testo": "DOPO IL COMBATTIMENTO: pesca 1 carta.",
    "fx": [
     {
      "quando": "dopo",
@@ -91,88 +78,76 @@
    "da_completare": false,
    "immagine": "carte/unmatchedt_848_00.dat",
    "dorso": "dorsi/mazzo_845.dat",
-   "solo_valori": true,
    "effetti_compilati": true
   },
   "unmatchedt_840_00": {
-   "nome": "Carta 840-1",
-   "tipo": "difesa",
+   "nome": "Vivi, dormi e respira ninjutsu",
+   "tipo": "versatile",
    "val": 3,
    "slancio": 1,
    "chi": "tutti",
-   "testo": "",
+   "testo": "DOPO IL COMBATTIMENTO: piazza ogni combattente adiacente al tuo combattente in un altro spazio della sua zona.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_840_00.dat",
-   "dorso": "dorsi/mazzo_845.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_845.dat"
   },
   "unmatchedt_844_00": {
-   "nome": "Carta 844-1",
-   "tipo": "difesa",
+   "nome": "Ho un piano",
+   "tipo": "versatile",
    "val": 2,
    "slancio": 1,
    "chi": "tutti",
-   "testo": "",
+   "testo": "IMMEDIATAMENTE: puoi scartare 1 carta. Se lo fai, annulla tutti gli effetti sulla carta del tuo avversario e ignora il suo valore.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_844_00.dat",
-   "dorso": "dorsi/mazzo_845.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_845.dat"
   },
   "unmatchedt_851_00": {
-   "nome": "Carta 851-1",
-   "tipo": "difesa",
+   "nome": "Saggio oltre i suoi anni",
+   "tipo": "versatile",
    "val": 2,
    "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: se il combattente avversario è in meno zone di Leonardo, infliggigli 2 danni.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_851_00.dat",
-   "dorso": "dorsi/mazzo_845.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_845.dat"
   },
   "unmatchedt_849_00": {
-   "nome": "Carta 849-1",
-   "tipo": "difesa",
+   "nome": "Consapevolezza spaziale",
+   "tipo": "versatile",
    "val": 3,
    "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "gregario",
+   "testo": "DOPO IL COMBATTIMENTO: se il combattente avversario è in meno zone di Splinter, infliggigli 1 danno e pesca 1 carta.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_849_00.dat",
-   "dorso": "dorsi/mazzo_845.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_845.dat"
   },
   "unmatchedt_843_00": {
-   "nome": "Carta 843-1",
+   "nome": "Eroi in mezzo guscio",
    "tipo": "difesa",
    "val": 5,
    "slancio": 3,
-   "chi": "tutti",
+   "chi": "eroe",
    "testo": "",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_843_00.dat",
-   "dorso": "dorsi/mazzo_845.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_845.dat"
   },
   "unmatchedt_846_00": {
-   "nome": "Carta 846-1",
+   "nome": "Leonardo guida",
    "tipo": "stratagemma",
    "val": 0,
    "slancio": 4,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "Muovi ogni combattente alleato fino a 3 spazi. Pesca 1 carta.",
    "fx": [
-    {
-     "quando": "gioco",
-     "op": "muovi",
-     "n": 3,
-     "a": "alleati"
-    },
     {
      "quando": "gioco",
      "op": "pesca",
@@ -182,25 +157,18 @@
    "da_completare": false,
    "immagine": "carte/unmatchedt_846_00.dat",
    "dorso": "dorsi/mazzo_845.dat",
-   "solo_valori": true,
    "effetti_compilati": true
   },
   "unmatchedt_847_00": {
-   "nome": "Carta 847-1",
+   "nome": "Padre protettivo",
    "tipo": "stratagemma",
    "val": 0,
    "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "gregario",
+   "testo": "Splinter può scambiare il suo spazio con un altro combattente alleato. Se lo fa, entrambi recuperano 2 salute. Guadagni 1 azione.",
    "fx": [
     {
-     "quando": "gioco",
-     "op": "cura",
-     "n": 2,
-     "a": "io"
-    },
-    {
-     "quando": "gioco",
+     "quando": "dopo",
      "op": "azione",
      "n": 1
     }
@@ -208,7 +176,6 @@
    "da_completare": false,
    "immagine": "carte/unmatchedt_847_00.dat",
    "dorso": "dorsi/mazzo_845.dat",
-   "solo_valori": true,
    "effetti_compilati": true,
    "effetti_parziali": true
   },
@@ -342,392 +309,379 @@
    "solo_valori": true
   },
   "unmatchedt_796_00": {
-   "nome": "Carta 796-1",
+   "nome": "Stratagemma della spia",
    "tipo": "stratagemma",
    "val": 0,
    "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "gregario",
+   "testo": "Scegli un avversario. Rivela 4 carte dalla sua mano. Scegline 2 che deve scartare. Poi pesca 2 carte.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_796_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_797_00": {
-   "nome": "Carta 797-1",
+   "nome": "Stratagemma della spia",
    "tipo": "stratagemma",
    "val": 0,
    "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "gregario",
+   "testo": "Scegli un avversario. Rivela 4 carte dalla sua mano. Scegline 2 che deve scartare. Poi pesca 2 carte.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_797_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_798_00": {
-   "nome": "Carta 798-1",
-   "tipo": "attacco",
+   "nome": "Polimorfia",
+   "tipo": "stratagemma",
    "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Piazza Philippa in qualsiasi spazio. IN CORSO: il movimento di Philippa è 5. Scarta questa carta alla fine del tuo turno se Philippa non è in una zona con un combattente avversario.",
    "fx": [],
-   "da_completare": true,
+   "da_completare": false,
    "immagine": "carte/unmatchedt_798_00.dat",
    "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_799_00": {
-   "nome": "Carta 799-1",
-   "tipo": "attacco",
+   "nome": "Polimorfia",
+   "tipo": "stratagemma",
    "val": 0,
-   "slancio": 0,
-   "chi": "tutti",
-   "testo": "",
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Piazza Philippa in qualsiasi spazio. IN CORSO: il movimento di Philippa è 5. Scarta questa carta alla fine del tuo turno se Philippa non è in una zona con un combattente avversario.",
    "fx": [],
-   "da_completare": true,
+   "da_completare": false,
    "immagine": "carte/unmatchedt_799_00.dat",
    "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_800_00": {
-   "nome": "Carta 800-1",
+   "nome": "Piano di riserva",
    "tipo": "stratagemma",
    "val": 0,
    "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "Scegli uno: porta a 5 la salute di Philippa; pesca 3 carte.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_800_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_801_00": {
-   "nome": "Carta 801-1",
+   "nome": "Piano di riserva",
    "tipo": "stratagemma",
    "val": 0,
    "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "Scegli uno: porta a 5 la salute di Philippa; pesca 3 carte.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_801_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_802_00": {
-   "nome": "Carta 802-1",
+   "nome": "Polvere accecante",
    "tipo": "difesa",
    "val": 2,
    "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: puoi scartare 1 carta. Se lo fai, infliggi al combattente avversario un numero di danni pari al suo valore di SLANCIO.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_802_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_803_00": {
-   "nome": "Carta 803-1",
+   "nome": "Polvere accecante",
    "tipo": "difesa",
    "val": 2,
    "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: puoi scartare 1 carta. Se lo fai, infliggi al combattente avversario un numero di danni pari al suo valore di SLANCIO.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_803_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_804_00": {
-   "nome": "Carta 804-1",
+   "nome": "Fai il mio volere",
    "tipo": "difesa",
    "val": 3,
    "slancio": 3,
    "chi": "tutti",
-   "testo": "",
+   "testo": "IMMEDIATAMENTE: rimetti la carta del tuo avversario nella sua mano. Guarda la sua mano e scegli una carta che deve giocare. (Può essere la stessa carta.)",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_804_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_805_00": {
-   "nome": "Carta 805-1",
+   "nome": "Fai il mio volere",
    "tipo": "difesa",
    "val": 3,
    "slancio": 3,
    "chi": "tutti",
-   "testo": "",
+   "testo": "IMMEDIATAMENTE: rimetti la carta del tuo avversario nella sua mano. Guarda la sua mano e scegli una carta che deve giocare. (Può essere la stessa carta.)",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_805_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_806_00": {
-   "nome": "Carta 806-1",
+   "nome": "Catene paralizzanti",
    "tipo": "difesa",
    "val": 2,
    "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "IMMEDIATAMENTE: il valore della carta del tuo avversario è uguale al suo valore stampato e non può essere modificato.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_806_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_807_00": {
-   "nome": "Carta 807-1",
+   "nome": "Catene paralizzanti",
    "tipo": "difesa",
    "val": 2,
    "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "IMMEDIATAMENTE: il valore della carta del tuo avversario è uguale al suo valore stampato e non può essere modificato.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_807_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_808_00": {
-   "nome": "Carta 808-1",
-   "tipo": "difesa",
+   "nome": "Complotto di Redania",
+   "tipo": "versatile",
    "val": 2,
    "slancio": 1,
    "chi": "tutti",
-   "testo": "",
+   "testo": "IMMEDIATAMENTE: il tuo avversario può scartare 1 carta. Se non lo fa, ignora il valore della sua carta.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_808_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_809_00": {
-   "nome": "Carta 809-1",
-   "tipo": "difesa",
+   "nome": "Complotto di Redania",
+   "tipo": "versatile",
    "val": 2,
    "slancio": 1,
    "chi": "tutti",
-   "testo": "",
+   "testo": "IMMEDIATAMENTE: il tuo avversario può scartare 1 carta. Se non lo fa, ignora il valore della sua carta.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_809_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_810_00": {
-   "nome": "Carta 810-1",
-   "tipo": "difesa",
+   "nome": "Complotto di Redania",
+   "tipo": "versatile",
    "val": 2,
    "slancio": 1,
    "chi": "tutti",
-   "testo": "",
+   "testo": "IMMEDIATAMENTE: il tuo avversario può scartare 1 carta. Se non lo fa, ignora il valore della sua carta.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_810_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_811_00": {
-   "nome": "Carta 811-1",
-   "tipo": "difesa",
+   "nome": "Spezzaincantesimi",
+   "tipo": "versatile",
    "val": 2,
    "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
+   "chi": "eroe",
+   "testo": "IMMEDIATAMENTE: annulla tutti gli effetti sulla carta del tuo avversario. DOPO IL COMBATTIMENTO: termina il turno.",
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_811_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_812_00": {
-   "nome": "Carta 812-1",
-   "tipo": "difesa",
+   "nome": "Spezzaincantesimi",
+   "tipo": "versatile",
    "val": 2,
    "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
+   "chi": "eroe",
+   "testo": "IMMEDIATAMENTE: annulla tutti gli effetti sulla carta del tuo avversario. DOPO IL COMBATTIMENTO: termina il turno.",
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_812_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_813_00": {
-   "nome": "Carta 813-1",
-   "tipo": "difesa",
+   "nome": "Spezzaincantesimi",
+   "tipo": "versatile",
    "val": 2,
    "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [],
+   "chi": "eroe",
+   "testo": "IMMEDIATAMENTE: annulla tutti gli effetti sulla carta del tuo avversario. DOPO IL COMBATTIMENTO: termina il turno.",
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_813_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_814_00": {
-   "nome": "Carta 814-1",
-   "tipo": "difesa",
+   "nome": "Astuzia",
+   "tipo": "versatile",
    "val": 4,
    "slancio": 1,
    "chi": "tutti",
-   "testo": "",
+   "testo": "DOPO IL COMBATTIMENTO: il tuo avversario può scartare 1 carta. Se non lo fa, infliggi 2 danni al combattente avversario.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_814_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_815_00": {
-   "nome": "Carta 815-1",
-   "tipo": "difesa",
+   "nome": "Astuzia",
+   "tipo": "versatile",
    "val": 4,
    "slancio": 1,
    "chi": "tutti",
-   "testo": "",
+   "testo": "DOPO IL COMBATTIMENTO: il tuo avversario può scartare 1 carta. Se non lo fa, infliggi 2 danni al combattente avversario.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_815_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_816_00": {
-   "nome": "Carta 816-1",
+   "nome": "Fulmine a catena",
    "tipo": "attacco",
    "val": 2,
    "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: scegli una zona in cui si trova Philippa. Infliggi 1 danno a ogni combattente avversario in quella zona.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_816_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_817_00": {
-   "nome": "Carta 817-1",
+   "nome": "Fulmine a catena",
    "tipo": "attacco",
    "val": 2,
    "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: scegli una zona in cui si trova Philippa. Infliggi 1 danno a ogni combattente avversario in quella zona.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_817_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_818_00": {
-   "nome": "Carta 818-1",
+   "nome": "Saetta",
    "tipo": "attacco",
    "val": 3,
    "slancio": 1,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: se in questo turno non hai fatto un'azione di manovra, infliggi 1 danno a ogni combattente avversario nella zona di Philippa.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_818_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_819_00": {
-   "nome": "Carta 819-1",
+   "nome": "Saetta",
    "tipo": "attacco",
    "val": 3,
    "slancio": 1,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: se in questo turno non hai fatto un'azione di manovra, infliggi 1 danno a ogni combattente avversario nella zona di Philippa.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_819_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_820_00": {
-   "nome": "Carta 820-1",
+   "nome": "Saetta",
    "tipo": "attacco",
    "val": 3,
    "slancio": 1,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: se in questo turno non hai fatto un'azione di manovra, infliggi 1 danno a ogni combattente avversario nella zona di Philippa.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_820_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_821_00": {
-   "nome": "Carta 821-1",
+   "nome": "Regicidio",
    "tipo": "attacco",
    "val": 4,
    "slancio": 2,
    "chi": "tutti",
-   "testo": "",
+   "testo": "DURANTE IL COMBATTIMENTO: se il combattente avversario è un eroe, il valore di questa carta è 6.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_821_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_822_00": {
-   "nome": "Carta 822-1",
+   "nome": "Regicidio",
    "tipo": "attacco",
    "val": 4,
    "slancio": 2,
    "chi": "tutti",
-   "testo": "",
+   "testo": "DURANTE IL COMBATTIMENTO: se il combattente avversario è un eroe, il valore di questa carta è 6.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_822_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_823_00": {
-   "nome": "Carta 823-1",
+   "nome": "Forma di gufo",
    "tipo": "attacco",
    "val": 3,
    "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: scarta un numero qualsiasi di carte dalla tua mano. Aggiungi +1 al valore di questa carta per ogni carta scartata.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_823_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_824_00": {
-   "nome": "Carta 824-1",
+   "nome": "Forma di gufo",
    "tipo": "attacco",
    "val": 3,
    "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: scarta un numero qualsiasi di carte dalla tua mano. Aggiungi +1 al valore di questa carta per ogni carta scartata.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_824_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_825_00": {
-   "nome": "Carta 825-1",
+   "nome": "Forma di gufo",
    "tipo": "attacco",
    "val": 3,
    "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: scarta un numero qualsiasi di carte dalla tua mano. Aggiungi +1 al valore di questa carta per ogni carta scartata.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_825_00.dat",
-   "dorso": "dorsi/mazzo_796.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_796.dat"
   },
   "unmatchedt_235_00": {
    "nome": "Carta 235-1",
@@ -986,144 +940,110 @@
    "dorso": "dorsi/mazzo_486.dat"
   },
   "unmatchedt_382_00": {
-   "nome": "Carta 382-1",
+   "nome": "L'ultima resistenza di Lord Kiso",
    "tipo": "stratagemma",
    "val": 0,
    "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "Muovi Tomoe Gozen fino a 3 spazi. Può attraversare i gregari. Poi scegli uno: Tomoe Gozen recupera 2 salute; guadagni 1 azione.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_382_00.dat",
-   "dorso": "dorsi/mazzo_382.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_382.dat"
   },
   "unmatchedt_378_00": {
-   "nome": "Carta 378-1",
+   "nome": "Gesta di valore",
    "tipo": "difesa",
    "val": 2,
    "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: Tomoe Gozen non può subire più di 2 danni da combattimento in questo combattimento.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_378_00.dat",
-   "dorso": "dorsi/mazzo_382.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_382.dat"
   },
   "unmatchedt_384_00": {
-   "nome": "Carta 384-1",
+   "nome": "Rifiuto di ritirarmi",
    "tipo": "difesa",
    "val": 3,
    "slancio": 2,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "IMMEDIATAMENTE: Tomoe Gozen non può lasciare il suo spazio per il resto del turno. DOPO IL COMBATTIMENTO: se il combattente avversario è adiacente, il tuo avversario scarta 1 carta.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_384_00.dat",
-   "dorso": "dorsi/mazzo_382.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_382.dat"
   },
   "unmatchedt_381_00": {
-   "nome": "Carta 381-1",
-   "tipo": "difesa",
+   "nome": "Lampo d'acciaio",
+   "tipo": "versatile",
    "val": 2,
    "slancio": 1,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [
-    {
-     "quando": "subito",
-     "op": "annulla",
-     "se": {
-      "avv_tipo": "eroe"
-     }
-    },
-    {
-     "quando": "dopo",
-     "op": "danno",
-     "n": 1,
-     "a": "avv",
-     "se": {
-      "adiacente": true
-     }
-    }
-   ],
+   "chi": "eroe",
+   "testo": "IMMEDIATAMENTE: se il combattente avversario è un eroe, annulla tutti gli effetti sulla carta del tuo avversario. DOPO IL COMBATTIMENTO: se il combattente avversario è adiacente, infliggigli 1 danno.",
+   "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_381_00.dat",
    "dorso": "dorsi/mazzo_382.dat",
-   "solo_valori": true,
    "effetti_compilati": true
   },
   "unmatchedt_377_00": {
-   "nome": "Carta 377-1",
-   "tipo": "difesa",
+   "nome": "Sfidare qualsiasi demone o dio",
+   "tipo": "versatile",
    "val": 3,
    "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: pesca 1 carta. Poi, se hai perso il combattimento, guarda la mano del tuo avversario e scegli 1 carta che deve scartare.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_377_00.dat",
-   "dorso": "dorsi/mazzo_382.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_382.dat"
   },
   "unmatchedt_376_00": {
-   "nome": "Carta 376-1",
-   "tipo": "difesa",
+   "nome": "Un avversario degno",
+   "tipo": "versatile",
    "val": 3,
    "slancio": 3,
-   "chi": "tutti",
-   "testo": "",
-   "fx": [
-    {
-     "quando": "durante",
-     "op": "imposta",
-     "n": 5,
-     "se": {
-      "avv_tipo": "eroe"
-     }
-    }
-   ],
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: se il combattente avversario è un eroe, il valore di questa carta è 5.",
+   "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_376_00.dat",
    "dorso": "dorsi/mazzo_382.dat",
-   "solo_valori": true,
    "effetti_compilati": true
   },
   "unmatchedt_385_00": {
-   "nome": "Carta 385-1",
-   "tipo": "difesa",
+   "nome": "Schermaglia",
+   "tipo": "versatile",
    "val": 4,
    "slancio": 1,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: se hai vinto il combattimento, muovi un combattente nel combattimento fino a 2 spazi.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_385_00.dat",
-   "dorso": "dorsi/mazzo_382.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_382.dat"
   },
   "unmatchedt_375_00": {
-   "nome": "Carta 375-1",
+   "nome": "La via del guerriero",
    "tipo": "attacco",
    "val": 2,
    "slancio": 1,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: muovi il combattente avversario fino a 3 spazi. Poi, se è un eroe, piazza Tomoe Gozen in uno spazio adiacente a lui.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_375_00.dat",
-   "dorso": "dorsi/mazzo_382.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_382.dat"
   },
   "unmatchedt_383_00": {
-   "nome": "Carta 383-1",
+   "nome": "Colpo perforante",
    "tipo": "attacco",
    "val": 2,
    "slancio": 1,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: pesca 2 carte.",
    "fx": [
     {
      "quando": "dopo",
@@ -1134,47 +1054,43 @@
    "da_completare": false,
    "immagine": "carte/unmatchedt_383_00.dat",
    "dorso": "dorsi/mazzo_382.dat",
-   "solo_valori": true,
    "effetti_compilati": true
   },
   "unmatchedt_379_00": {
-   "nome": "Carta 379-1",
+   "nome": "Forza spaventosa",
    "tipo": "attacco",
    "val": 3,
    "slancio": 1,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "IMMEDIATAMENTE: Tomoe Gozen può scambiare il suo spazio con un combattente adiacente. DOPO IL COMBATTIMENTO: infliggi 1 danno a un combattente adiacente.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_379_00.dat",
-   "dorso": "dorsi/mazzo_382.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_382.dat"
   },
   "unmatchedt_380_00": {
-   "nome": "Carta 380-1",
+   "nome": "Cinque contro mille",
    "tipo": "attacco",
    "val": 4,
    "slancio": 1,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: se Tomoe Gozen è adiacente al combattente avversario, puoi scartare una carta per rimettere questa carta nella tua mano.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_380_00.dat",
-   "dorso": "dorsi/mazzo_382.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_382.dat"
   },
   "unmatchedt_386_00": {
-   "nome": "Carta 386-1",
+   "nome": "Siate testimoni della mia ultima battaglia",
    "tipo": "attacco",
    "val": 7,
    "slancio": 4,
-   "chi": "tutti",
-   "testo": "",
+   "chi": "eroe",
+   "testo": "Questo attacco può bersagliare solo un combattente adiacente a Tomoe Gozen. Giocala scoperta. DOPO IL COMBATTIMENTO: termina il turno.",
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_386_00.dat",
-   "dorso": "dorsi/mazzo_382.dat",
-   "solo_valori": true
+   "dorso": "dorsi/mazzo_382.dat"
   },
   "unmatchedt_390_00": {
    "nome": "Carta 390-1",
@@ -19167,6 +19083,468 @@
    "fx": [],
    "da_completare": false,
    "immagine": "carte/unmatchedt_th_yennefer_triss_10.dat"
+  },
+  "unmatchedt_hs_hamlet_426": {
+   "nome": "Il sangue chiama sangue",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: se Hamlet ha subito danni in questo turno, infliggi 1 danno al combattente avversario.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_hamlet_426.dat"
+  },
+  "unmatchedt_hs_hamlet_427": {
+   "nome": "Crudele per essere buono",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 4,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: puoi POTENZIARE questa carta.",
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "potenzia_attacco"
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_hamlet_427.dat"
+  },
+  "unmatchedt_hs_hamlet_428": {
+   "nome": "Intuizione folle",
+   "tipo": "difesa",
+   "val": 0,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DURANTE IL COMBATTIMENTO: il valore di questa carta è pari al numero di carte nella tua mano. DOPO IL COMBATTIMENTO: se hai vinto il combattimento, il tuo avversario scarta 1 carta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_hamlet_428.dat"
+  },
+  "unmatchedt_hs_hamlet_429": {
+   "nome": "Metodo nella follia",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Metti un numero qualsiasi di carte della tua mano in fondo al mazzo. Poi pesca fino a quel numero di carte. Guadagni 1 azione.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "azione",
+     "n": 1
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_hamlet_429.dat"
+  },
+  "unmatchedt_hs_hamlet_430": {
+   "nome": "Né bene né male",
+   "tipo": "difesa",
+   "val": 2,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: se il tuo avversario ha giocato una carta versatile, infliggi 2 danni al combattente avversario.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_hamlet_430.dat"
+  },
+  "unmatchedt_hs_hamlet_431": {
+   "nome": "Oltraggiosa fortuna",
+   "tipo": "versatile",
+   "val": 1,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "DURANTE IL COMBATTIMENTO: scarta la prima carta del tuo mazzo e aggiungi il suo valore di POTENZIAMENTO al valore di questa carta. DOPO IL COMBATTIMENTO: se hai perso il combattimento, rimetti nella tua mano la carta scartata.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_hamlet_431.dat"
+  },
+  "unmatchedt_hs_hamlet_432": {
+   "nome": "Il fantasma",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 1,
+   "chi": "eroe",
+   "testo": "Scegli uno: Hamlet recupera 2 salute; piazza Hamlet in qualsiasi spazio della sua zona e guadagni 1 azione.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_hamlet_432.dat"
+  },
+  "unmatchedt_hs_hamlet_433": {
+   "nome": "La commedia è la cosa",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: il tuo avversario scarta 1 carta a caso. Se hai vinto il combattimento, Hamlet recupera salute pari al suo valore di POTENZIAMENTO.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_hamlet_433.dat"
+  },
+  "unmatchedt_hs_hamlet_434": {
+   "nome": "La prontezza è tutto",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: piazza uno dei combattenti del combattimento in qualsiasi spazio. Non può lasciare quello spazio in questo turno.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_hamlet_434.dat"
+  },
+  "unmatchedt_hs_hamlet_435": {
+   "nome": "Il resto è silenzio",
+   "tipo": "difesa",
+   "val": 2,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "DOPO IL COMBATTIMENTO: termina il turno.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_hamlet_435.dat"
+  },
+  "unmatchedt_hs_hamlet_436": {
+   "nome": "Dormire, forse sognare",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "DOPO IL COMBATTIMENTO: se hai vinto il combattimento, muovi il combattente avversario di un numero di spazi fino al danno da combattimento inflitto. Se hai perso, Hamlet recupera 1 salute.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_hamlet_436.dat"
+  },
+  "unmatchedt_hs_hamlet_437": {
+   "nome": "Destino incerto",
+   "tipo": "attacco",
+   "val": 2,
+   "slancio": 3,
+   "chi": "tutti",
+   "testo": "DURANTE IL COMBATTIMENTO: se il tuo avversario ha giocato una carta versatile, ignora il suo valore.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_hamlet_437.dat"
+  },
+  "unmatchedt_hs_william_shakespeare_413": {
+   "nome": "Ancora",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "gregario",
+   "testo": "Sillabe: 2. DOPO IL COMBATTIMENTO: puoi rimettere nella tua mano la prima carta del tuo verso (prima di aggiungere questa). Completamento: pesca 1 carta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_413.dat"
+  },
+  "unmatchedt_hs_william_shakespeare_414": {
+   "nome": "Ahimè",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Sillabe: 2. DOPO IL COMBATTIMENTO: se hai perso il combattimento, Shakespeare recupera 1 salute. Completamento: pesca 2 carte; Shakespeare recupera 2 salute.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_414.dat"
+  },
+  "unmatchedt_hs_william_shakespeare_415": {
+   "nome": "Tutti puniti",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Sillabe: 4. DOPO IL COMBATTIMENTO: infliggi 1 danno a ogni altro combattente nella zona di Shakespeare. Completamento: pesca 1 carta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_415.dat"
+  },
+  "unmatchedt_hs_william_shakespeare_416": {
+   "nome": "Inganna",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Sillabe: 2. IMMEDIATAMENTE: annulla tutti gli effetti sulla carta del tuo avversario. Completamento: rimetti questa carta nella tua mano.",
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla"
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_416.dat"
+  },
+  "unmatchedt_hs_william_shakespeare_417": {
+   "nome": "Anche tu, Bruto?",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 3,
+   "chi": "tutti",
+   "testo": "Sillabe: 4. DURANTE IL COMBATTIMENTO: aumenta di +1 il valore di questa carta per ogni tuo combattente adiacente al combattente avversario. Completamento: piazza ognuno dei tuoi combattenti in qualsiasi spazio.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_417.dat"
+  },
+  "unmatchedt_hs_william_shakespeare_418": {
+   "nome": "Orrore",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Sillabe: 2. DURANTE IL COMBATTIMENTO: aumenta di +1 il valore di questa carta per ogni carta ORRORE nel tuo verso. Completamento: infliggi 1 danno al combattente avversario per ogni altra carta del tuo verso.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_418.dat"
+  },
+  "unmatchedt_hs_william_shakespeare_419": {
+   "nome": "Orrore",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Sillabe: 2. DURANTE IL COMBATTIMENTO: aumenta di +1 il valore di questa carta per ogni carta ORRORE nel tuo verso. Completamento: infliggi 1 danno al combattente avversario per ogni altra carta del tuo verso.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_419.dat"
+  },
+  "unmatchedt_hs_william_shakespeare_420": {
+   "nome": "Orrore",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Sillabe: 2. DURANTE IL COMBATTIMENTO: aumenta di +1 il valore di questa carta per ogni carta ORRORE nel tuo verso. Completamento: infliggi 1 danno al combattente avversario per ogni altra carta del tuo verso.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_420.dat"
+  },
+  "unmatchedt_hs_william_shakespeare_421": {
+   "nome": "Orrore",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Sillabe: 2. DURANTE IL COMBATTIMENTO: aumenta di +1 il valore di questa carta per ogni carta ORRORE nel tuo verso. Completamento: infliggi 1 danno al combattente avversario per ogni altra carta del tuo verso.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_421.dat"
+  },
+  "unmatchedt_hs_william_shakespeare_422": {
+   "nome": "Orrore",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Sillabe: 2. DURANTE IL COMBATTIMENTO: aumenta di +1 il valore di questa carta per ogni carta ORRORE nel tuo verso. Completamento: infliggi 1 danno al combattente avversario per ogni altra carta del tuo verso.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_422.dat"
+  },
+  "unmatchedt_hs_william_shakespeare_423": {
+   "nome": "Il mio regno per un cavallo",
+   "tipo": "attacco",
+   "val": 5,
+   "slancio": 3,
+   "chi": "eroe",
+   "testo": "Sillabe: 6. Completamento: guadagni 2 azioni.",
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "azione",
+     "n": 2
+    }
+   ],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_423.dat"
+  },
+  "unmatchedt_hs_william_shakespeare_424": {
+   "nome": "Ancora una volta all'assalto",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Sillabe: 6. DOPO IL COMBATTIMENTO: riporta un Attore sconfitto in qualsiasi spazio della zona di Shakespeare. Completamento: riporta tutti gli Attori sconfitti in spazi della zona di Shakespeare.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_424.dat"
+  },
+  "unmatchedt_hs_william_shakespeare_425": {
+   "nome": "Ai vostri posti!",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Sillabe: 4. DOPO IL COMBATTIMENTO: muovi ogni Attore fino a 3 spazi. Completamento: piazza Shakespeare in una zona senza Attori.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_425.dat"
+  },
+  "unmatchedt_hs_william_shakespeare_426": {
+   "nome": "Rivedi",
+   "tipo": "versatile",
+   "val": 1,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Sillabe: 2. DOPO IL COMBATTIMENTO: pesca 1 carta. Se hai vinto il combattimento, pesca invece 2 carte. Completamento: muovi ogni combattente fino a 2 spazi (compresi i combattenti avversari).",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_426.dat"
+  },
+  "unmatchedt_hs_william_shakespeare_427": {
+   "nome": "Un dolce dolore",
+   "tipo": "versatile",
+   "val": 4,
+   "slancio": 2,
+   "chi": "gregario",
+   "testo": "Sillabe: 4. DOPO IL COMBATTIMENTO: muovi il tuo combattente fino a 2 spazi. Completamento: pesca 1 carta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_427.dat"
+  },
+  "unmatchedt_hs_william_shakespeare_428": {
+   "nome": "Le idi di marzo",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 2,
+   "chi": "eroe",
+   "testo": "Sillabe: 4. Completamento: infliggi 2 danni a un qualsiasi combattente avversario.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_428.dat"
+  },
+  "unmatchedt_hs_the_wayward_sisters_413": {
+   "nome": "Famiglio onniveggente",
+   "tipo": "attacco",
+   "val": 4,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Ingrediente: rosso (becco/artiglio). IMMEDIATAMENTE: rimetti nel tuo calderone una carta dei tuoi scarti. DOPO IL COMBATTIMENTO: se hai vinto il combattimento, guarda la prima carta del tuo mazzo e mettila nella tua mano o nel tuo calderone.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_413.dat"
+  },
+  "unmatchedt_hs_the_wayward_sisters_414": {
+   "nome": "Famiglio curioso",
+   "tipo": "versatile",
+   "val": 2,
+   "slancio": 3,
+   "chi": "tutti",
+   "testo": "Ingrediente: viola (pipistrello). DOPO IL COMBATTIMENTO: rimetti nella tua mano una carta del tuo calderone.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_414.dat"
+  },
+  "unmatchedt_hs_the_wayward_sisters_415": {
+   "nome": "Doppio, doppio",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Ingrediente: rosso (becco/artiglio). DURANTE IL COMBATTIMENTO: aumenta di +1 il valore di questa carta per ogni diverso simbolo ingrediente nel tuo calderone.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_415.dat"
+  },
+  "unmatchedt_hs_the_wayward_sisters_416": {
+   "nome": "Fuoco ardi e calderone bolli",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Ingrediente: viola (pipistrello). IMMEDIATAMENTE: rimetti nel tuo calderone una carta dei tuoi scarti.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_416.dat"
+  },
+  "unmatchedt_hs_the_wayward_sisters_417": {
+   "nome": "Trambusto e confusione",
+   "tipo": "attacco",
+   "val": 3,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Ingrediente: verde (serpente). DURANTE IL COMBATTIMENTO: rivela la prima carta del tuo mazzo. Il tuo avversario sceglie uno: la metti nella tua mano; la metti nel tuo calderone e aggiungi il suo valore di POTENZIAMENTO al valore di questa carta.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_417.dat"
+  },
+  "unmatchedt_hs_the_wayward_sisters_418": {
+   "nome": "Il prurito dei miei pollici",
+   "tipo": "difesa",
+   "val": 2,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Ingrediente: verde (serpente). DOPO IL COMBATTIMENTO: infliggi al combattente avversario un numero di danni pari ai danni da combattimento subiti dal tuo combattente.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_418.dat"
+  },
+  "unmatchedt_hs_the_wayward_sisters_419": {
+   "nome": "Profezia",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Ingrediente: rosso (becco/artiglio). Guarda le prime 4 carte del tuo mazzo. Mettine 2 nella tua mano e le altre 2 in cima al mazzo in qualsiasi ordine.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_419.dat"
+  },
+  "unmatchedt_hs_the_wayward_sisters_420": {
+   "nome": "Qualcosa di malvagio ci attende",
+   "tipo": "stratagemma",
+   "val": 0,
+   "slancio": 3,
+   "chi": "tutti",
+   "testo": "Ingrediente: viola (pipistrello). Lancia un incantesimo qualsiasi. Poi lanciane un altro, diverso. (Non scartare carte dal calderone per lanciarli.)",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_420.dat"
+  },
+  "unmatchedt_hs_the_wayward_sisters_421": {
+   "nome": "Allineamento degli astri",
+   "tipo": "versatile",
+   "val": 0,
+   "slancio": 1,
+   "chi": "tutti",
+   "testo": "Ingrediente: rosso (becco/artiglio). DURANTE IL COMBATTIMENTO: il valore di questa carta è pari al numero di zone diverse in cui si trovano tutti i tuoi combattenti.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_421.dat"
+  },
+  "unmatchedt_hs_the_wayward_sisters_422": {
+   "nome": "Fatica e travaglio",
+   "tipo": "difesa",
+   "val": 2,
+   "slancio": 3,
+   "chi": "tutti",
+   "testo": "Ingrediente: verde (serpente). DURANTE IL COMBATTIMENTO: aumenta di +1 il valore di questa carta per ogni diverso simbolo ingrediente nel tuo calderone.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_422.dat"
+  },
+  "unmatchedt_hs_the_wayward_sisters_423": {
+   "nome": "Rimedio innaturale",
+   "tipo": "difesa",
+   "val": 1,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Ingrediente: verde (serpente). IMMEDIATAMENTE: scarta fino a 3 carte dal tuo calderone. Per ognuna, scegli un combattente che recupera 1 salute. (Puoi scegliere più volte lo stesso combattente.)",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_423.dat"
+  },
+  "unmatchedt_hs_the_wayward_sisters_424": {
+   "nome": "Difesa magica",
+   "tipo": "versatile",
+   "val": 3,
+   "slancio": 2,
+   "chi": "tutti",
+   "testo": "Ingrediente: viola (pipistrello). DOPO IL COMBATTIMENTO: piazza il combattente avversario in qualsiasi spazio della zona del tuo combattente.",
+   "fx": [],
+   "da_completare": false,
+   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_424.dat"
   }
  },
  "combattenti": {
@@ -19263,14 +19641,10 @@
     {
      "c": "unmatchedt_847_00",
      "n": 2
-    },
-    {
-     "c": "unmatchedt_838_00",
-     "n": 1
     }
    ],
    "da_completare": false,
-   "solo_valori": true,
+   "solo_valori": false,
    "pv_verificato": true,
    "scheda_eroe_th": true
   },
@@ -19824,14 +20198,10 @@
     {
      "c": "unmatchedt_825_00",
      "n": 1
-    },
-    {
-     "c": "unmatchedt_235_00",
-     "n": 1
     }
    ],
    "da_completare": false,
-   "solo_valori": true,
+   "solo_valori": false,
    "scheda_eroe_th": true
   },
   "unmatchedt_eredin": {
@@ -20129,61 +20499,57 @@
    ],
    "mazzo": [
     {
-     "c": "unmatchedt_419_00",
+     "c": "unmatchedt_hs_the_wayward_sisters_413",
      "n": 2
     },
     {
-     "c": "unmatchedt_420_00",
+     "c": "unmatchedt_hs_the_wayward_sisters_414",
      "n": 2
     },
     {
-     "c": "unmatchedt_418_00",
+     "c": "unmatchedt_hs_the_wayward_sisters_415",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_hs_the_wayward_sisters_416",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_hs_the_wayward_sisters_417",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_hs_the_wayward_sisters_418",
      "n": 2
     },
     {
-     "c": "unmatchedt_422_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_423_00",
+     "c": "unmatchedt_hs_the_wayward_sisters_419",
      "n": 2
     },
     {
-     "c": "unmatchedt_424_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_421_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_414_00",
+     "c": "unmatchedt_hs_the_wayward_sisters_420",
      "n": 2
     },
     {
-     "c": "unmatchedt_416_00",
+     "c": "unmatchedt_hs_the_wayward_sisters_421",
      "n": 3
     },
     {
-     "c": "unmatchedt_417_00",
+     "c": "unmatchedt_hs_the_wayward_sisters_422",
      "n": 3
     },
     {
-     "c": "unmatchedt_415_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_413_00",
+     "c": "unmatchedt_hs_the_wayward_sisters_423",
      "n": 2
     },
     {
-     "c": "unmatchedt_331_00",
-     "n": 1
+     "c": "unmatchedt_hs_the_wayward_sisters_424",
+     "n": 3
     }
    ],
    "da_completare": true,
    "ritratto": "pedine/cauldron.dat",
-   "solo_valori": true,
+   "solo_valori": false,
    "scheda_eroe_th": true
   },
   "unmatchedt_hamlet": {
@@ -20270,62 +20636,58 @@
    ],
    "mazzo": [
     {
-     "c": "unmatchedt_432_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_429_00",
+     "c": "unmatchedt_hs_hamlet_426",
      "n": 3
     },
     {
-     "c": "unmatchedt_428_00",
+     "c": "unmatchedt_hs_hamlet_427",
      "n": 2
     },
     {
-     "c": "unmatchedt_430_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_435_00",
+     "c": "unmatchedt_hs_hamlet_428",
      "n": 2
     },
     {
-     "c": "unmatchedt_426_00",
+     "c": "unmatchedt_hs_hamlet_429",
      "n": 3
     },
     {
-     "c": "unmatchedt_431_00",
+     "c": "unmatchedt_hs_hamlet_430",
+     "n": 3
+    },
+    {
+     "c": "unmatchedt_hs_hamlet_431",
      "n": 2
     },
     {
-     "c": "unmatchedt_433_00",
-     "n": 3
-    },
-    {
-     "c": "unmatchedt_434_00",
+     "c": "unmatchedt_hs_hamlet_432",
      "n": 2
     },
     {
-     "c": "unmatchedt_436_00",
+     "c": "unmatchedt_hs_hamlet_433",
      "n": 3
     },
     {
-     "c": "unmatchedt_427_00",
+     "c": "unmatchedt_hs_hamlet_434",
      "n": 2
     },
     {
-     "c": "unmatchedt_437_00",
+     "c": "unmatchedt_hs_hamlet_435",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_hs_hamlet_436",
      "n": 3
     },
     {
-     "c": "unmatchedt_189_00",
-     "n": 1
+     "c": "unmatchedt_hs_hamlet_437",
+     "n": 3
     }
    ],
    "da_completare": false,
    "ritratto": "pedine/custom_tile.dat",
    "ritratto_gregario": "pedine/rosencrantz_guildenstern.dat",
-   "solo_valori": true,
+   "solo_valori": false,
    "pv_verificato": true,
    "scheda_eroe_th": true
   },
@@ -20363,77 +20725,73 @@
    ],
    "mazzo": [
     {
-     "c": "unmatchedt_426_00",
-     "n": 2
-    },
-    {
-     "c": "unmatchedt_416_00",
+     "c": "unmatchedt_hs_william_shakespeare_413",
      "n": 3
     },
     {
-     "c": "unmatchedt_417_00",
+     "c": "unmatchedt_hs_william_shakespeare_414",
      "n": 2
     },
     {
-     "c": "unmatchedt_413_00",
+     "c": "unmatchedt_hs_william_shakespeare_415",
+     "n": 2
+    },
+    {
+     "c": "unmatchedt_hs_william_shakespeare_416",
      "n": 3
     },
     {
-     "c": "unmatchedt_427_00",
+     "c": "unmatchedt_hs_william_shakespeare_417",
      "n": 2
     },
     {
-     "c": "unmatchedt_424_00",
-     "n": 2
+     "c": "unmatchedt_hs_william_shakespeare_418",
+     "n": 1
     },
     {
-     "c": "unmatchedt_414_00",
-     "n": 2
+     "c": "unmatchedt_hs_william_shakespeare_419",
+     "n": 1
     },
     {
-     "c": "unmatchedt_428_00",
-     "n": 2
+     "c": "unmatchedt_hs_william_shakespeare_420",
+     "n": 1
     },
     {
-     "c": "unmatchedt_425_00",
-     "n": 2
+     "c": "unmatchedt_hs_william_shakespeare_421",
+     "n": 1
     },
     {
-     "c": "unmatchedt_415_00",
-     "n": 2
+     "c": "unmatchedt_hs_william_shakespeare_422",
+     "n": 1
     },
     {
-     "c": "unmatchedt_423_00",
+     "c": "unmatchedt_hs_william_shakespeare_423",
      "n": 3
     },
     {
-     "c": "unmatchedt_420_00",
-     "n": 1
+     "c": "unmatchedt_hs_william_shakespeare_424",
+     "n": 2
     },
     {
-     "c": "unmatchedt_418_00",
-     "n": 1
+     "c": "unmatchedt_hs_william_shakespeare_425",
+     "n": 2
     },
     {
-     "c": "unmatchedt_419_00",
-     "n": 1
+     "c": "unmatchedt_hs_william_shakespeare_426",
+     "n": 2
     },
     {
-     "c": "unmatchedt_422_00",
-     "n": 1
+     "c": "unmatchedt_hs_william_shakespeare_427",
+     "n": 2
     },
     {
-     "c": "unmatchedt_421_00",
-     "n": 1
-    },
-    {
-     "c": "unmatchedt_193_00",
-     "n": 1
+     "c": "unmatchedt_hs_william_shakespeare_428",
+     "n": 2
     }
    ],
-   "da_completare": true,
+   "da_completare": false,
    "ritratto": "pedine/actor.dat",
-   "solo_valori": true,
+   "solo_valori": false,
    "scheda_eroe_th": true
   },
   "unmatchedt_oda_nobunaga": {
@@ -20610,14 +20968,10 @@
     {
      "c": "unmatchedt_386_00",
      "n": 2
-    },
-    {
-     "c": "unmatchedt_390_00",
-     "n": 1
     }
    ],
    "da_completare": false,
-   "solo_valori": true,
+   "solo_valori": false,
    "pv_verificato": true,
    "scheda_eroe_th": true
   },

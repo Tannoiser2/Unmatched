@@ -174,3 +174,7 @@ Confronto con il modulo «Ru e EN»:
 - Importati Titania, Donatello, Michelangelo, Raffaello, Ancient Leshen, Robert Muldoon, Shredder, Krang, Yennefer e Triss (strumenti/th9_dati.py + strumenti/importa_th9.py): mazzi da 30 carte con immagini, valori e testi italiani letti a mano.
 - Effetti automatici solo su una parte delle carte; le abilità sono scritte ma non ancora automatiche. Krang: il simbolo "?" è il Dado della Distruzione Suprema (non implementato; lo slancio delle carte col dado è stato messo a 2/3 dove visibile, il resto è testo). Da Krang mancano le macchine, da Muldoon le trappole, da Shredder i soldati del Piede.
 - Miniature 3D per 8 dei 9 (Muldoon senza modello): argilla senza texture.
+
+## 31 dicembre - testi delle carte TH e mazzi corretti
+- Leonardo, Tomoe Gozen, Philippa: tipo, valore, slancio, tipo di combattente e testo riletti dalle carte (`strumenti/th_testi.py`); tolta la 31a carta "eroe" inutile.
+- Hamlet, William Shakespeare, The Wayward Sisters: i mazzi erano sbagliati (numeri di mazzo del modulo che si ripetono tra personaggi, quindi molte carte erano di altri eroi). Ricomposti con le carte vere del modulo (`strumenti/th_hs.py`): 30 carte ciascuno, testi in italiano. Effetti ancora solo scritti: verso di Shakespeare, calderone e incantesimi delle Sisters (queste restano nascoste: tre eroine e incantesimi mancanti).
