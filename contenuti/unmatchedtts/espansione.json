@@ -22146,7 +22146,7 @@
     }
    ],
    "da_completare": false,
-   "ritratto": "pedine/honor_guard.dat",
+   "ritratto": "ritratti/unmatchedt_oda_nobunaga.dat",
    "ritratto_gregario": "pedine/honor_guard.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
@@ -22724,7 +22724,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "ritratto": "ritratti/unmatchedt_she_hulk.dat"
   },
   "unmatchedt_spider_man": {
    "nome": "Spider-Man",
@@ -22911,7 +22912,7 @@
     }
    ],
    "da_completare": false,
-   "ritratto": "pedine/wong.dat",
+   "ritratto": "ritratti/unmatchedt_dr_strange.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
    "carte_riferimento": true
@@ -22998,7 +22999,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "ritratto": "ritratti/unmatchedt_winter_soldier.dat"
   },
   "unmatchedt_black_panther": {
    "nome": "Black Panther",
@@ -23094,7 +23096,7 @@
     }
    ],
    "da_completare": false,
-   "ritratto": "pedine/shuri.dat",
+   "ritratto": "ritratti/unmatchedt_black_panther.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
    "carte_riferimento": true
@@ -23198,7 +23200,7 @@
     }
    ],
    "da_completare": false,
-   "ritratto": "pedine/maria_hill.dat",
+   "ritratto": "ritratti/unmatchedt_black_widow.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
    "carte_riferimento": true
@@ -23408,7 +23410,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "ritratto": "ritratti/unmatchedt_cloak_dagger.dat"
   },
   "unmatchedt_ms_marvel": {
    "nome": "Ms. Marvel",
@@ -23499,7 +23502,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "ritratto": "ritratti/unmatchedt_ms_marvel.dat"
   },
   "unmatchedt_the_genie": {
    "nome": "Il Genio",
@@ -23710,7 +23714,8 @@
    "nota": "Mazzo incompleto nella copia web: mancano le carte proprie del combattente.",
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "ritratto": "ritratti/unmatchedt_harry_houdini.dat"
   },
   "unmatchedt_t_rex": {
    "nome": "T. Rex",
@@ -23795,7 +23800,8 @@
    "pv_verificato": true,
    "scheda_verificata": true,
    "carte_riferimento": true,
-   "incompleto": true
+   "incompleto": true,
+   "ritratto": "ritratti/unmatchedt_t_rex.dat"
   },
   "unmatchedt_dr_sattler": {
    "nome": "Dr. Ellie Sattler",
@@ -24161,7 +24167,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "ritratto": "ritratti/unmatchedt_daredevil.dat"
   },
   "unmatchedt_ghost_rider": {
    "nome": "Ghost Rider",
@@ -24247,7 +24254,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "ritratto": "ritratti/unmatchedt_ghost_rider.dat"
   },
   "unmatchedt_luke_cage": {
    "nome": "Luke Cage",
@@ -25152,7 +25160,7 @@
     }
    ],
    "da_completare": false,
-   "ritratto": "pedine/shadow.dat",
+   "ritratto": "ritratti/unmatchedt_spike.dat",
    "ritratto_gregario": "pedine/drusilla.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
@@ -25250,7 +25258,7 @@
     }
    ],
    "da_completare": false,
-   "ritratto": "pedine/faith.dat",
+   "ritratto": "ritratti/unmatchedt_angel.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
    "carte_riferimento": true
@@ -25344,7 +25352,7 @@
     }
    ],
    "da_completare": false,
-   "ritratto": "pedine/giles_xander.dat",
+   "ritratto": "ritratti/unmatchedt_buffy.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
    "carte_riferimento": true
@@ -25871,7 +25879,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "ritratto": "ritratti/unmatchedt_raptors.dat"
   },
   "unmatchedt_bigfoot": {
    "nome": "Bigfoot",
@@ -27345,7 +27354,8 @@
    "pv_verificato": true,
    "scheda_verificata": true,
    "carte_riferimento": true,
-   "postura_iniziale": "moon_knight"
+   "postura_iniziale": "moon_knight",
+   "ritratto": "ritratti/unmatchedt_moon_knight.dat"
   },
   "unmatchedt_titania": {
    "nome": "Titania",
