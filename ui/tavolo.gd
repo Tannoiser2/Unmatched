@@ -809,6 +809,13 @@ class Plancia:
 				nomi_v.append(str(tav.m.def_carta(s, cv).get("nome", "")))
 			draw_string(Gioco.font_testo, Vector2(x, y + (62 if not orizz else 40)), "Verso %d/10 sillabe" % tav.m.verso_sillabe(s, g), HORIZONTAL_ALIGNMENT_LEFT, larg, 19, Gioco.ORO)
 			y += 22
+		if tav.m._ha_calderone(s, g):
+			var nm = {"g": "serpente", "r": "artiglio", "v": "pipistrello"}
+			var sm = []
+			for ch in tav.m._calderone_simboli(s, g):
+				sm.append(nm[ch])
+			draw_string(Gioco.font_testo, Vector2(x, y + (62 if not orizz else 40)), "Calderone %d%s" % [gg.get("calderone", []).size(), (" (" + ", ".join(sm) + ")") if not sm.is_empty() else ""], HORIZONTAL_ALIGNMENT_LEFT, larg, 19, Gioco.ORO)
+			y += 22
 		y += 26 if orizz else 48
 		if orizz:
 			var e = tav.m._eroe(s, g)

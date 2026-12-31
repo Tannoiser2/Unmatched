@@ -447,5 +447,23 @@ func _init() -> void:
 		m._in_scarti(s, 0, id_s.call(424), {"g": 0, "p": 0, "avv": -1, "carta": ""})
 		controlla("12 sillabe: scartato senza completamento", m.verso_sillabe(s, 0) == 0 and s["compl"].size() == 1)
 
+	# Calderone delle Sisters: le carte giocate vanno nel calderone, gli incantesimi richiedono gli ingredienti
+	s = partita(T + "the_wayward_sisters", T + "loki", 23)
+	var gw = s["giocatori"][0]
+	var cw = {}
+	for c in gw["mano"] + gw["mazzo"]:
+		cw[str(s["carte"][c])] = c
+	var id_w = func(n: int) -> String: return str(cw.get("unmatchedt_hs_the_wayward_sisters_%d" % n, ""))
+	controlla("Sisters: tre sorelle in campo", s["pedine"].filter(func(p): return int(p["g"]) == 0).size() == 3)
+	if id_w.call(414) != "":
+		m._in_scarti(s, 0, id_w.call(414), {"g": 0, "p": 0})
+		controlla("la carta va nel calderone, non negli scarti", gw["calderone"].size() == 1 and gw["scarti"].is_empty())
+		controlla("un ingrediente: nessun incantesimo", not m._cond(s, {"calderone": "gv"}, {"g": 0}))
+		m._in_scarti(s, 0, id_w.call(417), {"g": 0, "p": 0})
+		controlla("pipistrello e serpente: incantesimo possibile", m._cond(s, {"calderone": "gv"}, {"g": 0}) and not m._cond(s, {"calderone": "gr"}, {"g": 0}))
+		controlla("valore per simboli diversi", m._quanto(s, {"n": 1, "per": "calderone_simboli"}, {"g": 0}) == 2)
+		m._op(s, {"op": "calderone_scarta"}, {"g": 0})
+		controlla("calderone svuotato negli scarti", gw["calderone"].is_empty() and gw["scarti"].size() == 2)
+
 	print("== prove delle abilità: %d fatte, %d fallite ==" % [fatte, fallite])
 	quit(1 if fallite > 0 else 0)

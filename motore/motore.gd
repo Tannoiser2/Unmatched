@@ -970,8 +970,31 @@ func verso_sillabe(s: Dictionary, g: int) -> int:
 	return tot
 
 
+func _ha_calderone(s: Dictionary, g: int) -> bool:
+	for ab in def_comb(s, g).get("abilita", []):
+		if bool(ab.get("calderone", false)):
+			return true
+	return false
+
+
+## I simboli diversi (r, v, g) delle carte nel calderone, come lista di lettere.
+func _calderone_simboli(s: Dictionary, g: int) -> Array:
+	var out = []
+	for c in s["giocatori"][g].get("calderone", []):
+		var i = str(def_carta(s, c).get("ingrediente", ""))
+		if i != "" and not (i in out):
+			out.append(i)
+	return out
+
+
 func _in_scarti(s: Dictionary, g: int, cid: String, ctx: Dictionary) -> void:
 	var gg = s["giocatori"][g]
+	if _ha_calderone(s, g):
+		if not gg.has("calderone"):
+			gg["calderone"] = []
+		gg["calderone"].append(cid)
+		_nota(s, "%s mette una carta nel calderone." % gg["nome"])
+		return
 	if not _ha_verso(s, g):
 		gg["scarti"].append(cid)
 		return
@@ -1124,6 +1147,12 @@ func _cond(s: Dictionary, c: Dictionary, ctx: Dictionary) -> bool:
 					for q in s["pedine"]:
 						if int(q["g"]) == int(p["g"]) and q["tipo"] != "eroe" and viva(q) and adiacenti(s, q["nodo"], a["nodo"]):
 							ok = true
+			"calderone":
+				var simb = _calderone_simboli(s, int(ctx["g"]))
+				ok = true
+				for ch in str(v):
+					if not (ch in simb):
+						ok = false
 			"cestino":
 				ok = _cestino_ha(s, int(ctx["g"]), str(v), str(ctx.get("carta", "")))
 			"mano_max":
@@ -1249,6 +1278,8 @@ func _quanto(s: Dictionary, op: Dictionary, ctx: Dictionary) -> int:
 			if not s["comb"].is_empty():
 				cvv = str(s["comb"]["cd"]) if ctx.get("lato", "") == "a" else str(s["comb"]["ca"])
 			n *= int(def_carta(s, cvv).get("val", 0)) if cvv != "" and cvv != "?" else 0
+		"calderone_simboli":
+			n *= _calderone_simboli(s, int(ctx["g"])).size()
 		"gruppo_verso":
 			var qv = 0
 			for c in s["giocatori"][int(ctx["g"])].get("verso", []):
@@ -1359,6 +1390,17 @@ func _op(s: Dictionary, op: Dictionary, ctx: Dictionary) -> void:
 			else:
 				cb["annulla_a"] = true
 			_nota(s, "Gli effetti della carta avversaria sono annullati.")
+		"calderone_scarta":
+			var gcz = s["giocatori"][g]
+			for c in gcz.get("calderone", []):
+				gcz["scarti"].append(c)
+			gcz["calderone"] = []
+			_nota(s, "%s svuota il calderone." % gcz["nome"])
+		"calderone_riprendi":
+			var gcr = s["giocatori"][g]
+			if not gcr.get("calderone", []).is_empty():
+				var cr = gcr["calderone"].pop_back()
+				gcr["mano"].append(cr)
 		"azione":
 			if g == int(s["turno"]["g"]):
 				s["turno"]["azioni"] = int(s["turno"]["azioni"]) + n
@@ -1772,7 +1814,7 @@ func _verifica_fine(s: Dictionary) -> void:
 		var gj = s["giocatori"][j]
 		var e = _eroe(s, j)
 		var dentro = viva(e)
-		if str(s["regole"]["vittoria"]) == "tutti":
+		if str(s["regole"]["vittoria"]) == "tutti" or bool(def_comb(s, j).get("tutti_eroi", false)):
 			dentro = false
 			for p in s["pedine"]:
 				if int(p["g"]) == j and viva(p):

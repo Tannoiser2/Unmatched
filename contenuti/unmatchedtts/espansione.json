@@ -19565,7 +19565,8 @@
    "testo": "Ingrediente: rosso (becco/artiglio). IMMEDIATAMENTE: rimetti nel tuo calderone una carta dei tuoi scarti. DOPO IL COMBATTIMENTO: se hai vinto il combattimento, guarda la prima carta del tuo mazzo e mettila nella tua mano o nel tuo calderone.",
    "fx": [],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_413.dat"
+   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_413.dat",
+   "ingrediente": "r"
   },
   "unmatchedt_hs_the_wayward_sisters_414": {
    "nome": "Famiglio curioso",
@@ -19574,9 +19575,15 @@
    "slancio": 3,
    "chi": "tutti",
    "testo": "Ingrediente: viola (pipistrello). DOPO IL COMBATTIMENTO: rimetti nella tua mano una carta del tuo calderone.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "calderone_riprendi"
+    }
+   ],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_414.dat"
+   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_414.dat",
+   "ingrediente": "v"
   },
   "unmatchedt_hs_the_wayward_sisters_415": {
    "nome": "Doppio, doppio",
@@ -19585,9 +19592,17 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Ingrediente: rosso (becco/artiglio). DURANTE IL COMBATTIMENTO: aumenta di +1 il valore di questa carta per ogni diverso simbolo ingrediente nel tuo calderone.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "valore",
+     "n": 1,
+     "per": "calderone_simboli"
+    }
+   ],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_415.dat"
+   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_415.dat",
+   "ingrediente": "r"
   },
   "unmatchedt_hs_the_wayward_sisters_416": {
    "nome": "Fuoco ardi e calderone bolli",
@@ -19598,7 +19613,8 @@
    "testo": "Ingrediente: viola (pipistrello). IMMEDIATAMENTE: rimetti nel tuo calderone una carta dei tuoi scarti.",
    "fx": [],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_416.dat"
+   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_416.dat",
+   "ingrediente": "v"
   },
   "unmatchedt_hs_the_wayward_sisters_417": {
    "nome": "Trambusto e confusione",
@@ -19609,7 +19625,8 @@
    "testo": "Ingrediente: verde (serpente). DURANTE IL COMBATTIMENTO: rivela la prima carta del tuo mazzo. Il tuo avversario sceglie uno: la metti nella tua mano; la metti nel tuo calderone e aggiungi il suo valore di POTENZIAMENTO al valore di questa carta.",
    "fx": [],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_417.dat"
+   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_417.dat",
+   "ingrediente": "g"
   },
   "unmatchedt_hs_the_wayward_sisters_418": {
    "nome": "Il prurito dei miei pollici",
@@ -19620,7 +19637,8 @@
    "testo": "Ingrediente: verde (serpente). DOPO IL COMBATTIMENTO: infliggi al combattente avversario un numero di danni pari ai danni da combattimento subiti dal tuo combattente.",
    "fx": [],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_418.dat"
+   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_418.dat",
+   "ingrediente": "g"
   },
   "unmatchedt_hs_the_wayward_sisters_419": {
    "nome": "Profezia",
@@ -19631,7 +19649,8 @@
    "testo": "Ingrediente: rosso (becco/artiglio). Guarda le prime 4 carte del tuo mazzo. Mettine 2 nella tua mano e le altre 2 in cima al mazzo in qualsiasi ordine.",
    "fx": [],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_419.dat"
+   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_419.dat",
+   "ingrediente": "r"
   },
   "unmatchedt_hs_the_wayward_sisters_420": {
    "nome": "Qualcosa di malvagio ci attende",
@@ -19640,9 +19659,113 @@
    "slancio": 3,
    "chi": "tutti",
    "testo": "Ingrediente: viola (pipistrello). Lancia un incantesimo qualsiasi. Poi lanciane un altro, diverso. (Non scartare carte dal calderone per lanciarli.)",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "scegli_fx",
+     "chiave": "stregoneria1",
+     "msg": "Lancia un incantesimo qualsiasi.",
+     "opzioni": [
+      {
+       "nome": "Pescare e curare (serpente + pipistrello)",
+       "fai": [
+        {
+         "op": "pesca",
+         "n": 1
+        },
+        {
+         "op": "cura",
+         "n": 1,
+         "a": "scelta_alleato"
+        }
+       ]
+      },
+      {
+       "nome": "Muovere (serpente + artiglio)",
+       "fai": [
+        {
+         "op": "muovi",
+         "n": 3,
+         "a": "scelta_qualsiasi"
+        }
+       ]
+      },
+      {
+       "nome": "Danno (artiglio + pipistrello)",
+       "fai": [
+        {
+         "op": "danno",
+         "n": 1,
+         "a": "scelta_nemico_zona"
+        }
+       ]
+      },
+      {
+       "nome": "Azione (tutti e tre)",
+       "fai": [
+        {
+         "op": "azione",
+         "n": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quando": "gioco",
+     "op": "scegli_fx",
+     "chiave": "stregoneria2",
+     "msg": "Lancia un incantesimo diverso.",
+     "opzioni": [
+      {
+       "nome": "Pescare e curare (serpente + pipistrello)",
+       "fai": [
+        {
+         "op": "pesca",
+         "n": 1
+        },
+        {
+         "op": "cura",
+         "n": 1,
+         "a": "scelta_alleato"
+        }
+       ]
+      },
+      {
+       "nome": "Muovere (serpente + artiglio)",
+       "fai": [
+        {
+         "op": "muovi",
+         "n": 3,
+         "a": "scelta_qualsiasi"
+        }
+       ]
+      },
+      {
+       "nome": "Danno (artiglio + pipistrello)",
+       "fai": [
+        {
+         "op": "danno",
+         "n": 1,
+         "a": "scelta_nemico_zona"
+        }
+       ]
+      },
+      {
+       "nome": "Azione (tutti e tre)",
+       "fai": [
+        {
+         "op": "azione",
+         "n": 1
+        }
+       ]
+      }
+     ]
+    }
+   ],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_420.dat"
+   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_420.dat",
+   "ingrediente": "v"
   },
   "unmatchedt_hs_the_wayward_sisters_421": {
    "nome": "Allineamento degli astri",
@@ -19653,7 +19776,8 @@
    "testo": "Ingrediente: rosso (becco/artiglio). DURANTE IL COMBATTIMENTO: il valore di questa carta è pari al numero di zone diverse in cui si trovano tutti i tuoi combattenti.",
    "fx": [],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_421.dat"
+   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_421.dat",
+   "ingrediente": "r"
   },
   "unmatchedt_hs_the_wayward_sisters_422": {
    "nome": "Fatica e travaglio",
@@ -19662,9 +19786,17 @@
    "slancio": 3,
    "chi": "tutti",
    "testo": "Ingrediente: verde (serpente). DURANTE IL COMBATTIMENTO: aumenta di +1 il valore di questa carta per ogni diverso simbolo ingrediente nel tuo calderone.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "valore",
+     "n": 1,
+     "per": "calderone_simboli"
+    }
+   ],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_422.dat"
+   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_422.dat",
+   "ingrediente": "g"
   },
   "unmatchedt_hs_the_wayward_sisters_423": {
    "nome": "Rimedio innaturale",
@@ -19675,7 +19807,8 @@
    "testo": "Ingrediente: verde (serpente). IMMEDIATAMENTE: scarta fino a 3 carte dal tuo calderone. Per ognuna, scegli un combattente che recupera 1 salute. (Puoi scegliere più volte lo stesso combattente.)",
    "fx": [],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_423.dat"
+   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_423.dat",
+   "ingrediente": "g"
   },
   "unmatchedt_hs_the_wayward_sisters_424": {
    "nome": "Difesa magica",
@@ -19686,7 +19819,8 @@
    "testo": "Ingrediente: viola (pipistrello). DOPO IL COMBATTIMENTO: piazza il combattente avversario in qualsiasi spazio della zona del tuo combattente.",
    "fx": [],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_424.dat"
+   "immagine": "carte/unmatchedt_hs_the_wayward_sisters_424.dat",
+   "ingrediente": "v"
   }
  },
  "combattenti": {
@@ -20620,23 +20754,119 @@
    "emblema": "scudo",
    "difficolta": 2,
    "mov": 2,
-   "stile": "Valori di tipo, forza e slancio letti dalle carte. Gli effetti scritti sulle carte non sono ancora attivi, e punti vita e movimento sono provvisori (da verificare sul cartoncino dell eroe).",
+   "stile": "Calderone e incantesimi attivi. Sono tre sorelle da 6 punti vita: il duello è perso quando cadono tutte e tre.",
    "ia": {
     "aggressivita": 1.0,
     "prudenza": 1.0,
     "distanza": 0
    },
    "eroe": {
-    "nome": "The Wayward Sisters",
-    "pv": 14
+    "nome": "Sorella Sting",
+    "pv": 6
    },
-   "gregari": [],
+   "gregari": [
+    {
+     "nome": "Sorella Venom",
+     "pv": 6,
+     "n": 1
+    },
+    {
+     "nome": "Sorella Howlet",
+     "pv": 6,
+     "n": 1
+    }
+   ],
    "abilita": [
     {
      "nome": "Brodo ribollente",
      "quando": "passiva",
      "fai": [],
-     "testo": "Le tue carte vanno nel calderone invece che negli scarti. Dopo che attacchi puoi lanciare un incantesimo di cui hai gli ingredienti; se lo fai, scarta tutte le carte del calderone. (Sono tre eroine da 6 punti vita ciascuna.)"
+     "testo": "Le tue carte vanno nel calderone invece che negli scarti. Dopo che attacchi puoi lanciare un incantesimo di cui hai gli ingredienti; se lo fai, scarta tutte le carte del calderone. (Sono tre eroine da 6 punti vita ciascuna.)",
+     "calderone": true,
+     "auto": "parziale"
+    },
+    {
+     "nome": "Incantesimi",
+     "quando": "dopo_attacco",
+     "fai": [
+      {
+       "op": "scegli_fx",
+       "chiave": "incantesimo",
+       "opzionale": true,
+       "msg": "Vuoi lanciare un incantesimo? (Scarti il calderone)",
+       "opzioni": [
+        {
+         "nome": "Pescare e curare (serpente + pipistrello)",
+         "fai": [
+          {
+           "op": "calderone_scarta"
+          },
+          {
+           "op": "pesca",
+           "n": 1
+          },
+          {
+           "op": "cura",
+           "n": 1,
+           "a": "scelta_alleato"
+          }
+         ],
+         "se": {
+          "calderone": "gv"
+         }
+        },
+        {
+         "nome": "Muovere (serpente + artiglio)",
+         "fai": [
+          {
+           "op": "calderone_scarta"
+          },
+          {
+           "op": "muovi",
+           "n": 3,
+           "a": "scelta_qualsiasi"
+          }
+         ],
+         "se": {
+          "calderone": "gr"
+         }
+        },
+        {
+         "nome": "Danno (artiglio + pipistrello)",
+         "fai": [
+          {
+           "op": "calderone_scarta"
+          },
+          {
+           "op": "danno",
+           "n": 1,
+           "a": "scelta_nemico_zona"
+          }
+         ],
+         "se": {
+          "calderone": "rv"
+         }
+        },
+        {
+         "nome": "Azione (tutti e tre)",
+         "fai": [
+          {
+           "op": "calderone_scarta"
+          },
+          {
+           "op": "azione",
+           "n": 1
+          }
+         ],
+         "se": {
+          "calderone": "grv"
+         }
+        }
+       ]
+      }
+     ],
+     "testo": "Dopo che attacchi puoi lanciare un incantesimo di cui hai gli ingredienti, poi scarti tutto il calderone. Serpente+pipistrello: pesca 1 carta e un tuo combattente recupera 1 salute. Serpente+artiglio: muovi un combattente fino a 3 spazi. Artiglio+pipistrello: 1 danno a un combattente nella zona di un tuo combattente. Tutti e tre: 1 azione.",
+     "auto": "completa"
     }
    ],
    "mazzo": [
@@ -20689,10 +20919,11 @@
      "n": 3
     }
    ],
-   "da_completare": true,
+   "da_completare": false,
    "ritratto": "pedine/cauldron.dat",
    "solo_valori": false,
-   "scheda_eroe_th": true
+   "scheda_eroe_th": true,
+   "tutti_eroi": true
   },
   "unmatchedt_hamlet": {
    "nome": "Hamlet",
