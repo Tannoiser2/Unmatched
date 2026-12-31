@@ -802,6 +802,13 @@ class Plancia:
 		# carte in mano e nel mazzo
 		draw_string(Gioco.font_testo, Vector2(x, y + 18), "Mano %d" % gg["mano"].size(), HORIZONTAL_ALIGNMENT_LEFT, larg, 19, Gioco.PERGAMENA)
 		draw_string(Gioco.font_testo, Vector2(x, y + 40) if not orizz else Vector2(x + 84, y + 18), "Mazzo %d" % gg["mazzo"].size(), HORIZONTAL_ALIGNMENT_LEFT, larg, 19, Gioco.PERGAMENA_SCURA)
+		if tav.m._ha_verso(s, g):
+			var vv = gg.get("verso", [])
+			var nomi_v = []
+			for cv in vv:
+				nomi_v.append(str(tav.m.def_carta(s, cv).get("nome", "")))
+			draw_string(Gioco.font_testo, Vector2(x, y + (62 if not orizz else 40)), "Verso %d/10 sillabe" % tav.m.verso_sillabe(s, g), HORIZONTAL_ALIGNMENT_LEFT, larg, 19, Gioco.ORO)
+			y += 22
 		y += 26 if orizz else 48
 		if orizz:
 			var e = tav.m._eroe(s, g)

@@ -19234,9 +19234,16 @@
    "slancio": 2,
    "chi": "gregario",
    "testo": "Sillabe: 2. DOPO IL COMBATTIMENTO: puoi rimettere nella tua mano la prima carta del tuo verso (prima di aggiungere questa). Completamento: pesca 1 carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "completamento",
+     "op": "pesca",
+     "n": 1
+    }
+   ],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_william_shakespeare_413.dat"
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_413.dat",
+   "sillabe": 2
   },
   "unmatchedt_hs_william_shakespeare_414": {
    "nome": "Ahimè",
@@ -19245,9 +19252,22 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Sillabe: 2. DOPO IL COMBATTIMENTO: se hai perso il combattimento, Shakespeare recupera 1 salute. Completamento: pesca 2 carte; Shakespeare recupera 2 salute.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "completamento",
+     "op": "pesca",
+     "n": 2
+    },
+    {
+     "quando": "completamento",
+     "op": "cura",
+     "n": 2,
+     "a": "eroe"
+    }
+   ],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_william_shakespeare_414.dat"
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_414.dat",
+   "sillabe": 2
   },
   "unmatchedt_hs_william_shakespeare_415": {
    "nome": "Tutti puniti",
@@ -19256,9 +19276,16 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Sillabe: 4. DOPO IL COMBATTIMENTO: infliggi 1 danno a ogni altro combattente nella zona di Shakespeare. Completamento: pesca 1 carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "completamento",
+     "op": "pesca",
+     "n": 1
+    }
+   ],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_william_shakespeare_415.dat"
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_415.dat",
+   "sillabe": 4
   },
   "unmatchedt_hs_william_shakespeare_416": {
    "nome": "Inganna",
@@ -19271,10 +19298,15 @@
     {
      "quando": "subito",
      "op": "annulla"
+    },
+    {
+     "quando": "completamento",
+     "op": "ritorna_mano"
     }
    ],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_william_shakespeare_416.dat"
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_416.dat",
+   "sillabe": 2
   },
   "unmatchedt_hs_william_shakespeare_417": {
    "nome": "Anche tu, Bruto?",
@@ -19285,7 +19317,8 @@
    "testo": "Sillabe: 4. DURANTE IL COMBATTIMENTO: aumenta di +1 il valore di questa carta per ogni tuo combattente adiacente al combattente avversario. Completamento: piazza ognuno dei tuoi combattenti in qualsiasi spazio.",
    "fx": [],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_william_shakespeare_417.dat"
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_417.dat",
+   "sillabe": 4
   },
   "unmatchedt_hs_william_shakespeare_418": {
    "nome": "Orrore",
@@ -19294,9 +19327,26 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Sillabe: 2. DURANTE IL COMBATTIMENTO: aumenta di +1 il valore di questa carta per ogni carta ORRORE nel tuo verso. Completamento: infliggi 1 danno al combattente avversario per ogni altra carta del tuo verso.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "completamento",
+     "op": "danno",
+     "n": 1,
+     "a": "avv",
+     "per": "verso_altre"
+    },
+    {
+     "quando": "durante",
+     "op": "valore",
+     "n": 1,
+     "per": "gruppo_verso",
+     "gruppo": "HORROR"
+    }
+   ],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_william_shakespeare_418.dat"
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_418.dat",
+   "sillabe": 2,
+   "gruppo": "HORROR"
   },
   "unmatchedt_hs_william_shakespeare_419": {
    "nome": "Orrore",
@@ -19305,9 +19355,26 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Sillabe: 2. DURANTE IL COMBATTIMENTO: aumenta di +1 il valore di questa carta per ogni carta ORRORE nel tuo verso. Completamento: infliggi 1 danno al combattente avversario per ogni altra carta del tuo verso.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "completamento",
+     "op": "danno",
+     "n": 1,
+     "a": "avv",
+     "per": "verso_altre"
+    },
+    {
+     "quando": "durante",
+     "op": "valore",
+     "n": 1,
+     "per": "gruppo_verso",
+     "gruppo": "HORROR"
+    }
+   ],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_william_shakespeare_419.dat"
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_419.dat",
+   "sillabe": 2,
+   "gruppo": "HORROR"
   },
   "unmatchedt_hs_william_shakespeare_420": {
    "nome": "Orrore",
@@ -19316,9 +19383,26 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Sillabe: 2. DURANTE IL COMBATTIMENTO: aumenta di +1 il valore di questa carta per ogni carta ORRORE nel tuo verso. Completamento: infliggi 1 danno al combattente avversario per ogni altra carta del tuo verso.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "completamento",
+     "op": "danno",
+     "n": 1,
+     "a": "avv",
+     "per": "verso_altre"
+    },
+    {
+     "quando": "durante",
+     "op": "valore",
+     "n": 1,
+     "per": "gruppo_verso",
+     "gruppo": "HORROR"
+    }
+   ],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_william_shakespeare_420.dat"
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_420.dat",
+   "sillabe": 2,
+   "gruppo": "HORROR"
   },
   "unmatchedt_hs_william_shakespeare_421": {
    "nome": "Orrore",
@@ -19327,9 +19411,26 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Sillabe: 2. DURANTE IL COMBATTIMENTO: aumenta di +1 il valore di questa carta per ogni carta ORRORE nel tuo verso. Completamento: infliggi 1 danno al combattente avversario per ogni altra carta del tuo verso.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "completamento",
+     "op": "danno",
+     "n": 1,
+     "a": "avv",
+     "per": "verso_altre"
+    },
+    {
+     "quando": "durante",
+     "op": "valore",
+     "n": 1,
+     "per": "gruppo_verso",
+     "gruppo": "HORROR"
+    }
+   ],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_william_shakespeare_421.dat"
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_421.dat",
+   "sillabe": 2,
+   "gruppo": "HORROR"
   },
   "unmatchedt_hs_william_shakespeare_422": {
    "nome": "Orrore",
@@ -19338,9 +19439,26 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Sillabe: 2. DURANTE IL COMBATTIMENTO: aumenta di +1 il valore di questa carta per ogni carta ORRORE nel tuo verso. Completamento: infliggi 1 danno al combattente avversario per ogni altra carta del tuo verso.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "completamento",
+     "op": "danno",
+     "n": 1,
+     "a": "avv",
+     "per": "verso_altre"
+    },
+    {
+     "quando": "durante",
+     "op": "valore",
+     "n": 1,
+     "per": "gruppo_verso",
+     "gruppo": "HORROR"
+    }
+   ],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_william_shakespeare_422.dat"
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_422.dat",
+   "sillabe": 2,
+   "gruppo": "HORROR"
   },
   "unmatchedt_hs_william_shakespeare_423": {
    "nome": "Il mio regno per un cavallo",
@@ -19354,10 +19472,16 @@
      "quando": "dopo",
      "op": "azione",
      "n": 2
+    },
+    {
+     "quando": "completamento",
+     "op": "azione",
+     "n": 2
     }
    ],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_william_shakespeare_423.dat"
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_423.dat",
+   "sillabe": 6
   },
   "unmatchedt_hs_william_shakespeare_424": {
    "nome": "Ancora una volta all'assalto",
@@ -19368,7 +19492,8 @@
    "testo": "Sillabe: 6. DOPO IL COMBATTIMENTO: riporta un Attore sconfitto in qualsiasi spazio della zona di Shakespeare. Completamento: riporta tutti gli Attori sconfitti in spazi della zona di Shakespeare.",
    "fx": [],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_william_shakespeare_424.dat"
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_424.dat",
+   "sillabe": 6
   },
   "unmatchedt_hs_william_shakespeare_425": {
    "nome": "Ai vostri posti!",
@@ -19379,7 +19504,8 @@
    "testo": "Sillabe: 4. DOPO IL COMBATTIMENTO: muovi ogni Attore fino a 3 spazi. Completamento: piazza Shakespeare in una zona senza Attori.",
    "fx": [],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_william_shakespeare_425.dat"
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_425.dat",
+   "sillabe": 4
   },
   "unmatchedt_hs_william_shakespeare_426": {
    "nome": "Rivedi",
@@ -19390,7 +19516,8 @@
    "testo": "Sillabe: 2. DOPO IL COMBATTIMENTO: pesca 1 carta. Se hai vinto il combattimento, pesca invece 2 carte. Completamento: muovi ogni combattente fino a 2 spazi (compresi i combattenti avversari).",
    "fx": [],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_william_shakespeare_426.dat"
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_426.dat",
+   "sillabe": 2
   },
   "unmatchedt_hs_william_shakespeare_427": {
    "nome": "Un dolce dolore",
@@ -19399,9 +19526,16 @@
    "slancio": 2,
    "chi": "gregario",
    "testo": "Sillabe: 4. DOPO IL COMBATTIMENTO: muovi il tuo combattente fino a 2 spazi. Completamento: pesca 1 carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "completamento",
+     "op": "pesca",
+     "n": 1
+    }
+   ],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_william_shakespeare_427.dat"
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_427.dat",
+   "sillabe": 4
   },
   "unmatchedt_hs_william_shakespeare_428": {
    "nome": "Le idi di marzo",
@@ -19410,9 +19544,17 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Sillabe: 4. Completamento: infliggi 2 danni a un qualsiasi combattente avversario.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "completamento",
+     "op": "danno",
+     "n": 2,
+     "a": "scelta_nemico"
+    }
+   ],
    "da_completare": false,
-   "immagine": "carte/unmatchedt_hs_william_shakespeare_428.dat"
+   "immagine": "carte/unmatchedt_hs_william_shakespeare_428.dat",
+   "sillabe": 4
   },
   "unmatchedt_hs_the_wayward_sisters_413": {
    "nome": "Famiglio onniveggente",
@@ -20685,7 +20827,7 @@
     }
    ],
    "da_completare": false,
-   "ritratto": "pedine/custom_tile.dat",
+   "ritratto": "pedine/hamlet.dat",
    "ritratto_gregario": "pedine/rosencrantz_guildenstern.dat",
    "solo_valori": false,
    "pv_verificato": true,
@@ -20720,7 +20862,9 @@
      "nome": "Pentametro giambico",
      "quando": "passiva",
      "fai": [],
-     "testo": "Dopo che attacchi o difendi, aggiungi la tua carta al tuo verso. Quando il verso ha 10 o più sillabe, scartalo; se sono esattamente 10, risolvi l'effetto di completamento dell'ultima carta."
+     "testo": "Dopo che attacchi o difendi, aggiungi la tua carta al tuo verso. Quando il verso ha 10 o più sillabe, scartalo; se sono esattamente 10, risolvi l'effetto di completamento dell'ultima carta.",
+     "verso": true,
+     "auto": "parziale"
     }
    ],
    "mazzo": [

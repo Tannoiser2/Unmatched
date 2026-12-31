@@ -939,16 +939,77 @@ func _risolvi(s: Dictionary, f: Dictionary) -> void:
 			elif cb.get("fondo_a", false):
 				s["giocatori"][ga]["mazzo"].push_front(cb["ca"])
 			else:
-				s["giocatori"][ga]["scarti"].append(cb["ca"])
+				_in_scarti(s, ga, cb["ca"], ctxa)
 			if str(cb["cd"]) != "":
 				if cb.get("mano_d", false):
 					s["giocatori"][gd]["mano"].append(cb["cd"])
 				elif cb.get("fondo_d", false):
 					s["giocatori"][gd]["mazzo"].push_front(cb["cd"])
 				else:
-					s["giocatori"][gd]["scarti"].append(cb["cd"])
+					_in_scarti(s, gd, cb["cd"], ctxd)
 			s["comb"] = {}
 			s["pila"].pop_back()
+			for cp in s.get("compl", []):
+				_spingi_fx(s, cp["ops"], cp["ctx"])
+			s["compl"] = []
+
+
+# Verso di Shakespeare: la carta giocata va nel verso invece che negli scarti. A 10 sillabe esatte scatta
+# il completamento dell'ultima carta; con 10 o più il verso si scarta.
+func _ha_verso(s: Dictionary, g: int) -> bool:
+	for ab in def_comb(s, g).get("abilita", []):
+		if bool(ab.get("verso", false)):
+			return true
+	return false
+
+
+func verso_sillabe(s: Dictionary, g: int) -> int:
+	var tot = 0
+	for c in s["giocatori"][g].get("verso", []):
+		tot += int(def_carta(s, c).get("sillabe", 0))
+	return tot
+
+
+func _in_scarti(s: Dictionary, g: int, cid: String, ctx: Dictionary) -> void:
+	var gg = s["giocatori"][g]
+	if not _ha_verso(s, g):
+		gg["scarti"].append(cid)
+		return
+	if not gg.has("verso"):
+		gg["verso"] = []
+	gg["verso"].append(cid)
+	var tot = verso_sillabe(s, g)
+	_nota(s, "%s: verso a %d sillabe." % [gg["nome"], tot])
+	if tot >= 10:
+		var d = def_carta(s, cid)
+		var ops = []
+		for e in d.get("fx", []):
+			if str(e.get("quando", "")) == "completamento":
+				ops.append(e)
+		var torna = false
+		if tot == 10:
+			_nota(s, "%s completa il verso: %s." % [gg["nome"], d["nome"]])
+			for e in ops:
+				if str(e.get("op", "")) == "ritorna_mano":
+					torna = true
+			if not s.has("compl"):
+				s["compl"] = []
+			var ops2 = []
+			for e in ops:
+				if str(e.get("op", "")) != "ritorna_mano":
+					var e2 = e.duplicate(true)
+					if str(e2.get("per", "")) == "verso_altre":
+						e2["n"] = int(e2.get("n", 1)) * maxi(0, gg["verso"].size() - 1)
+						e2.erase("per")
+					ops2.append(e2)
+			if not ops2.is_empty():
+				s["compl"].append({"ops": ops2, "ctx": ctx.duplicate()})
+		for c in gg["verso"]:
+			if torna and c == cid:
+				gg["mano"].append(c)
+			else:
+				gg["scarti"].append(c)
+		gg["verso"] = []
 
 
 # Cestino di Cappuccetto Rosso: l'oggetto e' il simbolo della carta in cima agli scarti
@@ -1188,6 +1249,14 @@ func _quanto(s: Dictionary, op: Dictionary, ctx: Dictionary) -> int:
 			if not s["comb"].is_empty():
 				cvv = str(s["comb"]["cd"]) if ctx.get("lato", "") == "a" else str(s["comb"]["ca"])
 			n *= int(def_carta(s, cvv).get("val", 0)) if cvv != "" and cvv != "?" else 0
+		"gruppo_verso":
+			var qv = 0
+			for c in s["giocatori"][int(ctx["g"])].get("verso", []):
+				if str(def_carta(s, c).get("gruppo", "")) == str(op.get("gruppo", "")):
+					qv += 1
+			n *= qv
+		"verso_altre":
+			n *= maxi(0, s["giocatori"][int(ctx["g"])].get("verso", []).size() - (1 if bool(op.get("incl", false)) else 0))
 		"gruppo_scarti":
 			var qt = 0
 			for c in s["giocatori"][int(ctx["g"])]["scarti"]:

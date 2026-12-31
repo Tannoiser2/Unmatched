@@ -426,5 +426,26 @@ func _init() -> void:
 		pass
 	controlla("Loki: bonus dai Tranelli in mano all'avversario (nessuno qui)", m._bonus_mov(s, 1) >= 0)
 
+	# Verso di Shakespeare: 10 sillabe esatte -> completamento; oltre -> si scarta senza effetto
+	s = partita(T + "william_shakespeare", T + "loki", 22)
+	var gv = s["giocatori"][0]
+	var cv = {}
+	for c in gv["mano"] + gv["mazzo"]:
+		cv[str(s["carte"][c])] = c
+	var id_s = func(n: int) -> String: return str(cv.get("unmatchedt_hs_william_shakespeare_%d" % n, ""))
+	controlla("Shakespeare ha le carte del verso", id_s.call(413) != "" and id_s.call(423) != "")
+	if id_s.call(413) != "":
+		gv["mano"].clear()
+		m._in_scarti(s, 0, id_s.call(414), {"g": 0, "p": 0, "avv": -1, "carta": ""})
+		controlla("verso: 2 sillabe, la carta non va negli scarti", m.verso_sillabe(s, 0) == 2 and gv["scarti"].is_empty())
+		m._in_scarti(s, 0, id_s.call(415), {"g": 0, "p": 0, "avv": -1, "carta": ""})
+		m._in_scarti(s, 0, id_s.call(416), {"g": 0, "p": 0, "avv": -1, "carta": ""})
+		controlla("verso: 8 sillabe", m.verso_sillabe(s, 0) == 8)
+		m._in_scarti(s, 0, id_s.call(413), {"g": 0, "p": 0, "avv": -1, "carta": ""})
+		controlla("10 sillabe: verso scartato e completamento in coda", m.verso_sillabe(s, 0) == 0 and gv["scarti"].size() == 4 and s.get("compl", []).size() == 1)
+		m._in_scarti(s, 0, id_s.call(423), {"g": 0, "p": 0, "avv": -1, "carta": ""})
+		m._in_scarti(s, 0, id_s.call(424), {"g": 0, "p": 0, "avv": -1, "carta": ""})
+		controlla("12 sillabe: scartato senza completamento", m.verso_sillabe(s, 0) == 0 and s["compl"].size() == 1)
+
 	print("== prove delle abilità: %d fatte, %d fallite ==" % [fatte, fallite])
 	quit(1 if fallite > 0 else 0)
