@@ -456,6 +456,10 @@ func _nome_opzione(o: Dictionary) -> String:
 			return m.def_comb(s, int(s["attesa"]["g"]))["abilita"][int(o["i"])]["nome"]
 		"fine_mov":
 			return "Fine movimento"
+		"chiudi_porta":
+			return "Chiudi: " + str(m.mappa(s)["porte"][int(o["porta"])].get("nome", "porta"))
+		"apri_porta":
+			return "Apri (-1 mov): " + str(m.mappa(s)["porte"][int(o["porta"])].get("nome", "porta"))
 		"no":
 			return "Non scarto"
 		"nessuna":

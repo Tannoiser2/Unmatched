@@ -256,11 +256,26 @@ func _draw() -> void:
 	# collegamenti
 	for n in nodi:
 		for v in nodi[n]["vicini"]:
-			if str(n) < str(v):
+			if str(n) < str(v) and not m._porta_chiusa_fra(s, mp.get("porte", []), str(n), str(v)):
 				var a = a_schermo(_pos_nodo(n))
 				var b = a_schermo(_pos_nodo(v))
 				draw_line(a, b, Color(0, 0, 0, 0.5), 7.0 * sc)
 				draw_dashed_line(a, b, Color(Gioco.ORO, 0.55), 3.0 * sc, 10.0 * sc)
+	# porte (Heorot): aperta = anello arancio, chiusa = sbarra rossa che taglia il collegamento
+	var porte = mp.get("porte", [])
+	for i in porte.size():
+		var pa_ = a_schermo(_pos_nodo(str(porte[i]["a"])))
+		var pb_ = a_schermo(_pos_nodo(str(porte[i]["b"])))
+		var mid = (pa_ + pb_) * 0.5
+		var dir = (pb_ - pa_).normalized()
+		var perp = Vector2(-dir.y, dir.x)
+		var chiusa = i < s.get("porte", []).size() and bool(s["porte"][i])
+		if chiusa:
+			draw_line(pa_, pb_, Color(0.05, 0.02, 0.02, 0.9), 9.0 * sc)
+			draw_line(mid - perp * 20.0 * sc, mid + perp * 20.0 * sc, Color("#b8302c"), 10.0 * sc)
+			draw_line(mid - perp * 20.0 * sc, mid + perp * 20.0 * sc, Color("#f0c8a0"), 3.0 * sc)
+		else:
+			draw_arc(mid, 11.0 * sc, 0, TAU, 20, Color("#ff8a2a"), 3.0 * sc)
 	# nodi: un anello a spicchi coi colori delle zone
 	for n in nodi:
 		var c = a_schermo(_pos_nodo(n))

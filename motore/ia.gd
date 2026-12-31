@@ -112,6 +112,8 @@ func _migliore_statica(d: Dictionary, g: int) -> int:
 	var best = 0
 	var bv = -1e9
 	for i in opz.size():
+		if str(opz[i]["t"]) in ["apri_porta", "chiudi_porta"]:
+			continue  # porte: l'IA non le usa
 		var c = d.duplicate(true)
 		m.applica(c, i)
 		var v = valuta(c, g) + float(_dado(d, 10)) * 0.001
@@ -313,6 +315,8 @@ func _muovi_rapido(d: Dictionary, g: int, opz: Array) -> int:
 	var bv = 0.0
 	for i in range(1, opz.size()):
 		var o = opz[i]
+		if not o.has("p") or not o.has("n"):
+			continue  # porte: l'IA non le usa
 		var p = d["pedine"][int(o["p"])]
 		var prima = _voto_nodo(d, g, p, p["nodo"], lontano)
 		var dopo = _voto_nodo(d, g, p, o["n"], lontano)

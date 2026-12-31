@@ -596,5 +596,34 @@ func _init() -> void:
 	var fr2 = m._nastro(sw)
 	controlla("dall'ultimo spazio si va nel cesto dei regali", not fr2.is_empty() and sw["pedine"][2]["nodo"] == "")
 
+	# Heorot: porte
+	var he = m.nuova_partita({"mappa": "heorot", "seme": 5, "giocatori": [{"combattente": "unmatchedt_loki", "nome": "A"}, {"combattente": "unmatchedt_pandora", "nome": "B"}]})
+	var po = m.mappa(he)["porte"]
+	controlla("Heorot ha 4 porte, tutte aperte all'inizio", po.size() == 4 and not he["porte"].has(true))
+	var pa = str(po[0]["a"])
+	var pb = str(po[0]["b"])
+	controlla("a porta aperta i due spazi sono adiacenti", pb in m.vicini(he, pa))
+	var dist_h = m.distanza(he, pa, pb)
+	he["porte"][0] = true
+	controlla("a porta chiusa non sono più adiacenti", not (pb in m.vicini(he, pa)) and not (pa in m.vicini(he, pb)))
+	controlla("la distanza aumenta o resta finita", m.distanza(he, pa, pb) > dist_h)
+	he["porte"][0] = false
+	controlla("con la porta aperta i due spazi sono nella stessa zona", m.stessa_zona(he, pa, pb))
+	he["porte"][0] = true
+	controlla("una porta chiusa sul percorso più breve spezza la zona", not m.stessa_zona(he, pa, pb))
+	he["porte"] = [false, false, false, false]
+	for q in he["pedine"]:
+		q["nodo"] = ""
+	he["pedine"][0]["nodo"] = pa
+	var fr_m = {"t": "mov", "g": 0, "bonus": 0, "mossi": []}
+	var op_p = m._opzioni_porte(he, fr_m, 0)
+	controlla("accanto a una porta aperta si può chiudere", op_p.size() >= 1 and str(op_p[0]["t"]) == "chiudi_porta")
+	he["porte"] = [true, true, true, false]
+	he["pedine"][0]["nodo"] = str(po[3]["a"])
+	controlla("con 3 porte chiuse non se ne chiude una quarta", m._opzioni_porte(he, fr_m, 0).size() == 0 or str(m._opzioni_porte(he, fr_m, 0)[0]["t"]) != "chiudi_porta")
+	he["pedine"][0]["nodo"] = pa
+	var op_a = m._opzioni_porte(he, fr_m, 0)
+	controlla("accanto a una porta chiusa si può aprire (costa 1)", op_a.size() >= 1 and str(op_a[0]["t"]) == "apri_porta")
+
 	print("== prove delle abilità: %d fatte, %d fallite ==" % [fatte, fallite])
 	quit(1 if fallite > 0 else 0)

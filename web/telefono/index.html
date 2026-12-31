@@ -149,6 +149,8 @@
   }
   function nomeOpz(o) {
     var n = { manovra: 'Manovra', fine_mov: 'Fine movimento', no: 'Non scarto', nessuna: 'Nessuna difesa', resta: 'Resta qui', si: 'Sì', no_fx: 'No', no_potenzia: 'Non potenziare' }[o.t];
+    if (o.t === 'chiudi_porta') n = 'Chiudi porta ' + o.porta;
+    if (o.t === 'apri_porta') n = 'Apri porta ' + o.porta + ' (-1 movimento)';
     if (o.t === 'effetto') n = o.nome;
     if (o.t === 'quanti') n = 'Spendo ' + o.n;
     if (o.t === 'potenzia_cieco') n = 'Scatto alla cieca';

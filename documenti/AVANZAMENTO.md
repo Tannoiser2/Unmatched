@@ -200,3 +200,9 @@ Confronto con il modulo «Ru e EN»:
 - Nastro trasportatore: a fine di OGNI turno chi è sul nastro avanza di uno spazio libero; dall'ultimo spazio si schiera nel cesto dei regali (spazio libero a scelta del proprietario). Campo `nastro` / `nastro_zona`.
 - Sensi unici: campo `sensi_unici` (coppie da→a); `vicini_mov` li applica a movimento e ricerca percorsi, restano adiacenti e nella stessa zona.
 - DA VERIFICARE a occhio: i collegamenti e le frecce dei sensi unici sono stati letti dall'immagine; alcuni potrebbero essere sbagliati. Porte di Heorot: ancora da fare. Combattenti grandi: il nastro non li sposta (non gestito).
+
+## Mappa Heorot (porte)
+- Mappa `heorot` da `strumenti/mappa_heorot.py` (nodi rilevati, collegamenti e zone corretti a mano; aggiunte le zone grigia e rossa che il rilevamento non vedeva).
+- 4 porte (i segni di artiglio sulla plancia): stato `porte` (aperte all'inizio). Durante la manovra: chiudere è gratis, aprire costa 1 spazio di movimento del combattente; al massimo 3 chiuse (i 3 segnalini del regolamento). Una porta chiusa toglie il collegamento (movimento, attacchi, adiacenza) e spezza la zona se è sul percorso più breve.
+- L'IA non usa le porte (le lascia aperte). Vista 3D: le porte non sono ancora disegnate. Telefono: etichette generiche "Chiudi/Apri porta N".
+- DA VERIFICARE: il regolamento parla di 3 segnalini ma sulla plancia vedo 4 segni di artiglio; ho usato 4 posti con massimo 3 chiuse. Grandi combattenti non gestiti (non ce ne sono in questo set).

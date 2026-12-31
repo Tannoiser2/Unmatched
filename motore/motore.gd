@@ -24,6 +24,13 @@ func _init(catalogo: Dictionary) -> void:
 
 # ───────────────────────── preparazione ─────────────────────────
 
+func _porte_iniziali(m: Dictionary) -> Array:
+	var out = []
+	for _i in m.get("porte", []).size():
+		out.append(false)  # le porte cominciano aperte
+	return out
+
+
 func nuova_partita(cfg: Dictionary) -> Dictionary:
 	var reg = REGOLE_BASE.duplicate()
 	var extra = cfg.get("regole", {})
@@ -32,6 +39,7 @@ func nuova_partita(cfg: Dictionary) -> Dictionary:
 	var m = Contenuti.mappa(cat, str(cfg["mappa"]))
 	var s = {
 		"v": 1, "rng": (int(cfg.get("seme", 1)) * 7919 + 17) & 0x7fffffff, "regole": reg, "mappa": cfg["mappa"],
+		"porte": _porte_iniziali(m),
 		"giocatori": [], "pedine": [], "carte": {}, "turno": {"g": 0, "azioni": 0, "n": 0},
 		"attesa": {}, "pila": [], "comb": {}, "diario": [], "nd": 0, "segn": {}, "segn_pronto": false, "vincitore": -1, "fine": "", "seq": 0,
 		"stat": {"azioni": {}, "carte": {}, "danni": [], "fatica": 0},
@@ -233,7 +241,44 @@ func vicini(s: Dictionary, nodo: String) -> Array:
 	var nodi = mappa(s)["nodi"]
 	if not nodi.has(nodo):
 		return []
-	return nodi[nodo].get("vicini", [])
+	var v = nodi[nodo].get("vicini", [])
+	var ch = s.get("porte", [])
+	if ch.has(true):
+		var porte = mappa(s).get("porte", [])
+		var out = []
+		for x in v:
+			if not _porta_chiusa_fra(s, porte, nodo, str(x)):
+				out.append(x)
+		return out
+	return v
+
+
+## Vero se fra i due spazi c'è una porta chiusa (Heorot): il collegamento non esiste più.
+func _porta_chiusa_fra(s: Dictionary, porte: Array, a: String, b: String) -> bool:
+	var ch = s.get("porte", [])
+	for i in porte.size():
+		if i < ch.size() and bool(ch[i]):
+			var pa = str(porte[i]["a"])
+			var pb = str(porte[i]["b"])
+			if (pa == a and pb == b) or (pa == b and pb == a):
+				return true
+	return false
+
+
+## Distanza ignorando le porte chiuse (serve per le zone spezzate dalle porte).
+func _distanza_aperta(s: Dictionary, a: String, b: String) -> int:
+	var nodi = mappa(s)["nodi"]
+	var visti = {a: 0}
+	var coda = [a]
+	while not coda.is_empty():
+		var n = coda.pop_front()
+		for v in nodi[n].get("vicini", []):
+			if not visti.has(v):
+				visti[v] = int(visti[n]) + 1
+				if v == b:
+					return visti[v]
+				coda.append(v)
+	return 99
 
 
 ## Vicini verso cui ci si può muovere: i sentieri a senso unico si percorrono solo nel verso della freccia.
@@ -252,6 +297,38 @@ func vicini_mov(s: Dictionary, nodo: String) -> Array:
 	return out
 
 
+## Porte di Heorot: chiudere è gratis, aprire costa 1 spazio di movimento; solo durante una manovra.
+## Al massimo 3 porte chiuse alla volta (i 3 segnalini).
+func _opzioni_porte(s: Dictionary, f: Dictionary, g: int) -> Array:
+	var out = []
+	var porte = mappa(s).get("porte", [])
+	if porte.is_empty():
+		return out
+	var ch = s["porte"]
+	var n_chiuse = 0
+	for x in ch:
+		if bool(x):
+			n_chiuse += 1
+	for i in porte.size():
+		var a = str(porte[i]["a"])
+		var b = str(porte[i]["b"])
+		for p in s["pedine"]:
+			if int(p["g"]) != g or not viva(p) or p["stati"].has("immobile"):
+				continue
+			if str(p["nodo"]) != a and str(p["nodo"]) != b:
+				continue
+			if not bool(ch[i]):
+				if n_chiuse < 3:
+					out.append({"t": "chiudi_porta", "porta": i})
+					break
+			elif not int(p["id"]) in f["mossi"]:
+				var passi = int(p["mov"]) + int(f["bonus"]) - _stato(p, "lento") - int(f.get("spesa", {}).get(str(p["id"]), 0))
+				if passi >= 1:
+					out.append({"t": "apri_porta", "porta": i, "chi": int(p["id"])})
+					break
+	return out
+
+
 func occupante(s: Dictionary, nodo: String) -> int:
 	for p in s["pedine"]:
 		if p["nodo"] == nodo and int(p["pv"]) > 0:
@@ -263,6 +340,9 @@ func stessa_zona(s: Dictionary, a: String, b: String) -> bool:
 	var nodi = mappa(s)["nodi"]
 	for z in nodi[a]["zone"]:
 		if z in nodi[b]["zone"]:
+			# una porta chiusa sul percorso più breve spezza la zona
+			if s.get("porte", []).has(true) and a != b and distanza(s, a, b) > _distanza_aperta(s, a, b):
+				return false
 			return true
 	return false
 
@@ -459,9 +539,10 @@ func _passo(s: Dictionary) -> void:
 			for p in ([] if _fermi(s) else s["pedine"]):
 				if int(p["g"]) != g or not viva(p) or int(p["id"]) in f["mossi"] or p["stati"].has("immobile"):
 					continue
-				var passi = max(0, int(p["mov"]) + int(f["bonus"]) - _stato(p, "lento"))
+				var passi = max(0, int(p["mov"]) + int(f["bonus"]) - _stato(p, "lento") - int(f.get("spesa", {}).get(str(p["id"]), 0)))
 				for n in raggiungibili(s, int(p["id"]), passi):
 					opz.append({"t": "sposta", "p": int(p["id"]), "n": n})
+			opz.append_array(_opzioni_porte(s, f, g))
 			if opz.size() == 1:
 				s["pila"].pop_back()
 				return
@@ -720,6 +801,15 @@ func _decidi(s: Dictionary, f: Dictionary, o: Dictionary) -> void:
 			else:
 				s["pila"].pop_back()
 			_nota(s, "%s si sposta." % p["nome"], {"k": "mov", "p": int(o["p"]), "n": o["n"]})
+		"chiudi_porta":
+			s["porte"][int(o["porta"])] = true
+			_nota(s, "%s chiude una porta." % s["giocatori"][int(f["g"])]["nome"], {"k": "porta", "porta": int(o["porta"]), "chiusa": true})
+		"apri_porta":
+			s["porte"][int(o["porta"])] = false
+			var sp = f.get("spesa", {})
+			sp[str(o["chi"])] = int(sp.get(str(o["chi"]), 0)) + 1
+			f["spesa"] = sp
+			_nota(s, "%s apre una porta (1 spazio di movimento)." % s["pedine"][int(o["chi"])]["nome"], {"k": "porta", "porta": int(o["porta"]), "chiusa": false})
 		"fine_mov", "resta":
 			s["pila"].pop_back()
 			if f["t"] == "mov":
