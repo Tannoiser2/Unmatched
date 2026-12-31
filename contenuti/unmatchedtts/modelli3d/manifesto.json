@@ -1,0 +1,561 @@
+{
+ "alice": {
+  "nome": "Alice",
+  "vertici": 18318,
+  "texture": false,
+  "scala_tts": 0.23,
+  "estensione": [
+   9.988,
+   11.577,
+   7.272
+  ],
+  "rot_y_tts": 119.991524,
+  "mesh": "7B512094BCA3"
+ },
+ "dr_jekyll_mr_hyde": {
+  "nome": "Dr. Jekyll / Mr. Hyde",
+  "vertici": 19026,
+  "texture": false,
+  "scala_tts": 0.300000429,
+  "estensione": [
+   5.585,
+   9.998,
+   5.596
+  ],
+  "rot_y_tts": 89.99697,
+  "mesh": "B05C077830C1"
+ },
+ "king_arthur": {
+  "nome": "King Arthur",
+  "vertici": 26496,
+  "texture": false,
+  "scala_tts": 0.21,
+  "estensione": [
+   9.993,
+   16.521,
+   8.298
+  ],
+  "rot_y_tts": 90.01023,
+  "mesh": "52CE57345974"
+ },
+ "shakespeare": {
+  "nome": "Shakespeare",
+  "vertici": 11857,
+  "texture": false,
+  "scala_tts": 1.3499999,
+  "estensione": [
+   1.234,
+   1.648,
+   1.234
+  ],
+  "rot_y_tts": 90.0140457,
+  "mesh": "E5E4086B17AD"
+ },
+ "titania": {
+  "nome": "Titania",
+  "vertici": 27068,
+  "texture": false,
+  "scala_tts": 0.9000001,
+  "estensione": [
+   3.064,
+   2.794,
+   1.268
+  ],
+  "rot_y_tts": 90.00369,
+  "mesh": "11C4BC1A5C3E"
+ },
+ "medusa": {
+  "nome": "Medusa",
+  "vertici": 28818,
+  "texture": false,
+  "scala_tts": 0.22,
+  "estensione": [
+   10.0,
+   11.902,
+   7.617
+  ],
+  "rot_y_tts": 89.99176,
+  "mesh": "155E8BCCF357"
+ },
+ "sinbad": {
+  "nome": "Sinbad",
+  "vertici": 23322,
+  "texture": false,
+  "scala_tts": 0.24,
+  "estensione": [
+   10.092,
+   12.298,
+   7.147
+  ],
+  "rot_y_tts": 149.988525,
+  "mesh": "C68E3B0C7B5B"
+ },
+ "hamlet": {
+  "nome": "Hamlet",
+  "vertici": 10860,
+  "texture": false,
+  "scala_tts": 1.30000031,
+  "estensione": [
+   1.491,
+   1.975,
+   1.656
+  ],
+  "rot_y_tts": 89.997,
+  "mesh": "0DA8C309DE06"
+ },
+ "leonardo": {
+  "nome": "[016099]Leonardo",
+  "vertici": 20717,
+  "texture": true,
+  "scala_tts": 1.0,
+  "estensione": [
+   2.454,
+   2.817,
+   1.85
+  ],
+  "rot_y_tts": 90.00039,
+  "mesh": "F6477AF0D402"
+ },
+ "donatello": {
+  "nome": "[6f2176]Donatello",
+  "vertici": 19710,
+  "texture": true,
+  "scala_tts": 1.0,
+  "estensione": [
+   2.082,
+   2.673,
+   1.786
+  ],
+  "rot_y_tts": 59.9884529,
+  "mesh": "F30C0ED4988F"
+ },
+ "sister_sting": {
+  "nome": "Sister Sting",
+  "vertici": 26883,
+  "texture": false,
+  "scala_tts": 1.24999988,
+  "estensione": [
+   1.239,
+   1.898,
+   1.404
+  ],
+  "rot_y_tts": 89.99191,
+  "mesh": "DCB87D482F04"
+ },
+ "sister_venom": {
+  "nome": "Sister Venom",
+  "vertici": 26894,
+  "texture": false,
+  "scala_tts": 1.24999988,
+  "estensione": [
+   1.354,
+   2.098,
+   1.239
+  ],
+  "rot_y_tts": 89.99816,
+  "mesh": "05CC5E0D5E40"
+ },
+ "sister_howlet": {
+  "nome": "Sister Howlet",
+  "vertici": 12366,
+  "texture": false,
+  "scala_tts": 1.1000005,
+  "estensione": [
+   1.439,
+   2.126,
+   1.312
+  ],
+  "rot_y_tts": 90.01976,
+  "mesh": "AD19A77FB22D"
+ },
+ "robin_hood": {
+  "nome": "Robin Hood",
+  "vertici": 21672,
+  "texture": false,
+  "scala_tts": 0.22,
+  "estensione": [
+   9.987,
+   12.099,
+   7.58
+  ],
+  "rot_y_tts": 119.980484,
+  "mesh": "39C74378A18D"
+ },
+ "geralt_of_rivia": {
+  "nome": "[DAE0EC]Geralt of Rivia",
+  "vertici": 22280,
+  "texture": false,
+  "scala_tts": 1.0,
+  "estensione": [
+   1.786,
+   3.372,
+   2.027
+  ],
+  "rot_y_tts": 89.97689,
+  "mesh": "EFA6FFDA137E"
+ },
+ "michelangelo": {
+  "nome": "[E77204]Michelangelo",
+  "vertici": 22734,
+  "texture": true,
+  "scala_tts": 1.0,
+  "estensione": [
+   1.908,
+   2.694,
+   1.817
+  ],
+  "rot_y_tts": 90.01031,
+  "mesh": "EBAC022AC407"
+ },
+ "raphael": {
+  "nome": "[A32135]Raphael",
+  "vertici": 20655,
+  "texture": true,
+  "scala_tts": 1.0,
+  "estensione": [
+   2.058,
+   2.475,
+   2.126
+  ],
+  "rot_y_tts": 90.00396,
+  "mesh": "7CA200690251"
+ },
+ "ancient_leshen": {
+  "nome": "[CAD0A8]Ancient Leshen",
+  "vertici": 15838,
+  "texture": false,
+  "scala_tts": 1.0,
+  "estensione": [
+   3.536,
+   5.823,
+   2.455
+  ],
+  "rot_y_tts": 90.0217743,
+  "mesh": "DADDCB92C2BB"
+ },
+ "bigfoot": {
+  "nome": "Bigfoot",
+  "vertici": 11167,
+  "texture": false,
+  "scala_tts": 0.4250005,
+  "estensione": [
+   6.678,
+   8.808,
+   4.397
+  ],
+  "rot_y_tts": 120.016083,
+  "mesh": "6AB241E6933D"
+ },
+ "ciri": {
+  "nome": "[2E6267]Ciri",
+  "vertici": 18685,
+  "texture": false,
+  "scala_tts": 1.0,
+  "estensione": [
+   1.786,
+   4.211,
+   1.786
+  ],
+  "rot_y_tts": 90.00698,
+  "mesh": "76019EAC4A7F"
+ },
+ "shredder": {
+  "nome": "Shredder",
+  "vertici": 21567,
+  "texture": true,
+  "scala_tts": 1.0,
+  "estensione": [
+   2.291,
+   2.949,
+   2.535
+  ],
+  "rot_y_tts": 180.017151,
+  "mesh": "C7D3447F117E"
+ },
+ "krang": {
+  "nome": "[EF619E]Krang",
+  "vertici": 5389,
+  "texture": true,
+  "scala_tts": 1.0,
+  "estensione": [
+   1.786,
+   2.944,
+   1.786
+  ],
+  "rot_y_tts": 60.0043869,
+  "mesh": "9A4E7ACC845F"
+ },
+ "triss": {
+  "nome": "[F19638]Triss",
+  "vertici": 70454,
+  "texture": false,
+  "scala_tts": 1.0,
+  "estensione": [
+   1.786,
+   3.207,
+   1.786
+  ],
+  "rot_y_tts": 89.993454,
+  "mesh": "0FC41A2005D5"
+ },
+ "yennefer": {
+  "nome": "[384A60]Yennefer",
+  "vertici": 16209,
+  "texture": false,
+  "scala_tts": 1.0,
+  "estensione": [
+   1.786,
+   3.296,
+   1.786
+  ],
+  "rot_y_tts": 89.99079,
+  "mesh": "5CB404098E03"
+ },
+ "sherlock_holmes": {
+  "nome": "Sherlock Holmes",
+  "vertici": 23124,
+  "texture": false,
+  "scala_tts": 0.31,
+  "estensione": [
+   5.422,
+   9.995,
+   5.422
+  ],
+  "rot_y_tts": 119.999947,
+  "mesh": "5C1BFA37D215"
+ },
+ "eredin": {
+  "nome": "Eredin",
+  "vertici": 17172,
+  "texture": true,
+  "scala_tts": 1.84999931,
+  "estensione": [
+   1.244,
+   1.481,
+   1.022
+  ],
+  "rot_y_tts": 59.9999352,
+  "mesh": "38B2C5A19AF1"
+ },
+ "muhammad_ali": {
+  "nome": "Muhammad Ali",
+  "vertici": 59337,
+  "texture": false,
+  "scala_tts": 1.00602663,
+  "estensione": [
+   1.786,
+   3.062,
+   1.786
+  ],
+  "rot_y_tts": 60.0227737,
+  "mesh": "72FD1220B6AA"
+ },
+ "philippa": {
+  "nome": "Philippa",
+  "vertici": 19776,
+  "texture": false,
+  "scala_tts": 1.3499999,
+  "estensione": [
+   1.238,
+   2.069,
+   1.219
+  ],
+  "rot_y_tts": 90.02685,
+  "mesh": "3280843C14DD"
+ },
+ "invisible_man": {
+  "nome": "Invisible Man",
+  "vertici": 16794,
+  "texture": false,
+  "scala_tts": 0.325000435,
+  "estensione": [
+   5.222,
+   9.998,
+   5.222
+  ],
+  "rot_y_tts": 90.003624,
+  "mesh": "85E526264FF8"
+ },
+ "dracula": {
+  "nome": "Dracula",
+  "vertici": 20280,
+  "texture": false,
+  "scala_tts": 0.325000435,
+  "estensione": [
+   6.259,
+   9.998,
+   5.259
+  ],
+  "rot_y_tts": 119.977669,
+  "mesh": "7136CAEF962D"
+ },
+ "holmes": {
+  "nome": "Holmes",
+  "vertici": 23124,
+  "texture": false,
+  "scala_tts": 0.4600001,
+  "estensione": [
+   5.422,
+   9.995,
+   5.422
+  ],
+  "rot_y_tts": 179.997528,
+  "mesh": "5C1BFA37D215"
+ },
+ "willowtoken": {
+  "nome": "WillowToken",
+  "vertici": 11464,
+  "texture": false,
+  "scala_tts": 2.299999,
+  "estensione": [
+   1.391,
+   0.019,
+   1.391
+  ],
+  "rot_y_tts": 270.000275,
+  "mesh": "094113655E7C"
+ },
+ "dr_sattler": {
+  "nome": "Dr. Sattler",
+  "vertici": 52524,
+  "texture": false,
+  "scala_tts": 1.36454487,
+  "estensione": [
+   2.031,
+   2.785,
+   2.031
+  ],
+  "rot_y_tts": 330.000854,
+  "mesh": "8F650E189FCA"
+ },
+ "": {
+  "nome": "Доктор Сэттлер",
+  "vertici": 52524,
+  "texture": false,
+  "scala_tts": 0.8000002,
+  "estensione": [
+   2.031,
+   2.785,
+   2.031
+  ],
+  "rot_y_tts": 270.001831,
+  "mesh": "8F650E189FCA"
+ },
+ "genie": {
+  "nome": "[9430B7]Genie",
+  "vertici": 24104,
+  "texture": false,
+  "scala_tts": 1.0,
+  "estensione": [
+   1.786,
+   3.934,
+   1.809
+  ],
+  "rot_y_tts": 179.990814,
+  "mesh": "652AB08E86D3"
+ },
+ "luke_cage": {
+  "nome": "Luke Cage",
+  "vertici": 6071,
+  "texture": true,
+  "scala_tts": 1.75004363,
+  "estensione": [
+   0.468,
+   1.23,
+   0.936
+  ],
+  "rot_y_tts": 89.99866,
+  "mesh": "951D52B3D4F2"
+ },
+ "elektra": {
+  "nome": "Elektra",
+  "vertici": 7087,
+  "texture": true,
+  "scala_tts": 1.72630453,
+  "estensione": [
+   0.383,
+   1.09,
+   0.861
+  ],
+  "rot_y_tts": 269.956055,
+  "mesh": "09DBE6EF3B15"
+ },
+ "little_red": {
+  "nome": "Little Red",
+  "vertici": 6316,
+  "texture": false,
+  "scala_tts": 1.35000014,
+  "estensione": [
+   1.172,
+   1.879,
+   1.186
+  ],
+  "rot_y_tts": 29.9033947,
+  "mesh": "8B86DF1A4E04"
+ },
+ "dark_green_raptor": {
+  "nome": "Dark Green Raptor",
+  "vertici": 15112,
+  "texture": false,
+  "scala_tts": 1.0,
+  "estensione": [
+   1.681,
+   1.539,
+   3.693
+  ],
+  "rot_y_tts": 269.842133,
+  "mesh": "0E7278F8E1FC"
+ },
+ "gray_raptor": {
+  "nome": "Gray Raptor",
+  "vertici": 18540,
+  "texture": false,
+  "scala_tts": 1.0,
+  "estensione": [
+   1.681,
+   1.912,
+   3.019
+  ],
+  "rot_y_tts": 322.381317,
+  "mesh": "3417BC01745A"
+ },
+ "light_green_raptor": {
+  "nome": "Light Green Raptor",
+  "vertici": 14718,
+  "texture": false,
+  "scala_tts": 1.0,
+  "estensione": [
+   1.681,
+   3.176,
+   1.931
+  ],
+  "rot_y_tts": 323.186462,
+  "mesh": "DCDC3BC7AF6E"
+ },
+ "willow": {
+  "nome": "Willow",
+  "vertici": 58312,
+  "texture": false,
+  "scala_tts": 1.0,
+  "estensione": [
+   1.7,
+   2.405,
+   1.7
+  ],
+  "rot_y_tts": 269.979736,
+  "mesh": "1D218FD9979B"
+ },
+ "beowulf": {
+  "nome": "Beowulf",
+  "vertici": 11112,
+  "texture": false,
+  "scala_tts": 1.39999986,
+  "estensione": [
+   1.239,
+   1.797,
+   1.411
+  ],
+  "rot_y_tts": 269.991425,
+  "mesh": "DA00C60924A9"
+ }
+}

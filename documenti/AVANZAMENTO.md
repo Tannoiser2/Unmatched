@@ -158,3 +158,14 @@ Confronto con il modulo «Ru e EN»:
 - Ha i cartoncini eroe di tutti gli 8 combattenti che mancavano (copiati in `contenuti/unmatchedtts/eroi_th/`) e corregge i dati: Philippa 12 pv + Dijkstra (6 pv, mischia), Leonardo + Splinter (9 pv), R&G di Amleto 6 pv, Attori di Shakespeare 3 gettoni da 1 pv, Bruce Lee movimento 3.
 - Ha 9 combattenti in più (Ancient Leshen, Donatello, Krang, Michelangelo, Raphael, Robert Muldoon, Shredder, Titania, Yennefer e Triss) non ancora importati. Non ha Martian Invader, Mothman e Wyatt Earp, che restano dal vecchio modulo.
 - `strumenti/eroi_modulo_th.py` applica le schede: abilità automatiche per Bruce Lee, Bullseye (portata 5), Leonardo (muove un combattente di 1 a inizio turno), Philippa (pesca fino a 4), Tomoe Gozen (attacco d'opportunità: nuovo `_opportunita` nel motore), Amleto (Essere / Non essere). Shakespeare e Wayward Sisters: solo testo.
+
+## 31 dicembre - Vista 3D con le miniature dei moduli
+- Nuovi moduli letti: Official, Alien, Cobble and Fog (piu 5 PDF bgg non ancora letti). Contengono poche sculture 3D;
+  il grosso e nel modulo TH (45 modelli) e nel Ru/EN.
+- Estratte 43 sculture OBJ, convertite in GLB (`strumenti/converti_modelli3d.py`), 25 collegate ai combattenti in
+  `contenuti/unmatchedtts/modelli3d/mappa.json`. Le altre (TMNT, Titania, Triss, Yennefer, Leshen, Shredder, Krang, Sorelle)
+  restano sul Mac in `importato_3d/` finche quei combattenti non entrano nel gioco.
+- Solo 7 sculture hanno la texture nel modulo; le altre sono bianche e vengono colorate come resina con la squadra.
+- `ui/vista_3d.gd`: l'eroe con modello usa la miniatura, gli altri il gettone col ritratto. Pedine ferme, mai rivolte alla camera.
+- Non fatto: terreni 3D veri (la mappa e ancora il tabellone 2D steso su un piano), idle animate, prova su iPad.
+- Test: motore 59/59, abilita 70/70, simulazione 0 errori 0 stalli, glifi ok.

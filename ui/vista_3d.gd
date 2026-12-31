@@ -181,6 +181,92 @@ func _crea_pedina(pid: int) -> Node3D:
 	om.material_override = mo
 	om.position.y = 0.012
 	n.add_child(om)
+	# eroe con miniatura vera (dai moduli TTS) oppure gettone con il ritratto
+	var mod: Node3D = null
+	if eroe:
+		mod = _modello_eroe(str(mv.s["giocatori"][int(p["g"])]["comb"]), sq)
+	if mod != null:
+		n.add_child(mod)
+	else:
+		_gettone(n, def, eroe, r, sq)
+	# punti vita: etichetta piatta sul davanti della base
+	var et = Label3D.new()
+	et.name = "pv"
+	et.font = Gioco.font_titoli
+	et.font_size = 96
+	et.pixel_size = 0.0028
+	et.outline_size = 24
+	et.modulate = Color("#fff3d6")
+	et.outline_modulate = Color("#601010")
+	et.billboard = BaseMaterial3D.BILLBOARD_DISABLED
+	et.position = Vector3(0, 0.1, r * 1.25)
+	et.rotation_degrees.x = -50.0
+	et.no_depth_test = false
+	n.add_child(et)
+	# anello di selezione
+	var an = MeshInstance3D.new()
+	an.name = "anello"
+	var tm = TorusMesh.new()
+	tm.inner_radius = r * 1.3
+	tm.outer_radius = r * 1.5
+	an.mesh = tm
+	var man = StandardMaterial3D.new()
+	man.albedo_color = Color(1, 0.95, 0.7)
+	man.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+	an.material_override = man
+	an.position.y = 0.03
+	an.visible = false
+	n.add_child(an)
+	_radice.add_child(n)
+	return n
+
+
+static var _mappa_modelli: Dictionary = {}
+static var _mappa_letta := false
+
+## Miniatura 3D dell'eroe (ricavata dai moduli TTS), ferma sul tavolo e rivolta verso il basso della mappa.
+## Le sculture senza texture sono resine opache col colore della squadra. Null se il combattente non ha modello.
+func _modello_eroe(cid: String, sq: Color) -> Node3D:
+	if not _mappa_letta:
+		_mappa_letta = true
+		var f = FileAccess.get_file_as_string("res://contenuti/unmatchedtts/modelli3d/mappa.json")
+		var j = JSON.parse_string(f)
+		if j is Dictionary:
+			_mappa_modelli = j
+	if not _mappa_modelli.has(cid):
+		return null
+	var ps = load("res://contenuti/unmatchedtts/modelli3d/%s.glb" % str(_mappa_modelli[cid]))
+	if ps == null:
+		return null
+	var m: Node3D = ps.instantiate()
+	var box := AABB()
+	var primo := true
+	var mesh_i: Array = m.find_children("*", "MeshInstance3D", true, false)
+	for mi in mesh_i:
+		var b: AABB = mi.get_aabb()
+		box = b if primo else box.merge(b)
+		primo = false
+	if primo or box.size.y <= 0.0:
+		return null
+	# scala: impronta sulla casella di circa 0,8 m, altezza al massimo 1,35 m
+	var imp = maxf(box.size.x, box.size.z)
+	var k = minf(0.8 / imp, 1.35 / box.size.y)
+	m.scale = Vector3.ONE * k
+	var c = box.get_center()
+	m.position = Vector3(-c.x * k, 0.02 - box.position.y * k, -c.z * k)
+	for mi in mesh_i:
+		var mat = mi.get_active_material(0)
+		if mat is BaseMaterial3D and mat.albedo_texture == null:
+			var m2: BaseMaterial3D = mat.duplicate()
+			m2.albedo_color = Color(0.86, 0.83, 0.76).lerp(sq, 0.28)
+			m2.roughness = 0.8
+			mi.material_override = m2
+	var nodo = Node3D.new()
+	nodo.add_child(m)
+	return nodo
+
+## Gettone piatto in piedi con il ritratto: per i combattenti senza miniatura 3D.
+func _gettone(n: Node3D, def: Dictionary, eroe: bool, r: float, sq: Color) -> void:
 	# base
 	var base = MeshInstance3D.new()
 	var cm = CylinderMesh.new()
@@ -233,36 +319,6 @@ func _crea_pedina(pid: int) -> Node3D:
 		if lato < 0:
 			q.rotation_degrees.y = 180.0
 		gett.add_child(q)
-	# punti vita: etichetta piatta sul davanti della base
-	var et = Label3D.new()
-	et.name = "pv"
-	et.font = Gioco.font_titoli
-	et.font_size = 96
-	et.pixel_size = 0.0028
-	et.outline_size = 24
-	et.modulate = Color("#fff3d6")
-	et.outline_modulate = Color("#601010")
-	et.billboard = BaseMaterial3D.BILLBOARD_DISABLED
-	et.position = Vector3(0, 0.1, r * 1.25)
-	et.rotation_degrees.x = -50.0
-	et.no_depth_test = false
-	n.add_child(et)
-	# anello di selezione
-	var an = MeshInstance3D.new()
-	an.name = "anello"
-	var tm = TorusMesh.new()
-	tm.inner_radius = r * 1.3
-	tm.outer_radius = r * 1.5
-	an.mesh = tm
-	var man = StandardMaterial3D.new()
-	man.albedo_color = Color(1, 0.95, 0.7)
-	man.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
-	an.material_override = man
-	an.position.y = 0.03
-	an.visible = false
-	n.add_child(an)
-	_radice.add_child(n)
-	return n
 
 
 ## Immagine di ripiego quando la pedina non ha ritratto: disco colorato con un bordo chiaro e uno scuro.
