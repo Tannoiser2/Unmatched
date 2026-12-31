@@ -20347,7 +20347,8 @@
    "da_completare": false,
    "solo_valori": false,
    "pv_verificato": true,
-   "scheda_eroe_th": true
+   "scheda_eroe_th": true,
+   "ritratto": "ritratti/unmatchedt_leonardo.dat"
   },
   "unmatchedt_blackbeard": {
    "nome": "Barbanera",
@@ -20471,7 +20472,7 @@
     }
    ],
    "da_completare": false,
-   "ritratto": "pedine/treasury.dat",
+   "ritratto": "ritratti/unmatchedt_blackbeard.dat",
    "ritratto_gregario": "pedine/doubloon.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
@@ -20564,7 +20565,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_it": true
+   "carte_it": true,
+   "ritratto": "ritratti/unmatchedt_chupacabra.dat"
   },
   "unmatchedt_pandora": {
    "nome": "Pandora",
@@ -20726,7 +20728,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_it": true
+   "carte_it": true,
+   "ritratto": "ritratti/unmatchedt_pandora.dat"
   },
   "unmatchedt_loki": {
    "nome": "Loki",
@@ -20809,7 +20812,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_it": true
+   "carte_it": true,
+   "ritratto": "ritratti/unmatchedt_loki.dat"
   },
   "unmatchedt_philippa": {
    "nome": "Philippa",
@@ -20980,7 +20984,8 @@
    ],
    "da_completare": false,
    "solo_valori": false,
-   "scheda_eroe_th": true
+   "scheda_eroe_th": true,
+   "ritratto": "ritratti/unmatchedt_philippa.dat"
   },
   "unmatchedt_eredin": {
    "nome": "Eredin",
@@ -21081,7 +21086,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "ritratto": "ritratti/unmatchedt_eredin.dat"
   },
   "unmatchedt_ciri": {
    "nome": "Ciri",
@@ -21165,7 +21171,8 @@
    "pv_verificato": true,
    "scheda_verificata": true,
    "carte_riferimento": true,
-   "incompleto": true
+   "incompleto": true,
+   "ritratto": "ritratti/unmatchedt_ciri.dat"
   },
   "unmatchedt_geralt_of_rivia": {
    "nome": "Geralt di Rivia",
@@ -21254,7 +21261,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "ritratto": "ritratti/unmatchedt_geralt_of_rivia.dat"
   },
   "unmatchedt_the_wayward_sisters": {
    "nome": "The Wayward Sisters",
@@ -21429,7 +21437,7 @@
     }
    ],
    "da_completare": false,
-   "ritratto": "pedine/cauldron.dat",
+   "ritratto": "ritratti/unmatchedt_the_wayward_sisters.dat",
    "solo_valori": false,
    "scheda_eroe_th": true,
    "tutti_eroi": true,
@@ -21568,7 +21576,7 @@
     }
    ],
    "da_completare": false,
-   "ritratto": "pedine/hamlet.dat",
+   "ritratto": "ritratti/unmatchedt_hamlet.dat",
    "ritratto_gregario": "pedine/rosencrantz_guildenstern.dat",
    "solo_valori": false,
    "pv_verificato": true,
@@ -21675,7 +21683,7 @@
     }
    ],
    "da_completare": false,
-   "ritratto": "pedine/actor.dat",
+   "ritratto": "ritratti/unmatchedt_william_shakespeare.dat",
    "solo_valori": false,
    "scheda_eroe_th": true,
    "incompleto": true
@@ -21859,7 +21867,8 @@
    "da_completare": false,
    "solo_valori": false,
    "pv_verificato": true,
-   "scheda_eroe_th": true
+   "scheda_eroe_th": true,
+   "ritratto": "ritratti/unmatchedt_tomoe_gozen.dat"
   },
   "unmatchedt_dr_jill_trent": {
    "nome": "Dr. Jill Trent",
@@ -22158,7 +22167,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "effetti_completi": true
+   "effetti_completi": true,
+   "ritratto": "ritratti/unmatchedt_golden_bat.dat"
   },
   "unmatchedt_annie_christmas": {
    "nome": "Annie Christmas",
@@ -22430,7 +22440,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "effetti_completi": true
+   "effetti_completi": true,
+   "ritratto": "ritratti/unmatchedt_spider_man.dat"
   },
   "unmatchedt_dr_strange": {
    "nome": "Doctor Strange",
@@ -22919,7 +22930,7 @@
     }
    ],
    "da_completare": false,
-   "ritratto": "pedine/bartholomew.dat",
+   "ritratto": "ritratti/unmatchedt_squirrel_girl.dat",
    "ritratto_gregario": "pedine/tippy_toe.dat",
    "pv_verificato": true,
    "effetti_completi": true
@@ -23223,7 +23234,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "ritratto": "ritratti/unmatchedt_the_genie.dat"
   },
   "unmatchedt_harry_houdini": {
    "nome": "Harry Houdini",
@@ -23520,7 +23532,7 @@
     }
    ],
    "da_completare": false,
-   "ritratto": "pedine/insight_token.dat",
+   "ritratto": "ritratti/unmatchedt_dr_sattler.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
    "carte_riferimento": true
@@ -23608,7 +23620,8 @@
    "scheda_verificata": true,
    "abilita_mancante": true,
    "effetti_completi": true,
-   "scheda_eroe_th": true
+   "scheda_eroe_th": true,
+   "ritratto": "ritratti/unmatchedt_bullseye.dat"
   },
   "unmatchedt_elektra": {
    "nome": "Elektra",
@@ -23687,7 +23700,7 @@
     }
    ],
    "da_completare": false,
-   "ritratto": "pedine/hand_ninja.dat",
+   "ritratto": "ritratti/unmatchedt_elektra.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
    "carte_riferimento": true
@@ -23959,7 +23972,7 @@
     }
    ],
    "da_completare": false,
-   "ritratto": "pedine/misty_knight.dat",
+   "ritratto": "ritratti/unmatchedt_luke_cage.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
    "carte_riferimento": true
@@ -24071,7 +24084,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_it": true
+   "carte_it": true,
+   "ritratto": "ritratti/unmatchedt_sun_wukong.dat"
   },
   "unmatchedt_bloody_mary": {
    "nome": "Bloody Mary",
@@ -24166,7 +24180,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_it": true
+   "carte_it": true,
+   "ritratto": "ritratti/unmatchedt_bloody_mary.dat"
   },
   "unmatchedt_yennenga": {
    "nome": "Yennenga",
@@ -24257,7 +24272,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_it": true
+   "carte_it": true,
+   "ritratto": "ritratti/unmatchedt_yennenga.dat"
   },
   "unmatchedt_achilles": {
    "nome": "Achille",
@@ -24375,7 +24391,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_it": true
+   "carte_it": true,
+   "ritratto": "ritratti/unmatchedt_achilles.dat"
   },
   "unmatchedt_beowulf": {
    "nome": "Beowulf",
@@ -24469,7 +24486,7 @@
     }
    ],
    "da_completare": false,
-   "ritratto": "pedine/rage_token.dat",
+   "ritratto": "ritratti/unmatchedt_beowulf.dat",
    "ritratto_gregario": "pedine/wiglaf.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
@@ -24560,7 +24577,7 @@
     }
    ],
    "da_completare": false,
-   "ritratto": "pedine/huntsman.dat",
+   "ritratto": "ritratti/unmatchedt_little_red.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
    "carte_riferimento": true
@@ -24666,7 +24683,7 @@
     }
    ],
    "da_completare": false,
-   "ritratto": "pedine/tara.dat",
+   "ritratto": "ritratti/unmatchedt_willow.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
    "carte_riferimento": true,
@@ -25081,7 +25098,8 @@
    "pv_verificato": true,
    "scheda_verificata": true,
    "carte_it": true,
-   "postura_iniziale": "jekyll"
+   "postura_iniziale": "jekyll",
+   "ritratto": "ritratti/unmatchedt_dr_jekyll_mr_hyde.dat"
   },
   "unmatchedt_dracula": {
    "nome": "Dracula",
@@ -25192,7 +25210,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_it": true
+   "carte_it": true,
+   "ritratto": "ritratti/unmatchedt_dracula.dat"
   },
   "unmatchedt_invisible_man": {
    "nome": "L'Uomo Invisibile",
@@ -25299,7 +25318,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_it": true
+   "carte_it": true,
+   "ritratto": "ritratti/unmatchedt_invisible_man.dat"
   },
   "unmatchedt_sherlock_holmes": {
    "nome": "Sherlock Holmes",
@@ -25393,7 +25413,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_it": true
+   "carte_it": true,
+   "ritratto": "ritratti/unmatchedt_sherlock_holmes.dat"
   },
   "unmatchedt_raptors": {
    "nome": "Raptor",
@@ -25581,7 +25602,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "ritratto": "ritratti/unmatchedt_bigfoot.dat"
   },
   "unmatchedt_robin_hood": {
    "nome": "Robin Hood",
@@ -25678,7 +25700,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "ritratto": "ritratti/unmatchedt_robin_hood.dat"
   },
   "unmatchedt_bruce_lee": {
    "nome": "Bruce Lee",
@@ -25793,7 +25816,8 @@
    "scheda_verificata": true,
    "abilita_mancante": true,
    "effetti_completi": true,
-   "scheda_eroe_th": true
+   "scheda_eroe_th": true,
+   "ritratto": "ritratti/unmatchedt_bruce_lee.dat"
   },
   "unmatchedt_sinbad": {
    "nome": "Sinbad",
@@ -25902,7 +25926,8 @@
    "nota": "Mazzo incompleto nella copia web: mancano le carte proprie del combattente.",
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "ritratto": "ritratti/unmatchedt_sinbad.dat"
   },
   "unmatchedt_medusa": {
    "nome": "Medusa",
@@ -26002,7 +26027,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "ritratto": "ritratti/unmatchedt_medusa.dat"
   },
   "unmatchedt_king_arthur": {
    "nome": "Re Artù",
@@ -26114,7 +26140,8 @@
    "da_completare": false,
    "pv_verificato": true,
    "scheda_verificata": true,
-   "carte_riferimento": true
+   "carte_riferimento": true,
+   "ritratto": "ritratti/unmatchedt_king_arthur.dat"
   },
   "unmatchedt_alice": {
    "nome": "Alice",
@@ -26240,7 +26267,8 @@
    "scheda_verificata": true,
    "carte_riferimento": true,
    "postura_iniziale": "grande",
-   "incompleto": true
+   "incompleto": true,
+   "ritratto": "ritratti/unmatchedt_alice.dat"
   },
   "unmatchedt_martian_invader": {
    "nome": "Invasore Marziano",
@@ -26683,7 +26711,7 @@
     }
    ],
    "da_completare": false,
-   "ritratto": "pedine/custom_token.dat",
+   "ritratto": "ritratti/unmatchedt_muhammad_ali.dat",
    "pv_verificato": true,
    "scheda_verificata": true,
    "carte_riferimento": true,
@@ -27040,7 +27068,8 @@
    "pv_verificato": true,
    "scheda_eroe_th": true,
    "ritratto_gregario": "pedine/oberon.dat",
-   "incompleto": true
+   "incompleto": true,
+   "ritratto": "ritratti/unmatchedt_titania.dat"
   },
   "unmatchedt_donatello": {
    "nome": "Donatello",
@@ -27138,7 +27167,8 @@
    "solo_valori": false,
    "pv_verificato": true,
    "scheda_eroe_th": true,
-   "ritratto_gregario": "pedine/metalhead.dat"
+   "ritratto_gregario": "pedine/metalhead.dat",
+   "ritratto": "ritratti/unmatchedt_donatello.dat"
   },
   "unmatchedt_michelangelo": {
    "nome": "Michelangelo",
@@ -27252,7 +27282,8 @@
    "da_completare": false,
    "solo_valori": false,
    "pv_verificato": true,
-   "scheda_eroe_th": true
+   "scheda_eroe_th": true,
+   "ritratto": "ritratti/unmatchedt_michelangelo.dat"
   },
   "unmatchedt_raphael": {
    "nome": "Raffaello",
@@ -27351,7 +27382,8 @@
    "solo_valori": false,
    "pv_verificato": true,
    "scheda_eroe_th": true,
-   "ritratto_gregario": "pedine/casey_jones.dat"
+   "ritratto_gregario": "pedine/casey_jones.dat",
+   "ritratto": "ritratti/unmatchedt_raphael.dat"
   },
   "unmatchedt_ancient_leshen": {
    "nome": "Ancient Leshen",
@@ -27445,7 +27477,8 @@
    "da_completare": false,
    "solo_valori": false,
    "pv_verificato": true,
-   "scheda_eroe_th": true
+   "scheda_eroe_th": true,
+   "ritratto": "ritratti/unmatchedt_ancient_leshen.dat"
   },
   "unmatchedt_robert_muldoon": {
    "nome": "Robert Muldoon",
@@ -27532,7 +27565,8 @@
    "pv_verificato": true,
    "scheda_eroe_th": true,
    "ritratto_gregario": "pedine/ingen_worker_darius.dat",
-   "incompleto": true
+   "incompleto": true,
+   "ritratto": "ritratti/unmatchedt_robert_muldoon.dat"
   },
   "unmatchedt_shredder": {
    "nome": "Shredder",
@@ -27625,7 +27659,8 @@
    "pv_verificato": true,
    "scheda_eroe_th": true,
    "ritratto_gregario": "pedine/bebop_rocksteady.dat",
-   "incompleto": true
+   "incompleto": true,
+   "ritratto": "ritratti/unmatchedt_shredder.dat"
   },
   "unmatchedt_krang": {
    "nome": "Krang",
@@ -27699,7 +27734,8 @@
    "solo_valori": false,
    "pv_verificato": true,
    "scheda_eroe_th": true,
-   "incompleto": true
+   "incompleto": true,
+   "ritratto": "ritratti/unmatchedt_krang.dat"
   },
   "unmatchedt_yennefer_triss": {
    "nome": "Yennefer",
@@ -27790,7 +27826,8 @@
    "solo_valori": false,
    "pv_verificato": true,
    "scheda_eroe_th": true,
-   "incompleto": true
+   "incompleto": true,
+   "ritratto": "ritratti/unmatchedt_yennefer_triss.dat"
   }
  },
  "mappe": {

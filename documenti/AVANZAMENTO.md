@@ -224,3 +224,5 @@ Restano solo testo/parziali per mancanza di dati o regole: Ciri (icone Caos), Ji
 Beowulf (Furia) e Black Panther (Tuta) verificati già implementati: marcati completi. Alice parte sempre GRANDE (scelta iniziale non offerta).
 
 Combattenti con abilità incomplete (flag `incompleto` nei dati, 13 del set TTS) sono grigi e non scegliibili in selezione, stanza e telefono, e non vengono scelti a caso.
+
+Ritratti: render 3D dalla miniatura (33 combattenti, strumenti/ritratti_3d.gd) o ritaglio dell'illustrazione di una carta (16), applicati da strumenti/ritratti_applica.py in contenuti/unmatchedtts/ritratti/. 23 combattenti (carte solo in inglese, senza immagine né modello) restano col medaglione: servono le immagini dai moduli TTS.

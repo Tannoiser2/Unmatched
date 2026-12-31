@@ -53,6 +53,16 @@ static func medaglione(c: CanvasItem, def: Dictionary, centro: Vector2, r: float
 	c.draw_circle(centro, r, bordo)
 	c.draw_circle(centro, r * 0.9, col.darkened(0.45))
 	c.draw_circle(centro, r * 0.82, col)
+	var tx = Gioco.immagine(def, "ritratto")
+	if tx != null:
+		var pts = PackedVector2Array()
+		var uvs = PackedVector2Array()
+		for i in 40:
+			var a = TAU * i / 40.0
+			pts.append(centro + Vector2(cos(a), sin(a)) * r * 0.82)
+			uvs.append(Vector2(0.5 + cos(a) * 0.5, 0.5 + sin(a) * 0.5))
+		c.draw_colored_polygon(pts, Color.WHITE, uvs, tx)
+		return
 	c.draw_arc(centro, r * 0.82, PI * 1.05, PI * 1.75, 16, col.lightened(0.25), r * 0.07)
 	emblema(c, str(def.get("emblema", "")), centro, r * 0.62, Color("#f4ead2"))
 
