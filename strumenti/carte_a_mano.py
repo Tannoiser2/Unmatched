@@ -225,6 +225,41 @@ FX.update({
  "sherlock_holmes_12": [Gi("cura", n=1, a="io"), Gi("pesca", n=1)],
 })
 
+FX.update({
+ "harry_houdini_04": [D("muovi", n=1, a="io"), D("pesca", n=1), D("azione", n=1)],
+ "harry_houdini_05": [D("piazza", a="io", dove="ovunque", se={"vinto": True})],
+ "harry_houdini_07": [D("muovi", n=3, a="io")],
+ "harry_houdini_11": [Gi("pesca", n=2), Gi("azione", n=1)],
+ "harry_houdini_12": [Gi("pesca", n=2)],
+ "elektra_06": [Su("annulla")],
+ "elektra_08": [D("piazza", a="io", dove="ovunque")],
+ "elektra_09": [Gi("guarda_mano"), Gi("azione", n=1)],
+ "dr_jill_trent_04": [opz("dopo", "jt4", "Scegli un effetto.", [{"nome": "Recupera 1 salute", "fai": [{"op": "cura", "n": 1, "a": "io"}]},
+                                                             {"nome": "Muovi di 1 spazio", "fai": [{"op": "muovi", "n": 1, "a": "io"}]},
+                                                             {"nome": "Pesca 1 carta", "fai": [{"op": "pesca", "n": 1}]}], False)],
+ "dr_jill_trent_11": [D("scarta", n=1, chi="avv", modo="scelta"), D("scarta", n=1, chi="avv", modo="scelta", se={"vinto": True})],
+ "dr_jill_trent_12": [Gi("pesca", n=1)],
+ "cloak_dagger_00": [D("danno", n=1, a="io", per="danno", se={"vinto": True})],
+ "cloak_dagger_01": [D("piazza", a="avv", dove="ovunque"), D("scarta", n=1, chi="avv", modo="scelta")],
+ "cloak_dagger_11": [Gi("pesca", n=2)],
+ "daredevil_02": [D("danno", n=2, a="scelta_nemico_adiacente", se={"combattimento_perso": True})],
+ "luke_cage_06": [D("danno", n=1, per="danno", a="avv", se={"combattimento_perso": True})],
+ "luke_cage_08": [Su("annulla")],
+ "luke_cage_12": [Gi("azione", n=1)],
+ "raptors_10": [Gi("azione", n=1)],
+ "robin_hood_01": [D("pesca", n=1, per="danno")],
+ "robin_hood_03": [Su("annulla")],
+ "robin_hood_05": [D("pesca", n=1)],
+ "robin_hood_06": [D("pesca", n=1, se={"adiacente": True})],
+ "robin_hood_10": [Gi("pesca", n=1)],
+ "king_arthur_12": [Gi("pesca", n=2)],
+ "king_arthur_14": [Gi("muovi", n=3, a="io")],
+ "moon_knight_03": [opz("dopo", "mk3", "Pescare 2 carte e subire 2 danni?", [{"nome": "Pesca 2, subisci 2", "fai": [{"op": "pesca", "n": 2}, {"op": "danno", "n": 2, "a": "io"}]}])],
+ "moon_knight_05": [D("muovi", n=4, a="avv", se={"vinto": True})],
+ "moon_knight_10": [Gi("cura", n=2, a="io"), Gi("azione", n=1, se={"mosso_turno": True})],
+ "black_panther_04": [D("cura", n=1, a="io")],
+})
+
 if __name__ == "__main__":
     path = next((a for a in sys.argv[1:] if not a.startswith("--")), "contenuti/unmatchedtts/espansione.json")
     d = json.load(open(path, encoding="utf-8"))

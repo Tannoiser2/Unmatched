@@ -2,7 +2,7 @@
 
 Generato da `strumenti/copertura.py`. «Carte»: carte del mazzo con un testo, di cui il motore applica gli effetti da solo (le altre contano solo i valori). «Abilità»: automatica, parziale (una parte resta solo testo) o solo testo.
 
-Totali: abilità automatiche 32, parziali 17, solo testo 14. Carte con testo applicato in automatico: 1155 su 1844 (copie nei mazzi).
+Totali: abilità automatiche 32, parziali 17, solo testo 14. Carte con testo applicato in automatico: 1222 su 1844 (copie nei mazzi).
 
 | Combattente | Set | Carte | Abilità |
 |---|---|---|---|
@@ -13,7 +13,7 @@ Totali: abilità automatiche 32, parziali 17, solo testo 14. Carte con testo app
 | Barbanera | TTS | 10 su 30 | Da corsaro a pirata: parziale |
 | Beowulf | TTS | 19 su 30 | Furia: parziale |
 | Bigfoot | TTS | 19 su 27 | Solitario: completa |
-| Black Panther | TTS | 15 su 30 | Tuta di vibranio: parziale |
+| Black Panther | TTS | 17 su 30 | Tuta di vibranio: parziale |
 | Black Widow | TTS | 16 su 31 | Missione pronta: completa |
 | Bloody Mary | TTS | 9 su 30 | Specchio: completa |
 | Bruce Lee | TTS | 30 su 30 | nessuna registrata |
@@ -24,22 +24,22 @@ Totali: abilità automatiche 32, parziali 17, solo testo 14. Carte con testo app
 | Cappuccetto Rosso | TTS | 17 su 30 | Cestino: testo |
 | Chupacabra | TTS | 28 su 30 | La fame: completa |
 | Ciri | TTS | 8 su 30 | Potere incontenibile: testo |
-| Cloak & Dagger | TTS | 14 su 30 | Umbra: testo; Rifrazione: testo |
+| Cloak & Dagger | TTS | 20 su 30 | Umbra: testo; Rifrazione: testo |
 | Corvo, Maestro di Lama | base | 30 su 30 | Slancio: completa |
 | Dama Vesper, Arciera delle Brume | base | 27 su 30 | Occhio di falco: completa |
-| Daredevil | TTS | 9 su 22 | Senso radar: testo |
+| Daredevil | TTS | 12 su 22 | Senso radar: testo |
 | Doctor Strange | TTS | 13 su 30 | Patto oscuro: completa |
 | Dottor Malachia, l'Alchimista | base | 27 su 30 | Esperimento: completa |
 | Dr. Ellie Sattler | TTS | 26 su 30 | Intuizione: parziale |
-| Dr. Jill Trent | TTS | 13 su 30 | Gadgetologia: testo |
+| Dr. Jill Trent | TTS | 20 su 30 | Gadgetologia: testo |
 | Dracula | TTS | 14 su 30 | Sete di sangue: completa |
-| Elektra | TTS | 0 su 18 | Resurrezione: testo |
+| Elektra | TTS | 6 su 18 | Resurrezione: testo |
 | Eredin | TTS | 8 su 30 | Re della Caccia Selvaggia: parziale |
 | Geralt di Rivia | TTS | 23 su 27 | Sempre preparato: testo |
 | Ghost Rider | TTS | 26 su 30 | Fuoco infernale: parziale |
 | Golden Bat | TTS | 26 su 26 | Il primo supereroe: completa |
 | Hamlet | TTS | 0 su 0 | nessuna registrata |
-| Harry Houdini | TTS | 0 su 30 | Grande fuga: parziale |
+| Harry Houdini | TTS | 11 su 30 | Grande fuga: parziale |
 | Il Genio | TTS | 22 su 30 | Potere infinito: completa |
 | Il Monaco Senzanome | base | 30 su 30 | Mente quieta: completa |
 | Invasore Marziano | TTS | 26 su 30 | Terrore dall'alto: testo; Ondate d'invasione: parziale |
@@ -47,9 +47,9 @@ Totali: abilità automatiche 32, parziali 17, solo testo 14. Carte con testo app
 | L'Uomo Invisibile | TTS | 13 su 30 | Nebbia: completa |
 | Leonardo | TTS | 0 su 0 | nessuna registrata |
 | Loki | TTS | 8 su 30 | Dispettoso: testo |
-| Luke Cage | TTS | 13 su 28 | Pelle impenetrabile: completa |
+| Luke Cage | TTS | 20 su 28 | Pelle impenetrabile: completa |
 | Medusa | TTS | 21 su 30 | Sguardo: completa |
-| Moon Knight | TTS | 13 su 30 | Identità: parziale |
+| Moon Knight | TTS | 19 su 30 | Identità: parziale |
 | Mothman | TTS | 18 su 27 | L'araldo della sciagura: parziale |
 | Ms. Marvel | TTS | 18 su 30 | Elastica: completa |
 | Muhammad Ali | TTS | 16 su 31 | Un bellissimo montante: completa |
@@ -57,9 +57,9 @@ Totali: abilità automatiche 32, parziali 17, solo testo 14. Carte con testo app
 | Oda Nobunaga | TTS | 28 su 31 | Maestro stratega: completa |
 | Pandora | TTS | 19 su 30 | Vaso di Pandora: testo |
 | Philippa | TTS | 0 su 0 | nessuna registrata |
-| Raptor | TTS | 12 su 28 | Branco: completa |
-| Re Artù | TTS | 18 su 29 | Scatto del re: testo |
-| Robin Hood | TTS | 13 su 27 | Tiro e fuga: completa |
+| Raptor | TTS | 14 su 28 | Branco: completa |
+| Re Artù | TTS | 21 su 29 | Scatto del re: testo |
+| Robin Hood | TTS | 27 su 27 | Tiro e fuga: completa |
 | She-Hulk | TTS | 17 su 30 | Lancia qualcosa: completa |
 | Sherlock Holmes | TTS | 14 su 28 | Mente imbattibile: parziale |
 | Sinbad | TTS | 30 su 30 | Viaggi: testo |

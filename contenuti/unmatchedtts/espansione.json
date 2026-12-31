@@ -7359,15 +7359,23 @@
    "slancio": 2,
    "chi": "gregario",
    "testo": "Dopo il combattimento: Shuri recupera 1 salute. Se Black Panther è nella stessa zona di Shuri, recupera 1 salute anche lui.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "cura",
+     "n": 1,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_black_panther_04",
    "testo_en": "After combat: Shuri recovers 1 health. If Black Panther is in the same zone as Shuri, he also recovers 1 health.",
-   "nome_en": "Nanotriage Processor"
+   "nome_en": "Nanotriage Processor",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_black_panther_05": {
    "nome": "Intuizione degli antenati",
@@ -8181,15 +8189,27 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Gli effetti di questa carta non possono essere annullati. Dopo il combattimento: se hai vinto il combattimento, il tuo combattente subisce danni pari ai danni che hai inflitto.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "io",
+     "per": "danno",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_cloak_dagger_00",
    "testo_en": "This card's effects cannot be canceled. After combat: If you won the combat, your fighter takes damage equal to the amount of damage you dealt.",
-   "nome_en": "Lightforce Barrage"
+   "nome_en": "Lightforce Barrage",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_cloak_dagger_01": {
    "nome": "Dimensione della Forza Oscura",
@@ -8198,15 +8218,30 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Dopo il combattimento: piazza il combattente avversario in uno spazio qualsiasi. Il tuo avversario scarta 1 carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "piazza",
+     "a": "avv",
+     "dove": "ovunque"
+    },
+    {
+     "quando": "dopo",
+     "op": "scarta",
+     "n": 1,
+     "chi": "avv",
+     "modo": "scelta"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_cloak_dagger_01",
    "testo_en": "After combat: Place the opposing fighter in any space. Your opponent discards 1 card.",
-   "nome_en": "Darkforce Dimension"
+   "nome_en": "Darkforce Dimension",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_cloak_dagger_02": {
    "nome": "Incanala l'oscurità",
@@ -8406,15 +8441,22 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Infliggi fino a 4 danni a uno dei tuoi combattenti. Il tuo altro combattente recupera altrettanta salute. Pesca 2 carte.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 2
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_cloak_dagger_11",
    "testo_en": "Deal up to 4 damage to one of your fighters. Your other fighter recovers that amount of health. Draw 2 cards",
-   "nome_en": "Chosen Fate"
+   "nome_en": "Chosen Fate",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_daredevil_00": {
    "nome": "L'uomo senza paura",
@@ -8457,15 +8499,26 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Dopo il combattimento: se hai perso il combattimento, infliggi 2 danni a un combattente adiacente a Daredevil.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 2,
+     "a": "scelta_nemico_adiacente",
+     "se": {
+      "combattimento_perso": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_daredevil_02",
    "testo_en": "After combat: If you lost the combat, deal 2 damage to a fighter adjacent to Daredevil.",
-   "nome_en": "Son Of A Boxer"
+   "nome_en": "Son Of A Boxer",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_daredevil_03": {
    "nome": "Finta",
@@ -9285,15 +9338,55 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Dopo il combattimento: scegli uno: - Jill Trent recupera 1 salute - muovi Jill Trent di 1 spazio - pesca 1 carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "scegli_fx",
+     "chiave": "jt4",
+     "msg": "Scegli un effetto.",
+     "opzionale": false,
+     "opzioni": [
+      {
+       "nome": "Recupera 1 salute",
+       "fai": [
+        {
+         "op": "cura",
+         "n": 1,
+         "a": "io"
+        }
+       ]
+      },
+      {
+       "nome": "Muovi di 1 spazio",
+       "fai": [
+        {
+         "op": "muovi",
+         "n": 1,
+         "a": "io"
+        }
+       ]
+      },
+      {
+       "nome": "Pesca 1 carta",
+       "fai": [
+        {
+         "op": "pesca",
+         "n": 1
+        }
+       ]
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_jill_trent_04",
    "testo_en": "After combat: Choose one: -Jill Trent recovers 1 health, -Move Jill Trent 1 space, -Draw 1 card",
-   "nome_en": "Utility Belt"
+   "nome_en": "Utility Belt",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_dr_jill_trent_05": {
    "nome": "Sorelle d'armi",
@@ -9429,15 +9522,34 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Dopo il combattimento: il tuo avversario scarta 1 carta. Se hai vinto il combattimento, ne scarta 2.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "scarta",
+     "n": 1,
+     "chi": "avv",
+     "modo": "scelta"
+    },
+    {
+     "quando": "dopo",
+     "op": "scarta",
+     "n": 1,
+     "chi": "avv",
+     "modo": "scelta",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_jill_trent_11",
    "testo_en": "After combat: Your opponent discards 1 card. If you won the combat, they discard 2 cards instead.",
-   "nome_en": "Caught Red- Handed"
+   "nome_en": "Caught Red- Handed",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_dr_jill_trent_12": {
    "nome": "Assistente servizievole",
@@ -9446,15 +9558,22 @@
    "slancio": 3,
    "chi": "gregario",
    "testo": "Rimescola nel mazzo fino a 3 carte di Jill Trent dai tuoi scarti. Pesca 1 carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_jill_trent_12",
    "testo_en": "Shuffle up to 3 Jill Trent cards in your discard pile back into your deck. Draw 1 card.",
-   "nome_en": "Helpful Assistant"
+   "nome_en": "Helpful Assistant",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_elektra_00": {
    "nome": "Il Pugno",
@@ -9565,15 +9684,21 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Immediatamente: cancella tutti gli effetti sulla carta del tuo avversario. Dopo il combattimento: RISORTA: muovi Elektra di un massimo di 3 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_elektra_06",
    "testo_en": "Immediately: Cancel all effects on your opponent's card. After combat: RESURRECTED: Move Elektra up to 3 spaces.",
-   "nome_en": "Cloaked In Shadow"
+   "nome_en": "Cloaked In Shadow",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_elektra_07": {
    "nome": "Sai",
@@ -9599,15 +9724,23 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Dopo il combattimento: piazza il tuo combattente in uno spazio qualsiasi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "piazza",
+     "a": "io",
+     "dove": "ovunque"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_elektra_08",
    "testo_en": "After combat: Place your fighter in any space.",
-   "nome_en": "Ninjitsu"
+   "nome_en": "Ninjitsu",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_elektra_09": {
    "nome": "Ipnotizzare",
@@ -9616,15 +9749,26 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Scegli un avversario e guarda la sua mano. Ottieni 1 azione. RISORTA: scegli 1 carta che deve scartare.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "guarda_mano"
+    },
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_elektra_09",
    "testo_en": "Choose an opponent and look at their hand. Gain 1 action.RESURRECTED: Choose 1 card for them to discard.",
-   "nome_en": "Mesmerize"
+   "nome_en": "Mesmerize",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_ghost_rider_00": {
    "nome": "Spirito di vendetta",
@@ -10068,15 +10212,33 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Dopo il combattimento: muovi uno dei tuoi combattenti di 1 spazio. Pesca 1 carta. Ottieni 1 azione.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 1,
+     "a": "io"
+    },
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1
+    },
+    {
+     "quando": "dopo",
+     "op": "azione",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_harry_houdini_04",
    "testo_en": "After combat: Move one of your fighters up to 1 space. Draw 1 card. Gain 1 action.",
-   "nome_en": "For My Next Trick"
+   "nome_en": "For My Next Trick",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_harry_houdini_05": {
    "nome": "La grande fuga",
@@ -10085,15 +10247,26 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Durante il combattimento: puoi fare SLANCIO con questa carta. Dopo il combattimento: se hai vinto il combattimento, piazza il tuo combattente in uno spazio qualsiasi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "piazza",
+     "a": "io",
+     "dove": "ovunque",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_harry_houdini_05",
    "testo_en": "During combat: You may BOOST this card. After combat: If you won the combat, place your fighter in any space.",
-   "nome_en": "Grand Escape"
+   "nome_en": "Grand Escape",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_harry_houdini_06": {
    "nome": "Tutto fa parte dello spettacolo",
@@ -10119,15 +10292,23 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Dopo il combattimento: scegli uno dei combattenti impegnati e spostalo di un massimo di 3 spazi. Può attraversare i suoi combattenti avversari.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 3,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_harry_houdini_07",
    "testo_en": "After combat: Choose one of the fighters in the combat and move them up to 3 spaces. They may move through their opposing fighters.",
-   "nome_en": "Vanishing Act"
+   "nome_en": "Vanishing Act",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_harry_houdini_08": {
    "nome": "E la bella Bess!",
@@ -10187,15 +10368,27 @@
    "slancio": 4,
    "chi": "eroe",
    "testo": "Pesca 2 carte. Ottieni 1 azione. Se un effetto permettesse a un avversario di guardare la tua mano, puoi rivelare questa carta e annullare quell'effetto.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 2
+    },
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_harry_houdini_11",
    "testo_en": "Draw 2 cards. Gain 1 action. If an effect would let an opponent look at your hand, you may reveal this card and cancel that effect.",
-   "nome_en": "A Magician Never Reveals His Secrets"
+   "nome_en": "A Magician Never Reveals His Secrets",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_harry_houdini_12": {
    "nome": "Preparare la scena",
@@ -10204,15 +10397,22 @@
    "slancio": 2,
    "chi": "gregario",
    "testo": "Pesca 3 carte. Poi metti una carta della tua mano in cima al mazzo. CON SLANCIO: guarda la mano di un avversario e scegli una carta che deve scartare.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 2
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_harry_houdini_12",
    "testo_en": "Draw 3 cards. Then, put a card in your hand on top of your deck. BOOSTED WITH: Look at an opponent's hand and choose a card for them to discard.",
-   "nome_en": "Set the Stage"
+   "nome_en": "Set the Stage",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_king_arthur_00": {
    "nome": "Aiuta il Prescelto",
@@ -10503,15 +10703,22 @@
    "slancio": 2,
    "chi": "gregario",
    "testo": "Guarda le prime 4 carte del tuo mazzo. Aggiungine 2 alla tua mano e rimetti le altre 2 in cima al mazzo, in qualsiasi ordine.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 2
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_king_arthur_12",
    "testo_en": "Look at the top 4 cards of your deck. Add 2 of them to your hand and put the other 2 back on top of your deck, in any order.",
-   "nome_en": "Prophecy"
+   "nome_en": "Prophecy",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_king_arthur_13": {
    "nome": "Spiriti inquieti",
@@ -10537,15 +10744,23 @@
    "slancio": 2,
    "chi": "gregario",
    "testo": "Muovi ogni combattente di un massimo di 3 spazi. (Compresi i combattenti avversari.)",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "muovi",
+     "n": 3,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_king_arthur_14",
    "testo_en": "Move each fighter up to 3 spaces. (This includes opposing fighters.)",
-   "nome_en": "Command the Storms"
+   "nome_en": "Command the Storms",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_king_arthur_15": {
    "nome": "La Dama del Lago",
@@ -10981,15 +11196,27 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Dopo il combattimento: se hai perso il combattimento, infliggi al combattente avversario danni pari ai danni da combattimento che hai subito.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "per": "danno",
+     "a": "avv",
+     "se": {
+      "combattimento_perso": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_luke_cage_06",
    "testo_en": "After combat: If you lost the combat, deal damage to the opposing fighter equal to the amount of combat damage you took.",
-   "nome_en": "Skin Like Titanium"
+   "nome_en": "Skin Like Titanium",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_luke_cage_07": {
    "nome": "Power Man",
@@ -11015,15 +11242,21 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Immediatamente: cancella tutti gli effetti sulla carta del tuo avversario. Dopo il combattimento: se hai vinto il combattimento, termina il turno.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_luke_cage_08",
    "testo_en": "Immediately: Cancel all effects on your opponent's card. After combat: If you won the combat, end the turn.",
-   "nome_en": "Trash Talk"
+   "nome_en": "Trash Talk",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_luke_cage_09": {
    "nome": "Respinta",
@@ -11107,15 +11340,22 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Piazza Luke Cage adiacente al combattente avversario più vicino. Ottieni 1 azione.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_luke_cage_12",
    "testo_en": "Place Luke Cage adjacent to the nearest opposing fighter. Gain 1 action.",
-   "nome_en": "Where's My Money?"
+   "nome_en": "Where's My Money?",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_medusa_00": {
    "nome": "Sguardo di pietra",
@@ -11439,15 +11679,40 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Dopo il combattimento: puoi pescare 2 carte. Se lo fai, subisci 2 danni.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "scegli_fx",
+     "chiave": "mk3",
+     "msg": "Pescare 2 carte e subire 2 danni?",
+     "opzionale": true,
+     "opzioni": [
+      {
+       "nome": "Pesca 2, subisci 2",
+       "fai": [
+        {
+         "op": "pesca",
+         "n": 2
+        },
+        {
+         "op": "danno",
+         "n": 2,
+         "a": "io"
+        }
+       ]
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_moon_knight_03",
    "testo_en": "After combat: You may draw 2 cards. If you do, take 2 damage.",
-   "nome_en": "Good Enough For Us"
+   "nome_en": "Good Enough For Us",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_moon_knight_04": {
    "nome": "Ecco la parte",
@@ -11473,15 +11738,26 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Dopo il combattimento: se hai vinto il combattimento, muovi il combattente avversario di un massimo di 4 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 4,
+     "a": "avv",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_moon_knight_05",
    "testo_en": "After combat: If you won the combat, move the opposing fighter up to 4 spaces.",
-   "nome_en": "Fist of Khonshu"
+   "nome_en": "Fist of Khonshu",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_moon_knight_06": {
    "nome": "Lascia che la tua follia ti guidi",
@@ -11573,15 +11849,31 @@
    "slancio": 3,
    "chi": "tutti",
    "testo": "Recupera 2 salute. Se hai iniziato il turno in uno spazio diverso, ottieni 1 azione.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "cura",
+     "n": 2,
+     "a": "io"
+    },
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1,
+     "se": {
+      "mosso_turno": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_moon_knight_10",
    "testo_en": "Recover 2 health. If you started your turn in a different space, gain 1 action.",
-   "nome_en": "Madness Will Keep You Alive"
+   "nome_en": "Madness Will Keep You Alive",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_moon_knight_11": {
    "nome": "Viaggiatori della notte",
@@ -12575,15 +12867,22 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Muovi ciascuno dei tuoi Raptor di un massimo di 3 spazi. Puoi muoverli attraverso spazi occupati da combattenti avversari. Ottieni 1 azione.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_raptors_10",
    "testo_en": "Move each of your Raptors up to 3 spaces. You may move them through spaces containing opposing fighters. Gain 1 action.",
-   "nome_en": "Working Things Out"
+   "nome_en": "Working Things Out",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_robin_hood_00": {
    "nome": "L'occhio del cacciatore",
@@ -12609,15 +12908,23 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Dopo il combattimento: pesca carte pari ai danni inflitti al combattente avversario.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1,
+     "per": "danno"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_robin_hood_01",
    "testo_en": "After combat: Draw a number of cards equal to the amount of damage dealt to the opposing fighter.",
-   "nome_en": "Disarming Shot"
+   "nome_en": "Disarming Shot",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_robin_hood_02": {
    "nome": "Colpo penetrante",
@@ -12650,15 +12957,21 @@
    "slancio": 2,
    "chi": "gregario",
    "testo": "Immediatamente: cancella tutti gli effetti sulla carta del tuo avversario e ignora il suo valore di difesa.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_robin_hood_03",
    "testo_en": "Immediately: Cancel all effects on your opponent's card and ignore its defense value.",
-   "nome_en": "Highway Robbery"
+   "nome_en": "Highway Robbery",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_robin_hood_04": {
    "nome": "Imboscata",
@@ -12693,15 +13006,22 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Dopo il combattimento: pesca 1 carta. Rimetti un Fuorilegge sconfitto (se c'è) in uno spazio qualsiasi della zona di Robin Hood.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_robin_hood_05",
    "testo_en": "After combat: Draw 1 card. Return a defeated Outlaw (if any) to any space in Robin Hood's zone.",
-   "nome_en": "Defenders of Sherwood"
+   "nome_en": "Defenders of Sherwood",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_robin_hood_06": {
    "nome": "Sarcasmo",
@@ -12710,15 +13030,25 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Dopo il combattimento: se il tuo combattente è adiacente al combattente avversario, pesca 1 carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1,
+     "se": {
+      "adiacente": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_robin_hood_06",
    "testo_en": "After combat: If your fighter is adjacent to the opposing fighter, draw 1 card.",
-   "nome_en": "Snark"
+   "nome_en": "Snark",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_robin_hood_07": {
    "nome": "Combattere con astuzia",
@@ -12808,15 +13138,22 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Pesca 1 carta, poi scegli un avversario. Può scegliere di scartare 1 carta. Se non lo fa, pesca 1 carta in più.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_robin_hood_10",
    "testo_en": "Draw 1 card, then choose an opponent. They may choose to discard 1 card. If they do not, draw 1 more card.",
-   "nome_en": "Steal From the Rich"
+   "nome_en": "Steal From the Rich",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_she_hulk_00": {
    "nome": "La selvaggia She-Hulk",
