@@ -32,6 +32,8 @@ func _initialize() -> void:
 		if ps == null:
 			continue
 		var m = ps.instantiate()
+		if id.replace("unmatchedt_", "") in ["pandora", "loki", "blackbeard", "chupacabra"]:
+			m.rotation_degrees.y = 180.0  # modelli importati rivolti all'indietro
 		vp.add_child(m)
 		var box = AABB()
 		var primo = true
