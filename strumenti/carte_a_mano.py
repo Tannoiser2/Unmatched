@@ -132,6 +132,33 @@ FX.update({
  "loki_06": [D("pesca", n=1)],
 })
 
+FL = {"avv_accerchiato": True}
+FX.update({
+ "pandora_11": [Du("azzera_avv")],
+ "sun_wukong_02": [Su("azzera_avv")],
+ "oda_nobunaga_00": [Gi("danno", n=2, a="scelta_nemico_accerchiato:2")],
+ "oda_nobunaga_02": [D("danno", n=1, a="avv")],
+ "oda_nobunaga_04": [D("cura", n=2, a="io", se=FL)],
+ "oda_nobunaga_07": [Du("imposta", n=5, se=FL)],
+ "oda_nobunaga_08": [Du("azzera_avv", se=FL)],
+ "oda_nobunaga_09": [Su("annulla", se=FL), D("muovi", n=2, a="io")],
+ "oda_nobunaga_10": [D("pesca", n=1, per="danno")],
+ "ciri_00": [Gi("cura", n=2, a="io")],
+ "eredin_01": [Gi("pesca", n=1), Gi("azione", n=1)],
+ "annie_christmas_05": [D("cura", n=1, a="io", se={"alleato_adiacente": True})],
+ "annie_christmas_09": [D("danno", n=1, a="avv"), D("danno", n=1, a="avv", se={"vinto": True})],
+ "annie_christmas_11": [Gi("azione", n=1)],
+ "she_hulk_02": [D("scarta", n=2, chi="avv", modo="caso", se={"danno_min": 2})],
+ "she_hulk_03": [Du("da_boost", fonte="mazzo_avv_scarta", effetto="valore", mult=2)],
+ "she_hulk_04": [D("pesca", n=1, per="danno")],
+ "she_hulk_05": [Su("annulla")],
+ "she_hulk_08": [D("danno", n=1, a="nemici_adiacenti", se={"vinto": True})],
+ "she_hulk_10": [Gi("pesca", n=1), Gi("azione", n=1)],
+ "dr_strange_01": [D("azione", n=1, se={"vinto": True})],
+ "dr_strange_02": [D("cura", n=1, a="io", per="danno", se={"vinto": True})],
+ "dr_strange_05": [Du("azzera_avv", se={"adiacente": True})],
+})
+
 if __name__ == "__main__":
     path = next((a for a in sys.argv[1:] if not a.startswith("--")), "contenuti/unmatchedtts/espansione.json")
     d = json.load(open(path, encoding="utf-8"))

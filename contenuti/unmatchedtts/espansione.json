@@ -4784,13 +4784,19 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "IMMEDIATAMENTE: Il tuo avversario può scartare ] carta dalla sua mano. Se non lo fa, ignora il valore della sua carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "azzera_avv"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_sun_wukong_02.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_144.dat"
+   "dorso": "dorsi/mazzo_144.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_it_sun_wukong_03": {
    "nome": "Forma di bue",
@@ -5487,13 +5493,19 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "DURANTE IL COMBATTIMENTO: Ignora il valore sulla carta del tuo avversario.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "azzera_avv"
+    }
+   ],
    "da_completare": false,
    "immagine": "carte/unmatchedt_it_pandora_11.dat",
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
-   "dorso": "dorsi/mazzo_471.dat"
+   "dorso": "dorsi/mazzo_471.dat",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_alice_00": {
    "nome": "Artigli che afferrano",
@@ -6297,15 +6309,26 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Dopo il combattimento: se il tuo combattente è adiacente a un combattente alleato, il tuo combattente e ogni combattente alleato adiacente a lui recuperano 1 salute.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "cura",
+     "n": 1,
+     "a": "io",
+     "se": {
+      "alleato_adiacente": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_annie_christmas_05",
    "testo_en": "After combat: If your fighter is adjacent to a friendly fighter, your fighter and each friendly fighter adjacent to them recover 1 health.",
-   "nome_en": "Better Together"
+   "nome_en": "Better Together",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_annie_christmas_06": {
    "nome": "Tiro lungo",
@@ -6376,15 +6399,32 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Dopo il combattimento: infliggi 1 danno al combattente avversario. Se hai vinto il combattimento, infliggine 2.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "avv"
+    },
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "avv",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_annie_christmas_09",
    "testo_en": "After combat: Deal 1 damage to the opposing fighter. If you won the combat, deal 2 damage instead.",
-   "nome_en": "Striking Beauty"
+   "nome_en": "Striking Beauty",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_annie_christmas_10": {
    "nome": "Ancora qualche perla",
@@ -6419,15 +6459,22 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Piazza Annie in uno spazio qualsiasi della sua zona. Poi piazza un altro combattente alleato in uno spazio qualsiasi della zona di Annie. Ottieni 1 azione.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_annie_christmas_11",
    "testo_en": "Place Annie in any space in her zone. Then, place another friendly fighter in any space in Annie's zone. Gain 1 action.",
-   "nome_en": "Captain's Orders"
+   "nome_en": "Captain's Orders",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_beowulf_00": {
    "nome": "Smanioso di battaglia",
@@ -8338,15 +8385,25 @@
    "slancio": 3,
    "chi": "tutti",
    "testo": "Durante il combattimento: puoi fare SLANCIO alla cieca con questa carta. Dopo il combattimento: se hai vinto il combattimento, ottieni 1 azione.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "azione",
+     "n": 1,
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_strange_01",
    "testo_en": "During combat: You may BLIND BOOST this card. After combat: If you won the combat, gain 1 action.",
-   "nome_en": "Bolts of Balthakk"
+   "nome_en": "Bolts of Balthakk",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_dr_strange_02": {
    "nome": "Gli anelli di Raggadorr",
@@ -8355,15 +8412,27 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Dopo il combattimento: se hai vinto il combattimento, il tuo combattente e ogni combattente alleato adiacente a lui recuperano salute pari ai danni inflitti.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "cura",
+     "n": 1,
+     "a": "io",
+     "per": "danno",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_strange_02",
    "testo_en": "After combat: If you won the combat, your fighter and each friendly fighter adjacent to them recover health equal to the damage dealt.",
-   "nome_en": "The Rings of Raggadorr"
+   "nome_en": "The Rings of Raggadorr",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_dr_strange_03": {
    "nome": "Le nebbie di Munnopor",
@@ -8406,15 +8475,24 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Durante il combattimento: se Dr Strange è adiacente al combattente avversario, ignora il valore della carta del tuo avversario.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "azzera_avv",
+     "se": {
+      "adiacente": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_dr_strange_05",
    "testo_en": "During combat: If Dr Strange is adjacent to the opposing fighter, ignore the value of your opponent's card.",
-   "nome_en": "Cloak of Levitation"
+   "nome_en": "Cloak of Levitation",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_dr_strange_06": {
    "nome": "I sette soli di Cinnibus",
@@ -12464,15 +12542,27 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Dopo il combattimento: se hai inflitto 2 o più danni da combattimento, il tuo avversario scarta 2 carte a caso.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "scarta",
+     "n": 2,
+     "chi": "avv",
+     "modo": "caso",
+     "se": {
+      "danno_min": 2
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_she_hulk_02",
    "testo_en": "After combat: If you dealt 2 or more combat damage, your opponent discards 2 random cards.",
-   "nome_en": "Omega-Level Threat"
+   "nome_en": "Omega-Level Threat",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_she_hulk_03": {
    "nome": "Lady Giustizia",
@@ -12481,15 +12571,24 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Durante il combattimento: scarta la carta in cima al mazzo del tuo avversario. Aumenta il valore di questa carta del doppio del valore di SLANCIO di quella carta.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "da_boost",
+     "fonte": "mazzo_avv_scarta",
+     "effetto": "valore",
+     "mult": 2
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_she_hulk_03",
    "testo_en": "During combat: Discard the top card of your opponent's deck. Increase the value of this card by twice that card's boost value.",
-   "nome_en": "Lady Justice"
+   "nome_en": "Lady Justice",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_she_hulk_04": {
    "nome": "La difesa ha concluso",
@@ -12498,15 +12597,23 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Dopo il combattimento: pesca carte pari ai danni da combattimento che hai subito.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1,
+     "per": "danno"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_she_hulk_04",
    "testo_en": "After combat: Draw cards equal to the amount of combat damage you took.",
-   "nome_en": "The Defense Rests"
+   "nome_en": "The Defense Rests",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_she_hulk_05": {
    "nome": "Diffida",
@@ -12515,15 +12622,21 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Immediatamente: cancella tutti gli effetti sulla carta del tuo avversario. Durante il combattimento: se stai attaccando, il valore di questa carta è 4.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_she_hulk_05",
    "testo_en": "Immediately: Cancel all effects on your opponent's card. During combat: If you are attacking, the value of this card is 4 instead.",
-   "nome_en": "Cease and Desist"
+   "nome_en": "Cease and Desist",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_she_hulk_06": {
    "nome": "Legalese",
@@ -12566,15 +12679,26 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Dopo il combattimento: se hai vinto il combattimento, infliggi 1 danno a ogni combattente adiacente a She-Hulk.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "nemici_adiacenti",
+     "se": {
+      "vinto": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_she_hulk_08",
    "testo_en": "After combat: If you won the combat, deal 1 damage to each fighter adjacent to She-Hulk.",
-   "nome_en": "Green Energy"
+   "nome_en": "Green Energy",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_she_hulk_09": {
    "nome": "Doppio rischio",
@@ -12614,15 +12738,27 @@
    "slancio": 1,
    "chi": "eroe",
    "testo": "Piazza She-Hulk in uno spazio di partenza. Pesca 1 carta. Ottieni 1 azione.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 1
+    },
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_she_hulk_10",
    "testo_en": "Place She-Hulk in a starting space. Draw 1 card. Gain 1 action.",
-   "nome_en": "Jennifer Walters, Esq."
+   "nome_en": "Jennifer Walters, Esq.",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_she_hulk_11": {
    "nome": "Balzo verso",
@@ -14412,15 +14548,27 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Pesca 1 carta. Guadagna 1 azione. IN CORSO: Eredin non subisce danni se non da combattimento o da sfinimento. Scarta questa carta alla fine del tuo turno se non hai attaccato.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "pesca",
+     "n": 1
+    },
+    {
+     "quando": "gioco",
+     "op": "azione",
+     "n": 1
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_eredin_01",
    "testo_en": "Draw 1 card. Gain 1 action. Ongoing: Eredin does not take damage except combat damage or from exhaustion. Discard this card at the end of your turn if you didn't attack.",
-   "nome_en": "Might of the Aen Elle"
+   "nome_en": "Might of the Aen Elle",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_eredin_02": {
    "nome": "Difesa del portale",
@@ -14594,15 +14742,23 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Ciri recupera 2 salute. IN CORSO: dopo ogni combattimento in cui è coinvolto il tuo combattente, pesca 1 carta. Scarta questa carta alla fine del tuo turno se hai 5 o più carte in mano.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "cura",
+     "n": 2,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_ciri_00",
    "testo_en": "Ciri recovers 2 health. Ongoing: After each combat your fighter is in, draw 1 card. Discard this card at the end of your turn if you have 5 or more cards in your hand.",
-   "nome_en": "Unicorn Ally"
+   "nome_en": "Unicorn Ally",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_ciri_01": {
    "nome": "Figlia del Sangue Antico",
@@ -16165,15 +16321,23 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Infliggi 2 danni a ogni combattente avversario accerchiato.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "danno",
+     "n": 2,
+     "a": "scelta_nemico_accerchiato:2"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_oda_nobunaga_00",
    "testo_en": "Deal 2 damage to each opposing flanked fighter.",
-   "nome_en": "Demon King of the Sixth Heaven"
+   "nome_en": "Demon King of the Sixth Heaven",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_oda_nobunaga_01": {
    "nome": "Rinforzi",
@@ -16199,15 +16363,23 @@
    "slancio": 2,
    "chi": "tutti",
    "testo": "Immediatamente: il tuo combattente può scambiare di posto con un combattente amico adiacente. Se lo fa, l'altro combattente diventa il difensore. Dopo il combattimento: infliggi 1 danno al combattente avversario.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "danno",
+     "n": 1,
+     "a": "avv"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_oda_nobunaga_02",
    "testo_en": "Immediately: Your fighter may swap spaces with an adjacent friendly fighter. If they do, the other fighter is now the defender. After combat: Deal 1 damage to the opposing fighter.",
-   "nome_en": "Spring the Trap"
+   "nome_en": "Spring the Trap",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_oda_nobunaga_03": {
    "nome": "Pragmatismo",
@@ -16239,15 +16411,26 @@
    "slancio": 1,
    "chi": "tutti",
    "testo": "Dopo il combattimento: se il combattente avversario è accerchiato, il tuo combattente recupera 2 salute.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "cura",
+     "n": 2,
+     "a": "io",
+     "se": {
+      "avv_accerchiato": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_oda_nobunaga_04",
    "testo_en": "After combat: If the opposing fighter is flanked, your fighter recovers 2 health.",
-   "nome_en": "Patience and Strategy"
+   "nome_en": "Patience and Strategy",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_oda_nobunaga_05": {
    "nome": "Manovre di battaglia",
@@ -16315,15 +16498,25 @@
    "slancio": 3,
    "chi": "tutti",
    "testo": "Durante il combattimento: se il combattente avversario è accerchiato, il valore di questa carta è 5.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 5,
+     "se": {
+      "avv_accerchiato": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_oda_nobunaga_07",
    "testo_en": "During combat: If the opposing fighter is flanked, this card's value is 5 instead.",
-   "nome_en": "Fire and Flames"
+   "nome_en": "Fire and Flames",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_oda_nobunaga_08": {
    "nome": "Sole e Luna",
@@ -16332,15 +16525,24 @@
    "slancio": 1,
    "chi": "gregario",
    "testo": "Durante il combattimento: se il combattente avversario è accerchiato, ignora il valore della carta dell'avversario.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "azzera_avv",
+     "se": {
+      "avv_accerchiato": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_oda_nobunaga_08",
    "testo_en": "During combat: If the opposing fighter is flanked, ignore the value of your opponent's card.",
-   "nome_en": "Sun and Moon"
+   "nome_en": "Sun and Moon",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_oda_nobunaga_09": {
    "nome": "Fulmini e tuoni",
@@ -16349,15 +16551,30 @@
    "slancio": 1,
    "chi": "gregario",
    "testo": "Immediatamente: se il combattente avversario è accerchiato, annulla tutti gli effetti sulla carta dell'avversario. Dopo il combattimento: muovi il tuo combattente fino a 2 spazi.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "subito",
+     "op": "annulla",
+     "se": {
+      "avv_accerchiato": true
+     }
+    },
+    {
+     "quando": "dopo",
+     "op": "muovi",
+     "n": 2,
+     "a": "io"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_oda_nobunaga_09",
    "testo_en": "Immediately: If the opposing fighter is flanked, cancel all effects on your opponent's card. After combat: Move your fighter up to 2 spaces.",
-   "nome_en": "Lightning and Thunder"
+   "nome_en": "Lightning and Thunder",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_oda_nobunaga_10": {
    "nome": "Allievo della guerra",
@@ -16366,15 +16583,23 @@
    "slancio": 2,
    "chi": "eroe",
    "testo": "Dopo il combattimento: pesca un numero di carte pari ai danni da combattimento inflitti al combattente avversario.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "pesca",
+     "n": 1,
+     "per": "danno"
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_oda_nobunaga_10",
    "testo_en": "After combat: Draw a number of cards equal to the amount of combat damage dealt to the opposing fighter.",
-   "nome_en": "Student of War"
+   "nome_en": "Student of War",
+   "effetti_a_mano": true
   }
  },
  "combattenti": {

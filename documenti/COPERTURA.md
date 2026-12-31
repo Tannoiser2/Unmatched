@@ -2,14 +2,14 @@
 
 Generato da `strumenti/copertura.py`. «Carte»: carte del mazzo con un testo, di cui il motore applica gli effetti da solo (le altre contano solo i valori). «Abilità»: automatica, parziale (una parte resta solo testo) o solo testo.
 
-Totali: abilità automatiche 32, parziali 16, solo testo 15. Carte con testo applicato in automatico: 959 su 1844 (copie nei mazzi).
+Totali: abilità automatiche 32, parziali 16, solo testo 15. Carte con testo applicato in automatico: 1019 su 1844 (copie nei mazzi).
 
 | Combattente | Set | Carte | Abilità |
 |---|---|---|---|
 | Achille | TTS | 3 su 30 | Patroclo: parziale |
 | Alice | TTS | 25 su 30 | Grande e piccola: parziale |
 | Angel | TTS | 20 su 27 | Redenzione: completa |
-| Annie Christmas | TTS | 7 su 30 | Collana di perle: completa |
+| Annie Christmas | TTS | 15 su 30 | Collana di perle: completa |
 | Barbanera | TTS | 10 su 30 | Da corsaro a pirata: parziale |
 | Beowulf | TTS | 19 su 30 | Furia: parziale |
 | Bigfoot | TTS | 19 su 27 | Solitario: completa |
@@ -23,18 +23,18 @@ Totali: abilità automatiche 32, parziali 16, solo testo 15. Carte con testo app
 | Capitana Riva Tempesta | base | 22 su 30 | Ciurma: completa |
 | Cappuccetto Rosso | TTS | 8 su 30 | Cestino: testo |
 | Chupacabra | TTS | 28 su 30 | La fame: completa |
-| Ciri | TTS | 6 su 30 | Potere incontenibile: testo |
+| Ciri | TTS | 8 su 30 | Potere incontenibile: testo |
 | Cloak & Dagger | TTS | 14 su 30 | Umbra: testo; Rifrazione: testo |
 | Corvo, Maestro di Lama | base | 30 su 30 | Slancio: completa |
 | Dama Vesper, Arciera delle Brume | base | 27 su 30 | Occhio di falco: completa |
 | Daredevil | TTS | 9 su 22 | Senso radar: testo |
-| Doctor Strange | TTS | 4 su 30 | Patto oscuro: completa |
+| Doctor Strange | TTS | 13 su 30 | Patto oscuro: completa |
 | Dottor Malachia, l'Alchimista | base | 27 su 30 | Esperimento: completa |
 | Dr. Ellie Sattler | TTS | 26 su 30 | Intuizione: parziale |
 | Dr. Jill Trent | TTS | 13 su 30 | Gadgetologia: testo |
 | Dracula | TTS | 5 su 30 | Sete di sangue: completa |
 | Elektra | TTS | 0 su 18 | Resurrezione: testo |
-| Eredin | TTS | 6 su 30 | Re della Caccia Selvaggia: parziale |
+| Eredin | TTS | 8 su 30 | Re della Caccia Selvaggia: parziale |
 | Geralt di Rivia | TTS | 23 su 27 | Sempre preparato: testo |
 | Ghost Rider | TTS | 26 su 30 | Fuoco infernale: parziale |
 | Golden Bat | TTS | 26 su 26 | Il primo supereroe: completa |
@@ -54,19 +54,19 @@ Totali: abilità automatiche 32, parziali 16, solo testo 15. Carte con testo app
 | Ms. Marvel | TTS | 9 su 30 | Elastica: completa |
 | Muhammad Ali | TTS | 9 su 31 | Un bellissimo montante: completa |
 | Nikola Tesla | TTS | 25 su 30 | Sovraccarico elettrico: parziale |
-| Oda Nobunaga | TTS | 9 su 31 | Maestro stratega: completa |
-| Pandora | TTS | 17 su 30 | Vaso di Pandora: testo |
+| Oda Nobunaga | TTS | 28 su 31 | Maestro stratega: completa |
+| Pandora | TTS | 19 su 30 | Vaso di Pandora: testo |
 | Philippa | TTS | 0 su 0 | nessuna registrata |
 | Raptor | TTS | 12 su 28 | Branco: completa |
 | Re Artù | TTS | 18 su 29 | Scatto del re: testo |
 | Robin Hood | TTS | 13 su 27 | Tiro e fuga: completa |
-| She-Hulk | TTS | 2 su 30 | Lancia qualcosa: completa |
+| She-Hulk | TTS | 17 su 30 | Lancia qualcosa: completa |
 | Sherlock Holmes | TTS | 5 su 28 | Mente imbattibile: parziale |
 | Sinbad | TTS | 30 su 30 | Viaggi: testo |
 | Spider-Man | TTS | 30 su 30 | Senso di ragno: testo |
 | Spike | TTS | 24 su 30 | Ombre: completa |
 | Squirrel Girl | TTS | 27 su 27 | Go Nuts!: completa |
-| Sun Wukong | TTS | 9 su 30 | Evocazione di cloni: completa |
+| Sun Wukong | TTS | 12 su 30 | Evocazione di cloni: completa |
 | T. Rex | TTS | 6 su 30 | Combattente grande: parziale |
 | The Wayward Sisters | TTS | 0 su 0 | nessuna registrata |
 | Tomoe Gozen | TTS | 0 su 0 | nessuna registrata |

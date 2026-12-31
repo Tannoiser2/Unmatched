@@ -1037,6 +1037,13 @@ func _cond(s: Dictionary, c: Dictionary, ctx: Dictionary) -> bool:
 				if not cb.is_empty():
 					cav2 = str(cb["cd"]) if ctx.get("lato", "") == "a" else str(cb["ca"])
 				ok = cav2 != "" and int(def_carta(s, cav2).get("val", 0)) == int(v)
+			"avv_accerchiato":
+				var nac = 0
+				if not p.is_empty() and not a.is_empty() and viva(a):
+					for q in s["pedine"]:
+						if int(q["g"]) == int(p["g"]) and viva(q) and not q.get("riserva", false) and adiacenti(s, str(q["nodo"]), str(a["nodo"])):
+							nac += 1
+				ok = (nac >= 2) == bool(v)
 			"avv_pv_min":
 				ok = not a.is_empty() and int(a["pv"]) >= int(v)
 			"su_segnalino":
