@@ -10786,15 +10786,48 @@
    "slancio": 3,
    "chi": "eroe",
    "testo": "Dopo il combattimento: puoi riprendere in mano questa carta. In alternativa, puoi riprendere in mano la carta in cima ai tuoi scarti.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "dopo",
+     "op": "scegli_fx",
+     "chiave": "lr0",
+     "msg": "Scegli un effetto.",
+     "opzionale": true,
+     "opzioni": [
+      {
+       "nome": "Riprendi questa carta in mano",
+       "fai": [
+        {
+         "op": "riprendi_carta",
+         "che": "questa"
+        }
+       ]
+      },
+      {
+       "nome": "Riprendi la carta in cima agli scarti",
+       "se": {
+        "cestino": "belladonna"
+       },
+       "fai": [
+        {
+         "op": "riprendi_carta",
+         "che": "cima_scarti"
+        }
+       ]
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_little_red_00",
    "testo_en": "After combat: You may return this card to your hand. Instead, you may return the top card of your discard pile to your hand.",
-   "nome_en": "What Large Hands You Have"
+   "nome_en": "What Large Hands You Have",
+   "effetti_a_mano": true,
+   "simb": "belladonna"
   },
   "unmatchedt_en_little_red_01": {
    "nome": "Che orecchie grandi che hai",
@@ -10811,7 +10844,9 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_little_red_01",
    "testo_en": "You may play this card as a defense card.",
-   "nome_en": "What Big Ears You Have"
+   "nome_en": "What Big Ears You Have",
+   "simb": "coltello",
+   "difesa_se": "coltello"
   },
   "unmatchedt_en_little_red_02": {
    "nome": "Da tempo ti cercavo",
@@ -10820,15 +10855,25 @@
    "slancio": 2,
    "chi": "gregario",
    "testo": "Durante il combattimento: se il Cacciatore è adiacente al combattente avversario, il valore di questa carta è 6.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "durante",
+     "op": "imposta",
+     "n": 6,
+     "se": {
+      "gregario_adiacente_avv": true
+     }
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_little_red_02",
    "testo_en": "During combat: If the Huntsman is adjacent to the opposing fighter, the value of this card is 6 instead.",
-   "nome_en": "Long Have I Sought You"
+   "nome_en": "Long Have I Sought You",
+   "effetti_a_mano": true
   },
   "unmatchedt_en_little_red_03": {
    "nome": "Che bocca terribilmente grande che hai",
@@ -10843,7 +10888,10 @@
      "op": "danno",
      "n": 1,
      "per": "val_avv",
-     "a": "avv"
+     "a": "avv",
+     "se": {
+      "cestino": "pelle"
+     }
     }
    ],
    "da_completare": false,
@@ -10854,7 +10902,8 @@
    "id": "unmatchedt_en_little_red_03",
    "testo_en": "After combat: Deal damage to the opposing fighter equal to the printed value of their card.",
    "nome_en": "What a Terrible Big Mouth You Have",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "simb": "pelle"
   },
   "unmatchedt_en_little_red_04": {
    "nome": "La pelle del lupo",
@@ -10867,7 +10916,10 @@
     {
      "quando": "dopo",
      "op": "pesca",
-     "n": 2
+     "n": 2,
+     "se": {
+      "cestino": "pelle"
+     }
     }
    ],
    "da_completare": false,
@@ -10878,7 +10930,9 @@
    "id": "unmatchedt_en_little_red_04",
    "effetti_compilati": true,
    "testo_en": "After combat: Draw 2 cards.",
-   "nome_en": "The Wolf's Skin"
+   "nome_en": "The Wolf's Skin",
+   "effetti_a_mano": true,
+   "simb": "pelle"
   },
   "unmatchedt_en_little_red_05": {
    "nome": "Che occhi grandi che hai",
@@ -10894,7 +10948,10 @@
     },
     {
      "quando": "durante",
-     "op": "azzera_avv"
+     "op": "azzera_avv",
+     "se": {
+      "cestino": "belladonna"
+     }
     }
    ],
    "da_completare": false,
@@ -10905,7 +10962,8 @@
    "id": "unmatchedt_en_little_red_05",
    "testo_en": "Immediately: Cancel all effects on your opponent's card. Also ignore the value of your opponent's card.",
    "nome_en": "What Big Eyes You Have",
-   "effetti_a_mano": true
+   "effetti_a_mano": true,
+   "simb": "belladonna"
   },
   "unmatchedt_en_little_red_06": {
    "nome": "Cosa c'è nel mio cestino?",
@@ -10922,7 +10980,8 @@
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_little_red_06",
    "testo_en": "( counts as any one symbol.)",
-   "nome_en": "What's That In My Basket?"
+   "nome_en": "What's That In My Basket?",
+   "simb": "jolly"
   },
   "unmatchedt_en_little_red_07": {
    "nome": "Pietre nella pancia",
@@ -10936,7 +10995,10 @@
      "quando": "durante",
      "op": "da_boost",
      "fonte": "mano_avv_caso",
-     "effetto": "valore"
+     "effetto": "valore",
+     "se": {
+      "cestino": "coltello"
+     }
     }
    ],
    "da_completare": false,
@@ -10948,7 +11010,8 @@
    "testo_en": "During combat: Your opponent discards 1 random card. Add its BOOST value to this card's value.",
    "nome_en": "Stones in the Belly",
    "effetti_compilati": true,
-   "effetti_da_inglese": true
+   "effetti_da_inglese": true,
+   "simb": "coltello"
   },
   "unmatchedt_en_little_red_08": {
    "nome": "C'era una volta",
@@ -10962,7 +11025,10 @@
      "quando": "dopo",
      "op": "danno",
      "n": 3,
-     "a": "avv"
+     "a": "avv",
+     "se": {
+      "cestino": "coltello"
+     }
     }
    ],
    "da_completare": false,
@@ -10973,7 +11039,9 @@
    "id": "unmatchedt_en_little_red_08",
    "effetti_compilati": true,
    "testo_en": "After combat: Deal 3 damage to the opposing fighter.",
-   "nome_en": "Once Upon a Time"
+   "nome_en": "Once Upon a Time",
+   "effetti_a_mano": true,
+   "simb": "coltello"
   },
   "unmatchedt_en_little_red_09": {
    "nome": "Mai lasciare il sentiero",
@@ -10985,25 +11053,54 @@
    "fx": [
     {
      "quando": "gioco",
-     "op": "piazza",
-     "a": "io",
-     "dove": "ovunque"
-    },
-    {
-     "quando": "gioco",
-     "op": "azione",
-     "n": 1
-    },
-    {
-     "quando": "gioco",
-     "op": "danno",
-     "n": 2,
-     "a": "nemici_zona"
-    },
-    {
-     "quando": "gioco",
-     "op": "pesca",
-     "n": 3
+     "op": "scegli_fx",
+     "chiave": "lr9",
+     "msg": "Scegli un effetto (secondo l'oggetto nel cestino).",
+     "opzionale": false,
+     "opzioni": [
+      {
+       "nome": "Pelle: piazza Cappuccetto Rosso ovunque, 1 azione",
+       "se": {
+        "cestino": "pelle"
+       },
+       "fai": [
+        {
+         "op": "piazza",
+         "a": "io",
+         "dove": "ovunque"
+        },
+        {
+         "op": "azione",
+         "n": 1
+        }
+       ]
+      },
+      {
+       "nome": "Coltello: 2 danni ai nemici nella zona",
+       "se": {
+        "cestino": "coltello"
+       },
+       "fai": [
+        {
+         "op": "danno",
+         "n": 2,
+         "a": "nemici_zona"
+        }
+       ]
+      },
+      {
+       "nome": "Belladonna: pesca 3 carte",
+       "se": {
+        "cestino": "belladonna"
+       },
+       "fai": [
+        {
+         "op": "pesca",
+         "n": 3
+        }
+       ]
+      }
+     ]
     }
    ],
    "da_completare": false,
@@ -11053,15 +11150,50 @@
    "slancio": 3,
    "chi": "gregario",
    "testo": "Cappuccetto Rosso recupera 2 salute. Cappuccetto Rosso recupera invece 4 salute.",
-   "fx": [],
+   "fx": [
+    {
+     "quando": "gioco",
+     "op": "scegli_fx",
+     "chiave": "lr11",
+     "msg": "Scegli un effetto.",
+     "opzionale": false,
+     "opzioni": [
+      {
+       "nome": "Cappuccetto Rosso recupera 2 salute",
+       "fai": [
+        {
+         "op": "cura",
+         "n": 2,
+         "a": "io"
+        }
+       ]
+      },
+      {
+       "nome": "Pelle: recupera 4 salute",
+       "se": {
+        "cestino": "pelle"
+       },
+       "fai": [
+        {
+         "op": "cura",
+         "n": 4,
+         "a": "io"
+        }
+       ]
+      }
+     ]
+    }
+   ],
    "da_completare": false,
    "scheda_verificata": true,
-   "solo_valori": true,
+   "solo_valori": false,
    "lingua": "it",
    "esp": "unmatchedtts",
    "id": "unmatchedt_en_little_red_11",
    "testo_en": "Little Red Recovers 2 health. Little Red recovers 4 health instead.",
-   "nome_en": "A Grimm Tale"
+   "nome_en": "A Grimm Tale",
+   "effetti_a_mano": true,
+   "simb": "pelle"
   },
   "unmatchedt_en_luke_cage_00": {
    "nome": "Santo Natale!",
@@ -20781,8 +20913,8 @@
      "quando": "passiva",
      "fai": [],
      "testo": "DURANTE IL COMBATTIMENTO: se hai 2 o meno carte in mano, puoi fare SCATTO alla cieca con il tuo attacco o la tua difesa.",
-     "scatto_cieco": true,
-     "auto": "parziale"
+     "auto": "parziale",
+     "scatto_cieco": true
     }
    ],
    "mazzo": [
@@ -21539,7 +21671,8 @@
      "nome": "Cestino",
      "quando": "passiva",
      "fai": [],
-     "testo": "Risolvi l'effetto su una carta che giochi se il simbolo accanto all'effetto corrisponde all'oggetto nel tuo cestino. A inizio partita metti il CESTINO di Cappuccetto Rosso negli scarti."
+     "testo": "Risolvi l'effetto su una carta che giochi se il simbolo accanto all'effetto corrisponde all'oggetto nel tuo cestino. A inizio partita metti il CESTINO di Cappuccetto Rosso negli scarti.",
+     "auto": "completa"
     }
    ],
    "mazzo": [

@@ -355,6 +355,17 @@ func _init() -> void:
 	m._danno(s, int(m._eroe(s, 0)["id"]), 1, 1)
 	controlla("subendo danno diventa Dark Willow", str(s["giocatori"][0]["postura"]) == "dark_willow")
 
+	s = partita(T + "little_red", T + "golden_bat", 21)
+	controlla("cestino all'inizio: jolly", m._cestino_simbolo(s, 0, "") == "jolly")
+	var cc_ids = {}
+	for c in s["giocatori"][0]["mazzo"]:
+		cc_ids[str(m.def_carta(s, c).get("nome", ""))] = c
+	s["giocatori"][0]["scarti"].append(cc_ids["La pelle del lupo"])
+	controlla("cima agli scarti pelle: cestino pelle", m._cestino_ha(s, 0, "pelle", "") and not m._cestino_ha(s, 0, "coltello", ""))
+	s["giocatori"][0]["scarti"].append(cc_ids["C'era una volta"])
+	controlla("cima agli scarti coltello", m._cestino_ha(s, 0, "coltello", "") and not m._cestino_ha(s, 0, "pelle", ""))
+	controlla("la carta in gioco non conta come cestino", m._cestino_ha(s, 0, "pelle", cc_ids["C'era una volta"]))
+
 	s = partita(T + "martian_invader", T + "golden_bat", 20)
 	controlla("Invasore: 4 segnalini invasione inattivi", int(s["giocatori"][0]["ris"].get("in_giallo", 0)) == 1 and int(s["giocatori"][0]["ris"].get("giallo", 1)) == 0)
 	var mi = m._eroe(s, 0)

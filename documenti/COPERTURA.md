@@ -2,7 +2,7 @@
 
 Generato da `strumenti/copertura.py`. «Carte»: carte del mazzo con un testo, di cui il motore applica gli effetti da solo (le altre contano solo i valori). «Abilità»: automatica, parziale (una parte resta solo testo) o solo testo.
 
-Totali: abilità automatiche 35, parziali 20, solo testo 8. Carte con testo applicato in automatico: 1222 su 1844 (copie nei mazzi).
+Totali: abilità automatiche 36, parziali 20, solo testo 7. Carte con testo applicato in automatico: 1229 su 1844 (copie nei mazzi).
 
 | Combattente | Set | Carte | Abilità |
 |---|---|---|---|
@@ -21,7 +21,7 @@ Totali: abilità automatiche 35, parziali 20, solo testo 8. Carte con testo appl
 | Buffy | TTS | 23 su 33 | Passo da Cacciatrice: completa |
 | Bullseye | TTS | 30 su 30 | nessuna registrata |
 | Capitana Riva Tempesta | base | 22 su 30 | Ciurma: completa |
-| Cappuccetto Rosso | TTS | 17 su 30 | Cestino: testo |
+| Cappuccetto Rosso | TTS | 24 su 30 | Cestino: completa |
 | Chupacabra | TTS | 28 su 30 | La fame: completa |
 | Ciri | TTS | 8 su 30 | Potere incontenibile: testo |
 | Cloak & Dagger | TTS | 20 su 30 | Umbra: testo; Rifrazione: testo |

@@ -456,7 +456,10 @@ func _passo(s: Dictionary) -> void:
 			for c in s["giocatori"][g]["mano"]:
 				var d = s["carte"][c]
 				var cdx = cat["carte"][d]
-				if not visti.has(d) and cdx["tipo"] in ["difesa", "versatile"] and _usabile(cdx, dif):
+				var come_dif = cdx["tipo"] in ["difesa", "versatile"]
+				if not come_dif and cdx["tipo"] == "attacco" and str(cdx.get("difesa_se", "")) != "":
+					come_dif = _cestino_ha(s, g, str(cdx["difesa_se"]), "")
+				if not visti.has(d) and come_dif and _usabile(cdx, dif):
 					visti[d] = true
 					opz.append({"t": "difendi", "c": c})
 			var msg = "%s attacca %s: scegli la difesa." % [s["pedine"][int(cb["att"])]["nome"], dif["nome"]]
@@ -542,6 +545,8 @@ func _passo(s: Dictionary) -> void:
 			for k in f["opzioni"].size():
 				var ok2 = f["opzioni"][k]
 				if k in usati:
+					continue
+				if ok2.has("se") and not _cond(s, ok2["se"], f["ctx"]):
 					continue
 				if ok2.has("costo") and _ris(s, int(f["g"]), str(ok2["costo"]["risorsa"])) < int(ok2["costo"]["n"]):
 					continue
@@ -923,17 +928,38 @@ func _risolvi(s: Dictionary, f: Dictionary) -> void:
 			_innesca(s, ga, "dopo_combattimento", ctxa)
 			_innesca(s, gd, "dopo_combattimento", ctxd)
 		_:
-			if cb.get("fondo_a", false):
+			if cb.get("mano_a", false):
+				s["giocatori"][ga]["mano"].append(cb["ca"])
+			elif cb.get("fondo_a", false):
 				s["giocatori"][ga]["mazzo"].push_front(cb["ca"])
 			else:
 				s["giocatori"][ga]["scarti"].append(cb["ca"])
 			if str(cb["cd"]) != "":
-				if cb.get("fondo_d", false):
+				if cb.get("mano_d", false):
+					s["giocatori"][gd]["mano"].append(cb["cd"])
+				elif cb.get("fondo_d", false):
 					s["giocatori"][gd]["mazzo"].push_front(cb["cd"])
 				else:
 					s["giocatori"][gd]["scarti"].append(cb["cd"])
 			s["comb"] = {}
 			s["pila"].pop_back()
+
+
+# Cestino di Cappuccetto Rosso: l'oggetto e' il simbolo della carta in cima agli scarti
+# (all'inizio della partita il cestino e' la carta Cestino: simbolo jolly).
+func _cestino_simbolo(s: Dictionary, g: int, escludi: String) -> String:
+	var sc = s["giocatori"][g]["scarti"]
+	var i = sc.size() - 1
+	if i >= 0 and escludi != "" and str(sc[i]) == escludi:
+		i -= 1
+	if i < 0:
+		return "jolly"
+	return str(def_carta(s, str(sc[i])).get("simb", ""))
+
+
+func _cestino_ha(s: Dictionary, g: int, simbolo: String, escludi: String) -> bool:
+	var c = _cestino_simbolo(s, g, escludi)
+	return c == simbolo or c == "jolly"
 
 
 func _ops(d: Dictionary, quando: String) -> Array:
@@ -1012,6 +1038,14 @@ func _cond(s: Dictionary, c: Dictionary, ctx: Dictionary) -> bool:
 				ok = not p.is_empty() and int(p["pv"]) >= int(v)
 			"avv_pv_max":
 				ok = not a.is_empty() and int(a["pv"]) <= int(v)
+			"gregario_adiacente_avv":
+				ok = false
+				if not a.is_empty() and not p.is_empty():
+					for q in s["pedine"]:
+						if int(q["g"]) == int(p["g"]) and q["tipo"] != "eroe" and viva(q) and adiacenti(s, q["nodo"], a["nodo"]):
+							ok = true
+			"cestino":
+				ok = _cestino_ha(s, int(ctx["g"]), str(v), str(ctx.get("carta", "")))
 			"mano_max":
 				ok = s["giocatori"][int(ctx["g"])]["mano"].size() <= int(v)
 			"mano_min":
@@ -1384,6 +1418,18 @@ func _op(s: Dictionary, op: Dictionary, ctx: Dictionary) -> void:
 				"fondo":
 					if cc != "":
 						s["pila"].append({"t": "facolt", "ops": [{"op": "cima_in_fondo"}], "ctx": ctx, "msg": "Prima carta del mazzo avversario: %s. La metti in fondo?" % def_carta(s, cc)["nome"]})
+		"riprendi_carta":
+			# "questa": la carta giocata torna in mano a fine combattimento; "cima_scarti": si riprende la prima degli scarti
+			if str(op.get("che", "questa")) == "questa":
+				if not s["comb"].is_empty():
+					s["comb"]["mano_a" if ctx.get("lato", "") == "a" else "mano_d"] = true
+					_nota(s, "%s riprende in mano la carta giocata." % s["giocatori"][g]["nome"])
+			else:
+				var sc2 = s["giocatori"][g]["scarti"]
+				if not sc2.is_empty():
+					var c2 = sc2.pop_back()
+					s["giocatori"][g]["mano"].append(c2)
+					_nota(s, "%s riprende %s dagli scarti." % [s["giocatori"][g]["nome"], def_carta(s, str(c2))["nome"]])
 		"carta_in_fondo":
 			if not s["comb"].is_empty():
 				var kf = "fondo_a" if ctx.get("lato", "") == "a" else "fondo_d"

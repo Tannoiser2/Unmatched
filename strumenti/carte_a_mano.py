@@ -260,6 +260,30 @@ FX.update({
  "black_panther_04": [D("cura", n=1, a="io")],
 })
 
+# ── Cappuccetto Rosso: cestino (regolamento Little Red vs Beowulf) ──
+PE, CO, BE = "pelle", "coltello", "belladonna"
+def ces(x): return {"cestino": x}
+SIMB = {"little_red_00": BE, "little_red_01": CO, "little_red_03": PE, "little_red_04": PE, "little_red_05": BE,
+        "little_red_06": "jolly", "little_red_07": CO, "little_red_08": CO, "little_red_11": PE}
+FX.update({
+ "little_red_00": [opz("dopo", "lr0", "Scegli un effetto.", [
+        {"nome": "Riprendi questa carta in mano", "fai": [{"op": "riprendi_carta", "che": "questa"}]},
+        {"nome": "Riprendi la carta in cima agli scarti", "se": ces(BE), "fai": [{"op": "riprendi_carta", "che": "cima_scarti"}]}])],
+ "little_red_02": [Du("imposta", n=6, se={"gregario_adiacente_avv": True})],
+ "little_red_03": [D("danno", n=1, per="val_avv", a="avv", se=ces(PE))],
+ "little_red_04": [D("pesca", n=2, se=ces(PE))],
+ "little_red_05": [Su("annulla"), Du("azzera_avv", se=ces(BE))],
+ "little_red_08": [D("danno", n=3, a="avv", se=ces(CO))],
+ "little_red_09": [opz("gioco", "lr9", "Scegli un effetto (secondo l'oggetto nel cestino).", [
+        {"nome": "Pelle: piazza Cappuccetto Rosso ovunque, 1 azione", "se": ces(PE), "fai": [{"op": "piazza", "a": "io", "dove": "ovunque"}, {"op": "azione", "n": 1}]},
+        {"nome": "Coltello: 2 danni ai nemici nella zona", "se": ces(CO), "fai": [{"op": "danno", "n": 2, "a": "nemici_zona"}]},
+        {"nome": "Belladonna: pesca 3 carte", "se": ces(BE), "fai": [{"op": "pesca", "n": 3}]}], False)],
+ "little_red_11": [opz("gioco", "lr11", "Scegli un effetto.", [
+        {"nome": "Cappuccetto Rosso recupera 2 salute", "fai": [{"op": "cura", "n": 2, "a": "io"}]},
+        {"nome": "Pelle: recupera 4 salute", "se": ces(PE), "fai": [{"op": "cura", "n": 4, "a": "io"}]}], False)],
+})
+FX["little_red_07"] = None  # esistente: si aggiunge la condizione dopo
+
 if __name__ == "__main__":
     path = next((a for a in sys.argv[1:] if not a.startswith("--")), "contenuti/unmatchedtts/espansione.json")
     d = json.load(open(path, encoding="utf-8"))
@@ -270,6 +294,18 @@ if __name__ == "__main__":
         cid = next((x["c"] for x in mz if x["c"].endswith("_" + num)), None)
         c = d["carte"].get(cid) if cid else (d["carte"].get("unmatchedt_en_" + k) or d["carte"].get("unmatchedt_it_" + k))
         if c is None: print("manca", k); continue
+        if fx is None: continue
         c["fx"] = json.loads(json.dumps(fx)); c["solo_valori"] = False; c["effetti_a_mano"] = True; n += 1
+    for k, sy in SIMB.items():
+        nome, _, num = k.rpartition("_")
+        mz = d["combattenti"].get("unmatchedt_" + nome, {}).get("mazzo", [])
+        cid = next((x["c"] for x in mz if x["c"].endswith("_" + num)), None)
+        if cid: d["carte"][cid]["simb"] = sy
+    for num, sy in (("01", CO),):
+        d["carte"]["unmatchedt_en_little_red_" + num]["difesa_se"] = sy
+    # Pietre nella pancia (07): l'effetto vale solo con il coltello nel cestino
+    c7 = d["carte"]["unmatchedt_en_little_red_07"]
+    for e in c7.get("fx", []):
+        e["se"] = ces(CO)
     json.dump(d, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("carte con effetti scritti a mano:", n)

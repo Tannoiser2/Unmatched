@@ -146,3 +146,9 @@ Restano parziali: Beowulf (la sua carta 02 non è «non annullabile», 03 e 11 n
 - Daredevil: «Senso radar» parziale: con 2 o meno carte in mano compare «Scatto alla cieca» nel potenziamento dell'attacco (scarta la prima carta del mazzo e ne usa il valore). In difesa non è ancora previsto.
 - Regolamento: nuova sezione «Segnalini, risorse e scelte».
 - Ancora solo testo: Elektra (non si conosce il segnavita dopo la rinascita), Ciri (carte Chaos non marcate nei dati), Pandora, Cappuccetto Rosso, Jill Trent, Cloak & Dagger (parziale).
+
+## 31 dicembre: Cappuccetto Rosso e il cestino
+- Dal regolamento «Little Red vs Beowulf» (PDF fornito da Stefano) e dall'immagine delle carte: il cestino è la carta in cima agli scarti; il suo simbolo (pelle, coltello, belladonna; jolly per Cestino e «Cosa c'è nel mio cestino?») decide quali effetti si risolvono. All'inizio vale jolly. La carta in gioco non conta come cestino.
+- Motore: condizione `cestino`, opzioni di `scegli_fx` con `se`, op `riprendi_carta`, condizione `gregario_adiacente_avv`, difesa con un attacco se il simbolo c'è (`difesa_se`).
+- Carte con simbolo e effetto vincolato: 00, 01, 03, 04, 05, 07, 08, 09, 11; la 02 (Cacciatore adiacente: valore 6) è applicata.
+- Limite: la carta «Mai lasciare il sentiero» (09) non ha un simbolo suo nei dati (nell'immagine compare in tre banner ma il mazzo ne ha 2 copie): conta come carta senza oggetto se finisce in cima agli scarti.

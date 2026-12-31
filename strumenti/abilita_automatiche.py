@@ -99,6 +99,7 @@ A = {
     "geralt_of_rivia": {"Sempre preparato": ("completa", {"quando": "passiva", "fai": []})},
     "king_arthur": {"Scatto del re": ("parziale", {"quando": "attacca", "se": EROE, "fai": [{"op": "potenzia_attacco"}]})},
     "daredevil": {"Senso radar": ("parziale", {"quando": "passiva", "fai": [], "scatto_cieco": True})},
+    "little_red": {"Cestino": ("completa", {"quando": "passiva", "fai": []})},
     "spider_man": {"Senso di ragno": ("completa", {"quando": "passiva", "fai": []})},
     "raptors": {"Branco": ("completa", {"quando": "attacca", "fai": [{"op": "valore", "n": 1, "per": "alleati_adiacenti"}]})},
     "sherlock_holmes": {"Mente imbattibile": ("parziale", {"quando": "passiva", "immune_annulla": True, "fai": []})},
